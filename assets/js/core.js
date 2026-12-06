@@ -697,6 +697,10 @@
     chrome.menuToggle = $("#menu-toggle");
     chrome.lightbox = $("#lightbox");
     chrome.lightboxImage = $("#lightbox-image");
+    chrome.lightboxPrev = $("#lightbox-prev");
+    chrome.lightboxNext = $("#lightbox-next");
+    chrome.lightboxCount = $("#lightbox-count");
+    chrome.lightboxCaption = $("#lightbox-caption");
     chrome.toast = $("#toast");
   }
 
@@ -866,12 +870,16 @@
   /* -------------------------------------------------------------- overlays */
 
   /* The viewer grows out of the clicked thumbnail and shrinks back into it on close
-     (falls back to a short scale + fade when there is no visible thumbnail). */
+     (falls back to a short scale + fade when there is no visible thumbnail). With a gallery it
+     flips through the pictures: arrows, ← →, a swipe; a click on the picture closes it. */
   const LIGHTBOX_EASE_OPEN = "cubic-bezier(0.2, 0.8, 0.2, 1)";
   const LIGHTBOX_EASE_CLOSE = "cubic-bezier(0.4, 0, 0.6, 1)";
   let lightboxOrigin = null;
   let lightboxAnimation = null;
   let lightboxToken = 0;
+  let lightboxItems = []; // [{src, alt, caption, origin}]
+  let lightboxIndex = 0;
+  let lightboxSwap = null;
 
   // Transform that puts the dialog over the thumbnail (uniform scale by width, centres aligned).
   function lightboxTransformFrom(origin, box) {
@@ -890,20 +898,58 @@
     lightboxAnimation = null;
   }
 
-  function openLightbox(src, alt, origin) {
-    const box = chrome.lightbox;
+  // Puts lightboxItems[lightboxIndex] on screen; direction (-1 / 1) slides it in from that side.
+  function showLightboxItem(direction) {
     const img = chrome.lightboxImage;
-    if (!box || !img) return;
+    const item = lightboxItems[lightboxIndex];
+    if (!img || !item) return;
     img.onerror = () => {
       img.onerror = null;
       img.src = FALLBACK_IMAGE;
     };
-    img.src = mediaUrl(src, true);
-    img.alt = str(alt);
+    img.src = mediaUrl(item.src, true);
+    img.alt = str(item.alt);
+    lightboxOrigin = item.origin instanceof Element ? item.origin : null;
+    const many = lightboxItems.length > 1;
+    if (chrome.lightboxCount) chrome.lightboxCount.textContent = many ? `${lightboxIndex + 1} / ${lightboxItems.length}` : "";
+    [chrome.lightboxPrev, chrome.lightboxNext].forEach((button) => {
+      if (button) button.hidden = !many;
+    });
+    if (chrome.lightboxCaption) {
+      const caption = clean(item.caption);
+      chrome.lightboxCaption.textContent = caption;
+      chrome.lightboxCaption.hidden = !caption;
+    }
+    if (!direction || reducedMotion() || typeof img.animate !== "function") return;
+    if (lightboxSwap) lightboxSwap.cancel();
+    lightboxSwap = img.animate(
+      [
+        { opacity: 0, transform: `translateX(${direction * 40}px)` },
+        { opacity: 1, transform: "none" },
+      ],
+      { duration: 240, easing: LIGHTBOX_EASE_OPEN },
+    );
+  }
+
+  function stepLightbox(delta) {
+    const box = chrome.lightbox;
+    if (!box || !box.open || box.classList.contains("is-closing") || lightboxItems.length < 2) return;
+    lightboxIndex = (lightboxIndex + delta + lightboxItems.length) % lightboxItems.length;
+    showLightboxItem(delta);
+  }
+
+  // gallery (optional): {items: [{src, alt, caption, origin}], index} — the pictures to flip through.
+  function openLightbox(src, alt, origin, gallery) {
+    const box = chrome.lightbox;
+    const img = chrome.lightboxImage;
+    if (!box || !img) return;
+    const list = isObj(gallery) ? arr(gallery.items).filter((it) => isObj(it) && clean(it.src)) : [];
+    lightboxItems = list.length ? list : [{ src, alt, origin }];
+    lightboxIndex = list.length ? Math.min(Math.max(0, Number(gallery.index) || 0), list.length - 1) : 0;
+    showLightboxItem(0);
     if (box.open && !box.classList.contains("is-closing")) return;
     stopLightboxAnimation();
     box.classList.remove("is-closing");
-    lightboxOrigin = origin instanceof Element ? origin : null;
     const animate = !reducedMotion() && typeof box.animate === "function";
     // Kept invisible until the picture has its size, so the box does not jump while it loads.
     if (animate) box.style.opacity = "0";
@@ -1146,6 +1192,11 @@
   const isTyping = (el) => !!el && (/^(?:INPUT|TEXTAREA|SELECT)$/.test(el.tagName) || el.isContentEditable);
 
   function onKeyDown(e) {
+    if ((e.key === "ArrowLeft" || e.key === "ArrowRight") && chrome.lightbox && chrome.lightbox.open) {
+      e.preventDefault();
+      stepLightbox(e.key === "ArrowRight" ? 1 : -1);
+      return;
+    }
     if (e.key === "Escape") {
       closeMenu();
       return;
@@ -1218,9 +1269,45 @@
       e.preventDefault();
       closeLightbox();
     });
+    if (chrome.lightboxPrev) chrome.lightboxPrev.addEventListener("click", () => stepLightbox(-1));
+    if (chrome.lightboxNext) chrome.lightboxNext.addEventListener("click", () => stepLightbox(1));
+    // A click on the picture closes the viewer; a horizontal swipe (or mouse drag) flips the gallery.
+    const img = chrome.lightboxImage;
+    const stage = $(".lightbox-stage", box) || box;
+    let swipe = null;
+    let swiped = false;
+    if (img) {
+      img.addEventListener("click", () => {
+        if (swiped) {
+          swiped = false;
+          return;
+        }
+        closeLightbox();
+      });
+      img.addEventListener("dragstart", (e) => e.preventDefault());
+    }
+    stage.addEventListener("pointerdown", (e) => {
+      if (e.pointerType === "mouse" && e.button !== 0) return;
+      swipe = { x: e.clientX, y: e.clientY };
+      swiped = false;
+    });
+    stage.addEventListener("pointerup", (e) => {
+      if (!swipe) return;
+      const dx = e.clientX - swipe.x;
+      const dy = e.clientY - swipe.y;
+      swipe = null;
+      if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.3) {
+        swiped = true;
+        stepLightbox(dx < 0 ? 1 : -1);
+      }
+    });
+    stage.addEventListener("pointercancel", () => {
+      swipe = null;
+    });
     box.addEventListener("close", () => {
       box.classList.remove("is-closing");
       box.style.opacity = "";
+      lightboxItems = [];
       if (!chrome.lightboxImage) return;
       chrome.lightboxImage.onerror = null;
       chrome.lightboxImage.removeAttribute("src");

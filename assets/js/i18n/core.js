@@ -78,5 +78,7 @@
     "a11y.menuClose": { ru: "Закрыть меню", en: "Close menu" },
     "a11y.lightbox": { ru: "Просмотр изображения", en: "Image viewer" },
     "a11y.lightboxClose": { ru: "Закрыть изображение", en: "Close image" },
+    "a11y.lightboxPrev": { ru: "Предыдущее изображение", en: "Previous image" },
+    "a11y.lightboxNext": { ru: "Следующее изображение", en: "Next image" },
   },
 };

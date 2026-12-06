@@ -603,7 +603,9 @@
   line-height: 1.35;
 }
 
-/* Period selector: pills, the chosen one is filled. */
+/* Period selector: pills, the chosen one is filled. The fill switches instantly: a colour
+   cross-fade (white ↔ black background with the text the other way) passes through a grey where
+   the label vanishes, which flickers when the periods are clicked quickly. */
 .periods {
   display: flex;
   flex-wrap: wrap;
@@ -619,9 +621,12 @@
   background: var(--tile-2);
   color: var(--fg);
   cursor: pointer;
-  transition:
-    background 0.15s ease,
-    color 0.15s ease;
+  user-select: none;
+  transition: transform 0.12s ease;
+}
+
+.period:active {
+  transform: scale(0.96);
 }
 
 .period b {

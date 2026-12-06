@@ -7,10 +7,10 @@
 <meta name="description" content="MyStore — информационный каталог перед покупкой: требования, возможности, скриншоты и видео. Заказы оформляются на FunPay." />
 <title>Xind1 - Каталог</title>
 <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg?v=3471a598a0" />
-<link rel="stylesheet" href="assets/css/base.css?v=4" />
-<link rel="stylesheet" href="assets/css/catalog.css?v=4" />
-<link rel="stylesheet" href="assets/css/product.css?v=4" />
-<link rel="stylesheet" href="assets/css/help.css?v=4" />
+<link rel="stylesheet" href="assets/css/base.css?v=7" />
+<link rel="stylesheet" href="assets/css/catalog.css?v=7" />
+<link rel="stylesheet" href="assets/css/product.css?v=7" />
+<link rel="stylesheet" href="assets/css/help.css?v=7" />
 <script>try{var t=localStorage.getItem("store.theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 </head>
 <body>
@@ -68,19 +68,28 @@
 </footer>
 
 <dialog class="lightbox" id="lightbox" aria-label="Просмотр изображения" data-ui-label="a11y.lightbox">
-  <button type="button" class="iconbtn" id="close-lightbox" aria-label="Закрыть изображение" data-ui-label="a11y.lightboxClose">×</button><img id="lightbox-image" alt="" />
+  <div class="lightbox-bar">
+    <span class="lightbox-count" id="lightbox-count" aria-live="polite"></span>
+    <button type="button" class="iconbtn" id="close-lightbox" aria-label="Закрыть изображение" data-ui-label="a11y.lightboxClose">×</button>
+  </div>
+  <div class="lightbox-stage">
+    <button type="button" class="iconbtn lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Предыдущее изображение" data-ui-label="a11y.lightboxPrev" hidden><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+    <img id="lightbox-image" alt="" />
+    <button type="button" class="iconbtn lightbox-nav lightbox-next" id="lightbox-next" aria-label="Следующее изображение" data-ui-label="a11y.lightboxNext" hidden><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+  </div>
+  <p class="lightbox-caption" id="lightbox-caption" hidden></p>
 </dialog>
 <div class="toast" id="toast" role="status" hidden></div>
 
 <script src="data/catalog.js?v=20261206T225701Z"></script>
-<script src="assets/js/i18n/core.js?v=4"></script>
-<script src="assets/js/i18n/catalog.js?v=4"></script>
-<script src="assets/js/i18n/product.js?v=4"></script>
-<script src="assets/js/i18n/help.js?v=4"></script>
-<script src="assets/js/core.js?v=4"></script>
-<script src="assets/js/pages/catalog.js?v=4"></script>
-<script src="assets/js/pages/product.js?v=4"></script>
-<script src="assets/js/pages/help.js?v=4"></script>
-<script src="assets/js/app.js?v=4"></script>
+<script src="assets/js/i18n/core.js?v=7"></script>
+<script src="assets/js/i18n/catalog.js?v=7"></script>
+<script src="assets/js/i18n/product.js?v=7"></script>
+<script src="assets/js/i18n/help.js?v=7"></script>
+<script src="assets/js/core.js?v=7"></script>
+<script src="assets/js/pages/catalog.js?v=7"></script>
+<script src="assets/js/pages/product.js?v=7"></script>
+<script src="assets/js/pages/help.js?v=7"></script>
+<script src="assets/js/app.js?v=7"></script>
 </body>
 </html>

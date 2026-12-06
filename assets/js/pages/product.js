@@ -525,11 +525,26 @@
     renderPurchase();
   }
 
+  // Opens the viewer on this picture with every image of the product to flip through; each
+  // thumbnail goes along so the viewer grows out of it (and shrinks back into the current one).
   function openImage(button) {
-    const m = product && product.media[Number(button.dataset.image)];
     const img = button.querySelector("img");
-    // The thumbnail is passed along so the viewer can grow out of it (and shrink back on close).
-    if (m) Store.openLightbox(m.url, tr(m.caption).trim() || ui("product.media.imageAlt"), img || button);
+    const root = main();
+    const items = [];
+    let start = 0;
+    (product ? product.media : []).forEach((m, i) => {
+      if (m.type !== "image") return;
+      const thumbButton = root && root.querySelector(`[data-image="${i}"]`);
+      if (String(i) === button.dataset.image) start = items.length;
+      const caption = tr(m.caption).trim();
+      items.push({
+        src: m.url,
+        alt: caption || ui("product.media.imageAlt"),
+        caption,
+        origin: thumbButton ? thumbButton.querySelector("img") || thumbButton : null,
+      });
+    });
+    if (items.length) Store.openLightbox(items[start].src, items[start].alt, items[start].origin, { items, index: start });
     else if (img) Store.openLightbox(img.getAttribute("src"), img.alt, img);
   }
 
