@@ -1,7 +1,7 @@
 // Сгенерировано панелью управления (admin). Редактируйте через start-admin.bat
 window.STORE_DATA = {
  "schema": 1,
- "revision": "2026-12-06T23:26:05Z",
+ "revision": "2026-12-06T23:28:14Z",
  "settings": {
   "brand": {
    "name": "Xind1",
@@ -1057,7 +1057,32 @@ window.STORE_DATA = {
    },
    "featureGroups": [],
    "media": [],
-   "offers": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=59459331"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=59459679"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=59459785"
+    }
+   ],
    "helpNotice": null
   }
  ],
