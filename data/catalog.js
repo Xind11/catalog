@@ -1,7 +1,7 @@
 // Сгенерировано панелью управления (admin). Редактируйте через start-admin.bat
 window.STORE_DATA = {
  "schema": 1,
- "revision": "2026-11-18T05:33:58Z",
+ "revision": "2026-12-06T22:57:01Z",
  "settings": {
   "brand": {
    "name": "Xind1",
@@ -17,8 +17,8 @@ window.STORE_DATA = {
   },
   "seo": {
    "title": {
-    "ru": "MyStore — детали перед покупкой",
-    "en": "MyStore — details before purchase"
+    "ru": "Xind1 - Каталог",
+    "en": "Xind1 - Catalog"
    },
    "description": {
     "ru": "MyStore — информационный каталог перед покупкой: требования, возможности, скриншоты и видео. Заказы оформляются на FunPay.",
