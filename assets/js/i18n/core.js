@@ -13,6 +13,11 @@
     "nav.profile": { ru: "{market}", en: "{market}" },
     "nav.prelaunch": { ru: "Информация перед запуском", en: "Before launch" },
 
+    // Search in the header (and in the phone menu)
+    "search.placeholder": { ru: "Найти игру или чит", en: "Find a game or cheat" },
+    "search.game": { ru: "Игра", en: "Game" },
+    "search.product": { ru: "Чит", en: "Cheat" },
+
     // Footer
     "footer.info": { ru: "Информация", en: "Information" },
     "footer.agreement": { ru: "Пользовательское соглашение", en: "Terms of Use" },

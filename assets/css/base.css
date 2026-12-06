@@ -431,6 +431,12 @@ img {
   color: var(--faint);
 }
 
+/* The browser's own (blue) clear button does not fit the palette; Esc clears the field. */
+.search input::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+  appearance: none;
+}
+
 .search:focus-within {
   box-shadow: 0 0 0 2px var(--fg);
 }
@@ -724,7 +730,7 @@ body.help-subnav-stuck .topbar {
   transform: translateX(-50%);
 }
 
-.mobile-menu a {
+.mobile-menu > a {
   display: flex;
   align-items: center;
   min-height: 48px;
@@ -734,9 +740,132 @@ body.help-subnav-stuck .topbar {
   font-weight: 700;
 }
 
-.mobile-menu a:hover,
-.mobile-menu a[aria-current="page"] {
+.mobile-menu > a:hover,
+.mobile-menu > a[aria-current="page"] {
   background: var(--chip);
+}
+
+/* Site search: a pill in the header capsule (in the phone menu below 760px) with a list of
+   matching games and cheats under it (core.js, wireSiteSearch). */
+.site-search {
+  position: relative;
+  flex: 1 1 auto;
+  min-width: 0;
+  max-width: 520px;
+}
+
+.topbar .header-search {
+  width: 100%;
+  min-height: 46px;
+  background: var(--tile-2);
+}
+
+.site-search-results {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  left: 0;
+  z-index: 20;
+  min-width: 300px;
+  max-height: min(60vh, 470px);
+  overflow-y: auto;
+  padding: 6px;
+  border-radius: 22px;
+  background: var(--tile);
+  box-shadow: var(--shadow);
+}
+
+.ssr-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 10px;
+  border-radius: 16px;
+  color: var(--fg);
+  transition: background 0.15s;
+}
+
+.ssr-item:hover,
+.ssr-item.is-active {
+  background: var(--chip-strong);
+}
+
+.ssr-thumb,
+.ssr-item .help-cheat-icon {
+  flex: 0 0 64px;
+  width: 64px;
+  height: 40px;
+  border-radius: 10px;
+  background: var(--tile-2);
+  object-fit: cover;
+}
+
+.ssr-item .help-cheat-icon {
+  display: grid;
+  place-items: center;
+  border: 0;
+  color: var(--fg);
+}
+
+.ssr-item .help-cheat-icon svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.ssr-text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.ssr-text b {
+  overflow: hidden;
+  font-size: 15px;
+  font-weight: 700;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ssr-text small {
+  overflow: hidden;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ssr-empty {
+  padding: 14px 16px;
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.mobile-search {
+  display: none;
+  max-width: none;
+  padding: 4px 4px 8px;
+}
+
+.mobile-search .search {
+  width: 100%;
+  background: var(--tile-2);
+}
+
+.mobile-search .site-search-results {
+  position: static;
+  min-width: 0;
+  max-height: none;
+  margin-top: 6px;
+  padding: 0;
+  background: transparent;
+  box-shadow: none;
 }
 
 /* ---------- 6. Footer: one tile + a note ---------- */
@@ -1111,8 +1240,13 @@ dialog::backdrop {
     height: 40px;
   }
 
-  .topbar .profile-btn {
+  .topbar .profile-btn,
+  .header-search-host {
     display: none;
+  }
+
+  .mobile-search {
+    display: block;
   }
 
   .mobile-menu {

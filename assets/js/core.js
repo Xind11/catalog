@@ -24,7 +24,7 @@
   const REVEAL_SELECTOR =
     ".section-heading,.product-card,.catalog-note,.help-block,.contact-band,.detail-heading," +
     ".detail-content,.purchase,.guide-step,.guide-callout,.agreement-page,[data-reveal]";
-  const SEARCH_IDS = ["catalog-search", "game-search", "help-search", "help-product-search"];
+  const SEARCH_IDS = ["catalog-search", "game-search", "help-search", "help-product-search", "header-search"];
 
   /* ------------------------------------------------------------------ helpers */
 
@@ -1227,6 +1227,150 @@
     });
   }
 
+  /* --------------------------------------------------------- site search */
+
+  // Fields marked [data-site-search] (header capsule, phone menu) list matching games and cheats
+  // under the field; a click, or Enter on the highlighted row (the first one by default), opens it.
+  const SITE_SEARCH_LIMIT = 8;
+  let siteSearchSeq = 0;
+
+  const searchNorm = (value) => str(value).toLowerCase().replace(/ё/g, "е").trim();
+
+  function productThumb(p) {
+    const card = isObj(p.card) ? p.card : {};
+    if (clean(card.image)) return mediaUrl(card.image, true);
+    const m = arr(p.media).find((item) => isObj(item) && item.type === "image");
+    return m ? mediaUrl(m.url, true) : "";
+  }
+
+  // Games (name or tag matches) before cheats (name matches); names that start with the query first.
+  function siteSearchResults(query) {
+    const q = searchNorm(query);
+    if (!q) return [];
+    const byStart = (a, b) => Number(b.starts) - Number(a.starts);
+    const found = games()
+      .filter((g) => searchNorm([g.name, ...trList(g.tags)].join(" ")).includes(q))
+      .map((g) => {
+        const cover = gameCover(g);
+        return {
+          href: href.game(g.id),
+          title: g.name,
+          meta: `${ui("search.game")} · ${count(productsOf(g.id).length, "noun.product")}`,
+          thumb: cover ? cover.url : "",
+          starts: searchNorm(g.name).startsWith(q),
+        };
+      })
+      .sort(byStart);
+    const cheats = products()
+      .filter((p) => searchNorm(p.name).includes(q))
+      .map((p) => {
+        const g = game(p.gameId);
+        return {
+          href: href.product(p.id),
+          title: p.name,
+          meta: [ui("search.product"), g ? g.name : ""].filter(Boolean).join(" · "),
+          thumb: productThumb(p),
+          icon: productIcon(p),
+          starts: searchNorm(p.name).startsWith(q),
+        };
+      })
+      .sort(byStart);
+    return found.concat(cheats).slice(0, SITE_SEARCH_LIMIT);
+  }
+
+  function resetSiteSearch() {
+    $$("[data-site-search]").forEach((input) => {
+      input.value = "";
+      if (typeof input.closeResults === "function") input.closeResults();
+    });
+  }
+
+  function wireSiteSearch() {
+    $$("[data-site-search]").forEach((input) => {
+      const host = input.closest(".site-search");
+      if (!host) return;
+      const listId = `site-search-list-${++siteSearchSeq}`;
+      const list = D.createElement("div");
+      list.className = "site-search-results";
+      list.id = listId;
+      list.setAttribute("role", "listbox");
+      list.hidden = true;
+      host.appendChild(list);
+      input.setAttribute("role", "combobox");
+      input.setAttribute("aria-autocomplete", "list");
+      input.setAttribute("aria-controls", listId);
+      input.setAttribute("aria-expanded", "false");
+      let active = -1;
+      const options = () => $$("[role='option']", list);
+      const setActive = (index) => {
+        const opts = options();
+        active = opts.length ? (index + opts.length) % opts.length : -1;
+        opts.forEach((o, n) => o.classList.toggle("is-active", n === active));
+        if (active < 0) {
+          input.removeAttribute("aria-activedescendant");
+          return;
+        }
+        input.setAttribute("aria-activedescendant", opts[active].id);
+        opts[active].scrollIntoView({ block: "nearest" });
+      };
+      const close = () => {
+        list.hidden = true;
+        input.setAttribute("aria-expanded", "false");
+        input.removeAttribute("aria-activedescendant");
+        active = -1;
+      };
+      input.closeResults = close;
+      const render = () => {
+        if (!searchNorm(input.value)) {
+          list.innerHTML = "";
+          close();
+          return;
+        }
+        const items = siteSearchResults(input.value);
+        list.innerHTML = items.length
+          ? items
+              .map(
+                (it, n) =>
+                  `<a class="ssr-item" role="option" id="${listId}-${n}" href="${esc(it.href)}">` +
+                  (it.thumb ? `<img class="ssr-thumb" src="${esc(it.thumb)}" alt="" loading="lazy" data-fallback>` : it.icon) +
+                  `<span class="ssr-text"><b>${esc(it.title)}</b><small>${esc(it.meta)}</small></span></a>`,
+              )
+              .join("")
+          : `<div class="ssr-empty">${esc(ui("common.nothingFound"))}</div>`;
+        list.hidden = false;
+        input.setAttribute("aria-expanded", "true");
+        active = -1;
+        input.removeAttribute("aria-activedescendant");
+      };
+      input.addEventListener("input", render);
+      input.addEventListener("focus", () => {
+        if (searchNorm(input.value)) render();
+      });
+      input.addEventListener("keydown", (e) => {
+        if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+          e.preventDefault();
+          if (list.hidden) render();
+          setActive(active < 0 && e.key === "ArrowUp" ? -1 : active + (e.key === "ArrowDown" ? 1 : -1));
+        } else if (e.key === "Enter") {
+          const target = options()[active >= 0 ? active : 0];
+          if (!target) return;
+          e.preventDefault();
+          W.location.hash = target.getAttribute("href");
+          input.blur();
+        } else if (e.key === "Escape" && !list.hidden) {
+          e.stopPropagation(); // keep the phone menu open; only the list closes
+          close();
+        }
+      });
+      host.addEventListener("focusout", (e) => {
+        if (!host.contains(e.relatedTarget)) close();
+      });
+      // Keep the focus in the field while a row is pressed, so the click reaches the link.
+      list.addEventListener("mousedown", (e) => e.preventDefault());
+    });
+    addHook(hooks.before, resetSiteSearch);
+  }
+
   function boot() {
     if (booted) return;
     booted = true;
@@ -1235,6 +1379,7 @@
     if (chrome.glow && !SETTINGS.sections.cursorGlow) chrome.glow.hidden = true;
     closeMenu();
     wireLightbox();
+    wireSiteSearch();
     D.addEventListener("click", onClick);
     D.addEventListener("keydown", onKeyDown);
     D.addEventListener("error", onImageError, true);
