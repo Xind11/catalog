@@ -1,7 +1,7 @@
 // Сгенерировано панелью управления (admin). Редактируйте через start-admin.bat
 window.STORE_DATA = {
  "schema": 1,
- "revision": "2026-12-06T22:57:01Z",
+ "revision": "2026-12-06T23:26:05Z",
  "settings": {
   "brand": {
    "name": "Xind1",
@@ -135,6 +135,20 @@ window.STORE_DATA = {
    "description": {
     "ru": "Skyline Run — королевская битва на крышах футуристического мегаполиса: сто игроков, сужающаяся зона и стремительный паркур.",
     "en": "Skyline Run is a battle royale on the rooftops of a futuristic megacity: a hundred players, a shrinking zone and fast-paced parkour."
+   },
+   "hidden": false
+  },
+  {
+   "id": "arc-raiders",
+   "name": "Arc Raiders",
+   "cover": "assets/media/games/arc-raiders/arc-raiders.webp",
+   "tags": {
+    "ru": [],
+    "en": []
+   },
+   "description": {
+    "ru": "",
+    "en": ""
    },
    "hidden": false
   }
@@ -1016,6 +1030,34 @@ window.STORE_DATA = {
      "url": "https://funpay.com/"
     }
    ],
+   "helpNotice": null
+  },
+  {
+   "id": "ancient-arc-raiders",
+   "gameId": "arc-raiders",
+   "name": "Ancient",
+   "icon": "letter",
+   "hidden": false,
+   "availability": "available",
+   "card": {
+    "image": "assets/media/products/ancient-arc-raiders/arc_raiders-ancient-1773392395978.webp",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [],
    "helpNotice": null
   }
  ],
