@@ -6,20 +6,20 @@
   keys: {
     // Heading
     "product.backToCatalog": { ru: "Каталог", en: "Catalog" },
-    "product.kicker": { ru: "{game} / продукт", en: "{game} / product" }, // {game}
-    "product.soonBadge": { ru: "Soon...", en: "Soon..." },
+    "product.kicker": { ru: "{game} — карточка чита", en: "{game} — cheat details" }, // {game}
+    "product.soonBadge": { ru: "Скоро", en: "Soon" },
 
     // Quick navigation (sticky dock above the sections)
     "product.anchorNav": { ru: "Быстрая навигация по продукту", en: "Product quick navigation" },
-    "product.anchor.media": { ru: "Фото и видео", en: "Images & media" },
-    "product.anchor.features": { ru: "Функционал", en: "Features" },
-    "product.anchor.requirements": { ru: "Системные требования", en: "System requirements" },
+    "product.anchor.media": { ru: "Медиа", en: "Media" },
+    "product.anchor.features": { ru: "Функции", en: "Features" },
+    "product.anchor.requirements": { ru: "Требования", en: "Requirements" },
 
     // 01 — media
-    "product.media.title": { ru: "Фото и видео", en: "Images & media" },
+    "product.media.title": { ru: "Скриншоты и видео", en: "Screenshots & video" },
     "product.media.caption": {
-      ru: "Интерфейс и демонстрации работы продукта.",
-      en: "Interface previews and product demonstrations.",
+      ru: "Как выглядит интерфейс и как чит работает в игре.",
+      en: "What the interface looks like and how the cheat works in game.",
     },
     "product.media.emptyTitle": { ru: "Материалы пока не добавлены", en: "No media yet" },
     "product.media.emptyText": {
@@ -33,10 +33,10 @@
     "product.media.errorNote": { ru: "Медиа недоступно — показана заглушка", en: "Media unavailable — showing a placeholder" },
 
     // 02 — features
-    "product.features.title": { ru: "Возможности продукта", en: "Product features" },
+    "product.features.title": { ru: "Что умеет", en: "What it does" },
     "product.features.caption": {
-      ru: "Основные функции собраны на этой странице без переключения вкладок.",
-      en: "Core features are collected on this page without switching tabs.",
+      ru: "Полный список функций — на одной странице.",
+      en: "The full feature list — on one page.",
     },
     "product.features.groupsCaption": {
       ru: "Раскрой раздел, чтобы увидеть все функции внутри него.",
@@ -48,8 +48,8 @@
     // 03 — system requirements
     "product.requirements.title": { ru: "Системные требования", en: "System requirements" },
     "product.requirements.caption": {
-      ru: "Сверь параметры компьютера и уточни совместимость до покупки.",
-      en: "Compare your PC specifications and confirm compatibility before purchase.",
+      ru: "Проверь, что твой ПК подходит, ещё до покупки.",
+      en: "Make sure your PC fits before you buy.",
     },
     "product.requirements.empty": { ru: "Требования пока не указаны.", en: "Requirements have not been specified yet." },
     "product.requirements.hint": {
@@ -59,7 +59,7 @@
     "product.requirements.hintLink": { ru: "Открыть инструкцию по проверке ПК", en: "Open the PC check guide" },
 
     // Purchase panel
-    "purchase.title": { ru: "Выберите срок доступа", en: "Choose your access period" },
+    "purchase.title": { ru: "Срок доступа", en: "Access period" },
     "purchase.periods": { ru: "Срок доступа", en: "Access period" },
     "purchase.selected": { ru: "Выбран срок: {period}.", en: "Selected duration: {period}." }, // {period}
     "purchase.noOffer": { ru: "Для этого срока лот ещё не добавлен.", en: "No offer has been added for this duration yet." },
@@ -76,7 +76,7 @@
     },
 
     // Purchase panel of a "soon" product
-    "purchase.soon.title": { ru: "Soon...", en: "Soon..." },
+    "purchase.soon.title": { ru: "Скоро в продаже", en: "Coming soon" },
     "purchase.soon.heading": { ru: "Скоро появится", en: "Coming soon" },
     "purchase.soon.text": {
       ru: "Этот продукт уже есть в каталоге, но покупка пока отключена. Продажи откроются сразу после релиза.",

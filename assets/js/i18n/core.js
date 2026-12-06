@@ -14,6 +14,7 @@
     "nav.prelaunch": { ru: "Информация перед запуском", en: "Before launch" },
 
     // Footer
+    "footer.info": { ru: "Информация", en: "Information" },
     "footer.agreement": { ru: "Пользовательское соглашение", en: "Terms of Use" },
     "footer.profile": { ru: "Профиль на {market} ↗", en: "{market} profile ↗" },
     "footer.note": {

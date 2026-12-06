@@ -2,7 +2,8 @@
    Heading with breadcrumb and status badge, a sticky quick-navigation dock (sliding indicator,
    scroll-spy, animated scrolling to sections, #product=…&section=… kept in the address bar),
    the media gallery (lightbox images, YouTube, video), the flat feature list or collapsible
-   feature groups, system requirements and the sticky purchase panel with period selection. */
+   feature groups, system requirements and the sticky purchase panel (left column, first on
+   phones) with period selection. */
 (function () {
   "use strict";
 
@@ -494,11 +495,11 @@
       `<section class="detail-page">` +
       `<div class="breadcrumb"><a href="#catalog" class="link">← ${esc(ui("product.backToCatalog"))}</a>` +
       `${crumbGame ? `<span>/</span>${crumbGame}` : ""}</div>` +
-      `<div class="detail-heading"><div><div class="detail-kicker"><span class="eyebrow">` +
+      `<div class="detail-heading"><div class="detail-kicker"><span class="eyebrow">` +
       `${esc(ui("product.kicker", { game: gameName }))}</span>${Store.isSoon(p) ? soonBadge() : ""}</div>` +
-      `<h1>${esc(p.name)}</h1>${description ? `<p>${esc(description)}</p>` : ""}</div></div>` +
-      `<div class="detail-layout"><div class="detail-content product-stack">${anchorsHtml(p)}` +
-      `${mediaHtml(p)}${featuresHtml(p)}${requirementsHtml(p)}</div>${purchaseHtml(p)}</div>` +
+      `<h1>${esc(p.name)}</h1>${description ? `<p>${esc(description)}</p>` : ""}</div>` +
+      `<div class="detail-layout">${purchaseHtml(p)}<div class="detail-content product-stack">${anchorsHtml(p)}` +
+      `${mediaHtml(p)}${featuresHtml(p)}${requirementsHtml(p)}</div></div>` +
       `<div class="detail-footer">${Store.contactBand()}</div></section>`
     );
   }
@@ -527,8 +528,9 @@
   function openImage(button) {
     const m = product && product.media[Number(button.dataset.image)];
     const img = button.querySelector("img");
-    if (m) Store.openLightbox(m.url, tr(m.caption).trim() || ui("product.media.imageAlt"));
-    else if (img) Store.openLightbox(img.getAttribute("src"), img.alt);
+    // The thumbnail is passed along so the viewer can grow out of it (and shrink back on close).
+    if (m) Store.openLightbox(m.url, tr(m.caption).trim() || ui("product.media.imageAlt"), img || button);
+    else if (img) Store.openLightbox(img.getAttribute("src"), img.alt, img);
   }
 
   function onPageClick(e) {

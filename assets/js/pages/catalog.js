@@ -1,6 +1,8 @@
 /* Catalog pages.
-   Store.pages.home(): hero with catalog counters, game grid with live search, contact band.
-   Store.pages.game(game): game header (count, description, tags, search) and product cards.
+   Store.pages.home(): hero tiles (title tile + counter tiles), game tiles with live search,
+   contact tile.
+   Store.pages.game(game): game header tile (cover, title, description, tags) and a searchable
+   grid of product tiles.
    core.js routes here, binds the chrome and applies reveal motion after every render. */
 (function () {
   "use strict";
@@ -11,14 +13,6 @@
   const esc = S.esc;
   const ui = S.ui;
   const EXCERPT_LENGTH = 125; // card description length, as in the reference
-
-  // Counter icons (gamepad, cube); stroke styling lives in catalog.css.
-  const STAT_ICONS = {
-    games:
-      '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8h10l3 9a2 2 0 0 1-3 2l-2-2H9l-2 2a2 2 0 0 1-3-2L7 8Z"/><path d="M8 12h4m-2-2v4m6-2h.01"/></svg>',
-    products:
-      '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 8 4.5v9L12 21l-8-4.5v-9L12 3Z"/><path d="m4 7.5 8 4.5 8-4.5M12 12v9"/></svg>',
-  };
 
   /* ------------------------------------------------------------ page state */
 
@@ -73,42 +67,62 @@
 
   /* ------------------------------------------------------------------ home */
 
-  function statItem(icon, n, nounKey) {
+  // Catalog revision as a local date, e.g. "8 ноября 2026" (empty when the data has no valid timestamp).
+  function revisionDate() {
+    const time = Date.parse(S.data.revision || "");
+    if (!Number.isFinite(time)) return "";
+    try {
+      return new Date(time)
+        .toLocaleDateString(S.lang === "en" ? "en-GB" : "ru-RU", { day: "numeric", month: "long", year: "numeric" })
+        .replace(/\s*г\.$/, "");
+    } catch (e) {
+      return "";
+    }
+  }
+
+  function statsHtml(gameCount) {
+    const updated = revisionDate();
+    const productCount = S.products().length;
+    const stat = (n, nounKey) =>
+      `<div class="stat"><strong>${n}</strong><span>${esc(S.plural(n, nounKey))}</span></div>`;
     return (
-      `<div class="stat-item"><span class="stat-icon">${icon}</span>` +
-      `<p><strong>${n}+</strong><span>${esc(S.plural(n, nounKey))}</span></p></div>`
+      `<aside class="hero-stats" aria-label="${esc(ui("home.stats.title"))}">` +
+      stat(gameCount, "noun.game") +
+      stat(productCount, "noun.product") +
+      (updated
+        ? `<div class="stat stat-date"><span>${esc(ui("home.stats.live"))}</span><strong>${esc(updated)}</strong></div>`
+        : "") +
+      `</aside>`
     );
   }
 
+  // Big title tile on the left, counter tiles on the right.
   function heroHtml(gameCount) {
     return (
-      `<section class="hero" data-mark="${esc(S.data.settings.brand.mark)}">` +
-      `<div>` +
-      `<div class="hero-label"><span class="short-line"></span><span class="eyebrow">${esc(ui("home.hero.eyebrow"))}</span></div>` +
-      `<h1>${esc(ui("home.hero.title"))}<br><span>${esc(ui("home.hero.accent"))}</span></h1>` +
-      `<p class="hero-copy">${esc(ui("home.hero.text"))}</p>` +
+      `<section class="hero-bento">` +
+      `<div class="hero-tile"><div>` +
+      `<span class="eyebrow">${esc(ui("home.hero.eyebrow"))}</span>` +
+      `<h1 class="hero-title"><span class="hero-line">${esc(ui("home.hero.title"))}</span> ` +
+      `<span class="hero-accent">${esc(ui("home.hero.accent"))}</span></h1>` +
+      `<p class="hero-copy">${esc(ui("home.hero.text"))}</p></div>` +
       `<div class="hero-actions">` +
-      `<a class="btn light" href="#catalog">${esc(ui("home.hero.cta"))} <span class="arrow" aria-hidden="true">↗</span></a>` +
-      `<a class="link" href="#guide" data-requires="guide">${esc(ui("home.hero.check"))} →</a>` +
+      `<a class="btn light" href="#catalog">${esc(ui("home.hero.cta"))} <span class="arrow" aria-hidden="true">↓</span></a>` +
+      `<a class="btn" href="#guide" data-requires="guide">${esc(ui("home.hero.check"))}</a>` +
       `</div></div>` +
-      `<aside class="catalog-stats">` +
-      `<div class="stats-head"><span class="eyebrow">${esc(ui("home.stats.title"))}</span>` +
-      `<span class="stats-live"><i aria-hidden="true"></i>${esc(ui("home.stats.live"))}</span></div>` +
-      `<div class="stats-grid">` +
-      statItem(STAT_ICONS.games, gameCount, "noun.game") +
-      statItem(STAT_ICONS.products, S.products().length, "noun.product") +
-      `</div></aside></section>`
+      statsHtml(gameCount) +
+      `</section>`
     );
   }
 
+  // Tile with the cover full-bleed, the product count on top and the name over a dark fade.
   function gameCard(game) {
     const cover = S.gameCover(game);
     const count = S.productsOf(game.id).length;
     return (
       `<article class="game-card" data-game-name="${esc(norm(game.name))}"><a href="${esc(S.href.game(game.id))}">` +
-      `<div class="game-card-art" data-fallback-host>${cover ? image(cover.url) : ""}<span class="game-art-shade"></span></div>` +
-      `<div class="game-card-body"><h3>${esc(game.name)}</h3>${tagList(game)}` +
-      `<span>${esc(S.count(count, "noun.product"))} <b aria-hidden="true">→</b></span></div>` +
+      `<div class="game-card-art" data-fallback-host>${cover ? image(cover.url) : ""}</div>` +
+      `<span class="game-card-count">${esc(S.count(count, "noun.product"))}</span>` +
+      `<div class="game-card-info"><h3>${esc(game.name)}</h3>${tagList(game)}</div>` +
       `</a></article>`
     );
   }
@@ -116,9 +130,8 @@
   function catalogHtml(games) {
     const emptyKey = games.length ? "home.catalog.empty" : "home.catalog.none";
     return (
-      `<section class="section catalog-section" id="catalog">` +
-      `<div class="catalog-head-compact"><div class="catalog-head-copy">` +
-      `<div class="eyebrow">${esc(ui("home.catalog.eyebrow"))}</div>` +
+      `<section class="catalog-section" id="catalog">` +
+      `<div class="catalog-head"><div class="catalog-head-copy">` +
       `<h2>${esc(ui("home.catalog.title"))}</h2><p>${esc(ui("home.catalog.text"))}</p></div>` +
       `<label class="search catalog-search">${searchField("game-search", ui("home.catalog.search"), query.games)}</label></div>` +
       `<div class="game-catalog" id="game-catalog">${games.map(gameCard).join("")}</div>` +
@@ -173,8 +186,10 @@
     return (
       `<article class="product-card${soon ? " is-soon" : ""}"><a href="${esc(S.href.product(product.id))}">` +
       `<div class="product-cover" data-fallback-host>${cardCover(product)}${status}</div>` +
-      `<div class="product-content"><h3>${esc(product.name)}</h3><p>${esc(excerpt(product.description))}</p>` +
-      `<div class="card-footer"><span>${esc(ui(soon ? "card.soonFooter" : "card.details"))}</span><span aria-hidden="true">↗</span></div>` +
+      `<div class="product-content">${soon ? `<span class="product-card-index">${esc(ui("card.soonBadge"))}</span>` : ""}` +
+      `<h3>${esc(product.name)}</h3><p>${esc(excerpt(product.description))}</p>` +
+      `<div class="card-footer"><span>${esc(ui(soon ? "card.soonFooter" : "card.details"))}</span>` +
+      `<span class="card-go" aria-hidden="true">↗</span></div>` +
       `</div></a></article>`
     );
   }
@@ -204,20 +219,23 @@
     if (!sameRoute()) query.products = "";
     const products = S.productsOf(game.id);
     const description = S.tr(game.description).trim() || ui("game.defaultDescription", { game: game.name });
+    const cover = S.gameCover(game);
     S.main.innerHTML =
       `<section class="game-page">` +
-      `<a class="link game-back" href="#catalog">← ${esc(ui("game.back"))}</a>` +
-      `<header class="game-page-head"><div class="game-page-copy">` +
-      `<span class="eyebrow">${esc(ui("game.eyebrow"))}</span>` +
-      `<div class="game-page-title-row"><h1>${esc(game.name)}</h1>` +
+      `<a class="btn game-back" href="#catalog">← ${esc(ui("game.back"))}</a>` +
+      `<div class="game-hero${cover ? "" : " no-art"}">` +
+      (cover ? `<div class="game-hero-art" data-fallback-host>${image(cover.url)}</div>` : "") +
+      `<div class="game-hero-info"><span class="eyebrow">${esc(ui("game.eyebrow"))}</span>` +
+      `<h1>${esc(game.name)}</h1>` +
+      `<p class="game-page-description">${esc(description)}</p>${tagList(game)}` +
       `<span class="game-page-count">${esc(S.count(products.length, "noun.product"))}</span></div>` +
-      `<p class="game-page-description">${esc(description)}</p>${tagList(game)}</div>` +
-      `<label class="search game-page-search">${searchField("catalog-search", ui("game.search"), query.products)}</label>` +
-      `</header>` +
+      `</div>` +
+      `<div class="game-toolbar"><h2>${esc(ui("game.productsTitle", { game: game.name }))}</h2>` +
+      `<div class="game-toolbar-side"><span class="catalog-bottom" id="catalog-count" aria-live="polite"></span>` +
+      `<label class="search game-page-search">${searchField("catalog-search", ui("game.search"), query.products)}</label></div></div>` +
       `<div class="product-grid" id="product-grid"></div>` +
-      `<div class="catalog-bottom" id="catalog-count" aria-live="polite"></div>` +
-      S.contactBand() +
-      `</section>`;
+      `</section>` +
+      `<div class="detail-footer">${S.contactBand()}</div>`;
     renderCards(products, false);
     const input = S.$("#catalog-search", S.main);
     if (!input) return;

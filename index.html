@@ -6,11 +6,11 @@
 <meta name="color-scheme" content="dark light" />
 <meta name="description" content="MyStore — информационный каталог перед покупкой: требования, возможности, скриншоты и видео. Заказы оформляются на FunPay." />
 <title>MyStore — детали перед покупкой</title>
-<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg?v=3f3197d766" />
-<link rel="stylesheet" href="assets/css/base.css?v=1" />
-<link rel="stylesheet" href="assets/css/catalog.css?v=1" />
-<link rel="stylesheet" href="assets/css/product.css?v=1" />
-<link rel="stylesheet" href="assets/css/help.css?v=1" />
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg?v=3471a598a0" />
+<link rel="stylesheet" href="assets/css/base.css?v=3" />
+<link rel="stylesheet" href="assets/css/catalog.css?v=3" />
+<link rel="stylesheet" href="assets/css/product.css?v=3" />
+<link rel="stylesheet" href="assets/css/help.css?v=3" />
 <script>try{var t=localStorage.getItem("store.theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 </head>
 <body>
@@ -50,10 +50,13 @@
 
 <footer class="footer">
   <div class="wrap">
-    <div class="footer-row">
-      <a href="#" class="logo"><span data-brand-name></span><small data-brand-tagline hidden></small></a>
-      <div class="footer-meta">
-        <a href="#agreement" class="link" data-requires="agreement" data-ui="footer.agreement">Пользовательское соглашение</a><a class="link" data-profile href="#" target="_blank" rel="noopener noreferrer" data-ui="footer.profile">Профиль ↗</a>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="logo"><span data-brand-name></span><small data-brand-tagline hidden></small></a>
+      </div>
+      <div class="footer-col footer-meta">
+        <span class="footer-col-title" data-ui="footer.info">Информация</span>
+        <a href="#catalog" class="link" data-ui="nav.catalog">Каталог</a><a href="#agreement" class="link" data-requires="agreement" data-ui="footer.agreement">Пользовательское соглашение</a><a class="link" data-profile href="#" target="_blank" rel="noopener noreferrer" data-ui="footer.profile">Профиль ↗</a>
       </div>
     </div>
     <p class="footer-note" data-ui="footer.note"></p>
@@ -65,15 +68,15 @@
 </dialog>
 <div class="toast" id="toast" role="status" hidden></div>
 
-<script src="data/catalog.js?v=20261108T181915Z"></script>
-<script src="assets/js/i18n/core.js?v=1"></script>
-<script src="assets/js/i18n/catalog.js?v=1"></script>
-<script src="assets/js/i18n/product.js?v=1"></script>
-<script src="assets/js/i18n/help.js?v=1"></script>
-<script src="assets/js/core.js?v=1"></script>
-<script src="assets/js/pages/catalog.js?v=1"></script>
-<script src="assets/js/pages/product.js?v=1"></script>
-<script src="assets/js/pages/help.js?v=1"></script>
-<script src="assets/js/app.js?v=1"></script>
+<script src="data/catalog.js?v=20261118T053358Z"></script>
+<script src="assets/js/i18n/core.js?v=3"></script>
+<script src="assets/js/i18n/catalog.js?v=3"></script>
+<script src="assets/js/i18n/product.js?v=3"></script>
+<script src="assets/js/i18n/help.js?v=3"></script>
+<script src="assets/js/core.js?v=3"></script>
+<script src="assets/js/pages/catalog.js?v=3"></script>
+<script src="assets/js/pages/product.js?v=3"></script>
+<script src="assets/js/pages/help.js?v=3"></script>
+<script src="assets/js/app.js?v=3"></script>
 </body>
 </html>

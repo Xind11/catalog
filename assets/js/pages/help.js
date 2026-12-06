@@ -229,7 +229,7 @@
       `<div class="help-toolbar"><label class="search help-search">${Store.icons.search}`,
       `<input id="help-search" type="search" value="${esc(treeQuery)}" placeholder="${esc(ui("help.search.placeholder"))}"`,
       ` aria-label="${esc(ui("help.search.label"))}" autocomplete="off"></label></div>`,
-      `</div><div class="help-hero-orbit" aria-hidden="true"><span>${mark}</span></div></div>`,
+      "</div></div>",
       `<div class="help-local-nav-wrap"><nav class="help-local-nav" aria-label="${esc(ui("help.nav.label"))}">`,
       jumpButton("help-top", "help.nav.top", true),
       jumpButton("help-guides", "help.nav.guides"),

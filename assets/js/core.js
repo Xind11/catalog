@@ -670,7 +670,10 @@
     const button = url
       ? `<a class="btn" href="${esc(url)}" target="_blank" rel="noopener noreferrer" data-profile>${esc(ui("contact.button"))} ↗</a>`
       : "";
-    return `<section class="contact-band"><div><h3>${esc(ui("contact.title"))}</h3><p>${esc(ui("contact.text"))}</p></div>${button}</section>`;
+    return (
+      `<section class="contact-band"><span class="contact-icon" aria-hidden="true">?</span>` +
+      `<div><h3>${esc(ui("contact.title"))}</h3><p>${esc(ui("contact.text"))}</p></div>${button}</section>`
+    );
   }
 
   function notFound(titleText, backHref, backText) {
@@ -862,7 +865,32 @@
 
   /* -------------------------------------------------------------- overlays */
 
-  function openLightbox(src, alt) {
+  /* The viewer grows out of the clicked thumbnail and shrinks back into it on close
+     (falls back to a short scale + fade when there is no visible thumbnail). */
+  const LIGHTBOX_EASE_OPEN = "cubic-bezier(0.2, 0.8, 0.2, 1)";
+  const LIGHTBOX_EASE_CLOSE = "cubic-bezier(0.4, 0, 0.6, 1)";
+  let lightboxOrigin = null;
+  let lightboxAnimation = null;
+  let lightboxToken = 0;
+
+  // Transform that puts the dialog over the thumbnail (uniform scale by width, centres aligned).
+  function lightboxTransformFrom(origin, box) {
+    if (!origin || !origin.isConnected) return "";
+    const o = origin.getBoundingClientRect();
+    const f = box.getBoundingClientRect();
+    const onScreen = o.bottom > 0 && o.top < W.innerHeight && o.right > 0 && o.left < W.innerWidth;
+    if (!onScreen || !o.width || !o.height || !f.width || !f.height) return "";
+    const dx = o.left + o.width / 2 - (f.left + f.width / 2);
+    const dy = o.top + o.height / 2 - (f.top + f.height / 2);
+    return `translate(${dx}px, ${dy}px) scale(${o.width / f.width})`;
+  }
+
+  function stopLightboxAnimation() {
+    if (lightboxAnimation) lightboxAnimation.cancel();
+    lightboxAnimation = null;
+  }
+
+  function openLightbox(src, alt, origin) {
     const box = chrome.lightbox;
     const img = chrome.lightboxImage;
     if (!box || !img) return;
@@ -872,16 +900,72 @@
     };
     img.src = mediaUrl(src, true);
     img.alt = str(alt);
-    if (box.open) return;
-    if (typeof box.showModal === "function") box.showModal();
-    else box.setAttribute("open", "");
+    if (box.open && !box.classList.contains("is-closing")) return;
+    stopLightboxAnimation();
+    box.classList.remove("is-closing");
+    lightboxOrigin = origin instanceof Element ? origin : null;
+    const animate = !reducedMotion() && typeof box.animate === "function";
+    // Kept invisible until the picture has its size, so the box does not jump while it loads.
+    if (animate) box.style.opacity = "0";
+    if (!box.open) {
+      if (typeof box.showModal === "function") box.showModal();
+      else box.setAttribute("open", "");
+    }
+    if (!animate) return;
+    const token = ++lightboxToken;
+    let started = false;
+    const start = () => {
+      if (started || token !== lightboxToken || !box.open) return;
+      started = true;
+      box.style.opacity = "";
+      const from = lightboxTransformFrom(lightboxOrigin, box);
+      lightboxAnimation = box.animate(
+        [
+          { transform: from || "scale(0.94)", opacity: from ? 0.4 : 0 },
+          { transform: "none", opacity: 1 },
+        ],
+        { duration: from ? 380 : 260, easing: LIGHTBOX_EASE_OPEN },
+      );
+      lightboxAnimation.onfinish = () => {
+        lightboxAnimation = null;
+      };
+    };
+    setTimeout(start, 400); // slow image: show it anyway
+    if (img.complete && img.naturalWidth) start();
+    else if (typeof img.decode === "function") img.decode().then(start, start);
+    else img.addEventListener("load", start, { once: true });
   }
 
-  function closeLightbox() {
-    const box = chrome.lightbox;
-    if (!box || !box.open) return;
+  function finishLightboxClose(box) {
+    stopLightboxAnimation();
+    box.classList.remove("is-closing");
+    box.style.opacity = "";
+    lightboxOrigin = null;
+    if (!box.open) return;
     if (typeof box.close === "function") box.close();
     else box.removeAttribute("open");
+  }
+
+  function closeLightbox(immediate) {
+    const box = chrome.lightbox;
+    if (!box || !box.open || box.classList.contains("is-closing")) return;
+    lightboxToken++;
+    if (immediate === true || reducedMotion() || typeof box.animate !== "function") {
+      finishLightboxClose(box);
+      return;
+    }
+    stopLightboxAnimation();
+    box.style.opacity = "";
+    const to = lightboxTransformFrom(lightboxOrigin, box);
+    box.classList.add("is-closing");
+    lightboxAnimation = box.animate(
+      [
+        { transform: "none", opacity: 1 },
+        { transform: to || "scale(0.94)", opacity: to ? 0.15 : 0 },
+      ],
+      { duration: to ? 320 : 200, easing: LIGHTBOX_EASE_CLOSE, fill: "forwards" },
+    );
+    lightboxAnimation.onfinish = () => finishLightboxClose(box);
   }
 
   let toastTimer = 0;
@@ -986,6 +1070,7 @@
   // Renders the current location.hash; every route starts at the top (#catalog then glides down).
   function route() {
     closeMenu();
+    closeLightbox(true); // a route change (e.g. browser Back) never leaves the viewer open
     const target = resolveRoute(parseHash(W.location.hash));
     runHooks(hooks.before, current);
     D.body.classList.remove("help-subnav-stuck");
@@ -1128,7 +1213,14 @@
       const outside = e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
       if (outside) closeLightbox();
     });
+    // Esc: play the closing animation instead of the dialog's instant close.
+    box.addEventListener("cancel", (e) => {
+      e.preventDefault();
+      closeLightbox();
+    });
     box.addEventListener("close", () => {
+      box.classList.remove("is-closing");
+      box.style.opacity = "";
       if (!chrome.lightboxImage) return;
       chrome.lightboxImage.onerror = null;
       chrome.lightboxImage.removeAttribute("src");
