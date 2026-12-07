@@ -143,6 +143,12 @@ html {
   scroll-padding-top: 110px;
 }
 
+/* While typing in the header search the browser keeps the caret clear of scroll-padding-top;
+   the header is sticky and moves with the page, so every key would scroll it up a little. */
+html:has(.topbar [data-site-search]:focus) {
+  scroll-padding-top: 0;
+}
+
 body {
   margin: 0;
   min-height: 100vh;
@@ -809,6 +815,21 @@ body.help-subnav-stuck .topbar {
   place-items: center;
   border: 0;
   color: var(--fg);
+}
+
+/* A game without a cover: its monogram in place of the thumbnail. */
+.ssr-mono {
+  display: grid;
+  flex: 0 0 64px;
+  place-items: center;
+  width: 64px;
+  height: 40px;
+  border-radius: 10px;
+  background: var(--tile-2);
+  color: var(--fg);
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
 }
 
 .ssr-item .help-cheat-icon svg {

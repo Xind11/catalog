@@ -1,7 +1,7 @@
 /* ==========================================================================
    Product page — "Tiles"
-   Heading tile, content tiles (media / features / requirements) under a sticky
-   pill bar, purchase tile on the right (first on phones). Feature groups reuse
+   Heading tile; media carousel tile; a "Features | Requirements" switch that
+   expands one block at a time; purchase tile on the right (first on phones). Feature groups reuse
    the help centre accordion (details.help-card, help.css); only their
    modifiers live here. Breakpoints (max-width): 1024 · 760 · 420.
    Reduced motion is handled globally in base.css.
@@ -115,6 +115,28 @@
   min-width: 0;
 }
 
+/* Nothing but a name and periods: the heading tile takes the left column, as tall as the
+   purchase tile, its text sitting at the bottom. */
+.detail-layout.is-bare {
+  align-items: stretch;
+}
+
+.detail-layout.is-bare > .detail-heading {
+  grid-column: 1;
+  grid-row: 1;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: end;
+  margin: 0;
+}
+
+.detail-layout.is-bare > .detail-heading p {
+  max-width: 640px;
+}
+
+.detail-layout.is-bare > .purchase {
+  align-self: start;
+}
+
 .product-stack {
   display: grid;
   gap: 16px;
@@ -130,212 +152,256 @@
   font-size: 15px;
 }
 
-/* ---------- 3. Section bar (sticky pill; the highlight follows the active link) ---------- */
+/* ---------- 3. Media carousel ---------- */
 
-/* product.js moves the ::before pill through the --anchor-indicator-* properties. */
-.product-anchor-nav {
-  --anchor-indicator-x: 6px;
-  --anchor-indicator-y: 6px;
-  --anchor-indicator-w: 0px;
-  --anchor-indicator-h: 44px;
-  position: sticky;
-  top: var(--topbar-h);
-  z-index: 8;
-  isolation: isolate;
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 4px;
-  padding: 6px;
-  border-radius: 999px;
-  background: var(--tile);
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18);
+.product-media {
+  padding: 16px;
 }
 
-.product-anchor-nav::before {
-  content: "";
-  position: absolute;
-  top: var(--anchor-indicator-y);
-  left: var(--anchor-indicator-x);
-  z-index: 0;
-  width: var(--anchor-indicator-w);
-  height: var(--anchor-indicator-h);
-  border-radius: 999px;
-  background: var(--pill-bg);
-  opacity: var(--anchor-indicator-visible, 0);
-  pointer-events: none;
-  transition:
-    left 0.42s cubic-bezier(0.2, 0.78, 0.2, 1),
-    top 0.42s cubic-bezier(0.2, 0.78, 0.2, 1),
-    width 0.42s cubic-bezier(0.2, 0.78, 0.2, 1),
-    height 0.42s cubic-bezier(0.2, 0.78, 0.2, 1),
-    opacity 0.18s ease;
-}
-
-.product-anchor-link {
-  position: relative;
-  z-index: 1;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
+.carousel {
   min-width: 0;
-  min-height: 44px;
-  padding: 10px 16px;
-  border-radius: 999px;
-  color: var(--muted);
-  font-size: 15px;
-  font-weight: 700;
-  white-space: nowrap;
-  transition: color 0.2s;
 }
 
-.product-anchor-link:hover {
+/* Big slide: the track moves by whole slides (product.js sets translateX). */
+.carousel-viewport {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: var(--radius-m);
+  background: var(--tile-2);
+  touch-action: pan-y;
+}
+
+.carousel-track {
+  display: flex;
+  height: 100%;
+  transition: transform 0.5s var(--ease-out);
+  will-change: transform;
+}
+
+.carousel-slide {
+  display: grid;
+  flex: 0 0 100%;
+  place-items: center;
+  height: 100%;
+  min-width: 0;
+}
+
+.carousel-zoom {
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  background: none;
+  cursor: zoom-in;
+}
+
+.carousel-zoom img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: grayscale(var(--cover-grey));
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+.carousel-zoom:focus-visible {
+  outline-offset: -3px;
+}
+
+.carousel-slide video,
+.carousel-slide iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  background: #000;
+}
+
+/* Round arrows and the counter sit on the picture, dark in both themes. */
+.carousel-nav {
+  position: absolute;
+  top: 50%;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.55);
+  color: #fff;
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  transform: translateY(-50%);
+  transition:
+    background 0.18s,
+    transform 0.18s var(--ease-out);
+}
+
+.carousel-nav:hover {
+  background: rgba(0, 0, 0, 0.78);
+}
+
+.carousel-nav:active {
+  transform: translateY(-50%) scale(0.94);
+}
+
+.carousel-prev {
+  left: 12px;
+}
+
+.carousel-next {
+  right: 12px;
+}
+
+.carousel-count {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  z-index: 1;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  pointer-events: none;
+}
+
+.carousel-caption {
+  margin: 12px 6px 0;
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* Thumbnail strip: the current one is fully lit and ringed. */
+.carousel-thumbs {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+  padding: 3px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.carousel-thumbs::-webkit-scrollbar {
+  display: none;
+}
+
+.carousel-thumb {
+  position: relative;
+  flex: 0 0 104px;
+  height: 64px;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 12px;
+  background: var(--tile-2);
+  opacity: 0.5;
+  transition: opacity 0.2s;
+}
+
+.carousel-thumb:hover {
+  opacity: 0.85;
+}
+
+.carousel-thumb.is-active {
+  opacity: 1;
+  box-shadow: 0 0 0 2px var(--fg);
+}
+
+.carousel-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(var(--cover-grey));
+}
+
+.carousel-thumb-play {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
   color: var(--fg);
 }
 
-.product-anchor-link.is-active {
+/* ---------- 4. "Features | Requirements" switch and its blocks ---------- */
+
+/* The open block's button is filled; the fill switches instantly (a white ↔ black cross-fade
+   flashes grey). The arrow turns when the block is open. */
+.product-tabs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+  padding: 6px;
+  border-radius: 999px;
+  background: var(--tile);
+}
+
+/* Only one of the two blocks has content. */
+.product-tabs.is-single {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.product-tab {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-width: 0;
+  min-height: 50px;
+  padding: 10px 18px;
+  border-radius: 999px;
+  background: none;
+  color: var(--muted);
+  font-size: 16px;
+  font-weight: 700;
+  user-select: none;
+  transition: transform 0.12s ease;
+}
+
+.product-tab:hover {
+  background: var(--chip);
+  color: var(--fg);
+}
+
+.product-tab:active {
+  transform: scale(0.98);
+}
+
+.product-tab.is-active {
+  background: var(--pill-bg);
   color: var(--pill-fg);
 }
 
-.product-anchor-link:focus-visible {
-  outline-offset: -2px;
+.product-tab-chevron {
+  transition: transform 0.25s var(--ease-out);
 }
 
-/* ---------- 4. Section tiles ---------- */
+.product-tab.is-active .product-tab-chevron {
+  transform: rotate(180deg);
+}
+
+/* Blocks: the wrapper's height is animated by product.js when a block opens, switches or closes. */
+.product-panels {
+  min-width: 0;
+}
 
 .product-section {
   position: relative;
   padding: 32px;
   border-radius: var(--radius-l);
   background: var(--tile);
-  scroll-margin-top: 170px;
+  scroll-margin-top: 110px;
 }
 
-.product-section .section-number {
-  display: none;
-}
-
-/* Arrival mark after a section-bar jump (class toggled by product.js). */
-.product-section.anchor-arrival {
-  animation: product-anchor-arrival 1s ease;
-}
-
-@keyframes product-anchor-arrival {
-  0% {
-    box-shadow: 0 0 0 2px var(--fg);
-  }
-  100% {
-    box-shadow: 0 0 0 2px transparent;
-  }
-}
-
-/* ---------- 5. Media ---------- */
-
-.gallery {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 10px;
-}
-
-.media-box {
-  min-width: 0;
-  overflow: hidden;
-  border-radius: var(--radius-m);
-  background: var(--tile-2);
-}
-
-.media-box button {
-  display: block;
-  width: 100%;
-  padding: 0;
-  overflow: hidden;
-  background: none;
-  cursor: zoom-in;
-}
-
-/* The box clips overflow, so the keyboard focus ring is drawn inside. */
-.media-box button:focus-visible {
-  outline-offset: -3px;
-}
-
-/* Thumbnails follow the catalog covers (--cover-grey); the viewer shows the original colours. */
-.media-box img {
-  width: 100%;
-  aspect-ratio: 16 / 10;
-  height: auto;
-  object-fit: cover;
-  filter: grayscale(var(--cover-grey));
-  backface-visibility: hidden;
-  transform: scale(1);
-}
-
-.media-box:hover img,
-.media-box button:focus-visible img {
-  filter: grayscale(0);
-}
-
-.media-box video,
-.media-box iframe {
-  display: block;
-  width: 100%;
-  aspect-ratio: 16 / 9;
-  border: 0;
-}
-
-.media-box p {
-  padding: 10px 14px 12px;
-  color: var(--muted);
-  font-size: 13px;
-  font-weight: 600;
-}
-
-/* An image that failed to load shows the fallback; its caption says so (localised text). */
-.media-box.media-error p::before {
-  content: attr(data-error-note) " · ";
-  color: var(--muted);
-}
-
-@media (hover: hover) {
-  .media-box img {
-    transition:
-      filter 0.4s ease,
-      transform 0.5s var(--ease-out);
-    will-change: transform;
-  }
-
-  .media-box:hover img {
-    transform: scale(1.04);
-  }
-}
-
-.media-missing {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 14px;
-  min-height: 240px;
-  padding: 24px;
-  border-radius: var(--radius-m);
-  background: var(--tile-2);
-  text-align: center;
-}
-
-.media-missing p {
-  max-width: 430px;
+.product-panel .caption {
+  margin: 0 0 18px;
   color: var(--muted);
   font-size: 15px;
 }
 
-.large-icon {
-  display: grid;
-  place-items: center;
-  width: 56px;
-  height: 56px;
-  border-radius: 50%;
-  background: var(--chip-strong);
-}
-
-/* ---------- 6. Features ---------- */
+/* ---------- 5. Features ---------- */
 
 .feature-list {
   display: grid;
@@ -447,7 +513,7 @@
   background: var(--chip-strong);
 }
 
-/* ---------- 7. Requirements: small tiles ---------- */
+/* ---------- 6. Requirements: small tiles ---------- */
 
 .req-list {
   display: grid;
@@ -480,14 +546,6 @@
   overflow-wrap: anywhere;
 }
 
-.req-empty {
-  padding: 18px;
-  border-radius: 16px;
-  background: var(--tile-2);
-  color: var(--muted);
-  font-size: 15px;
-}
-
 /* "Not sure where to find your specs?" box linking to the PC check guide. */
 .detail-hint {
   margin-top: 16px;
@@ -511,7 +569,7 @@
   font-weight: 700;
 }
 
-/* ---------- 8. Purchase tile ---------- */
+/* ---------- 7. Purchase tile ---------- */
 
 .purchase {
   position: sticky;
@@ -700,7 +758,7 @@
   font-size: 14px;
 }
 
-/* ---------- 9. Responsive ---------- */
+/* ---------- 8. Responsive ---------- */
 
 @media (max-width: 1024px) {
   .detail-layout {
@@ -715,25 +773,9 @@
     padding: 26px;
   }
 
-  /* The content column is too narrow for three nowrap links: the bar scrolls sideways
-     and product.js keeps the active link centred. */
-  .product-anchor-nav {
-    display: flex;
-    overflow-x: auto;
-    overscroll-behavior-x: contain;
-    scrollbar-width: none;
-  }
-
-  .product-anchor-nav::-webkit-scrollbar {
-    display: none;
-  }
-
-  .product-anchor-link {
-    flex: 1 0 auto;
-  }
-
-  .gallery {
-    grid-template-columns: minmax(0, 1fr);
+  .carousel-thumb {
+    flex-basis: 88px;
+    height: 56px;
   }
 }
 
@@ -759,7 +801,7 @@
     line-height: 1.5;
   }
 
-  /* One column: the purchase tile (first in the markup) sits above the section bar. */
+  /* One column: the purchase tile (first in the markup) sits above the carousel. */
   .detail-layout {
     display: flex;
     flex-direction: column;
@@ -783,29 +825,54 @@
     font-size: 14px;
   }
 
-  .product-anchor-nav {
-    top: var(--topbar-h);
+  .product-section {
+    padding: 22px 18px;
+    scroll-margin-top: 90px;
+  }
+
+  .product-media {
+    padding: 10px;
+  }
+
+  .carousel-viewport {
+    aspect-ratio: 16 / 10;
+  }
+
+  .carousel-nav {
+    width: 40px;
+    height: 40px;
+  }
+
+  .carousel-prev {
+    left: 8px;
+  }
+
+  .carousel-next {
+    right: 8px;
+  }
+
+  .carousel-count {
+    top: 8px;
+    left: 8px;
+  }
+
+  .carousel-caption {
+    font-size: 13px;
+  }
+
+  .carousel-thumb {
+    flex-basis: 72px;
+    height: 46px;
+  }
+
+  .product-tabs {
     padding: 5px;
   }
 
-  .product-anchor-link {
-    flex: 0 0 auto;
-    min-height: 40px;
-    padding: 9px 14px;
-    font-size: 14px;
-  }
-
-  .product-section {
-    padding: 22px 18px;
-    scroll-margin-top: 140px;
-  }
-
-  .media-box img {
-    aspect-ratio: auto;
-    min-height: 180px;
-    max-height: 62dvh;
-    object-fit: contain;
-    background: #000;
+  .product-tab {
+    min-height: 46px;
+    padding: 9px 12px;
+    font-size: 15px;
   }
 
   .feature-list li {

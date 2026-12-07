@@ -42,7 +42,11 @@
     "game.shown": { ru: "Показано: {count}", en: "Shown: {count}" },
 
     // Product cards (a card is "soon" when the product is marked soon or has no valid offer link)
-    "card.details": { ru: "Функции · Требования · Медиа", en: "Features · Requirements · Media" },
+    // Card footer: what the product page holds, joined with " · "; card.more when it has none of them
+    "card.part.features": { ru: "Функции", en: "Features" },
+    "card.part.requirements": { ru: "Требования", en: "Requirements" },
+    "card.part.media": { ru: "Медиа", en: "Media" },
+    "card.more": { ru: "Подробнее", en: "Details" },
     "card.soonBadge": { ru: "Скоро", en: "Soon" },
     "card.soonText": {
       ru: "Ведём переговоры с разработчиками и издателем",

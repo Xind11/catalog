@@ -1,9 +1,11 @@
 /* Product page: Store.pages.product(product, section).
-   Heading with breadcrumb and status badge, a sticky quick-navigation dock (sliding indicator,
-   scroll-spy, animated scrolling to sections, #product=…&section=… kept in the address bar),
-   the media gallery (lightbox images, YouTube, video), the flat feature list or collapsible
-   feature groups, system requirements and the sticky purchase panel (left column, first on
-   phones) with period selection. */
+   Heading with breadcrumb and status badge; a media carousel (big slide with arrows, counter,
+   caption and a thumbnail strip; swipe, ← →; a click on a picture opens the viewer, which flips
+   through the same pictures and keeps the carousel in step); a "Features | Requirements" switch
+   under it that expands one block at a time (#product=…&section=… kept in the address bar);
+   the sticky purchase panel (right column, first on phones) with period selection.
+   Empty parts are left out: no carousel without media, a tab only for a block with content; with
+   nothing at all the heading moves into the left column next to the purchase panel. */
 (function () {
   "use strict";
 
@@ -12,34 +14,37 @@
 
   const { esc, ui, tr, trList } = Store;
 
-  const SECTIONS = ["media", "features", "requirements"];
-  const SECTION_IDS = { media: "product-media", features: "product-features", requirements: "product-requirements" };
+  const PANELS = ["features", "requirements"];
+  const PANEL_IDS = { features: "product-features", requirements: "product-requirements" };
+  const DEFAULT_PANEL = "features"; // open when the page loads; null = both start closed
   // Past this many feature groups, titles shaped "PARENT · CHILD" are nested under their parent.
   const NEST_AFTER = 20;
   const NEST_SEPARATOR = " · ";
-  // One slow-in / slow-out curve for anchor scrolls and the feature-group collapse glide.
+  // One slow-in / slow-out curve for page scrolls and the feature-group collapse glide.
   const easeInOut = (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
+  const EASE = "cubic-bezier(.65,0,.35,1)";
 
   /* ---------------------------------------------------------------- state */
 
   let product = null; // product on screen
   let selected = -1; // index of the chosen offer in product.offers
   let preferredPeriod = "1"; // last chosen period, reused on the next product that offers it
+  let panels = []; // blocks this product has content for, in PANELS order
+  let openPanel = null; // "features" | "requirements" | null
+  let slide = 0; // carousel position
 
-  let anchorFrame = 0; // running anchor scroll (rAF id)
+  let scrollFrame = 0; // running page scroll (rAF id)
   let glideFrame = 0; // running collapse glide (rAF id)
-  let anchorScrolling = false;
-  let pinnedY = null; // scroll position where a dock jump ended; the clicked link stays active there
   let scrollLocked = false;
+  let panelAnimation = null;
   const groupAnimations = new WeakMap();
 
   /* -------------------------------------------------------------- helpers */
 
   const html = document.documentElement;
   const main = () => Store.main;
-  const nav = () => (main() ? main().querySelector(".product-anchor-nav") : null);
-  const sectionEl = (section) => document.getElementById(SECTION_IDS[section] || "");
   const sections = () => Store.data.settings.sections;
+  const reduced = () => Store.reducedMotion();
 
   // Programmatic scrolling must not pick up html { scroll-behavior: smooth }.
   function lockScroll() {
@@ -49,7 +54,7 @@
   }
 
   function unlockScroll() {
-    if (!scrollLocked || anchorFrame || glideFrame) return;
+    if (!scrollLocked || scrollFrame || glideFrame) return;
     scrollLocked = false;
     html.style.scrollBehavior = "";
   }
@@ -58,27 +63,22 @@
     (document.scrollingElement || html).scrollTop = y;
   }
 
-  // Layout position (ignores the reveal transform), like the reference.
+  // Layout position (ignores the reveal transform).
   function documentTop(el) {
     let top = 0;
     for (let node = el; node; node = node.offsetParent) top += node.offsetTop || 0;
     return top;
   }
 
-  // Distance from the viewport top at which a section heading should land: below the dock.
+  // Distance from the viewport top at which a scrolled-to block should land: below the header.
   function anchorOffset() {
     const topbar = document.querySelector(".topbar");
-    const dock = nav();
-    const topbarHeight = topbar ? topbar.getBoundingClientRect().height : 85;
-    const dockHeight = dock ? dock.getBoundingClientRect().height : 56;
-    const stickyTop = dock ? parseFloat(getComputedStyle(dock).top) : topbarHeight;
-    const dockTop = Number.isFinite(stickyTop) ? Math.max(topbarHeight, stickyTop) : topbarHeight;
-    return Math.round(dockTop + dockHeight + 18);
+    return Math.round((topbar ? topbar.getBoundingClientRect().height : 90) + 12);
   }
 
   function replaceHash(section) {
     if (!product) return;
-    const next = Store.href.product(product.id, section);
+    const next = Store.href.product(product.id, section || "");
     if (window.location.hash === next) return;
     try {
       history.replaceState(null, "", next); // no hashchange, so no re-render
@@ -87,72 +87,16 @@
     }
   }
 
-  /* --------------------------------------------------- quick-navigation dock */
-
-  // Moves the sliding highlight under the active link; scrollable docks centre that link.
-  function positionIndicator() {
-    const dock = nav();
-    const active = dock && dock.querySelector(".product-anchor-link.is-active");
-    if (!dock || !active) return;
-    const dr = dock.getBoundingClientRect();
-    const ar = active.getBoundingClientRect();
-    // scrollLeft keeps the value independent of the dock's own horizontal scroll position.
-    dock.style.setProperty("--anchor-indicator-x", `${ar.left - dr.left + dock.scrollLeft}px`);
-    dock.style.setProperty("--anchor-indicator-y", `${ar.top - dr.top}px`);
-    dock.style.setProperty("--anchor-indicator-w", `${ar.width}px`);
-    dock.style.setProperty("--anchor-indicator-h", `${ar.height}px`);
-    dock.style.setProperty("--anchor-indicator-visible", "1");
-    if (dock.scrollWidth > dock.clientWidth + 1) {
-      const left = active.offsetLeft - (dock.clientWidth - active.offsetWidth) / 2;
-      dock.scrollTo({ left: Math.max(0, left), behavior: Store.reducedMotion() ? "auto" : "smooth" });
-    }
-  }
-
-  function setActive(section, updateHash) {
-    const dock = nav();
-    if (!dock) return;
-    let changed = false;
-    dock.querySelectorAll("[data-product-anchor]").forEach((link) => {
-      const on = link.dataset.productAnchor === section;
-      if (on && !link.classList.contains("is-active")) changed = true;
-      link.classList.toggle("is-active", on);
-      link.setAttribute("aria-current", on ? "location" : "false");
-    });
-    if (changed || !dock.style.getPropertyValue("--anchor-indicator-visible")) requestAnimationFrame(positionIndicator);
-    if (updateHash) replaceHash(section);
-  }
-
-  // Scroll-spy: the last section whose top has passed the line under the dock is active.
-  function syncFromScroll() {
-    if (anchorScrolling || !product || !nav()) return;
-    if (pinnedY !== null) {
-      if (Math.abs(window.scrollY - pinnedY) < 2) return;
-      pinnedY = null;
-    }
-    const line = anchorOffset() + 18;
-    let active = "";
-    for (const section of SECTIONS) {
-      const el = sectionEl(section);
-      if (!el) continue;
-      if (!active) active = section;
-      if (documentTop(el) - window.scrollY <= line) active = section;
-      else break;
-    }
-    if (active) setActive(active, true);
-  }
-
-  // Eased scroll towards targetTop(); the target is re-read every frame because lazy images
-  // above it may still change the layout while the page moves.
-  function animateScroll(targetTop, done) {
-    cancelAnimationFrame(anchorFrame);
-    anchorFrame = 0;
+  // Eased page scroll towards targetTop(); re-read every frame (lazy images may move it).
+  function animateScroll(targetTop) {
+    cancelAnimationFrame(scrollFrame);
+    scrollFrame = 0;
     lockScroll();
     const start = window.scrollY;
     const distance = targetTop() - start;
-    if (Store.reducedMotion() || Math.abs(distance) < 2) {
+    if (reduced() || Math.abs(distance) < 2) {
       setScrollTop(start + distance);
       unlockScroll();
-      done();
       return;
     }
     const duration = Math.min(860, Math.max(520, 420 + Math.abs(distance) * 0.18));
@@ -161,42 +105,181 @@
       const progress = Math.min(1, (now - began) / duration);
       setScrollTop(Math.round(start + (targetTop() - start) * easeInOut(progress)));
       if (progress < 1) {
-        anchorFrame = requestAnimationFrame(step);
+        scrollFrame = requestAnimationFrame(step);
         return;
       }
-      anchorFrame = 0;
+      scrollFrame = 0;
       unlockScroll();
-      done();
     };
-    anchorFrame = requestAnimationFrame(step);
+    scrollFrame = requestAnimationFrame(step);
   }
 
-  // Brief highlight + sheen on the section the dock just scrolled to.
-  function playArrival(target) {
-    target.classList.remove("anchor-arrival");
-    void target.offsetWidth; // restart the animation
-    target.classList.add("anchor-arrival");
-    setTimeout(() => target.classList.remove("anchor-arrival"), 1050);
+  const scrollToElement = (el) => {
+    if (el && el.isConnected) animateScroll(() => Math.max(0, Math.round(documentTop(el) - anchorOffset())));
+  };
+
+  /* -------------------------------------------------------------- carousel */
+
+  const carouselEl = () => (main() ? main().querySelector("[data-carousel]") : null);
+
+  // Stops a video or YouTube player on a slide that leaves the screen.
+  function stopSlideMedia(el) {
+    if (!el) return;
+    el.querySelectorAll("video").forEach((v) => v.pause());
+    el.querySelectorAll("iframe").forEach((f) => {
+      const src = f.getAttribute("src");
+      if (src) f.setAttribute("src", src);
+    });
   }
 
-  function scrollToSection(section) {
-    const target = sectionEl(section);
-    if (!target || !target.isConnected) return;
-    anchorScrolling = true;
-    pinnedY = null;
-    setActive(section, false);
-    replaceHash(section);
-    animateScroll(
-      () => Math.max(0, Math.round(documentTop(target) - anchorOffset())),
-      () => {
-        anchorScrolling = false;
-        if (!target.isConnected) return;
-        // The page bottom may stop short of the section; keep the clicked link active there.
-        pinnedY = window.scrollY;
-        setActive(section, false);
-        playArrival(target);
+  function goToSlide(index, instant) {
+    const root = carouselEl();
+    if (!root) return;
+    const slides = root.querySelectorAll(".carousel-slide");
+    const count = slides.length;
+    if (!count) return;
+    const next = ((index % count) + count) % count;
+    if (next !== slide) stopSlideMedia(slides[slide]);
+    slide = next;
+    const track = root.querySelector(".carousel-track");
+    if (instant || reduced()) {
+      track.style.transition = "none";
+      track.style.transform = `translateX(${-100 * slide}%)`;
+      void track.offsetWidth;
+      track.style.transition = "";
+    } else {
+      track.style.transform = `translateX(${-100 * slide}%)`;
+    }
+    slides.forEach((el, n) => {
+      const current = n === slide;
+      el.setAttribute("aria-hidden", String(!current));
+      el.inert = !current;
+    });
+    const counter = root.querySelector("[data-carousel-count]");
+    if (counter) counter.textContent = `${slide + 1} / ${count}`;
+    const caption = root.querySelector("[data-carousel-caption]");
+    if (caption) {
+      const text = slides[slide].dataset.caption || "";
+      caption.textContent = text;
+      caption.hidden = !text;
+    }
+    const strip = root.querySelector(".carousel-thumbs");
+    root.querySelectorAll("[data-slide-to]").forEach((thumb) => {
+      const current = Number(thumb.dataset.slideTo) === slide;
+      thumb.classList.toggle("is-active", current);
+      if (current) thumb.setAttribute("aria-current", "true");
+      else thumb.removeAttribute("aria-current");
+      // Keep the current thumbnail in view inside the strip (without scrolling the page).
+      if (current && strip && strip.scrollWidth > strip.clientWidth) {
+        const left = thumb.offsetLeft - (strip.clientWidth - thumb.offsetWidth) / 2;
+        strip.scrollTo({ left: Math.max(0, left), behavior: instant || reduced() ? "auto" : "smooth" });
+      }
+    });
+  }
+
+  // Swipe / mouse drag on the big slide flips it; a drag must not also count as a click.
+  function wireCarousel() {
+    const root = carouselEl();
+    if (!root) return;
+    const viewport = root.querySelector(".carousel-viewport");
+    let start = null;
+    let dragged = false;
+    viewport.addEventListener("pointerdown", (e) => {
+      if (e.pointerType === "mouse" && e.button !== 0) return;
+      if (e.target.closest("video, iframe, .carousel-nav")) return;
+      start = { x: e.clientX, y: e.clientY };
+      dragged = false;
+    });
+    viewport.addEventListener("pointerup", (e) => {
+      if (!start) return;
+      const dx = e.clientX - start.x;
+      const dy = e.clientY - start.y;
+      start = null;
+      if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy) * 1.3) {
+        dragged = true;
+        goToSlide(slide + (dx < 0 ? 1 : -1));
+      }
+    });
+    viewport.addEventListener("pointercancel", () => {
+      start = null;
+    });
+    viewport.addEventListener(
+      "click",
+      (e) => {
+        if (!dragged) return;
+        dragged = false;
+        e.stopPropagation();
+        e.preventDefault();
       },
+      true,
     );
+    viewport.querySelectorAll("img").forEach((img) => img.addEventListener("dragstart", (e) => e.preventDefault()));
+    root.addEventListener("keydown", (e) => {
+      if (e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
+      if (e.target.closest("video, iframe")) return;
+      e.preventDefault();
+      goToSlide(slide + (e.key === "ArrowRight" ? 1 : -1));
+    });
+  }
+
+  /* ------------------------------------------------- features / requirements */
+
+  // Opens one block (closes the other); the open one closes when its button is pressed again.
+  // The panels' wrapper animates between the old and the new height.
+  function setPanel(name, animate) {
+    const root = main();
+    const wrap = root && root.querySelector("[data-panels]");
+    if (!wrap) return;
+    const next = panels.includes(name) ? name : null;
+    const panelEl = (key) => document.getElementById(PANEL_IDS[key]);
+    const show = (key) =>
+      PANELS.forEach((k) => {
+        const panel = panelEl(k);
+        if (panel) panel.hidden = k !== key;
+      });
+    if (panelAnimation) panelAnimation.cancel();
+    const from = wrap.getBoundingClientRect().height;
+    openPanel = next;
+    root.querySelectorAll("[data-product-tab]").forEach((tab) => {
+      const on = tab.dataset.productTab === next;
+      tab.classList.toggle("is-active", on);
+      tab.setAttribute("aria-expanded", String(on));
+    });
+    if (!animate || reduced() || typeof wrap.animate !== "function") {
+      show(next);
+      return;
+    }
+    const duration = (to) => Math.min(560, Math.max(260, Math.abs(to - from) * 0.45));
+    wrap.style.overflow = "hidden";
+    const settle = () => {
+      wrap.style.overflow = "";
+      panelAnimation = null;
+    };
+    if (!next) {
+      // Collapse: the open block slides shut, then it is hidden.
+      panelAnimation = wrap.animate([{ height: `${from}px` }, { height: "0px" }], {
+        duration: duration(0),
+        easing: EASE,
+        fill: "forwards",
+      });
+      const anim = panelAnimation;
+      anim.onfinish = () => {
+        if (openPanel === null) show(null);
+        anim.cancel();
+      };
+      anim.oncancel = settle;
+      return;
+    }
+    // Open or switch: the new block is put in place, the height glides from the old one.
+    show(next);
+    const to = wrap.getBoundingClientRect().height;
+    panelAnimation = wrap.animate([{ height: `${from}px` }, { height: `${to}px` }], { duration: duration(to), easing: EASE });
+    panelAnimation.onfinish = settle;
+    panelAnimation.oncancel = settle;
+    const panel = panelEl(next);
+    if (panel && typeof panel.animate === "function") {
+      panel.animate([{ opacity: 0, transform: "translateY(-6px)" }, { opacity: 1, transform: "none" }], { duration: 320, easing: "ease" });
+    }
   }
 
   /* --------------------------------------------------------- feature groups */
@@ -204,7 +287,7 @@
   function glideScroll(start, distance, duration) {
     cancelAnimationFrame(glideFrame);
     glideFrame = 0;
-    if (Store.reducedMotion()) {
+    if (reduced()) {
       lockScroll();
       setScrollTop(start + distance);
       unlockScroll();
@@ -233,7 +316,7 @@
     if (running) running.cancel();
     const closedTop = () => Math.max(0, Math.round(documentTop(card) - anchorOffset()));
 
-    if (!body || Store.reducedMotion() || typeof body.animate !== "function") {
+    if (!body || reduced() || typeof body.animate !== "function") {
       const target = open ? window.scrollY : closedTop();
       card.open = open;
       if (window.scrollY > target + 1) {
@@ -260,7 +343,7 @@
     const scrollTarget = open ? scrollFrom : closedTop();
     const scrollBy = scrollFrom > scrollTarget + 1 ? scrollTarget - scrollFrom : 0;
     const duration = Math.min(640, Math.max(260, Math.max(Math.abs(to - from), Math.abs(scrollBy)) * 0.34));
-    const anim = body.animate(open ? [shut, full] : [full, shut], { duration, easing: "cubic-bezier(.65,0,.35,1)" });
+    const anim = body.animate(open ? [shut, full] : [full, shut], { duration, easing: EASE });
     groupAnimations.set(card, anim);
     // While closing, keep the document tall so the scroll position is not clamped mid-glide.
     if (!open) document.body.style.minHeight = `${document.body.scrollHeight}px`;
@@ -281,68 +364,91 @@
 
   const soonBadge = () => `<span class="product-status-badge is-soon">${esc(ui("product.soonBadge"))}</span>`;
 
-  function sectionHtml(key, number, title, caption, body) {
-    return (
-      `<section class="product-section" id="${SECTION_IDS[key]}"><span class="section-number">${number}</span>` +
-      `<h2>${esc(title)}</h2><p class="caption">${esc(caption)}</p>${body}</section>`
-    );
-  }
+  const CHEVRON = (dir) =>
+    `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" ` +
+    `stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${dir < 0 ? "m15 5-7 7 7 7" : "m9 5 7 7-7 7"}"/></svg>`;
 
-  function anchorsHtml(p) {
-    const links = SECTIONS.map((section, i) => {
-      const active = i === 0;
-      return (
-        `<a class="product-anchor-link${active ? " is-active" : ""}" data-product-anchor="${section}" ` +
-        `href="${esc(Store.href.product(p.id, section))}" aria-current="${active ? "location" : "false"}">` +
-        `${esc(ui(`product.anchor.${section}`))}</a>`
-      );
-    }).join("");
-    return `<nav class="product-anchor-nav" aria-label="${esc(ui("product.anchorNav"))}">${links}</nav>`;
-  }
+  const PLAY_ICON =
+    '<svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5L8 5.5Z"/></svg>';
 
-  function mediaItemHtml(m, index) {
+  // One slide per media item that can be shown; null for an unusable one.
+  function slideOf(m, mediaIndex) {
     const caption = tr(m.caption).trim();
-    const captionHtml = caption
-      ? `<p data-error-note="${esc(ui("product.media.errorNote"))}">${esc(caption)}</p>`
-      : "";
     if (m.type === "youtube") {
       const src = Store.youtube(m.url);
-      if (!src) return "";
-      return (
-        `<div class="media-box"><iframe src="${esc(src)}" title="${esc(caption || ui("product.media.videoTitle"))}" ` +
-        `loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen ` +
-        `referrerpolicy="strict-origin-when-cross-origin"></iframe>${captionHtml}</div>`
-      );
+      if (!src) return null;
+      return {
+        caption,
+        thumb: "",
+        html:
+          `<iframe src="${esc(src)}" title="${esc(caption || ui("product.media.videoTitle"))}" loading="lazy" ` +
+          `allow="fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`,
+      };
     }
     if (m.type === "video") {
       const src = Store.mediaUrl(m.url, false);
-      if (!src) return "";
-      return (
-        `<div class="media-box"><video src="${esc(src)}" controls preload="metadata" playsinline ` +
-        `aria-label="${esc(caption || ui("product.media.videoTitle"))}"></video>${captionHtml}</div>`
-      );
+      if (!src) return null;
+      return {
+        caption,
+        thumb: "",
+        html: `<video src="${esc(src)}" controls preload="metadata" playsinline aria-label="${esc(caption || ui("product.media.videoTitle"))}"></video>`,
+      };
     }
+    const src = Store.mediaUrl(m.url, true);
     const label = ui("product.media.zoom", { name: caption || ui("product.media.imageWord") });
-    return (
-      `<div class="media-box" data-fallback-host><button type="button" data-image="${index}" aria-label="${esc(label)}">` +
-      `<img src="${esc(Store.mediaUrl(m.url, true))}" alt="${esc(caption || ui("product.media.imageAlt"))}" ` +
-      `loading="lazy" data-fallback></button>${captionHtml}</div>`
-    );
+    return {
+      caption,
+      thumb: src,
+      image: true,
+      html:
+        `<button type="button" class="carousel-zoom" data-image="${mediaIndex}" aria-label="${esc(label)}">` +
+        `<img src="${esc(src)}" alt="${esc(caption || ui("product.media.imageAlt"))}" decoding="async" data-fallback></button>`,
+    };
   }
 
   function mediaHtml(p) {
-    const items = p.media.map(mediaItemHtml).filter(Boolean);
-    const body = items.length
-      ? `<div class="gallery">${items.join("")}</div>`
-      : `<div class="media-missing"><span class="large-icon">${Store.icons.media}</span>` +
-        `<strong>${esc(ui("product.media.emptyTitle"))}</strong><p>${esc(ui("product.media.emptyText"))}</p></div>`;
-    return sectionHtml("media", "01", ui("product.media.title"), ui("product.media.caption"), body);
+    const slides = [];
+    p.media.forEach((m, i) => {
+      const s = slideOf(m, i);
+      if (s) slides.push(s);
+    });
+    if (!slides.length) return "";
+    const many = slides.length > 1;
+    const slidesHtml = slides
+      .map(
+        (s, n) =>
+          `<div class="carousel-slide" role="group" aria-roledescription="${esc(ui("product.carousel.slide"))}" ` +
+          `aria-label="${n + 1} / ${slides.length}" data-caption="${esc(s.caption)}"${s.image ? " data-fallback-host" : ""}` +
+          `${n ? ' aria-hidden="true" inert' : ""}>${s.html}</div>`,
+      )
+      .join("");
+    const thumbs = many
+      ? `<div class="carousel-thumbs">${slides
+          .map(
+            (s, n) =>
+              `<button type="button" class="carousel-thumb${n ? "" : " is-active"}" data-slide-to="${n}"${n ? "" : ' aria-current="true"'} ` +
+              `aria-label="${esc(ui("product.carousel.show", { n: n + 1 }))}${s.caption ? `: ${esc(s.caption)}` : ""}">` +
+              (s.thumb ? `<img src="${esc(s.thumb)}" alt="" loading="lazy" data-fallback>` : `<span class="carousel-thumb-play">${PLAY_ICON}</span>`) +
+              `</button>`,
+          )
+          .join("")}</div>`
+      : "";
+    const first = slides[0].caption;
+    return (
+      `<section class="product-section product-media" id="product-media" aria-label="${esc(ui("product.media.title"))}">` +
+      `<div class="carousel" data-carousel aria-roledescription="${esc(ui("product.carousel.name"))}">` +
+      `<div class="carousel-viewport"><div class="carousel-track">${slidesHtml}</div>` +
+      (many
+        ? `<button type="button" class="carousel-nav carousel-prev" data-carousel-step="-1" aria-label="${esc(ui("product.carousel.prev"))}">${CHEVRON(-1)}</button>` +
+          `<button type="button" class="carousel-nav carousel-next" data-carousel-step="1" aria-label="${esc(ui("product.carousel.next"))}">${CHEVRON(1)}</button>` +
+          `<span class="carousel-count" data-carousel-count aria-live="polite">1 / ${slides.length}</span>`
+        : "") +
+      `</div><p class="carousel-caption" data-carousel-caption${first ? "" : " hidden"}>${esc(first)}</p>${thumbs}</div></section>`
+    );
   }
 
-  // `label` replaces the shown text (empty-state row) while the icon still follows `text`.
-  function featureItemHtml(text, index, label) {
-    const shown = label === undefined ? text : label;
-    return `<li><span class="feature-icon">${Store.featureIcon(text, index)}</span><span>${esc(shown)}</span></li>`;
+  function featureItemHtml(text, index) {
+    return `<li><span class="feature-icon">${Store.featureIcon(text, index)}</span><span>${esc(text)}</span></li>`;
   }
 
   const featureListHtml = (items) =>
@@ -391,34 +497,46 @@
     }).join("");
   }
 
+  function panelHtml(key, caption, body) {
+    return (
+      `<section class="product-section product-panel" id="${PANEL_IDS[key]}" aria-labelledby="product-tab-${key}" hidden>` +
+      `<p class="caption">${esc(caption)}</p>${body}</section>`
+    );
+  }
+
+  // Which of the blocks have something to show.
+  const HAS = {
+    features: (p) => p.featureGroups.length > 0 || trList(p.features).length > 0,
+    requirements: (p) => trList(p.requirements).length > 0,
+  };
+
   function featuresHtml(p) {
     if (p.featureGroups.length) {
       const body = `<div class="help-product-section-list">${featureGroupsHtml(p.featureGroups)}</div>`;
-      return sectionHtml("features", "02", ui("product.features.title"), ui("product.features.groupsCaption"), body);
+      return panelHtml("features", ui("product.features.groupsCaption"), body);
     }
-    const items = trList(p.features);
-    const body = items.length
-      ? featureListHtml(items)
-      : `<ul class="feature-list">${featureItemHtml("", 0, ui("product.features.empty"))}</ul>`;
-    return sectionHtml("features", "02", ui("product.features.title"), ui("product.features.caption"), body);
+    return panelHtml("features", ui("product.features.caption"), featureListHtml(trList(p.features)));
   }
 
   function requirementsHtml(p) {
     const rows = trList(p.requirements);
-    const list = rows.length
-      ? `<dl class="req-list">${rows.map(([k, v]) => `<div class="req-row"><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>`
-      : `<dl class="req-list"></dl><p class="req-empty">${esc(ui("product.requirements.empty"))}</p>`;
+    const list = `<dl class="req-list">${rows.map(([k, v]) => `<div class="req-row"><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>`;
     const hint = sections().guide
       ? `<div class="detail-hint">${esc(ui("product.requirements.hint"))}<br><a href="#guide">` +
         `${esc(ui("product.requirements.hintLink"))} <span aria-hidden="true">↗</span></a></div>`
       : "";
-    return sectionHtml(
-      "requirements",
-      "03",
-      ui("product.requirements.title"),
-      ui("product.requirements.caption"),
-      list + hint,
-    );
+    return panelHtml("requirements", ui("product.requirements.caption"), list + hint);
+  }
+
+  // The switch under the carousel: each button expands its block (pressed again: collapses it).
+  function tabsHtml(keys) {
+    const tab = (key) =>
+      `<button type="button" class="product-tab" id="product-tab-${key}" data-product-tab="${key}" ` +
+      `aria-controls="${PANEL_IDS[key]}" aria-expanded="false"><span>${esc(ui(`product.anchor.${key}`))}</span>` +
+      `<svg class="product-tab-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" ` +
+      `stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>`;
+    const single = keys.length === 1 ? " is-single" : "";
+    return `<div class="product-tabs${single}" role="group" aria-label="${esc(ui("product.anchorNav"))}">${keys.map(tab).join("")}</div>`;
   }
 
   function trustHtml() {
@@ -484,6 +602,8 @@
     );
   }
 
+  const PANEL_HTML = { features: featuresHtml, requirements: requirementsHtml };
+
   function pageHtml(p) {
     const game = Store.game(p.gameId);
     const gameName = game ? game.name : "";
@@ -491,16 +611,23 @@
     const crumbGame = game
       ? `<a class="breadcrumb-game" href="${esc(Store.href.game(game.id))}">${esc(gameName)}</a>`
       : "";
+    const heading =
+      `<div class="detail-heading"><div class="detail-kicker"><span class="eyebrow">` +
+      `${esc(ui("product.kicker", { game: gameName }))}</span>${Store.isSoon(p) ? soonBadge() : ""}</div>` +
+      `<h1>${esc(p.name)}</h1>${description ? `<p>${esc(description)}</p>` : ""}</div>`;
+    const content =
+      mediaHtml(p) +
+      (panels.length
+        ? `${tabsHtml(panels)}<div class="product-panels" data-panels>${panels.map((k) => PANEL_HTML[k](p)).join("")}</div>`
+        : "");
+    const layout = content
+      ? `${heading}<div class="detail-layout">${purchaseHtml(p)}<div class="detail-content product-stack">${content}</div></div>`
+      : `<div class="detail-layout is-bare">${heading}${purchaseHtml(p)}</div>`;
     return (
       `<section class="detail-page">` +
       `<div class="breadcrumb"><a href="#catalog" class="link">← ${esc(ui("product.backToCatalog"))}</a>` +
       `${crumbGame ? `<span>/</span>${crumbGame}` : ""}</div>` +
-      `<div class="detail-heading"><div class="detail-kicker"><span class="eyebrow">` +
-      `${esc(ui("product.kicker", { game: gameName }))}</span>${Store.isSoon(p) ? soonBadge() : ""}</div>` +
-      `<h1>${esc(p.name)}</h1>${description ? `<p>${esc(description)}</p>` : ""}</div>` +
-      `<div class="detail-layout">${purchaseHtml(p)}<div class="detail-content product-stack">${anchorsHtml(p)}` +
-      `${mediaHtml(p)}${featuresHtml(p)}${requirementsHtml(p)}</div></div>` +
-      `<div class="detail-footer">${Store.contactBand()}</div></section>`
+      `${layout}<div class="detail-footer">${Store.contactBand()}</div></section>`
     );
   }
 
@@ -525,38 +652,57 @@
     renderPurchase();
   }
 
-  // Opens the viewer on this picture with every image of the product to flip through; each
-  // thumbnail goes along so the viewer grows out of it (and shrinks back into the current one).
+  // Opens the viewer on this picture with every image of the product to flip through. Each picture
+  // brings its slide image as the origin; flipping in the viewer moves the carousel along, so the
+  // viewer closes back into the slide that is on screen.
   function openImage(button) {
     const img = button.querySelector("img");
     const root = main();
     const items = [];
+    const slideOfItem = [];
     let start = 0;
+    const slides = root ? Array.from(root.querySelectorAll(".carousel-slide")) : [];
     (product ? product.media : []).forEach((m, i) => {
       if (m.type !== "image") return;
-      const thumbButton = root && root.querySelector(`[data-image="${i}"]`);
+      const zoom = root && root.querySelector(`.carousel-zoom[data-image="${i}"]`);
+      if (!zoom) return;
       if (String(i) === button.dataset.image) start = items.length;
       const caption = tr(m.caption).trim();
-      items.push({
-        src: m.url,
-        alt: caption || ui("product.media.imageAlt"),
-        caption,
-        origin: thumbButton ? thumbButton.querySelector("img") || thumbButton : null,
-      });
+      items.push({ src: m.url, alt: caption || ui("product.media.imageAlt"), caption, origin: zoom.querySelector("img") || zoom });
+      slideOfItem.push(slides.indexOf(zoom.closest(".carousel-slide")));
     });
-    if (items.length) Store.openLightbox(items[start].src, items[start].alt, items[start].origin, { items, index: start });
-    else if (img) Store.openLightbox(img.getAttribute("src"), img.alt, img);
+    if (!items.length) {
+      if (img) Store.openLightbox(img.getAttribute("src"), img.alt, img);
+      return;
+    }
+    Store.openLightbox(items[start].src, items[start].alt, items[start].origin, {
+      items,
+      index: start,
+      onChange: (k) => {
+        if (slideOfItem[k] >= 0) goToSlide(slideOfItem[k], true);
+      },
+    });
   }
 
   function onPageClick(e) {
     const t = e.target instanceof Element ? e.target : null;
     if (!t) return;
-    const anchor = t.closest("[data-product-anchor]");
-    if (anchor) {
-      // Modified clicks keep their browser meaning (new tab / window).
-      if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
-      e.preventDefault();
-      scrollToSection(anchor.dataset.productAnchor);
+    const tab = t.closest("[data-product-tab]");
+    if (tab) {
+      const key = tab.dataset.productTab;
+      const next = openPanel === key ? null : key;
+      setPanel(next, true);
+      replaceHash(next);
+      return;
+    }
+    const step = t.closest("[data-carousel-step]");
+    if (step) {
+      goToSlide(slide + Number(step.dataset.carouselStep));
+      return;
+    }
+    const thumb = t.closest("[data-slide-to]");
+    if (thumb) {
+      goToSlide(Number(thumb.dataset.slideTo));
       return;
     }
     const collapse = t.closest("[data-feature-collapse]");
@@ -584,16 +730,20 @@
     if (image) openImage(image);
   }
 
-  Store.pages.product = function renderProduct(p) {
+  Store.pages.product = function renderProduct(p, section) {
     const root = main();
     if (!root || !p) return;
     product = p;
     const keep = preferredPeriod ? p.offers.findIndex((o) => o.period === preferredPeriod) : -1;
     selected = p.offers.length ? Math.max(0, keep) : -1;
-    pinnedY = null;
+    slide = 0;
+    panels = PANELS.filter((k) => HAS[k](p));
     root.innerHTML = pageHtml(p);
     const page = root.querySelector(".detail-page");
     if (page) page.addEventListener("click", onPageClick);
+    wireCarousel();
+    const first = panels.includes(DEFAULT_PANEL) ? DEFAULT_PANEL : panels[0];
+    setPanel(panels.includes(section) ? section : first, false);
     renderPurchase();
   };
 
@@ -601,41 +751,34 @@
 
   // Stops every running scroll animation (route change, user takes over the scroll).
   function stopScrolling() {
-    cancelAnimationFrame(anchorFrame);
+    cancelAnimationFrame(scrollFrame);
     cancelAnimationFrame(glideFrame);
-    anchorFrame = 0;
+    scrollFrame = 0;
     glideFrame = 0;
-    anchorScrolling = false;
     unlockScroll();
   }
 
   Store.beforeRender(() => {
     stopScrolling();
-    pinnedY = null;
+    if (panelAnimation) panelAnimation.cancel();
     product = null;
+    openPanel = null;
     document.body.style.minHeight = "";
   });
 
+  // #product=…&section=features|requirements|media: scroll to that part of the page.
   Store.afterRender((route) => {
-    if (route.name !== "product") return;
-    positionIndicator();
-    if (route.params.section) scrollToSection(route.params.section);
-  });
-
-  Store.onScroll(() => {
-    if (Store.current.name === "product") syncFromScroll();
-  });
-
-  Store.onResize(() => {
-    if (Store.current.name === "product") positionIndicator();
+    if (route.name !== "product" || !route.params.section) return;
+    const root = main();
+    if (!root) return;
+    const target =
+      route.params.section === "media" ? root.querySelector("#product-media") : root.querySelector(".product-tabs");
+    scrollToElement(target); // a block the product has no content for is not on the page: no scroll
   });
 
   // Wheel, touch or keyboard scrolling hands control back to the user.
   function userTakesOver() {
-    if (!anchorFrame && !glideFrame) return;
-    const wasAnchoring = anchorScrolling;
-    stopScrolling();
-    if (wasAnchoring) requestAnimationFrame(syncFromScroll);
+    if (scrollFrame || glideFrame) stopScrolling();
   }
 
   const SCROLL_KEYS = new Set(["ArrowUp", "ArrowDown", "PageUp", "PageDown", "Home", "End", " "]);

@@ -29,12 +29,6 @@
 
   /* --------------------------------------------------------------- helpers */
 
-  // "K1" → "K/1": the brand mark shown on cards without an image.
-  function splitMark() {
-    const chars = Array.from(S.data.settings.brand.mark);
-    return chars.length > 1 ? `${chars[0]}/${chars.slice(1).join("")}` : chars.join("");
-  }
-
   // Plain-text card excerpt: link/bold markers dropped, whitespace collapsed, cut like the reference.
   function excerpt(value) {
     const text = S.tr(value)
@@ -115,26 +109,34 @@
   }
 
   // Tile with the cover full-bleed, the product count on top and the name over a dark fade.
+  // Without a cover: a plain tile with the game's monogram set large in place of the picture and
+  // the count under the name (a long monogram would run into it in the corner).
   function gameCard(game) {
     const cover = S.gameCover(game);
-    const count = S.productsOf(game.id).length;
+    const count = `<span class="game-card-count">${esc(S.count(S.productsOf(game.id).length, "noun.product"))}</span>`;
+    const info = `<h3>${esc(game.name)}</h3>${tagList(game)}`;
+    const mono = S.monogram(game.name);
+    const monoClass = Array.from(mono).length > 3 ? "game-card-mono is-long" : "game-card-mono";
+    const body = cover
+      ? `<div class="game-card-art" data-fallback-host>${image(cover.url)}</div>${count}<div class="game-card-info">${info}</div>`
+      : `<span class="${monoClass}" aria-hidden="true">${esc(mono)}</span><div class="game-card-info">${info}${count}</div>`;
     return (
-      `<article class="game-card" data-game-name="${esc(norm(game.name))}"><a href="${esc(S.href.game(game.id))}">` +
-      `<div class="game-card-art" data-fallback-host>${cover ? image(cover.url) : ""}</div>` +
-      `<span class="game-card-count">${esc(S.count(count, "noun.product"))}</span>` +
-      `<div class="game-card-info"><h3>${esc(game.name)}</h3>${tagList(game)}</div>` +
-      `</a></article>`
+      `<article class="game-card${cover ? "" : " no-art"}" data-game-name="${esc(norm(game.name))}">` +
+      `<a href="${esc(S.href.game(game.id))}">${body}</a></article>`
     );
   }
 
   function catalogHtml(games) {
     const emptyKey = games.length ? "home.catalog.empty" : "home.catalog.none";
+    // Mostly text tiles: all tiles get the short text-tile height, so more of them fit in a row.
+    const bare = games.filter((g) => !S.gameCover(g)).length;
+    const compact = bare > 0 && bare * 2 >= games.length;
     return (
       `<section class="catalog-section" id="catalog">` +
       `<div class="catalog-head"><div class="catalog-head-copy">` +
       `<h2>${esc(ui("home.catalog.title"))}</h2><p>${esc(ui("home.catalog.text"))}</p></div>` +
       `<label class="search catalog-search">${searchField("game-search", ui("home.catalog.search"), query.games)}</label></div>` +
-      `<div class="game-catalog" id="game-catalog">${games.map(gameCard).join("")}</div>` +
+      `<div class="game-catalog${compact ? " is-compact" : ""}" id="game-catalog">${games.map(gameCard).join("")}</div>` +
       `<div class="empty" id="game-search-empty"${games.length ? " hidden" : ""}><h3>${esc(ui(emptyKey))}</h3></div>` +
       `</section>`
     );
@@ -170,25 +172,36 @@
 
   /* ------------------------------------------------------------- game page */
 
+  // Card picture: card.image, else the first screenshot; "" when the product has neither.
   function cardCover(product) {
     const { card } = product;
     if (card.image) return image(S.mediaUrl(card.image, true), card.mode === "logo" ? "product-brand-logo" : "");
     const first = product.media.find((m) => m.type === "image");
-    if (first) return image(S.mediaUrl(first.url, true));
-    return `<div class="cover-grid"></div><span class="cover-type" aria-hidden="true">${esc(splitMark())}</span>`;
+    return first ? image(S.mediaUrl(first.url, true)) : "";
+  }
+
+  // What the product page holds, e.g. "Функции · Медиа"; "Подробнее" when it is only periods.
+  function cardParts(product) {
+    const parts = [];
+    if (product.featureGroups.length || S.trList(product.features).length) parts.push(ui("card.part.features"));
+    if (S.trList(product.requirements).length) parts.push(ui("card.part.requirements"));
+    if (product.media.length) parts.push(ui("card.part.media"));
+    return parts.length ? parts.join(" · ") : ui("card.more");
   }
 
   function productCard(product) {
     const soon = S.cardSoon(product);
+    const cover = cardCover(product);
     const status = soon
       ? `<div class="product-cover-status"><strong>${esc(ui("card.soonBadge"))}</strong><span>${esc(ui("card.soonText"))}</span></div>`
       : "";
+    const description = excerpt(product.description);
     return (
-      `<article class="product-card${soon ? " is-soon" : ""}"><a href="${esc(S.href.product(product.id))}">` +
-      `<div class="product-cover" data-fallback-host>${cardCover(product)}${status}</div>` +
+      `<article class="product-card${soon ? " is-soon" : ""}${cover ? "" : " no-cover"}"><a href="${esc(S.href.product(product.id))}">` +
+      (cover ? `<div class="product-cover" data-fallback-host>${cover}${status}</div>` : "") +
       `<div class="product-content">${soon ? `<span class="product-card-index">${esc(ui("card.soonBadge"))}</span>` : ""}` +
-      `<h3>${esc(product.name)}</h3><p>${esc(excerpt(product.description))}</p>` +
-      `<div class="card-footer"><span>${esc(ui(soon ? "card.soonFooter" : "card.details"))}</span>` +
+      `<h3>${esc(product.name)}</h3>${description ? `<p>${esc(description)}</p>` : ""}` +
+      `<div class="card-footer"><span>${esc(soon ? ui("card.soonFooter") : cardParts(product))}</span>` +
       `<span class="card-go" aria-hidden="true">↗</span></div>` +
       `</div></a></article>`
     );

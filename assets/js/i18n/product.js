@@ -9,31 +9,25 @@
     "product.kicker": { ru: "{game} — карточка чита", en: "{game} — cheat details" }, // {game}
     "product.soonBadge": { ru: "Скоро", en: "Soon" },
 
-    // Quick navigation (sticky dock above the sections)
-    "product.anchorNav": { ru: "Быстрая навигация по продукту", en: "Product quick navigation" },
-    "product.anchor.media": { ru: "Медиа", en: "Media" },
+    // Switch under the media carousel: each button expands its block
+    "product.anchorNav": { ru: "Функции и требования", en: "Features and requirements" },
     "product.anchor.features": { ru: "Функции", en: "Features" },
     "product.anchor.requirements": { ru: "Требования", en: "Requirements" },
 
-    // 01 — media
+    // Media carousel
     "product.media.title": { ru: "Скриншоты и видео", en: "Screenshots & video" },
-    "product.media.caption": {
-      ru: "Как выглядит интерфейс и как чит работает в игре.",
-      en: "What the interface looks like and how the cheat works in game.",
-    },
-    "product.media.emptyTitle": { ru: "Материалы пока не добавлены", en: "No media yet" },
-    "product.media.emptyText": {
-      ru: "Фото и видео появятся здесь после публикации материалов.",
-      en: "Screenshots and videos will appear here once they are published.",
-    },
+    "product.carousel.name": { ru: "карусель", en: "carousel" },
+    "product.carousel.slide": { ru: "слайд", en: "slide" },
+    "product.carousel.prev": { ru: "Предыдущий слайд", en: "Previous slide" },
+    "product.carousel.next": { ru: "Следующий слайд", en: "Next slide" },
+    "product.carousel.show": { ru: "Показать слайд {n}", en: "Show slide {n}" }, // {n}
     "product.media.zoom": { ru: "Увеличить {name}", en: "Enlarge {name}" }, // {name}
     "product.media.imageWord": { ru: "изображение", en: "image" },
     "product.media.imageAlt": { ru: "Изображение продукта", en: "Product image" },
     "product.media.videoTitle": { ru: "Видео продукта", en: "Product video" },
     "product.media.errorNote": { ru: "Медиа недоступно — показана заглушка", en: "Media unavailable — showing a placeholder" },
 
-    // 02 — features
-    "product.features.title": { ru: "Что умеет", en: "What it does" },
+    // Features block
     "product.features.caption": {
       ru: "Полный список функций — на одной странице.",
       en: "The full feature list — on one page.",
@@ -42,16 +36,13 @@
       ru: "Раскрой раздел, чтобы увидеть все функции внутри него.",
       en: "Expand a section to see every feature inside it.",
     },
-    "product.features.empty": { ru: "Описание функций пока не добавлено.", en: "Feature descriptions have not been added yet." },
     "product.features.collapse": { ru: "Свернуть", en: "Collapse" },
 
-    // 03 — system requirements
-    "product.requirements.title": { ru: "Системные требования", en: "System requirements" },
+    // Requirements block
     "product.requirements.caption": {
       ru: "Проверь, что твой ПК подходит, ещё до покупки.",
       en: "Make sure your PC fits before you buy.",
     },
-    "product.requirements.empty": { ru: "Требования пока не указаны.", en: "Requirements have not been specified yet." },
     "product.requirements.hint": {
       ru: "Не знаешь, где посмотреть характеристики?",
       en: "Not sure where to find your PC specifications?",

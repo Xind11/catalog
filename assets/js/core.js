@@ -656,6 +656,20 @@
     return null;
   }
 
+  // Up to four letters standing in for a missing cover: "PUBG", "ARC Raiders" → "ARC",
+  // "Counter-Strike 2" → "CS", "Dota 2" → "D2", "Rust" → "R".
+  function monogram(name) {
+    const words = str(name)
+      .split(/[^\p{L}\p{N}]+/u)
+      .filter((w) => w && /^[\p{Lu}\p{N}]/u.test(w));
+    if (!words.length) return Array.from(str(name).trim()).slice(0, 1).join("").toUpperCase();
+    const first = words[0];
+    if (/^\p{Lu}{2,4}$/u.test(first)) return first;
+    if (words.length < 2) return Array.from(first)[0].toUpperCase();
+    const second = /^\d{1,2}$/.test(words[1]) ? words[1] : Array.from(words[1])[0];
+    return Array.from(first)[0] + second;
+  }
+
   const href = Object.freeze({
     product: (id, section) =>
       `#product=${encodeURIComponent(id)}${section ? `&section=${encodeURIComponent(section)}` : ""}`,
@@ -879,6 +893,7 @@
   let lightboxToken = 0;
   let lightboxItems = []; // [{src, alt, caption, origin}]
   let lightboxIndex = 0;
+  let lightboxGallery = null; // the gallery object passed to openLightbox (onChange callback)
   let lightboxSwap = null;
 
   // Transform that puts the dialog over the thumbnail (uniform scale by width, centres aligned).
@@ -935,10 +950,13 @@
     const box = chrome.lightbox;
     if (!box || !box.open || box.classList.contains("is-closing") || lightboxItems.length < 2) return;
     lightboxIndex = (lightboxIndex + delta + lightboxItems.length) % lightboxItems.length;
+    // The page may follow along first (e.g. move its carousel), so the new origin is on screen.
+    if (lightboxGallery && typeof lightboxGallery.onChange === "function") lightboxGallery.onChange(lightboxIndex);
     showLightboxItem(delta);
   }
 
-  // gallery (optional): {items: [{src, alt, caption, origin}], index} — the pictures to flip through.
+  // gallery (optional): {items: [{src, alt, caption, origin}], index, onChange(index)} — the pictures
+  // to flip through; onChange is told about every flip.
   function openLightbox(src, alt, origin, gallery) {
     const box = chrome.lightbox;
     const img = chrome.lightboxImage;
@@ -946,6 +964,7 @@
     const list = isObj(gallery) ? arr(gallery.items).filter((it) => isObj(it) && clean(it.src)) : [];
     lightboxItems = list.length ? list : [{ src, alt, origin }];
     lightboxIndex = list.length ? Math.min(Math.max(0, Number(gallery.index) || 0), list.length - 1) : 0;
+    lightboxGallery = list.length ? gallery : null;
     showLightboxItem(0);
     if (box.open && !box.classList.contains("is-closing")) return;
     stopLightboxAnimation();
@@ -1308,6 +1327,7 @@
       box.classList.remove("is-closing");
       box.style.opacity = "";
       lightboxItems = [];
+      lightboxGallery = null;
       if (!chrome.lightboxImage) return;
       chrome.lightboxImage.onerror = null;
       chrome.lightboxImage.removeAttribute("src");
@@ -1344,6 +1364,7 @@
           title: g.name,
           meta: `${ui("search.game")} · ${count(productsOf(g.id).length, "noun.product")}`,
           thumb: cover ? cover.url : "",
+          icon: `<span class="ssr-mono" aria-hidden="true">${esc(monogram(g.name))}</span>`,
           starts: searchNorm(g.name).startsWith(q),
         };
       })
@@ -1530,6 +1551,7 @@
     productsOf,
     isVisible,
     gameCover,
+    monogram,
     isSoon,
     hasOffer,
     cardSoon,

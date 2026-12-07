@@ -1,7 +1,7 @@
 // Сгенерировано панелью управления (admin). Редактируйте через start-admin.bat
 window.STORE_DATA = {
  "schema": 1,
- "revision": "2026-12-06T23:28:14Z",
+ "revision": "2026-12-07T06:19:09Z",
  "settings": {
   "brand": {
    "name": "Xind1",
@@ -13,7 +13,7 @@ window.STORE_DATA = {
   },
   "market": {
    "name": "FunPay",
-   "profileUrl": "https://funpay.com/"
+   "profileUrl": "https://funpay.com/users/4526933/"
   },
   "seo": {
    "title": {
@@ -21,8 +21,8 @@ window.STORE_DATA = {
     "en": "Xind1 - Catalog"
    },
    "description": {
-    "ru": "MyStore — информационный каталог перед покупкой: требования, возможности, скриншоты и видео. Заказы оформляются на FunPay.",
-    "en": "MyStore is an information catalog before purchase: requirements, features, screenshots and videos. Orders are placed on FunPay."
+    "ru": "Каталог читов Xind1 для 48 игр: выберите игру и срок доступа, заказ оформляется на FunPay.",
+    "en": "Xind1 cheat catalog for 48 games: pick a game and an access period, orders are placed on FunPay."
    }
   },
   "defaultLang": "ru",
@@ -73,75 +73,667 @@ window.STORE_DATA = {
  },
  "games": [
   {
-   "id": "nova-strike",
-   "name": "Nova Strike",
-   "cover": "assets/media/demo/games/nova-strike.svg",
-   "tags": {
-    "ru": [
-     "Шутер",
-     "Тактика",
-     "5 на 5"
-    ],
-    "en": [
-     "Shooter",
-     "Tactical",
-     "5v5"
-    ]
-   },
-   "description": {
-    "ru": "Nova Strike — тактический командный шутер 5 на 5, где всё решают точность, координация и знание карт. Здесь собраны продукты для игры с функциями, требованиями и скриншотами.",
-    "en": "Nova Strike is a tactical 5v5 team shooter where precision, coordination and map knowledge decide every round. Here you'll find products for the game with features, requirements and screenshots."
-   },
-   "hidden": false
-  },
-  {
-   "id": "ironwood",
-   "name": "Ironwood",
-   "cover": "assets/media/demo/games/ironwood.svg",
-   "tags": {
-    "ru": [
-     "Выживание",
-     "Открытый мир",
-     "Крафт"
-    ],
-    "en": [
-     "Survival",
-     "Open world",
-     "Crafting"
-    ]
-   },
-   "description": {
-    "ru": "Ironwood — выживание в открытом мире: добывайте ресурсы, стройте укрытия и переживайте долгие ночи в древнем лесу.",
-    "en": "Ironwood is an open-world survival game: gather resources, build shelters and outlast long nights in a primeval forest."
-   },
-   "hidden": false
-  },
-  {
-   "id": "skyline-run",
-   "name": "Skyline Run",
-   "cover": "assets/media/demo/games/skyline-run.svg",
-   "tags": {
-    "ru": [
-     "Королевская битва",
-     "Паркур",
-     "До 100 игроков"
-    ],
-    "en": [
-     "Battle royale",
-     "Parkour",
-     "Up to 100 players"
-    ]
-   },
-   "description": {
-    "ru": "Skyline Run — королевская битва на крышах футуристического мегаполиса: сто игроков, сужающаяся зона и стремительный паркур.",
-    "en": "Skyline Run is a battle royale on the rooftops of a futuristic megacity: a hundred players, a shrinking zone and fast-paced parkour."
-   },
-   "hidden": false
-  },
-  {
    "id": "arc-raiders",
    "name": "Arc Raiders",
-   "cover": "assets/media/games/arc-raiders/arc-raiders.webp",
+   "cover": "assets/media/games/arc-raiders/arc-raiders-steam.webp",
+   "tags": {
+    "ru": [],
+    "en": []
+   },
+   "description": {
+    "ru": "",
+    "en": ""
+   },
+   "hidden": false
+  },
+  {
+   "id": "active-matter",
+   "name": "Active Matter",
+   "cover": "assets/media/games/active-matter/active-matter.webp",
+   "tags": {
+    "ru": [],
+    "en": []
+   },
+   "description": {
+    "ru": "",
+    "en": ""
+   },
+   "hidden": false
+  },
+  {
+   "id": "aion-2",
+   "name": "Aion 2",
+   "cover": "assets/media/games/aion-2/aion-2.webp",
+   "tags": {
+    "ru": [],
+    "en": []
+   },
+   "description": {
+    "ru": "",
+    "en": ""
+   },
+   "hidden": false
+  },
+  {
+   "id": "albion-online",
+   "name": "Albion Online",
+   "cover": "assets/media/games/albion-online/albion-online.webp",
+   "tags": {
+    "ru": [],
+    "en": []
+   },
+   "description": {
+    "ru": "",
+    "en": ""
+   },
+   "hidden": false
+  },
+  {
+   "id": "apex-legends",
+   "name": "Apex Legends",
+   "cover": "assets/media/games/apex-legends/apex-legends.webp",
+   "tags": {
+    "ru": [],
+    "en": []
+   },
+   "description": {
+    "ru": "",
+    "en": ""
+   },
+   "hidden": false
+  },
+  {
+   "id": "arena-breakout",
+   "name": "Arena Breakout",
+   "cover": "assets/media/games/arena-breakout/arena-breakout.webp",
+   "tags": {
+    "ru": [],
+    "en": []
+   },
+   "description": {
+    "ru": "",
+    "en": ""
+   },
+   "hidden": false
+  },
+  {
+   "id": "arknights-endfield",
+   "name": "Arknights: Endfield",
+   "cover": "assets/media/games/arknights-endfield/arknights-endfield.webp",
+   "tags": {
+    "ru": [],
+    "en": []
+   },
+   "description": {
+    "ru": "",
+    "en": ""
+   },
+   "hidden": false
+  },
+  {
+   "id": "arma-reforger",
+   "name": "Arma Reforger",
+   "cover": "assets/media/games/arma-reforger/arma-reforger.webp",
+   "tags": {
+    "ru": [],
+    "en": []
+   },
+   "description": {
+    "ru": "",
+    "en": ""
+   },
+   "hidden": false
+  },
+  {
+   "id": "bodycam",
+   "name": "Bodycam",
+   "cover": "assets/media/games/bodycam/bodycam.webp",
+   "tags": {
+    "ru": [],
+    "en": []
+   },
+   "description": {
+    "ru": "",
+    "en": ""
+   },
+   "hidden": false
+  },
+  {
+   "id": "call-of-duty-warzone",
+   "name": "Call of Duty Warzone",
+   "cover": "assets/media/games/call-of-duty-warzone/call-of-duty-warzone.webp",
+   "tags": {
+    "ru": [],
+    "en": []
+   },
+   "description": {
+    "ru": "",
+    "en": ""
+   },
+   "hidden": false
+  },
+  {
+   "id": "conan-exiles",
+   "name": "Conan Exiles",
+   "cover": "assets/media/games/conan-exiles/conan-exiles.webp",
+   "tags": {
+    "ru": [],
+    "en": []
+   },
+   "description": {
+    "ru": "",
+    "en": ""
+   },
+   "hidden": false
+  },
+  {
+   "id": "counter-strike-2",
+   "name": "Counter-Strike 2",
+   "cover": "assets/media/games/counter-strike-2/counter-strike-2.webp",
+   "tags": {
+    "ru": [],
+    "en": []
+   },
+   "description": {
+    "ru": "",
+    "en": ""
+   },
+   "hidden": false
+  },
+  {
+   "id": "dayz",
+   "name": "DayZ",
+   "cover": "assets/media/games/dayz/dayz.webp",
+   "tags": {
+    "ru": [],
+    "en": []
+   },
+   "description": {
+    "ru": "",
+    "en": ""
+   },
+   "hidden": false
+  },
+  {
+   "id": "dead-by-daylight",
+   "name": "Dead by Daylight",
+   "cover": "assets/media/games/dead-by-daylight/dead-by-daylight.webp",
+   "tags": {
+    "ru": [],
+    "en": []
+   },
+   "description": {
+    "ru": "",
+    "en": ""
+   },
+   "hidden": false
+  },
+  {
+   "id": "deadlock",
+   "name": "Deadlock",
+   "cover": "assets/media/games/deadlock/deadlock.webp",
+   "tags": {
+    "ru": [],
+    "en": []
+   },
+   "description": {
+    "ru": "",
+    "en": ""
+   },
+   "hidden": false
+  },
+  {
+   "id": "delta-force",
+   "name": "Delta Force",
+   "cover": "assets/media/games/delta-force/delta-force.webp",
+   "tags": {
+    "ru": [],
+    "en": []
+   },
+   "description": {
+    "ru": "",
+    "en": ""
+   },
+   "hidden": false
+  },
+  {
+   "id": "dota-2",
+   "name": "Dota 2",
+   "cover": "assets/media/games/dota-2/dota-2.webp",
+   "tags": {
+    "ru": [],
+    "en": []
+   },
+   "description": {
+    "ru": "",
+    "en": ""
+   },
+   "hidden": false
+  },
+  {
+   "id": "dune-awakening",
+   "name": "Dune: Awakening",
+   "cover": "assets/media/games/dune-awakening/dune-awakening.webp",
+   "tags": {
+    "ru": [],
+    "en": []
+   },
+   "description": {
+    "ru": "",
+    "en": ""
+   },
+   "hidden": false
+  },
+  {
+   "id": "farlight-84",
+   "name": "Farlight 84",
+   "cover": "assets/media/games/farlight-84/farlight-84.webp",
+   "tags": {
+    "ru": [],
+    "en": []
+   },
+   "description": {
+    "ru": "",
+    "en": ""
+   },
+   "hidden": false
+  },
+  {
+   "id": "fortnite",
+   "name": "Fortnite",
+   "cover": "assets/media/games/fortnite/fortnite.webp",
+   "tags": {
+    "ru": [],
+    "en": []
+   },
+   "description": {
+    "ru": "",
+    "en": ""
+   },
+   "hidden": false
+  },
+  {
+   "id": "gta-5-rp-samp",
+   "name": "GTA 5 RP, SAMP",
+   "cover": "assets/media/games/gta-5-rp-samp/gta-5-rp-samp.webp",
+   "tags": {
+    "ru": [],
+    "en": []
+   },
+   "description": {
+    "ru": "",
+    "en": ""
+   },
+   "hidden": false
+  },
+  {
+   "id": "genshin-impact",
+   "name": "Genshin Impact",
+   "cover": "assets/media/games/genshin-impact/genshin-impact.webp",
+   "tags": {
+    "ru": [],
+    "en": []
+   },
+   "description": {
+    "ru": "",
+    "en": ""
+   },
+   "hidden": false
+  },
+  {
+   "id": "honkai-star-rail",
+   "name": "Honkai: Star Rail",
+   "cover": "assets/media/games/honkai-star-rail/honkai-star-rail.webp",
+   "tags": {
+    "ru": [],
+    "en": []
+   },
+   "description": {
+    "ru": "",
+    "en": ""
+   },
+   "hidden": false
+  },
+  {
+   "id": "hunt-showdown",
+   "name": "Hunt: Showdown",
+   "cover": "assets/media/games/hunt-showdown/hunt-showdown.webp",
+   "tags": {
+    "ru": [],
+    "en": []
+   },
+   "description": {
+    "ru": "",
+    "en": ""
+   },
+   "hidden": false
+  },
+  {
+   "id": "last-epoch",
+   "name": "Last Epoch",
+   "cover": "assets/media/games/last-epoch/last-epoch.webp",
+   "tags": {
+    "ru": [],
+    "en": []
+   },
+   "description": {
+    "ru": "",
+    "en": ""
+   },
+   "hidden": false
+  },
+  {
+   "id": "majestic-rp",
+   "name": "Majestic RP",
+   "cover": "assets/media/games/majestic-rp/majestic-rp.webp",
+   "tags": {
+    "ru": [],
+    "en": []
+   },
+   "description": {
+    "ru": "",
+    "en": ""
+   },
+   "hidden": false
+  },
+  {
+   "id": "marvel-rivals",
+   "name": "Marvel Rivals",
+   "cover": "assets/media/games/marvel-rivals/marvel-rivals.webp",
+   "tags": {
+    "ru": [],
+    "en": []
+   },
+   "description": {
+    "ru": "",
+    "en": ""
+   },
+   "hidden": false
+  },
+  {
+   "id": "minecraft",
+   "name": "Minecraft",
+   "cover": "assets/media/games/minecraft/minecraft.webp",
+   "tags": {
+    "ru": [],
+    "en": []
+   },
+   "description": {
+    "ru": "",
+    "en": ""
+   },
+   "hidden": false
+  },
+  {
+   "id": "mistfall-hunter",
+   "name": "Mistfall Hunter",
+   "cover": "assets/media/games/mistfall-hunter/mistfall-hunter.webp",
+   "tags": {
+    "ru": [],
+    "en": []
+   },
+   "description": {
+    "ru": "",
+    "en": ""
+   },
+   "hidden": false
+  },
+  {
+   "id": "mobile-legends",
+   "name": "Mobile Legends",
+   "cover": "assets/media/games/mobile-legends/mobile-legends.webp",
+   "tags": {
+    "ru": [],
+    "en": []
+   },
+   "description": {
+    "ru": "",
+    "en": ""
+   },
+   "hidden": false
+  },
+  {
+   "id": "nte-neverness-to-everness",
+   "name": "NTE (Neverness to Everness)",
+   "cover": "assets/media/games/nte-neverness-to-everness/nte-neverness-to-everness.webp",
+   "tags": {
+    "ru": [],
+    "en": []
+   },
+   "description": {
+    "ru": "",
+    "en": ""
+   },
+   "hidden": false
+  },
+  {
+   "id": "overwatch-2",
+   "name": "Overwatch 2",
+   "cover": "assets/media/games/overwatch-2/overwatch-2.webp",
+   "tags": {
+    "ru": [],
+    "en": []
+   },
+   "description": {
+    "ru": "",
+    "en": ""
+   },
+   "hidden": false
+  },
+  {
+   "id": "pubg",
+   "name": "PUBG",
+   "cover": "assets/media/games/pubg/pubg.webp",
+   "tags": {
+    "ru": [],
+    "en": []
+   },
+   "description": {
+    "ru": "",
+    "en": ""
+   },
+   "hidden": false
+  },
+  {
+   "id": "palworld",
+   "name": "Palworld",
+   "cover": "assets/media/games/palworld/palworld.webp",
+   "tags": {
+    "ru": [],
+    "en": []
+   },
+   "description": {
+    "ru": "",
+    "en": ""
+   },
+   "hidden": false
+  },
+  {
+   "id": "path-of-exile-2",
+   "name": "Path of Exile 2",
+   "cover": "assets/media/games/path-of-exile-2/path-of-exile-2.webp",
+   "tags": {
+    "ru": [],
+    "en": []
+   },
+   "description": {
+    "ru": "",
+    "en": ""
+   },
+   "hidden": false
+  },
+  {
+   "id": "path-of-exile",
+   "name": "Path of Exile",
+   "cover": "assets/media/games/path-of-exile/path-of-exile.webp",
+   "tags": {
+    "ru": [],
+    "en": []
+   },
+   "description": {
+    "ru": "",
+    "en": ""
+   },
+   "hidden": false
+  },
+  {
+   "id": "roblox",
+   "name": "Roblox",
+   "cover": "assets/media/games/roblox/roblox.webp",
+   "tags": {
+    "ru": [],
+    "en": []
+   },
+   "description": {
+    "ru": "",
+    "en": ""
+   },
+   "hidden": false
+  },
+  {
+   "id": "rust",
+   "name": "Rust",
+   "cover": "assets/media/games/rust/rust.webp",
+   "tags": {
+    "ru": [],
+    "en": []
+   },
+   "description": {
+    "ru": "",
+    "en": ""
+   },
+   "hidden": false
+  },
+  {
+   "id": "scum",
+   "name": "SCUM",
+   "cover": "assets/media/games/scum/scum.webp",
+   "tags": {
+    "ru": [],
+    "en": []
+   },
+   "description": {
+    "ru": "",
+    "en": ""
+   },
+   "hidden": false
+  },
+  {
+   "id": "sea-of-thieves",
+   "name": "Sea of Thieves",
+   "cover": "assets/media/games/sea-of-thieves/sea-of-thieves.webp",
+   "tags": {
+    "ru": [],
+    "en": []
+   },
+   "description": {
+    "ru": "",
+    "en": ""
+   },
+   "hidden": false
+  },
+  {
+   "id": "squad",
+   "name": "Squad",
+   "cover": "assets/media/games/squad/squad.webp",
+   "tags": {
+    "ru": [],
+    "en": []
+   },
+   "description": {
+    "ru": "",
+    "en": ""
+   },
+   "hidden": false
+  },
+  {
+   "id": "the-finals",
+   "name": "The Finals",
+   "cover": "assets/media/games/the-finals/the-finals.webp",
+   "tags": {
+    "ru": [],
+    "en": []
+   },
+   "description": {
+    "ru": "",
+    "en": ""
+   },
+   "hidden": false
+  },
+  {
+   "id": "the-first-descendant",
+   "name": "The First Descendant",
+   "cover": "assets/media/games/the-first-descendant/the-first-descendant.webp",
+   "tags": {
+    "ru": [],
+    "en": []
+   },
+   "description": {
+    "ru": "",
+    "en": ""
+   },
+   "hidden": false
+  },
+  {
+   "id": "the-midnight-walkers",
+   "name": "The Midnight Walkers",
+   "cover": "assets/media/games/the-midnight-walkers/the-midnight-walkers.webp",
+   "tags": {
+    "ru": [],
+    "en": []
+   },
+   "description": {
+    "ru": "",
+    "en": ""
+   },
+   "hidden": false
+  },
+  {
+   "id": "valorant",
+   "name": "Valorant",
+   "cover": "assets/media/games/valorant/valorant.webp",
+   "tags": {
+    "ru": [],
+    "en": []
+   },
+   "description": {
+    "ru": "",
+    "en": ""
+   },
+   "hidden": false
+  },
+  {
+   "id": "wardogs",
+   "name": "WARDOGS",
+   "cover": "assets/media/games/wardogs/wardogs.webp",
+   "tags": {
+    "ru": [],
+    "en": []
+   },
+   "description": {
+    "ru": "",
+    "en": ""
+   },
+   "hidden": false
+  },
+  {
+   "id": "zenless-zone-zero",
+   "name": "Zenless Zone Zero",
+   "cover": "assets/media/games/zenless-zone-zero/zenless-zone-zero.webp",
+   "tags": {
+    "ru": [],
+    "en": []
+   },
+   "description": {
+    "ru": "",
+    "en": ""
+   },
+   "hidden": false
+  },
+  {
+   "id": "russkaya-rybalka",
+   "name": "Русская Рыбалка",
+   "cover": "assets/media/games/russkaya-rybalka/russkaya-rybalka.webp",
    "tags": {
     "ru": [],
     "en": []
@@ -155,9 +747,9 @@ window.STORE_DATA = {
  ],
  "products": [
   {
-   "id": "pulse-nova-strike",
-   "gameId": "nova-strike",
-   "name": "Pulse",
+   "id": "ghost-arc-raiders",
+   "gameId": "arc-raiders",
+   "name": "Ghost",
    "hidden": false,
    "availability": "available",
    "icon": "letter",
@@ -166,716 +758,35 @@ window.STORE_DATA = {
     "mode": "cover"
    },
    "description": {
-    "ru": "Pulse — приложение-компаньон для Nova Strike: настраиваемый оверлей, профили настроек и статистика сессии в одном окне.",
-    "en": "Pulse is a companion app for Nova Strike: a customizable overlay, settings profiles and session stats in one window."
+    "ru": "Стрельба в голову · Просвет стен",
+    "en": ""
    },
    "requirements": {
-    "ru": [
-     [
-      "ОС",
-      "Windows 10 / 11 (64-бит)"
-     ],
-     [
-      "Процессор",
-      "Intel / AMD"
-     ],
-     [
-      "Оперативная память",
-      "От 8 ГБ"
-     ],
-     [
-      "Видеокарта",
-      "С поддержкой DirectX 11"
-     ],
-     [
-      "Режим загрузки",
-      "UEFI / Legacy"
-     ],
-     [
-      "Клиент игры",
-      "Официальный лаунчер"
-     ],
-     [
-      "Режим окна",
-      "Оконный без рамки"
-     ],
-     [
-      "Запись и стриминг",
-      "Совместимо с OBS"
-     ],
-     [
-      "Интернет",
-      "Нужен для активации ключа"
-     ]
-    ],
-    "en": [
-     [
-      "OS",
-      "Windows 10 / 11 (64-bit)"
-     ],
-     [
-      "CPU",
-      "Intel / AMD"
-     ],
-     [
-      "RAM",
-      "8 GB or more"
-     ],
-     [
-      "Graphics",
-      "DirectX 11 compatible"
-     ],
-     [
-      "Boot mode",
-      "UEFI / Legacy"
-     ],
-     [
-      "Game client",
-      "Official launcher"
-     ],
-     [
-      "Window mode",
-      "Borderless windowed"
-     ],
-     [
-      "Recording & streaming",
-      "OBS compatible"
-     ],
-     [
-      "Internet",
-      "Required for key activation"
-     ]
-    ]
-   },
-   "features": {
-    "ru": [
-     "Настраиваемый интерфейс: темы, горячие клавиши и профили",
-     "Оверлей с подсказками и уведомлениями",
-     "Автообновление до актуальной версии",
-     "Конфигурации: сохранение, импорт и экспорт настроек",
-     "Обзор сессии: FPS, задержка и время в игре",
-     "Таймеры и напоминания поверх игры",
-     "Поддержка нескольких мониторов",
-     "Низкая нагрузка на процессор и память",
-     "Быстрый запуск из системного трея",
-     "Русский и английский языки интерфейса"
-    ],
-    "en": [
-     "Customizable interface: themes, hotkeys and profiles",
-     "Overlay with tips and notifications",
-     "Automatic updates to the latest version",
-     "Configurations: save, import and export settings",
-     "Session overview: FPS, latency and play time",
-     "Timers and reminders on top of the game",
-     "Multi-monitor support",
-     "Low CPU and memory usage",
-     "Quick launch from the system tray",
-     "Russian and English interface"
-    ]
-   },
-   "featureGroups": [],
-   "media": [
-    {
-     "type": "image",
-     "url": "assets/media/demo/products/pulse-nova-strike/general.svg",
-     "caption": {
-      "ru": "Главное окно и быстрые переключатели",
-      "en": "Main window and quick toggles"
-     }
-    },
-    {
-     "type": "image",
-     "url": "assets/media/demo/products/pulse-nova-strike/overlay.svg",
-     "caption": {
-      "ru": "Оверлей: положение и внешний вид",
-      "en": "Overlay: position and appearance"
-     }
-    },
-    {
-     "type": "image",
-     "url": "assets/media/demo/products/pulse-nova-strike/profiles.svg",
-     "caption": {
-      "ru": "Профили и резервные копии",
-      "en": "Profiles and backups"
-     }
-    },
-    {
-     "type": "image",
-     "url": "assets/media/demo/products/pulse-nova-strike/themes.svg",
-     "caption": {
-      "ru": "Темы и акцентные цвета",
-      "en": "Themes and accent colors"
-     }
-    },
-    {
-     "type": "image",
-     "url": "assets/media/demo/products/pulse-nova-strike/hotkeys.svg",
-     "caption": {
-      "ru": "Горячие клавиши",
-      "en": "Hotkeys"
-     }
-    }
-   ],
-   "offers": [
-    {
-     "period": "1",
-     "label": {
-      "ru": "",
-      "en": ""
-     },
-     "url": "https://funpay.com/"
-    },
-    {
-     "period": "7",
-     "label": {
-      "ru": "",
-      "en": ""
-     },
-     "url": "https://funpay.com/"
-    },
-    {
-     "period": "30",
-     "label": {
-      "ru": "",
-      "en": ""
-     },
-     "url": "https://funpay.com/"
-    }
-   ],
-   "helpNotice": null
-  },
-  {
-   "id": "orbit-nova-strike",
-   "gameId": "nova-strike",
-   "name": "Orbit",
-   "hidden": false,
-   "availability": "soon",
-   "icon": "eye",
-   "card": {
-    "image": "",
-    "mode": "cover"
-   },
-   "description": {
-    "ru": "Orbit — новый продукт для Nova Strike. Готовится к выходу: список функций и требования уже доступны.",
-    "en": "Orbit is an upcoming product for Nova Strike. It is being prepared for release; features and requirements are already listed."
-   },
-   "requirements": {
-    "ru": [
-     [
-      "ОС",
-      "Windows 10 / 11 (64-бит)"
-     ],
-     [
-      "Процессор",
-      "Intel / AMD"
-     ],
-     [
-      "Оперативная память",
-      "От 8 ГБ"
-     ],
-     [
-      "Режим загрузки",
-      "UEFI"
-     ],
-     [
-      "Режим окна",
-      "Оконный без рамки"
-     ]
-    ],
-    "en": [
-     [
-      "OS",
-      "Windows 10 / 11 (64-bit)"
-     ],
-     [
-      "CPU",
-      "Intel / AMD"
-     ],
-     [
-      "RAM",
-      "8 GB or more"
-     ],
-     [
-      "Boot mode",
-      "UEFI"
-     ],
-     [
-      "Window mode",
-      "Borderless windowed"
-     ]
-    ]
-   },
-   "features": {
-    "ru": [
-     "Планировщик тренировок и целей",
-     "Статистика матчей и прогресс",
-     "Обзор сессии: время, FPS и задержка",
-     "Заметки и напоминания",
-     "Синхронизация настроек между ПК"
-    ],
-    "en": [
-     "Practice and goals planner",
-     "Match statistics and progress",
-     "Session overview: time, FPS and latency",
-     "Notes and reminders",
-     "Settings sync between PCs"
-    ]
-   },
-   "featureGroups": [],
-   "media": [],
-   "offers": [],
-   "helpNotice": null
-  },
-  {
-   "id": "prism-nova-strike",
-   "gameId": "nova-strike",
-   "name": "Prism",
-   "hidden": true,
-   "availability": "available",
-   "icon": "target",
-   "card": {
-    "image": "",
-    "mode": "cover"
-   },
-   "description": {
-    "ru": "Prism — пример скрытого товара: он не виден в каталоге, пока вы не сделаете его видимым в панели управления.",
-    "en": "Prism is an example of a hidden product: it stays out of the catalog until you make it visible in the admin panel."
-   },
-   "requirements": {
-    "ru": [
-     [
-      "ОС",
-      "Windows 10 / 11"
-     ],
-     [
-      "Процессор",
-      "Intel / AMD"
-     ],
-     [
-      "Оперативная память",
-      "От 8 ГБ"
-     ],
-     [
-      "Режим окна",
-      "Оконный без рамки"
-     ]
-    ],
-    "en": [
-     [
-      "OS",
-      "Windows 10 / 11"
-     ],
-     [
-      "CPU",
-      "Intel / AMD"
-     ],
-     [
-      "RAM",
-      "8 GB or more"
-     ],
-     [
-      "Window mode",
-      "Borderless windowed"
-     ]
-    ]
-   },
-   "features": {
-    "ru": [
-     "Настраиваемый интерфейс и темы",
-     "Оверлей с подсказками",
-     "Профили настроек",
-     "Автообновление"
-    ],
-    "en": [
-     "Customizable interface and themes",
-     "Overlay with tips",
-     "Settings profiles",
-     "Automatic updates"
-    ]
-   },
-   "featureGroups": [],
-   "media": [],
-   "offers": [
-    {
-     "period": "1",
-     "label": {
-      "ru": "",
-      "en": ""
-     },
-     "url": "https://funpay.com/"
-    },
-    {
-     "period": "7",
-     "label": {
-      "ru": "",
-      "en": ""
-     },
-     "url": "https://funpay.com/"
-    },
-    {
-     "period": "30",
-     "label": {
-      "ru": "",
-      "en": ""
-     },
-     "url": "https://funpay.com/"
-    }
-   ],
-   "helpNotice": null
-  },
-  {
-   "id": "vector-ironwood",
-   "gameId": "ironwood",
-   "name": "Vector",
-   "hidden": false,
-   "availability": "available",
-   "icon": "bolt",
-   "card": {
-    "image": "",
-    "mode": "cover"
-   },
-   "description": {
-    "ru": "Vector — набор инструментов для Ironwood: интерфейс, оверлей, профили и уведомления, разложенные по разделам.",
-    "en": "Vector is a toolkit for Ironwood: interface, overlay, profiles and notifications organized into sections."
-   },
-   "requirements": {
-    "ru": [
-     [
-      "ОС",
-      "Windows 10 22H2 / Windows 11"
-     ],
-     [
-      "Процессор",
-      "Intel / AMD (x64)"
-     ],
-     [
-      "Оперативная память",
-      "От 8 ГБ"
-     ],
-     [
-      "Свободное место",
-      "200 МБ"
-     ],
-     [
-      "Режим загрузки",
-      "UEFI"
-     ],
-     [
-      "Клиент игры",
-      "Официальный клиент"
-     ],
-     [
-      "Режим окна",
-      "Оконный без рамки или полноэкранный"
-     ],
-     [
-      "Интернет",
-      "Для активации и обновлений"
-     ]
-    ],
-    "en": [
-     [
-      "OS",
-      "Windows 10 22H2 / Windows 11"
-     ],
-     [
-      "CPU",
-      "Intel / AMD (x64)"
-     ],
-     [
-      "RAM",
-      "8 GB or more"
-     ],
-     [
-      "Free disk space",
-      "200 MB"
-     ],
-     [
-      "Boot mode",
-      "UEFI"
-     ],
-     [
-      "Game client",
-      "Official client"
-     ],
-     [
-      "Window mode",
-      "Borderless windowed or fullscreen"
-     ],
-     [
-      "Internet",
-      "For activation and updates"
-     ]
-    ]
+    "ru": [],
+    "en": []
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [
-    {
-     "title": {
-      "ru": "Интерфейс",
-      "en": "Interface"
-     },
-     "items": {
-      "ru": [
-       "Светлая и тёмная темы оформления",
-       "Масштабирование окна от 75 до 150%",
-       "Перетаскиваемые панели",
-       "Горячие клавиши для всех разделов",
-       "Поиск по настройкам"
-      ],
-      "en": [
-       "Light and dark themes",
-       "Window scaling from 75 to 150%",
-       "Draggable panels",
-       "Hotkeys for every section",
-       "Settings search"
-      ]
-     }
-    },
-    {
-     "title": {
-      "ru": "Оверлей",
-      "en": "Overlay"
-     },
-     "items": {
-      "ru": [
-       "Подсказки и уведомления поверх игры",
-       "Настройка прозрачности и положения",
-       "Счётчик FPS и задержки",
-       "Часы и таймер сессии",
-       "Автоскрытие при сворачивании игры",
-       "Работа в оконном режиме без рамки"
-      ],
-      "en": [
-       "Tips and notifications on top of the game",
-       "Opacity and position settings",
-       "FPS and latency counter",
-       "Clock and session timer",
-       "Auto-hide when the game is minimized",
-       "Works in borderless windowed mode"
-      ]
-     }
-    },
-    {
-     "title": {
-      "ru": "Профили и конфигурации",
-      "en": "Profiles & configurations"
-     },
-     "items": {
-      "ru": [
-       "Неограниченное число профилей",
-       "Импорт и экспорт конфигураций одним файлом",
-       "Быстрое переключение профилей горячей клавишей",
-       "Резервные копии настроек"
-      ],
-      "en": [
-       "Unlimited profiles",
-       "Import and export configurations as one file",
-       "Quick profile switching with a hotkey",
-       "Settings backups"
-      ]
-     }
-    },
-    {
-     "title": {
-      "ru": "Уведомления",
-      "en": "Notifications"
-     },
-     "items": {
-      "ru": [
-       "Напоминания о перерывах",
-       "Звуковые сигналы с регулировкой громкости",
-       "Журнал событий сессии",
-       "Тихий режим во время записи и трансляций"
-      ],
-      "en": [
-       "Break reminders",
-       "Sound alerts with volume control",
-       "Session event log",
-       "Quiet mode while recording or streaming"
-      ]
-     }
-    },
-    {
-     "title": {
-      "ru": "Система",
-      "en": "System"
-     },
-     "items": {
-      "ru": [
-       "Автообновление",
-       "Запуск вместе с Windows (по желанию)",
-       "Низкое потребление ресурсов",
-       "Диагностика и отчёт об ошибках",
-       "Поддержка Windows 10 и 11"
-      ],
-      "en": [
-       "Automatic updates",
-       "Optional start with Windows",
-       "Low resource usage",
-       "Diagnostics and error reports",
-       "Windows 10 and 11 support"
-      ]
-     }
-    }
-   ],
-   "media": [
-    {
-     "type": "image",
-     "url": "assets/media/demo/products/vector-ironwood/features.svg",
-     "caption": {
-      "ru": "Разделы функций и поиск",
-      "en": "Feature sections and search"
-     }
-    },
-    {
-     "type": "image",
-     "url": "assets/media/demo/products/vector-ironwood/notifications.svg",
-     "caption": {
-      "ru": "Уведомления и журнал событий",
-      "en": "Notifications and event log"
-     }
-    }
-   ],
-   "offers": [
-    {
-     "period": "7",
-     "label": {
-      "ru": "",
-      "en": ""
-     },
-     "url": "https://funpay.com/"
-    },
-    {
-     "period": "30",
-     "label": {
-      "ru": "",
-      "en": ""
-     },
-     "url": "https://funpay.com/"
-    },
-    {
-     "period": "90",
-     "label": {
-      "ru": "",
-      "en": ""
-     },
-     "url": "https://funpay.com/"
-    }
-   ],
-   "helpNotice": {
-    "title": {
-     "ru": "Не нашли решение?",
-     "en": "Didn't find a solution?"
-    },
-    "text": {
-     "ru": "Напишите в чат продавца и приложите скриншот ошибки — поможем разобраться.",
-     "en": "Message the seller and attach a screenshot of the error — we'll help you sort it out."
-    },
-    "url": "https://funpay.com/"
-   }
-  },
-  {
-   "id": "echo-ironwood",
-   "gameId": "ironwood",
-   "name": "Echo",
-   "hidden": false,
-   "availability": "available",
-   "icon": "shield",
-   "card": {
-    "image": "",
-    "mode": "cover"
-   },
-   "description": {
-    "ru": "Echo — лёгкий помощник для Ironwood: заметки, таймеры и напоминания поверх игры.",
-    "en": "Echo is a lightweight helper for Ironwood: notes, timers and reminders on top of the game."
-   },
-   "requirements": {
-    "ru": [
-     [
-      "ОС",
-      "Windows 10 / 11"
-     ],
-     [
-      "Процессор",
-      "Intel / AMD"
-     ],
-     [
-      "Оперативная память",
-      "От 4 ГБ"
-     ],
-     [
-      "Свободное место",
-      "50 МБ"
-     ],
-     [
-      "Интернет",
-      "Для активации"
-     ]
-    ],
-    "en": [
-     [
-      "OS",
-      "Windows 10 / 11"
-     ],
-     [
-      "CPU",
-      "Intel / AMD"
-     ],
-     [
-      "RAM",
-      "4 GB or more"
-     ],
-     [
-      "Free disk space",
-      "50 MB"
-     ],
-     [
-      "Internet",
-      "For activation"
-     ]
-    ]
-   },
-   "features": {
-    "ru": [
-     "Заметки и чек-листы поверх игры",
-     "Таймеры со звуковыми сигналами",
-     "Напоминания о перерывах",
-     "Минималистичный интерфейс",
-     "Профили для разных режимов игры",
-     "Автообновление"
-    ],
-    "en": [
-     "Notes and checklists on top of the game",
-     "Timers with sound alerts",
-     "Break reminders",
-     "Minimalist interface",
-     "Profiles for different game modes",
-     "Automatic updates"
-    ]
-   },
    "featureGroups": [],
-   "media": [
-    {
-     "type": "image",
-     "url": "assets/media/demo/products/echo-ironwood/overlay.svg",
-     "caption": {
-      "ru": "Заметки и таймеры поверх игры",
-      "en": "Notes and timers on top of the game"
-     }
-    }
-   ],
+   "media": [],
    "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84176944"
+    },
     {
      "period": "7",
      "label": {
       "ru": "",
       "en": ""
      },
-     "url": ""
+     "url": "https://funpay.com/lots/offer?id=84177092"
     },
     {
      "period": "30",
@@ -883,135 +794,44 @@ window.STORE_DATA = {
       "ru": "",
       "en": ""
      },
-     "url": ""
-    },
-    {
-     "period": "lifetime",
-     "label": {
-      "ru": "Навсегда",
-      "en": "Lifetime"
-     },
-     "url": ""
+     "url": "https://funpay.com/lots/offer?id=84177170"
     }
    ],
    "helpNotice": null
   },
   {
-   "id": "aurora-skyline-run",
-   "gameId": "skyline-run",
-   "name": "Aurora",
+   "id": "unnamed-internal-arc-raiders",
+   "gameId": "arc-raiders",
+   "name": "Unnamed Internal",
    "hidden": false,
    "availability": "available",
-   "icon": "spark",
+   "icon": "letter",
    "card": {
-    "image": "assets/media/demo/logos/aurora.svg",
-    "mode": "logo"
+    "image": "",
+    "mode": "cover"
    },
    "description": {
-    "ru": "Aurora — темы и оверлей для Skyline Run: готовые палитры, редактор цветов и гибкая настройка интерфейса.",
-    "en": "Aurora brings themes and an overlay to Skyline Run: ready-made palettes, a color editor and flexible interface settings."
+    "ru": "Стрельба в голову · Просвет стен",
+    "en": ""
    },
    "requirements": {
-    "ru": [
-     [
-      "ОС",
-      "Windows 10 / 11"
-     ],
-     [
-      "Процессор",
-      "Intel / AMD"
-     ],
-     [
-      "Оперативная память",
-      "От 4 ГБ"
-     ],
-     [
-      "Видеокарта",
-      "DirectX 11 / 12"
-     ],
-     [
-      "Режим окна",
-      "Любой"
-     ],
-     [
-      "Интернет",
-      "Только для активации"
-     ]
-    ],
-    "en": [
-     [
-      "OS",
-      "Windows 10 / 11"
-     ],
-     [
-      "CPU",
-      "Intel / AMD"
-     ],
-     [
-      "RAM",
-      "4 GB or more"
-     ],
-     [
-      "Graphics",
-      "DirectX 11 / 12"
-     ],
-     [
-      "Window mode",
-      "Any"
-     ],
-     [
-      "Internet",
-      "Activation only"
-     ]
-    ]
+    "ru": [],
+    "en": []
    },
    "features": {
-    "ru": [
-     "Шесть готовых тем оформления",
-     "Редактор палитры с предпросмотром",
-     "Настраиваемый интерфейс: шрифты, отступы и прозрачность",
-     "Конфигурации тем: импорт и экспорт одним файлом",
-     "Плавные анимации и переходы",
-     "Горячие клавиши для смены темы",
-     "Автообновление"
-    ],
-    "en": [
-     "Six built-in themes",
-     "Palette editor with live preview",
-     "Customizable interface: fonts, spacing and opacity",
-     "Theme configurations: import and export as one file",
-     "Smooth animations and transitions",
-     "Hotkeys to switch themes",
-     "Automatic updates"
-    ]
+    "ru": [],
+    "en": []
    },
    "featureGroups": [],
-   "media": [
-    {
-     "type": "image",
-     "url": "assets/media/demo/products/aurora-skyline-run/themes.svg",
-     "caption": {
-      "ru": "Готовые темы оформления",
-      "en": "Built-in themes"
-     }
-    },
-    {
-     "type": "image",
-     "url": "assets/media/demo/products/aurora-skyline-run/palette.svg",
-     "caption": {
-      "ru": "Редактор палитры",
-      "en": "Palette editor"
-     }
-    }
-   ],
+   "media": [],
    "offers": [
     {
-     "period": "3",
+     "period": "1",
      "label": {
       "ru": "",
       "en": ""
      },
-     "url": "https://funpay.com/"
+     "url": "https://funpay.com/lots/offer?id=83856031"
     },
     {
      "period": "7",
@@ -1019,7 +839,7 @@ window.STORE_DATA = {
       "ru": "",
       "en": ""
      },
-     "url": "https://funpay.com/"
+     "url": "https://funpay.com/lots/offer?id=83856066"
     },
     {
      "period": "30",
@@ -1027,7 +847,7 @@ window.STORE_DATA = {
       "ru": "",
       "en": ""
      },
-     "url": "https://funpay.com/"
+     "url": "https://funpay.com/lots/offer?id=83856105"
     }
    ],
    "helpNotice": null
@@ -1044,7 +864,7 @@ window.STORE_DATA = {
     "mode": "cover"
    },
    "description": {
-    "ru": "",
+    "ru": "Стрельба в голову · Просвет стен",
     "en": ""
    },
    "requirements": {
@@ -1081,6 +901,5745 @@ window.STORE_DATA = {
       "en": ""
      },
      "url": "https://funpay.com/lots/offer?id=59459785"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "arcane-active-matter",
+   "gameId": "active-matter",
+   "name": "Arcane",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Стрельба в голову · Просвет стен",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84176079"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84176145"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84176176"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "xernel-aion-2",
+   "gameId": "aion-2",
+   "name": "Xernel",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Авто фарм+автобой · Подсветка игроков + лута",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=78910510"
+    },
+    {
+     "period": "3",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=78912189"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=78912227"
+    },
+    {
+     "period": "14",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=78912240"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=78912322"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "byster-albion-online",
+   "gameId": "albion-online",
+   "name": "Byster",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Показ лута · Противников",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=76208758"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=76234019"
+    },
+    {
+     "period": "31",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=76234044"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "ghost-apex-legends",
+   "gameId": "apex-legends",
+   "name": "Ghost",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Стрельба в голову · Просвет стен",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=76735291"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=76735349"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=76735398"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "stealth-apex-legends",
+   "gameId": "apex-legends",
+   "name": "Stealth",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Просвет стен · Стрельба в голову · UNDETECTED",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=48750489"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=48750926"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=65149233"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "tundra-arena-breakout",
+   "gameId": "arena-breakout",
+   "name": "Tundra",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "WEB MAP · Показ лута · Противников",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "12h",
+     "label": {
+      "ru": "12 часов",
+      "en": "12 hours"
+     },
+     "url": "https://funpay.com/lots/offer?id=83411374"
+    },
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=71234388"
+    },
+    {
+     "period": "3",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=74828366"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=74828381"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=74834785"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "ghost-esp-arena-breakout",
+   "gameId": "arena-breakout",
+   "name": "Ghost ESP",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Просвет стен",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=70585484"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=70586155"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=70586700"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "ghost-full-arena-breakout",
+   "gameId": "arena-breakout",
+   "name": "Ghost Full",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Стрельба в голову · Просвет стен",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=70328399"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=70329537"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=70329562"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "ancient-arena-breakout",
+   "gameId": "arena-breakout",
+   "name": "Ancient",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "WEB MAP · Показ лута · Противников",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=45657817"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=45658255"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=68288315"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "unicore-arknights-endfield",
+   "gameId": "arknights-endfield",
+   "name": "Unicore",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Версия 1.7 · Пак телепортов · Скип диалогов · Kill-Aura · Auto-Farm",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=63133013"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=63133189"
+    },
+    {
+     "period": "15",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=63133264"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=63728580"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "minty-arknights-endfield",
+   "gameId": "arknights-endfield",
+   "name": "Minty",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Пак телепортов · Версия 1.7",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "3",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=62558057"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=62558399"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=62558487"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "arcane-arma-reforger",
+   "gameId": "arma-reforger",
+   "name": "Arcane",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Стрельба в голову · Просвет стен",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84176270"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84176335"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84176362"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "xernel-arma-reforger",
+   "gameId": "arma-reforger",
+   "name": "Xernel",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Стрельба в голову · Просвет стен",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=79138882"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=79138911"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=79138943"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "arcane-bodycam",
+   "gameId": "bodycam",
+   "name": "Arcane",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Стрельба в голову · Просвет стен",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84176415"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84176475"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84176505"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "ghost-bodycam",
+   "gameId": "bodycam",
+   "name": "Ghost",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Стрельба в голову · Просвет стен",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=76735477"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=76735531"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=76735576"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "arcane-call-of-duty-warzone",
+   "gameId": "call-of-duty-warzone",
+   "name": "Arcane",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Стрельба в голову · Просвет стен",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84176599"
+    },
+    {
+     "period": "3",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84176642"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84176689"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84176713"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "ancient-call-of-duty-warzone",
+   "gameId": "call-of-duty-warzone",
+   "name": "Ancient",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Стрельба в голову · Просвет стен",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=48354664"
+    },
+    {
+     "period": "3",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=48355069"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=48355295"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=48355523"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "arcane-conan-exiles",
+   "gameId": "conan-exiles",
+   "name": "Arcane",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Стрельба в голову · Просвет стен",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "3",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84186037"
+    },
+    {
+     "period": "15",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84186079"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84186125"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "xone-external-counter-strike-2",
+   "gameId": "counter-strike-2",
+   "name": "Xone External",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Стрельба в голову · Просвет стен · Конфиг",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "15",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=47087199"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=47087204"
+    },
+    {
+     "period": "60",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=47087207"
+    },
+    {
+     "period": "90",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=47087212"
+    },
+    {
+     "period": "180",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=47087217"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "xone-internal-counter-strike-2",
+   "gameId": "counter-strike-2",
+   "name": "Xone Internal",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Стрельба в голову · Просвет стен · Пак конфигов",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "15",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=47086579"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=47086748"
+    },
+    {
+     "period": "60",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=47086939"
+    },
+    {
+     "period": "90",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=47087106"
+    },
+    {
+     "period": "180",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=47087190"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "nixware-counter-strike-2",
+   "gameId": "counter-strike-2",
+   "name": "Nixware",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Стрельба в голову · Просвет стен · SKIN CHANGER",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=46733346"
+    },
+    {
+     "period": "14",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=46733493"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=46733614"
+    },
+    {
+     "period": "60",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=46733785"
+    },
+    {
+     "period": "90",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=46733900"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "fury-dayz",
+   "gameId": "dayz",
+   "name": "Fury",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Просвет лута · Противников · Стрельба в голову",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=73471087"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=73471193"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=73471290"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "collapse-dayz",
+   "gameId": "dayz",
+   "name": "Collapse",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Просвет лута · Противников · Стрельба в голову",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=63993905"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=63994042"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=63994157"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "nyxia-unlocker-dead-by-daylight",
+   "gameId": "dead-by-daylight",
+   "name": "Nyxia Unlocker",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Открытие всех скинов / перков / аддонов и тд",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "90",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=63988806"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "collapse-dead-by-daylight",
+   "gameId": "dead-by-daylight",
+   "name": "Collapse",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Просвет сквозь стены",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=49144106"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=49144252"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=49144357"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "fury-dead-by-daylight",
+   "gameId": "dead-by-daylight",
+   "name": "Fury",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Просвет сквозь стены · Открытие всех скинов+перков",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=44687858"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=44687841"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=44687871"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "byster-deadlock",
+   "gameId": "deadlock",
+   "name": "Byster",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Стрельба в голову · Просвет стен",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=76120449"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=76120608"
+    },
+    {
+     "period": "31",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=76121470"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "melonity-deadlock",
+   "gameId": "deadlock",
+   "name": "Melonity",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Стрельба в голову · Просвет стен",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=74484464"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=74484707"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=74484796"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "umbrella-deadlock",
+   "gameId": "deadlock",
+   "name": "Umbrella",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Огромный функционал",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=67072491"
+    },
+    {
+     "period": "2",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=71483459"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=67072942"
+    },
+    {
+     "period": "14",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=67073100"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=67073451"
+    },
+    {
+     "period": "90",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=67074226"
+    },
+    {
+     "period": "180",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=67074485"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "ancient-delta-force",
+   "gameId": "delta-force",
+   "name": "Ancient",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "WEB MAP · Показ лута · Противников",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=80068391"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=80068452"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=80068512"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "unnamed-internal-delta-force",
+   "gameId": "delta-force",
+   "name": "Unnamed Internal",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Стрельба в голову · Просвет стен",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=77714612"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=77714648"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=77714661"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "ghost-delta-force",
+   "gameId": "delta-force",
+   "name": "Ghost",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Стрельба в голову · Просвет стен",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=74835868"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=74836155"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=74836249"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "ghost-chams-delta-force",
+   "gameId": "delta-force",
+   "name": "Ghost Chams",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Просвет стен",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=74490005"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=74490089"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=74490220"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "overplus-dota-2",
+   "gameId": "dota-2",
+   "name": "Overplus",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Анализ пиков · SKIN CHANGER + конфиг на всех героев",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=65053603"
+    },
+    {
+     "period": "2",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=65053854"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=65053612"
+    },
+    {
+     "period": "14",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=65053626"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=65053639"
+    },
+    {
+     "period": "90",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=65053647"
+    },
+    {
+     "period": "180",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=65053658"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "umbrella-dota-2",
+   "gameId": "dota-2",
+   "name": "Umbrella",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Огромный функционал · Конфиг+темы · В подарок",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=64898573"
+    },
+    {
+     "period": "2",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=65053848"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=64899026"
+    },
+    {
+     "period": "14",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=64899061"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=64899104"
+    },
+    {
+     "period": "90",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=64899161"
+    },
+    {
+     "period": "180",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=64899233"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "melonity-v2-dota-2",
+   "gameId": "dota-2",
+   "name": "Melonity V2",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=65053673"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=65053774"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=65053799"
+    },
+    {
+     "period": "90",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=65053817"
+    },
+    {
+     "period": "180",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=65053841"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "arcane-dune-awakening",
+   "gameId": "dune-awakening",
+   "name": "Arcane",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Стрельба в голову · Просвет стен",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84186327"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84186393"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84186450"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "arcane-farlight-84",
+   "gameId": "farlight-84",
+   "name": "Arcane",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Стрельба в голову · Просвет стен",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84186689"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84186736"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84186796"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "unnamed-internal-fortnite",
+   "gameId": "fortnite",
+   "name": "Unnamed Internal",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Стрельба в голову · Просвет стен",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=83855289"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=83855390"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=83855449"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "ghost-fortnite",
+   "gameId": "fortnite",
+   "name": "Ghost",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Стрельба в голову · Просвет стен",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=80291525"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=80291674"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=80291736"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "memez-fortnite",
+   "gameId": "fortnite",
+   "name": "Memez",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Стрельба в голову · Просвет стен",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=77865497"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=77865507"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=77865520"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "melonity-gta-5-rp-samp",
+   "gameId": "gta-5-rp-samp",
+   "name": "Melonity",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Для RAGE:MP",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=67916073"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=67916080"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=67916089"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "leet-1337-gta-5-rp-samp",
+   "gameId": "gta-5-rp-samp",
+   "name": "Leet 1337",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Для RAGE:MP",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=67353179"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=67353357"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "nightfall-gta-5-rp-samp",
+   "gameId": "gta-5-rp-samp",
+   "name": "Nightfall",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Для MAJESTIC-RP",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=46687674"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=46687938"
+    },
+    {
+     "period": "90",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=48496528"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "unicore-gta-5-rp-samp",
+   "gameId": "gta-5-rp-samp",
+   "name": "Unicore",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "MAJESTIC · Gta5RP · RAGEMP+ALT:V",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=44423066"
+    },
+    {
+     "period": "15",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=44423103"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=44424029"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "minty-mobile-genshin-impact",
+   "gameId": "genshin-impact",
+   "name": "Minty Mobile",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Версия 7.2 · Для телефонов",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=72658850"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=72659075"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=72659164"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "unicore-genshin-impact",
+   "gameId": "genshin-impact",
+   "name": "Unicore",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Версия 7.2 · Пак телепортов · Скип диалогов · Kill-Aura · Auto-Farm",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=33889861"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=33890205"
+    },
+    {
+     "period": "15",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=45008697"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=60843318"
+    },
+    {
+     "period": "90",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=60843323"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "minty-honkai-star-rail",
+   "gameId": "honkai-star-rail",
+   "name": "Minty",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Версия 4.6",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=65484547"
+    },
+    {
+     "period": "3",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=38582338"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=38582352"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=38582368"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "unicore-honkai-star-rail",
+   "gameId": "honkai-star-rail",
+   "name": "Unicore",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Версия 4.6 · Скип катсцен · Ускорение боя+диалогов",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=41870671"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=41870680"
+    },
+    {
+     "period": "15",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=41870688"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=62352664"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "byster-hunt-showdown",
+   "gameId": "hunt-showdown",
+   "name": "Byster",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Стрельба в голову · Просвет стен",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=76206443"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=76206533"
+    },
+    {
+     "period": "31",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=76206566"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "fury-hunt-showdown",
+   "gameId": "hunt-showdown",
+   "name": "Fury",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Стрельба в голову · Просвет стен",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=67950318"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=67950342"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=67950372"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "byster-last-epoch",
+   "gameId": "last-epoch",
+   "name": "Byster",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Отображение карты · Авто хп · Мана · Щит",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=76206073"
+    },
+    {
+     "period": "31",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=76206182"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "nightfall-majestic-rp",
+   "gameId": "majestic-rp",
+   "name": "Nightfall",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Для MAJESTIC-RP",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=46689738"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=46689901"
+    },
+    {
+     "period": "90",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=48496399"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "arcane-marvel-rivals",
+   "gameId": "marvel-rivals",
+   "name": "Arcane",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Стрельба в голову · Просвет стен",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84187059"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84187127"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84187204"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "udp-marvel-rivals",
+   "gameId": "marvel-rivals",
+   "name": "UDP",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Стрельба в голову · Просвет стен",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=83506891"
+    },
+    {
+     "period": "3",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=83506998"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=83507073"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=83507128"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "byster-marvel-rivals",
+   "gameId": "marvel-rivals",
+   "name": "Byster",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Стрельба в голову · Просвет стен",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=76205809"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=76205895"
+    },
+    {
+     "period": "31",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=76205934"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "fury-marvel-rivals",
+   "gameId": "marvel-rivals",
+   "name": "Fury",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Стрельба в голову · Просвет стен",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=67949638"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=67949687"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=67949725"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "melonity-minecraft",
+   "gameId": "minecraft",
+   "name": "Melonity",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "50+ функций · Все СНГ сервера + все версии",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=70293780"
+    },
+    {
+     "period": "365",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=76234140"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "arcane-mistfall-hunter",
+   "gameId": "mistfall-hunter",
+   "name": "Arcane",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Стрельба в голову · Просвет стен",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84187413"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84187507"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84187574"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "byster-mistfall-hunter",
+   "gameId": "mistfall-hunter",
+   "name": "Byster",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Стрельба в голову · Просвет стен",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=76204963"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=76205080"
+    },
+    {
+     "period": "31",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=76205171"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "monstr-ios-mobile-legends",
+   "gameId": "mobile-legends",
+   "name": "Monstr iOS",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "IPHONE/IPAD · Ключ + файл + инструкция",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=80689664"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=80690111"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "cyrax-mobile-legends",
+   "gameId": "mobile-legends",
+   "name": "Cyrax",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Android · Ключ + файл + инструкция",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=80082504"
+    },
+    {
+     "period": "2",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=80082823"
+    },
+    {
+     "period": "3",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=80082885"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=80082933"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=80083041"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "unicore-nte-neverness-to-everness",
+   "gameId": "nte-neverness-to-everness",
+   "name": "Unicore",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Версия 1.4 · Neverness to Everness · Без обнаружений",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=68416785"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=68416809"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=68416874"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "minty-nte-neverness-to-everness",
+   "gameId": "nte-neverness-to-everness",
+   "name": "Minty",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Neverness to Everness · Версия 1.3",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "3",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=68351623"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=68351718"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=68351761"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "udp-overwatch-2",
+   "gameId": "overwatch-2",
+   "name": "UDP",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Стрельба в голову · Просвет стен",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=83457868"
+    },
+    {
+     "period": "3",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=83457974"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=83458090"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=83458134"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "byster-overwatch-2",
+   "gameId": "overwatch-2",
+   "name": "Byster",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Стрельба в голову · Просвет стен",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=76204161"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=76204277"
+    },
+    {
+     "period": "31",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=76204416"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "arcane-full-pubg",
+   "gameId": "pubg",
+   "name": "Arcane Full",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Стрельба в голову · Просвет стен",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=83858481"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=83858504"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=83858532"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "arcane-esp-pubg",
+   "gameId": "pubg",
+   "name": "Arcane ESP",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Подсветка игроков + лута + транспорта",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "3",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=83858156"
+    },
+    {
+     "period": "15",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=83858211"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=83858324"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "tundra-pubg",
+   "gameId": "pubg",
+   "name": "Tundra",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "WEB MAP · Показ лута · Противников",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=80572058"
+    },
+    {
+     "period": "3",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=80572221"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=80572346"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=80572534"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "arcane-pubg",
+   "gameId": "pubg",
+   "name": "Arcane",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "WEB MAP · Показ лута · Противников",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=75766327"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=75772136"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=75772262"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "ancient-pubg",
+   "gameId": "pubg",
+   "name": "Ancient",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Стрельба в голову · Просвет стен",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=45656787"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=45656930"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=45657055"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "arcane-palworld",
+   "gameId": "palworld",
+   "name": "Arcane",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Стрельба в голову · Просвет стен",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84187831"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84187879"
+    },
+    {
+     "period": "90",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84187923"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "byster-path-of-exile-2",
+   "gameId": "path-of-exile-2",
+   "name": "Byster",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Отображение карты · Авто хп · Мана · Щит",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=76117689"
+    },
+    {
+     "period": "31",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=76117772"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "byster-path-of-exile",
+   "gameId": "path-of-exile",
+   "name": "Byster",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Отображение карты · Авто хп · Мана · Щит",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=76117076"
+    },
+    {
+     "period": "31",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=76117325"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "executor-real-roblox",
+   "gameId": "roblox",
+   "name": "Executor Real",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=81435824"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=81436134"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "executor-lucid-roblox",
+   "gameId": "roblox",
+   "name": "Executor Lucid",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=81256613"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=81256701"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "executor-isaeva-roblox",
+   "gameId": "roblox",
+   "name": "Executor Isaeva",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=76570419"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=76570520"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "mrpro-rust",
+   "gameId": "rust",
+   "name": "MrPro",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Просвет стен · Автонаводка · UNDETECTED",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=49140707"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=49140881"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=49141116"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "stealth-full-rust",
+   "gameId": "rust",
+   "name": "Stealth Full",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Просвет стен · Автонаводка · UNDETECTED",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=49138196"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=49138310"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=49138500"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "stealth-lite-rust",
+   "gameId": "rust",
+   "name": "Stealth Lite",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Просвет стен · UNDETECTED",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=49136708"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=49136943"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=49137215"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "ancient-v2-rust",
+   "gameId": "rust",
+   "name": "Ancient V2",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Стрельба в голову · Просвет стен",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=44602470"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=44602716"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=44602849"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "byster-scum",
+   "gameId": "scum",
+   "name": "Byster",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Стрельба в голову · Просвет стен",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=76203718"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=76203798"
+    },
+    {
+     "period": "31",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=76203902"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "arcane-sea-of-thieves",
+   "gameId": "sea-of-thieves",
+   "name": "Arcane",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Стрельба в голову · Просвет стен",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84188072"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84188164"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84188248"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "byster-squad",
+   "gameId": "squad",
+   "name": "Byster",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Стрельба в голову · Просвет стен",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=76203409"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=76203485"
+    },
+    {
+     "period": "31",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=76203562"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "ghost-squad",
+   "gameId": "squad",
+   "name": "Ghost",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Стрельба в голову · Просвет стен",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=70330369"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=70330398"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=70330414"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "arcane-the-finals",
+   "gameId": "the-finals",
+   "name": "Arcane",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Стрельба в голову · Просвет стен",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84188537"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84188603"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84188688"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "arcane-the-first-descendant",
+   "gameId": "the-first-descendant",
+   "name": "Arcane",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Стрельба в голову · Просвет стен",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84188860"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84188945"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84189001"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "arcane-the-midnight-walkers",
+   "gameId": "the-midnight-walkers",
+   "name": "Arcane",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Стрельба в голову · Просвет стен",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84189133"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84189189"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84189250"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "memez-valorant",
+   "gameId": "valorant",
+   "name": "Memez",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Автострельба с гибкой настройкой",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=77864661"
+    },
+    {
+     "period": "3",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=77864699"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=77864728"
+    },
+    {
+     "period": "15",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=77864756"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=77864784"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "memez-dash-valorant",
+   "gameId": "valorant",
+   "name": "Memez - Dash",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Просвет стен",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=77792663"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=77792789"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=77792827"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "memez-full-valorant",
+   "gameId": "valorant",
+   "name": "Memez Full",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Стрельба в голову · Просвет стен",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=77791554"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=77791601"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=77791661"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "memez-lite-valorant",
+   "gameId": "valorant",
+   "name": "Memez Lite",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Просвет стен",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=77791326"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=77791408"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=77791464"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "unnamed-chams-wardogs",
+   "gameId": "wardogs",
+   "name": "Unnamed Chams",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Просвет стен",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=77627405"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=77627453"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=77627502"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "unnamed-full-wardogs",
+   "gameId": "wardogs",
+   "name": "Unnamed Full",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Стрельба в голову · Просвет стен",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=77434230"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=77434356"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=77434472"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "fury-wardogs",
+   "gameId": "wardogs",
+   "name": "Fury",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Стрельба в голову · Просвет стен",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=77297575"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=77297656"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=77297984"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "byster-wardogs",
+   "gameId": "wardogs",
+   "name": "Byster",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Стрельба в голову · Просвет стен",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=77008438"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=77008505"
+    },
+    {
+     "period": "31",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=77008548"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "ancient-wardogs",
+   "gameId": "wardogs",
+   "name": "Ancient",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Стрельба в голову · Просвет стен",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=75693667"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=75693796"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=75694098"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "ghost-wardogs",
+   "gameId": "wardogs",
+   "name": "Ghost",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Стрельба в голову · Просвет стен",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=75602659"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=75602724"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=75602792"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "minty-mobile-zenless-zone-zero",
+   "gameId": "zenless-zone-zero",
+   "name": "Minty Mobile",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Версия 3.3 · Для телефонов",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=70906517"
+    },
+    {
+     "period": "3",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=70906519"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=70906522"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=70906526"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "minty-zenless-zone-zero",
+   "gameId": "zenless-zone-zero",
+   "name": "Minty",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Версия 3.3",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=38582316"
+    },
+    {
+     "period": "3",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=38582324"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=45197857"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=65484649"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "unicore-zenless-zone-zero",
+   "gameId": "zenless-zone-zero",
+   "name": "Unicore",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Версия 3.3 · Без обнаружений · Телепорт · Kill-Aura · Visuals",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=34123417"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=37345507"
+    },
+    {
+     "period": "15",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=37345536"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=38582298"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "lovec-pro-russkaya-rybalka",
+   "gameId": "russkaya-rybalka",
+   "name": "Lovec PRO",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Автоловля · Показ рыб · Ускорение · Неломайка",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=75357245"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=75357298"
+    },
+    {
+     "period": "15",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=75357332"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=75357366"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "lovec-lite-russkaya-rybalka",
+   "gameId": "russkaya-rybalka",
+   "name": "Lovec Lite",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Показ рыб · Ускорение · Неломайка",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "8h",
+     "label": {
+      "ru": "8 часов",
+      "en": "8 hours"
+     },
+     "url": "https://funpay.com/lots/offer?id=75353308"
+    },
+    {
+     "period": "12h",
+     "label": {
+      "ru": "12 часов",
+      "en": "12 hours"
+     },
+     "url": "https://funpay.com/lots/offer?id=75356616"
+    },
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=75356680"
+    },
+    {
+     "period": "3",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=75356784"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=75356840"
+    },
+    {
+     "period": "15",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=75356878"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=75356911"
     }
    ],
    "helpNotice": null

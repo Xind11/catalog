@@ -235,6 +235,80 @@
   backdrop-filter: blur(6px);
 }
 
+/* No cover: a plain tile, the monogram set large where the picture would be, the name below.
+   On hover the tile lightens and the monogram comes up from faint to full strength. */
+.game-card.no-art {
+  transition: background 0.2s;
+}
+
+.game-card.no-art:hover {
+  background: var(--tile-hover);
+}
+
+.game-card.no-art > a {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 28px;
+  aspect-ratio: auto;
+  height: 100%;
+  min-height: 210px;
+  padding: 24px;
+}
+
+.game-card-mono {
+  align-self: flex-start;
+  color: var(--faint);
+  color: color-mix(in srgb, var(--fg) 16%, transparent);
+  font-size: 64px;
+  font-weight: 800;
+  line-height: 0.9;
+  letter-spacing: -0.05em;
+  transition: color 0.3s ease;
+}
+
+.game-card.no-art > a:hover .game-card-mono,
+.game-card.no-art > a:focus-visible .game-card-mono {
+  color: var(--fg);
+}
+
+.game-card.no-art .game-card-count {
+  position: static;
+  display: inline-block;
+  margin-top: 12px;
+  background: var(--pill-bg);
+  color: var(--pill-fg);
+}
+
+.game-card.no-art .game-card-info {
+  position: static;
+  padding: 0;
+  background: none;
+  color: var(--fg);
+}
+
+.game-card.no-art .game-card-info h3 {
+  font-size: 24px;
+}
+
+.game-card.no-art .game-tag {
+  background: var(--chip);
+  color: var(--fg);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+.game-catalog.is-compact {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+/* A tile with a cover in the short grid: same height as its text neighbours. */
+.game-catalog.is-compact .game-card:not(.no-art) > a {
+  aspect-ratio: auto;
+  height: 100%;
+  min-height: 210px;
+}
+
 /* Home contact tile wrapper. */
 .help.help-single {
   padding-top: 56px;
@@ -410,44 +484,6 @@
   object-fit: contain;
 }
 
-/* Placeholder without an image: framed cross + split brand mark. */
-.cover-grid {
-  position: absolute;
-  inset: 14px;
-  border: 1px solid var(--line);
-  border-radius: var(--radius-s);
-}
-
-.cover-grid::before,
-.cover-grid::after {
-  content: "";
-  position: absolute;
-  background: var(--line);
-}
-
-.cover-grid::before {
-  left: 50%;
-  width: 1px;
-  height: 100%;
-}
-
-.cover-grid::after {
-  top: 50%;
-  width: 100%;
-  height: 1px;
-}
-
-.cover-type {
-  position: relative;
-  padding: 2px 12px;
-  background: var(--tile-2);
-  color: var(--muted);
-  font-size: 56px;
-  font-weight: 800;
-  line-height: 1;
-  letter-spacing: -0.06em;
-}
-
 /* "Soon" state: dimmed cover with a centred status plate. */
 .product-card.is-soon .product-cover img,
 .product-card.is-soon > a:hover .product-cover img {
@@ -488,6 +524,15 @@
   flex-direction: column;
   min-width: 0;
   padding: 18px 10px 6px;
+}
+
+/* No picture: the text is the whole tile. */
+.product-card.no-cover .product-content {
+  padding: 14px 12px 4px;
+}
+
+.product-card.no-cover .product-content h3 + .card-footer {
+  margin-top: 28px;
 }
 
 /* "Soon" chip above a product name. */
@@ -591,6 +636,10 @@
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
+  .game-catalog.is-compact {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
   .game-hero {
     grid-template-columns: minmax(0, 1fr);
   }
@@ -667,6 +716,38 @@
 
   .game-card-info h3 {
     font-size: 23px;
+  }
+
+  .game-catalog.is-compact {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .game-card.no-art > a,
+  .game-catalog.is-compact .game-card:not(.no-art) > a {
+    min-height: 168px;
+  }
+
+  .game-card.no-art > a {
+    gap: 20px;
+    padding: 18px;
+  }
+
+  .game-card-mono {
+    font-size: 48px;
+  }
+
+  .game-card-mono.is-long {
+    font-size: 38px;
+  }
+
+  .game-card.no-art .game-card-count {
+    margin-top: 10px;
+    padding: 5px 10px;
+    font-size: 12px;
+  }
+
+  .game-card.no-art .game-card-info h3 {
+    font-size: 19px;
   }
 
   .help.help-single {
