@@ -1,7 +1,7 @@
 // Сгенерировано панелью управления (admin). Редактируйте через start-admin.bat
 window.STORE_DATA = {
  "schema": 1,
- "revision": "2026-12-18T02:38:16Z",
+ "revision": "2026-12-18T14:53:42Z",
  "settings": {
   "brand": {
    "name": "Xind1",
@@ -747,7 +747,7 @@ window.STORE_DATA = {
   {
    "id": "azur-promilia",
    "name": "Azur Promilia",
-   "cover": "",
+   "cover": "assets/media/games/azur-promilia/azur-promilia.webp",
    "tags": {
     "ru": [],
     "en": []
@@ -761,7 +761,7 @@ window.STORE_DATA = {
   {
    "id": "petit-planet",
    "name": "Petit Planet",
-   "cover": "",
+   "cover": "assets/media/games/petit-planet/petit-planet.webp",
    "tags": {
     "ru": [],
     "en": []
@@ -775,7 +775,7 @@ window.STORE_DATA = {
   {
    "id": "stella-sora",
    "name": "Stella Sora",
-   "cover": "",
+   "cover": "assets/media/games/stella-sora/stella-sora.webp",
    "tags": {
     "ru": [],
     "en": []
@@ -789,7 +789,7 @@ window.STORE_DATA = {
   {
    "id": "tower-of-fantasy",
    "name": "Tower of Fantasy",
-   "cover": "",
+   "cover": "assets/media/games/tower-of-fantasy/tower-of-fantasy.webp",
    "tags": {
     "ru": [],
     "en": []
@@ -803,7 +803,7 @@ window.STORE_DATA = {
   {
    "id": "hunger",
    "name": "Hunger",
-   "cover": "",
+   "cover": "assets/media/games/hunger/hunger.webp",
    "tags": {
     "ru": [],
     "en": []
@@ -817,7 +817,7 @@ window.STORE_DATA = {
   {
    "id": "silver-palace",
    "name": "Silver Palace",
-   "cover": "",
+   "cover": "assets/media/games/silver-palace/silver-palace.webp",
    "tags": {
     "ru": [],
     "en": []
@@ -854,7 +854,88 @@ window.STORE_DATA = {
     "en": []
    },
    "featureGroups": [],
-   "media": [],
+   "media": [
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-arc-raiders/1.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-arc-raiders/2.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-arc-raiders/3.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-arc-raiders/4.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-arc-raiders/5.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-arc-raiders/6.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-arc-raiders/7.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-arc-raiders/8.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-arc-raiders/9.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-arc-raiders/10.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    }
+   ],
    "offers": [
     {
      "period": "1",
@@ -1013,7 +1094,64 @@ window.STORE_DATA = {
     "en": []
    },
    "featureGroups": [],
-   "media": [],
+   "media": [
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-active-matter/1.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-active-matter/2.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-active-matter/3.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-active-matter/4.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-active-matter/5.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-active-matter/6.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-active-matter/8.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    }
+   ],
    "offers": [
     {
      "period": "1",
@@ -1135,7 +1273,392 @@ window.STORE_DATA = {
     "en": []
    },
    "featureGroups": [],
-   "media": [],
+   "media": [
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-albion-online/1.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-albion-online/2.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-albion-online/3.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-albion-online/4.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-albion-online/5.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-albion-online/6.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-albion-online/7.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-albion-online/8.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-albion-online/9.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-albion-online/10.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-albion-online/11.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-albion-online/12.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-albion-online/13.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-albion-online/14.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-albion-online/15.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-albion-online/16.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-albion-online/17.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-albion-online/18.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-albion-online/19.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-albion-online/20.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-albion-online/21.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-albion-online/22.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-albion-online/23.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-albion-online/24.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-albion-online/25.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-albion-online/26.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-albion-online/27.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-albion-online/28.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-albion-online/29.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-albion-online/30.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-albion-online/31.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-albion-online/32.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-albion-online/33.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-albion-online/34.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-albion-online/35.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-albion-online/36.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-albion-online/37.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-albion-online/38.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-albion-online/39.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-albion-online/40.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-albion-online/41.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-albion-online/42.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-albion-online/43.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-albion-online/44.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-albion-online/45.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-albion-online/46.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-albion-online/47.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-albion-online/48.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    }
+   ],
    "offers": [
     {
      "period": "1",
@@ -1188,7 +1711,64 @@ window.STORE_DATA = {
     "en": []
    },
    "featureGroups": [],
-   "media": [],
+   "media": [
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-apex-legends/1.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-apex-legends/2.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-apex-legends/3.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-apex-legends/4.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-apex-legends/5.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-apex-legends/6.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-apex-legends/7.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    }
+   ],
    "offers": [
     {
      "period": "1",
@@ -1363,7 +1943,64 @@ window.STORE_DATA = {
     "en": []
    },
    "featureGroups": [],
-   "media": [],
+   "media": [
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-esp-arena-breakout/1.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-esp-arena-breakout/2.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-esp-arena-breakout/3.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-esp-arena-breakout/4.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-esp-arena-breakout/5.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-esp-arena-breakout/6.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-esp-arena-breakout/7.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    }
+   ],
    "offers": [
     {
      "period": "1",
@@ -1416,7 +2053,80 @@ window.STORE_DATA = {
     "en": []
    },
    "featureGroups": [],
-   "media": [],
+   "media": [
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-full-arena-breakout/1.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-full-arena-breakout/2.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-full-arena-breakout/3.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-full-arena-breakout/4.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-full-arena-breakout/5.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-full-arena-breakout/6.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-full-arena-breakout/7.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-full-arena-breakout/8.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-full-arena-breakout/9.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    }
+   ],
    "offers": [
     {
      "period": "1",
@@ -1636,7 +2346,48 @@ window.STORE_DATA = {
     "en": []
    },
    "featureGroups": [],
-   "media": [],
+   "media": [
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-arma-reforger/1.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-arma-reforger/2.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-arma-reforger/3.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-arma-reforger/4.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-arma-reforger/5.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    }
+   ],
    "offers": [
     {
      "period": "1",
@@ -1742,7 +2493,88 @@ window.STORE_DATA = {
     "en": []
    },
    "featureGroups": [],
-   "media": [],
+   "media": [
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-bodycam/1.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-bodycam/2.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-bodycam/3.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-bodycam/4.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-bodycam/5.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-bodycam/6.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-bodycam/7.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-bodycam/8.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-bodycam/9.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-bodycam/10.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    }
+   ],
    "offers": [
     {
      "period": "1",
@@ -1795,7 +2627,80 @@ window.STORE_DATA = {
     "en": []
    },
    "featureGroups": [],
-   "media": [],
+   "media": [
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-bodycam/1.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-bodycam/2.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-bodycam/3.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-bodycam/4.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-bodycam/5.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-bodycam/6.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-bodycam/7.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-bodycam/8.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-bodycam/9.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    }
+   ],
    "offers": [
     {
      "period": "1",
@@ -1848,7 +2753,48 @@ window.STORE_DATA = {
     "en": []
    },
    "featureGroups": [],
-   "media": [],
+   "media": [
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-call-of-duty-warzone/1.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-call-of-duty-warzone/2.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-call-of-duty-warzone/3.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-call-of-duty-warzone/4.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-call-of-duty-warzone/5.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    }
+   ],
    "offers": [
     {
      "period": "1",
@@ -1970,7 +2916,48 @@ window.STORE_DATA = {
     "en": []
    },
    "featureGroups": [],
-   "media": [],
+   "media": [
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-conan-exiles/1.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-conan-exiles/2.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-conan-exiles/3.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-conan-exiles/4.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-conan-exiles/5.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    }
+   ],
    "offers": [
     {
      "period": "3",
@@ -2601,7 +3588,96 @@ window.STORE_DATA = {
     "en": []
    },
    "featureGroups": [],
-   "media": [],
+   "media": [
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-deadlock/1.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-deadlock/2.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-deadlock/3.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-deadlock/4.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-deadlock/5.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-deadlock/6.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-deadlock/7.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-deadlock/8.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-deadlock/9.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-deadlock/10.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-deadlock/11.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    }
+   ],
    "offers": [
     {
      "period": "1",
@@ -2792,7 +3868,64 @@ window.STORE_DATA = {
     "en": []
    },
    "featureGroups": [],
-   "media": [],
+   "media": [
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-deadlock/1.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-deadlock/2.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-deadlock/3.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-deadlock/4.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-deadlock/5.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-deadlock/6.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-deadlock/7.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    }
+   ],
    "offers": [
     {
      "period": "1",
@@ -2951,7 +4084,88 @@ window.STORE_DATA = {
     "en": []
    },
    "featureGroups": [],
-   "media": [],
+   "media": [
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-delta-force/1.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-delta-force/2.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-delta-force/3.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-delta-force/4.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-delta-force/5.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-delta-force/6.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-delta-force/7.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-delta-force/8.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-delta-force/9.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-delta-force/10.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    }
+   ],
    "offers": [
     {
      "period": "1",
@@ -3004,7 +4218,24 @@ window.STORE_DATA = {
     "en": []
    },
    "featureGroups": [],
-   "media": [],
+   "media": [
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-chams-delta-force/1.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-chams-delta-force/2.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    }
+   ],
    "offers": [
     {
      "period": "1",
@@ -3296,7 +4527,48 @@ window.STORE_DATA = {
     "en": []
    },
    "featureGroups": [],
-   "media": [],
+   "media": [
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-dune-awakening/1.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-dune-awakening/2.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-dune-awakening/3.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-dune-awakening/4.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-dune-awakening/5.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    }
+   ],
    "offers": [
     {
      "period": "1",
@@ -3349,7 +4621,40 @@ window.STORE_DATA = {
     "en": []
    },
    "featureGroups": [],
-   "media": [],
+   "media": [
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-farlight-84/1.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-farlight-84/2.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-farlight-84/3.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-farlight-84/4.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    }
+   ],
    "offers": [
     {
      "period": "1",
@@ -3455,7 +4760,72 @@ window.STORE_DATA = {
     "en": []
    },
    "featureGroups": [],
-   "media": [],
+   "media": [
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-fortnite/1.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-fortnite/2.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-fortnite/3.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-fortnite/4.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-fortnite/5.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-fortnite/6.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-fortnite/7.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-fortnite/8.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    }
+   ],
    "offers": [
     {
      "period": "1",
@@ -3561,7 +4931,56 @@ window.STORE_DATA = {
     "en": []
    },
    "featureGroups": [],
-   "media": [],
+   "media": [
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-esp-fortnite/1.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-esp-fortnite/2.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-esp-fortnite/3.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-esp-fortnite/4.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-esp-fortnite/5.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-esp-fortnite/6.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    }
+   ],
    "offers": [
     {
      "period": "1",
@@ -4062,7 +5481,104 @@ window.STORE_DATA = {
     "en": []
    },
    "featureGroups": [],
-   "media": [],
+   "media": [
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-hunt-showdown/1.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-hunt-showdown/2.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-hunt-showdown/3.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-hunt-showdown/4.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-hunt-showdown/5.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-hunt-showdown/6.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-hunt-showdown/7.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-hunt-showdown/8.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-hunt-showdown/9.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-hunt-showdown/10.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-hunt-showdown/11.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-hunt-showdown/12.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    }
+   ],
    "offers": [
     {
      "period": "1",
@@ -4274,7 +5790,48 @@ window.STORE_DATA = {
     "en": []
    },
    "featureGroups": [],
-   "media": [],
+   "media": [
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-last-epoch/1.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-last-epoch/2.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-last-epoch/3.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-last-epoch/4.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-last-epoch/5.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    }
+   ],
    "offers": [
     {
      "period": "7",
@@ -4372,7 +5929,56 @@ window.STORE_DATA = {
     "en": []
    },
    "featureGroups": [],
-   "media": [],
+   "media": [
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-marvel-rivals/1.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-marvel-rivals/2.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-marvel-rivals/3.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-marvel-rivals/4.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-marvel-rivals/5.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-marvel-rivals/6.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    }
+   ],
    "offers": [
     {
      "period": "1",
@@ -4486,7 +6092,144 @@ window.STORE_DATA = {
     "en": []
    },
    "featureGroups": [],
-   "media": [],
+   "media": [
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-marvel-rivals/1.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-marvel-rivals/2.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-marvel-rivals/3.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-marvel-rivals/4.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-marvel-rivals/5.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-marvel-rivals/6.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-marvel-rivals/7.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-marvel-rivals/8.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-marvel-rivals/9.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-marvel-rivals/10.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-marvel-rivals/11.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-marvel-rivals/12.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-marvel-rivals/13.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-marvel-rivals/14.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-marvel-rivals/15.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-marvel-rivals/16.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-marvel-rivals/17.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    }
+   ],
    "offers": [
     {
      "period": "1",
@@ -4690,7 +6433,48 @@ window.STORE_DATA = {
     "en": []
    },
    "featureGroups": [],
-   "media": [],
+   "media": [
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-mistfall-hunter/1.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-mistfall-hunter/2.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-mistfall-hunter/3.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-mistfall-hunter/4.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-mistfall-hunter/5.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    }
+   ],
    "offers": [
     {
      "period": "1",
@@ -4743,7 +6527,96 @@ window.STORE_DATA = {
     "en": []
    },
    "featureGroups": [],
-   "media": [],
+   "media": [
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-mistfall-hunter/1.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-mistfall-hunter/2.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-mistfall-hunter/3.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-mistfall-hunter/4.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-mistfall-hunter/5.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-mistfall-hunter/6.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-mistfall-hunter/7.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-mistfall-hunter/8.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-mistfall-hunter/9.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-mistfall-hunter/10.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-mistfall-hunter/11.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    }
+   ],
    "offers": [
     {
      "period": "1",
@@ -5085,7 +6958,56 @@ window.STORE_DATA = {
     "en": []
    },
    "featureGroups": [],
-   "media": [],
+   "media": [
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-overwatch-2/1.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-overwatch-2/2.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-overwatch-2/3.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-overwatch-2/4.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-overwatch-2/5.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-overwatch-2/6.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    }
+   ],
    "offers": [
     {
      "period": "1",
@@ -5138,7 +7060,80 @@ window.STORE_DATA = {
     "en": []
    },
    "featureGroups": [],
-   "media": [],
+   "media": [
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-full-pubg/1.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-full-pubg/2.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-full-pubg/3.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-full-pubg/4.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-full-pubg/5.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-full-pubg/6.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-full-pubg/7.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-full-pubg/8.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-full-pubg/9.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    }
+   ],
    "offers": [
     {
      "period": "1",
@@ -5191,7 +7186,16 @@ window.STORE_DATA = {
     "en": []
    },
    "featureGroups": [],
-   "media": [],
+   "media": [
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-esp-pubg/1.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    }
+   ],
    "offers": [
     {
      "period": "3",
@@ -5305,7 +7309,56 @@ window.STORE_DATA = {
     "en": []
    },
    "featureGroups": [],
-   "media": [],
+   "media": [
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-pubg/1.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-pubg/2.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-pubg/3.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-pubg/4.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-pubg/5.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-pubg/6.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    }
+   ],
    "offers": [
     {
      "period": "1",
@@ -5464,7 +7517,56 @@ window.STORE_DATA = {
     "en": []
    },
    "featureGroups": [],
-   "media": [],
+   "media": [
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-palworld/1.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-palworld/2.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-palworld/3.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-palworld/4.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-palworld/5.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-palworld/6.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    }
+   ],
    "offers": [
     {
      "period": "7",
@@ -5517,7 +7619,112 @@ window.STORE_DATA = {
     "en": []
    },
    "featureGroups": [],
-   "media": [],
+   "media": [
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-path-of-exile-2/1.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-path-of-exile-2/2.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-path-of-exile-2/3.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-path-of-exile-2/4.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-path-of-exile-2/5.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-path-of-exile-2/6.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-path-of-exile-2/7.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-path-of-exile-2/8.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-path-of-exile-2/9.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-path-of-exile-2/10.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-path-of-exile-2/11.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-path-of-exile-2/12.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-path-of-exile-2/13.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    }
+   ],
    "offers": [
     {
      "period": "7",
@@ -5615,7 +7822,32 @@ window.STORE_DATA = {
     "en": []
    },
    "featureGroups": [],
-   "media": [],
+   "media": [
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-path-of-exile/1.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-path-of-exile/2.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-path-of-exile/3.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    }
+   ],
    "offers": [
     {
      "period": "7",
@@ -6060,7 +8292,112 @@ window.STORE_DATA = {
     "en": []
    },
    "featureGroups": [],
-   "media": [],
+   "media": [
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-scum/1.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-scum/2.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-scum/3.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-scum/4.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-scum/5.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-scum/6.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-scum/7.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-scum/8.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-scum/9.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-scum/10.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-scum/11.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-scum/12.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-scum/13.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    }
+   ],
    "offers": [
     {
      "period": "1",
@@ -6113,7 +8450,56 @@ window.STORE_DATA = {
     "en": []
    },
    "featureGroups": [],
-   "media": [],
+   "media": [
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-sea-of-thieves/1.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-sea-of-thieves/2.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-sea-of-thieves/3.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-sea-of-thieves/4.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-sea-of-thieves/5.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-sea-of-thieves/6.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    }
+   ],
    "offers": [
     {
      "period": "1",
@@ -6166,7 +8552,112 @@ window.STORE_DATA = {
     "en": []
    },
    "featureGroups": [],
-   "media": [],
+   "media": [
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-squad/1.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-squad/2.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-squad/3.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-squad/4.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-squad/5.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-squad/6.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-squad/7.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-squad/8.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-squad/9.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-squad/10.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-squad/11.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-squad/12.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-squad/13.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    }
+   ],
    "offers": [
     {
      "period": "1",
@@ -6219,7 +8710,72 @@ window.STORE_DATA = {
     "en": []
    },
    "featureGroups": [],
-   "media": [],
+   "media": [
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-squad/1.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-squad/2.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-squad/3.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-squad/4.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-squad/5.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-squad/6.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-squad/7.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-squad/8.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    }
+   ],
    "offers": [
     {
      "period": "1",
@@ -6272,7 +8828,56 @@ window.STORE_DATA = {
     "en": []
    },
    "featureGroups": [],
-   "media": [],
+   "media": [
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-the-finals/1.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-the-finals/2.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-the-finals/3.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-the-finals/4.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-the-finals/5.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-the-finals/6.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    }
+   ],
    "offers": [
     {
      "period": "1",
@@ -6378,7 +8983,48 @@ window.STORE_DATA = {
     "en": []
    },
    "featureGroups": [],
-   "media": [],
+   "media": [
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-the-first-descendant/1.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-the-first-descendant/2.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-the-first-descendant/3.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-the-first-descendant/4.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-the-first-descendant/5.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    }
+   ],
    "offers": [
     {
      "period": "1",
@@ -6431,7 +9077,80 @@ window.STORE_DATA = {
     "en": []
    },
    "featureGroups": [],
-   "media": [],
+   "media": [
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-the-midnight-walkers/1.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-the-midnight-walkers/2.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-the-midnight-walkers/3.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-the-midnight-walkers/4.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-the-midnight-walkers/5.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-the-midnight-walkers/6.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-the-midnight-walkers/7.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-the-midnight-walkers/8.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-the-midnight-walkers/9.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    }
+   ],
    "offers": [
     {
      "period": "1",
@@ -6871,7 +9590,96 @@ window.STORE_DATA = {
     "en": []
    },
    "featureGroups": [],
-   "media": [],
+   "media": [
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-wardogs/1.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-wardogs/2.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-wardogs/3.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-wardogs/4.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-wardogs/5.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-wardogs/6.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-wardogs/7.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-wardogs/8.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-wardogs/9.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-wardogs/10.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/byster-wardogs/11.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    }
+   ],
    "offers": [
     {
      "period": "1",
@@ -6977,7 +9785,88 @@ window.STORE_DATA = {
     "en": []
    },
    "featureGroups": [],
-   "media": [],
+   "media": [
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-wardogs/1.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-wardogs/2.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-wardogs/3.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-wardogs/4.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-wardogs/5.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-wardogs/6.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-wardogs/7.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-wardogs/8.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-wardogs/9.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-wardogs/10.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    }
+   ],
    "offers": [
     {
      "period": "1",
@@ -7571,7 +10460,88 @@ window.STORE_DATA = {
     "en": []
    },
    "featureGroups": [],
-   "media": [],
+   "media": [
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-hunger/1.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-hunger/2.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-hunger/3.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-hunger/4.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-hunger/5.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-hunger/6.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-hunger/7.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-hunger/8.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-hunger/9.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ghost-hunger/10.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    }
+   ],
    "offers": [
     {
      "period": "1",
@@ -7624,7 +10594,32 @@ window.STORE_DATA = {
     "en": []
    },
    "featureGroups": [],
-   "media": [],
+   "media": [
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-hunger/1.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-hunger/2.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/arcane-hunger/3.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    }
+   ],
    "offers": [
     {
      "period": "1",

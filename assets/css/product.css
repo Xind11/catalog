@@ -137,8 +137,11 @@
   align-self: start;
 }
 
+/* One column that never grows past the layout: an implicit `auto` track would widen to the
+   thumbnail strip's full length (9+ thumbs) and push the content over the purchase tile. */
 .product-stack {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 16px;
 }
 
