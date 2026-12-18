@@ -1,7 +1,7 @@
 // Сгенерировано панелью управления (admin). Редактируйте через start-admin.bat
 window.STORE_DATA = {
  "schema": 1,
- "revision": "2026-12-07T06:19:09Z",
+ "revision": "2026-12-18T02:38:16Z",
  "settings": {
   "brand": {
    "name": "Xind1",
@@ -734,6 +734,90 @@ window.STORE_DATA = {
    "id": "russkaya-rybalka",
    "name": "Русская Рыбалка",
    "cover": "assets/media/games/russkaya-rybalka/russkaya-rybalka.webp",
+   "tags": {
+    "ru": [],
+    "en": []
+   },
+   "description": {
+    "ru": "",
+    "en": ""
+   },
+   "hidden": false
+  },
+  {
+   "id": "azur-promilia",
+   "name": "Azur Promilia",
+   "cover": "",
+   "tags": {
+    "ru": [],
+    "en": []
+   },
+   "description": {
+    "ru": "",
+    "en": ""
+   },
+   "hidden": false
+  },
+  {
+   "id": "petit-planet",
+   "name": "Petit Planet",
+   "cover": "",
+   "tags": {
+    "ru": [],
+    "en": []
+   },
+   "description": {
+    "ru": "",
+    "en": ""
+   },
+   "hidden": false
+  },
+  {
+   "id": "stella-sora",
+   "name": "Stella Sora",
+   "cover": "",
+   "tags": {
+    "ru": [],
+    "en": []
+   },
+   "description": {
+    "ru": "",
+    "en": ""
+   },
+   "hidden": false
+  },
+  {
+   "id": "tower-of-fantasy",
+   "name": "Tower of Fantasy",
+   "cover": "",
+   "tags": {
+    "ru": [],
+    "en": []
+   },
+   "description": {
+    "ru": "",
+    "en": ""
+   },
+   "hidden": false
+  },
+  {
+   "id": "hunger",
+   "name": "Hunger",
+   "cover": "",
+   "tags": {
+    "ru": [],
+    "en": []
+   },
+   "description": {
+    "ru": "",
+    "en": ""
+   },
+   "hidden": false
+  },
+  {
+   "id": "silver-palace",
+   "name": "Silver Palace",
+   "cover": "",
    "tags": {
     "ru": [],
     "en": []
@@ -2123,6 +2207,67 @@ window.STORE_DATA = {
    "helpNotice": null
   },
   {
+   "id": "melonity-counter-strike-2",
+   "gameId": "counter-strike-2",
+   "name": "Melonity",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Стрельба в голову · Просвет стен",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=69305927"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=85255036"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=85255142"
+    },
+    {
+     "period": "365",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=85255261"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
    "id": "fury-dayz",
    "gameId": "dayz",
    "name": "Fury",
@@ -2224,6 +2369,67 @@ window.STORE_DATA = {
       "en": ""
      },
      "url": "https://funpay.com/lots/offer?id=63994157"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "memez-dayz",
+   "gameId": "dayz",
+   "name": "Memez",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Стрельба в голову · Просвет стен",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=85279044"
+    },
+    {
+     "period": "3",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=85279308"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=85279531"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=85279631"
     }
    ],
    "helpNotice": null
@@ -2350,7 +2556,7 @@ window.STORE_DATA = {
       "ru": "",
       "en": ""
      },
-     "url": "https://funpay.com/lots/offer?id=44687858"
+     "url": "https://funpay.com/lots/offer?id=44687836"
     },
     {
      "period": "7",
@@ -2558,6 +2764,59 @@ window.STORE_DATA = {
       "en": ""
      },
      "url": "https://funpay.com/lots/offer?id=67074485"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "ghost-deadlock",
+   "gameId": "deadlock",
+   "name": "Ghost",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Стрельба в голову · Просвет стен",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84823588"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84823612"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84823629"
     }
    ],
    "helpNotice": null
@@ -3279,6 +3538,59 @@ window.STORE_DATA = {
    "helpNotice": null
   },
   {
+   "id": "ghost-esp-fortnite",
+   "gameId": "fortnite",
+   "name": "Ghost ESP",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Просвет стен",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84823463"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84823493"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84823541"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
    "id": "melonity-gta-5-rp-samp",
    "gameId": "gta-5-rp-samp",
    "name": "Melonity",
@@ -3833,6 +4145,112 @@ window.STORE_DATA = {
    "helpNotice": null
   },
   {
+   "id": "phoenix-full-hunt-showdown",
+   "gameId": "hunt-showdown",
+   "name": "Phoenix Full",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Стрельба в голову · Просвет стен",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84914718"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84914799"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84915148"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "phoenix-chams-hunt-showdown",
+   "gameId": "hunt-showdown",
+   "name": "Phoenix Chams",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Просвет стен",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84914353"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84914385"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84914428"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
    "id": "byster-last-epoch",
    "gameId": "last-epoch",
    "name": "Byster",
@@ -4151,6 +4569,59 @@ window.STORE_DATA = {
    "helpNotice": null
   },
   {
+   "id": "unnamed-internal-marvel-rivals",
+   "gameId": "marvel-rivals",
+   "name": "Unnamed Internal",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Стрельба в голову · Просвет стен",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=85266096"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=85266174"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=85266254"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
    "id": "melonity-minecraft",
    "gameId": "minecraft",
    "name": "Melonity",
@@ -4334,6 +4805,14 @@ window.STORE_DATA = {
       "en": ""
      },
      "url": "https://funpay.com/lots/offer?id=80689664"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=80689902"
     },
     {
      "period": "30",
@@ -4909,6 +5388,59 @@ window.STORE_DATA = {
    "helpNotice": null
   },
   {
+   "id": "unnamed-internal-pubg",
+   "gameId": "pubg",
+   "name": "Unnamed Internal",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Стрельба в голову · Просвет стен",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=85265440"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=85265497"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=85265550"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
    "id": "arcane-palworld",
    "gameId": "palworld",
    "name": "Arcane",
@@ -5007,6 +5539,59 @@ window.STORE_DATA = {
    "helpNotice": null
   },
   {
+   "id": "phoenix-path-of-exile-2",
+   "gameId": "path-of-exile-2",
+   "name": "Phoenix",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Отображение карты · Авто хп · Мана · Щит",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84849465"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84849594"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84849828"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
    "id": "byster-path-of-exile",
    "gameId": "path-of-exile",
    "name": "Byster",
@@ -5047,6 +5632,59 @@ window.STORE_DATA = {
       "en": ""
      },
      "url": "https://funpay.com/lots/offer?id=76117325"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "phoenix-path-of-exile",
+   "gameId": "path-of-exile",
+   "name": "Phoenix",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Отображение карты · Авто хп · Мана · Щит",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84849105"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84849273"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84849383"
     }
    ],
    "helpNotice": null
@@ -5659,6 +6297,59 @@ window.STORE_DATA = {
       "en": ""
      },
      "url": "https://funpay.com/lots/offer?id=84188688"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "unnamed-internal-the-finals",
+   "gameId": "the-finals",
+   "name": "Unnamed Internal",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Стрельба в голову · Просвет стен",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=85265604"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=85265647"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=85265693"
     }
    ],
    "helpNotice": null
@@ -6640,6 +7331,385 @@ window.STORE_DATA = {
       "en": ""
      },
      "url": "https://funpay.com/lots/offer?id=75356911"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "minty-azur-promilia",
+   "gameId": "azur-promilia",
+   "name": "Minty",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Версия 1.0",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84912729"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84912762"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=84912825"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "minty-petit-planet",
+   "gameId": "petit-planet",
+   "name": "Minty",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Версия 1.0",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=85034500"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=85034553"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=85034623"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "minty-stella-sora",
+   "gameId": "stella-sora",
+   "name": "Minty",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Версия 1.0",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=85034977"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=85035038"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=85035079"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "minty-tower-of-fantasy",
+   "gameId": "tower-of-fantasy",
+   "name": "Minty",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Версия 1.0",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=85034747"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=85034833"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=85034903"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "ghost-hunger",
+   "gameId": "hunger",
+   "name": "Ghost",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Стрельба в голову · Просвет стен",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=85352305"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=85352365"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=85352399"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "arcane-hunger",
+   "gameId": "hunger",
+   "name": "Arcane",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Стрельба в голову · Просвет стен",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=85352098"
+    },
+    {
+     "period": "3",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=85352142"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=85352172"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=85352206"
+    }
+   ],
+   "helpNotice": null
+  },
+  {
+   "id": "minty-silver-palace",
+   "gameId": "silver-palace",
+   "name": "Minty",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Версия 1.0",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [],
+    "en": []
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [],
+   "media": [],
+   "offers": [
+    {
+     "period": "3",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=85342677"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=85342702"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=85342727"
     }
    ],
    "helpNotice": null
