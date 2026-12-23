@@ -8,6 +8,9 @@
     "product.backToCatalog": { ru: "Каталог", en: "Catalog" },
     "product.kicker": { ru: "{game} — карточка чита", en: "{game} — cheat details" }, // {game}
     "product.soonBadge": { ru: "Скоро", en: "Soon" },
+    // Links to the same cheat in other games, right of the name
+    "product.siblings.title": { ru: "Также для других игр", en: "Also for other games" },
+    "product.siblings.more": { ru: "Ещё {n}", en: "{n} more" }, // {n}
 
     // Switch under the media carousel: each button expands its block
     "product.anchorNav": { ru: "Функции и требования", en: "Features and requirements" },

@@ -604,17 +604,71 @@
 
   const PANEL_HTML = { features: featuresHtml, requirements: requirementsHtml };
 
+  /* ------------------------------------------------- same cheat, other games */
+
+  const SIBLINGS_SHOWN = 6; // the rest wait behind a "N more" button
+
+  // The project is the first word of the name: "Ghost ESP" and "Ghost" belong to Ghost.
+  const projectKey = (name) => String(name || "").trim().split(/\s+/)[0].toLowerCase();
+
+  // One product of the same project per other visible game, in catalog order; within a game the
+  // product with exactly the same name wins, else the first one.
+  function siblings(p) {
+    const key = projectKey(p.name);
+    const sameName = p.name.trim().toLowerCase();
+    const found = [];
+    if (!key) return found;
+    for (const g of Store.games()) {
+      if (g.id === p.gameId) continue;
+      const list = Store.productsOf(g.id).filter((x) => projectKey(x.name) === key);
+      if (!list.length) continue;
+      const pick = list.find((x) => x.name.trim().toLowerCase() === sameName) || list[0];
+      found.push({ game: g, product: pick });
+    }
+    return found;
+  }
+
+  function siblingsHtml(p) {
+    const items = siblings(p);
+    if (!items.length) return "";
+    const title = ui("product.siblings.title");
+    const chips = items
+      .map(({ game, product: s }, i) => {
+        const cover = Store.gameCover(game);
+        return (
+          `<a class="sibling-chip"${i >= SIBLINGS_SHOWN ? " hidden" : ""} href="${esc(Store.href.product(s.id))}">` +
+          (cover ? `<img src="${esc(cover.url)}" alt="" loading="lazy" decoding="async" data-fallback>` : "") +
+          `<span>${esc(game.name)}</span></a>`
+        );
+      })
+      .join("");
+    const rest = items.length - SIBLINGS_SHOWN;
+    const more =
+      rest > 0
+        ? `<button type="button" class="sibling-chip sibling-more" data-siblings-more>${esc(ui("product.siblings.more", { n: rest }))}</button>`
+        : "";
+    return (
+      `<nav class="detail-siblings" aria-label="${esc(title)}"><span class="detail-siblings-title">${esc(title)}</span>` +
+      `<div class="detail-siblings-list">${chips}${more}</div></nav>`
+    );
+  }
+
   function pageHtml(p) {
     const game = Store.game(p.gameId);
     const gameName = game ? game.name : "";
-    const description = tr(p.description).trim();
+    const icon = Store.brandIcon(p);
+    const title = icon
+      ? `<h1 class="has-brand-icon">${icon}<span>${esc(p.name)}</span></h1>`
+      : `<h1>${esc(p.name)}</h1>`;
     const crumbGame = game
       ? `<a class="breadcrumb-game" href="${esc(Store.href.game(game.id))}">${esc(gameName)}</a>`
       : "";
+    // Kicker and name; on the right, the same cheat for other games (no description line).
+    const others = siblingsHtml(p);
     const heading =
-      `<div class="detail-heading"><div class="detail-kicker"><span class="eyebrow">` +
+      `<div class="detail-heading${others ? " has-siblings" : ""}"><div class="detail-kicker"><span class="eyebrow">` +
       `${esc(ui("product.kicker", { game: gameName }))}</span>${Store.isSoon(p) ? soonBadge() : ""}</div>` +
-      `<h1>${esc(p.name)}</h1>${description ? `<p>${esc(description)}</p>` : ""}</div>`;
+      `${title}${others}</div>`;
     const content =
       mediaHtml(p) +
       (panels.length
@@ -693,6 +747,14 @@
       const next = openPanel === key ? null : key;
       setPanel(next, true);
       replaceHash(next);
+      return;
+    }
+    const more = t.closest("[data-siblings-more]");
+    if (more) {
+      const hidden = Array.from(more.parentElement.querySelectorAll(".sibling-chip[hidden]"));
+      hidden.forEach((chip) => (chip.hidden = false));
+      more.remove();
+      if (hidden[0]) hidden[0].focus();
       return;
     }
     const step = t.closest("[data-carousel-step]");

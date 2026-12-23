@@ -12,7 +12,6 @@
 
   const esc = S.esc;
   const ui = S.ui;
-  const EXCERPT_LENGTH = 125; // card description length, as in the reference
 
   /* ------------------------------------------------------------ page state */
 
@@ -28,16 +27,6 @@
   const norm = (value) => String(value || "").trim().toLowerCase();
 
   /* --------------------------------------------------------------- helpers */
-
-  // Plain-text card excerpt: link/bold markers dropped, whitespace collapsed, cut like the reference.
-  function excerpt(value) {
-    const text = S.tr(value)
-      .replace(/\[([^\]\n]+)\]\(https?:\/\/[^\s)]+\)/g, "$1")
-      .replace(/\*\*/g, "")
-      .replace(/\s+/g, " ")
-      .trim();
-    return Array.from(text).slice(0, EXCERPT_LENGTH).join("");
-  }
 
   // Decorative card image (the name is in the heading); a broken file swaps to the
   // fallback image via core's [data-fallback] handler.
@@ -195,12 +184,15 @@
     const status = soon
       ? `<div class="product-cover-status"><strong>${esc(ui("card.soonBadge"))}</strong><span>${esc(ui("card.soonText"))}</span></div>`
       : "";
-    const description = excerpt(product.description);
+    const icon = S.brandIcon(product);
+    const title = icon
+      ? `<h3 class="has-brand-icon">${icon}<span>${esc(product.name)}</span></h3>`
+      : `<h3>${esc(product.name)}</h3>`;
     return (
       `<article class="product-card${soon ? " is-soon" : ""}${cover ? "" : " no-cover"}"><a href="${esc(S.href.product(product.id))}">` +
       (cover ? `<div class="product-cover" data-fallback-host>${cover}${status}</div>` : "") +
       `<div class="product-content">${soon ? `<span class="product-card-index">${esc(ui("card.soonBadge"))}</span>` : ""}` +
-      `<h3>${esc(product.name)}</h3>${description ? `<p>${esc(description)}</p>` : ""}` +
+      title +
       `<div class="card-footer"><span>${esc(soon ? ui("card.soonFooter") : cardParts(product))}</span>` +
       `<span class="card-go" aria-hidden="true">↗</span></div>` +
       `</div></a></article>`

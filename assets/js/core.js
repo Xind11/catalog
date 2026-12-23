@@ -223,6 +223,7 @@
           hidden: p.hidden === true,
           availability: p.availability === "soon" ? "soon" : "available",
           icon: oneOf(p.icon, PRODUCT_ICONS, "shield"),
+          iconImage: clean(p.iconImage),
           card: { image: clean(card.image), mode: card.mode === "logo" ? "logo" : "cover" },
           description: normL(p.description),
           requirements: normRequirements(p.requirements),
@@ -600,8 +601,22 @@
     shield: '<path d="M12 3 4 7v5c0 4.8 3.3 7.7 8 9 4.7-1.3 8-4.2 8-9V7l-8-4Z"/><path d="M9 12h6M12 9v6"/>',
   };
 
-  // Help-centre product badge; accepts a product or an icon name.
+  // Project icon (product.iconImage) on a dark rounded badge; "" when the product has none.
+  // If the file fails to load, the badge is removed (see onImageError).
+  function brandIcon(product, extraClass) {
+    const url = isObj(product) ? mediaUrl(product.iconImage) : "";
+    if (!url) return "";
+    const cls = ["brand-icon", clean(extraClass)].filter(Boolean).join(" ");
+    return (
+      `<span class="${esc(cls)}" aria-hidden="true">` +
+      `<img src="${esc(url)}" alt="" loading="lazy" decoding="async" data-brand-icon></span>`
+    );
+  }
+
+  // Help-centre product badge; accepts a product or an icon name. The project icon wins when set.
   function productIcon(productOrIcon, extraClass) {
+    const brand = brandIcon(productOrIcon, ["help-cheat-icon", clean(extraClass)].join(" "));
+    if (brand) return brand;
     const name = typeof productOrIcon === "string" ? productOrIcon : isObj(productOrIcon) ? productOrIcon.icon : "";
     const body = PRODUCT_ICON_PATHS[oneOf(name, PRODUCT_ICONS, "shield")];
     const cls = ["help-cheat-icon", clean(extraClass)].filter(Boolean).join(" ");
@@ -1262,9 +1277,15 @@
   }
 
   // <img data-fallback> (optionally data-fallback="path") swaps to the fallback image once on error;
-  // the closest [data-fallback-host] gets the class "media-error".
+  // the closest [data-fallback-host] gets the class "media-error". A broken project icon
+  // (<img data-brand-icon>) takes its badge away instead.
   function onImageError(e) {
     const img = e.target;
+    if (img instanceof HTMLImageElement && img.hasAttribute("data-brand-icon")) {
+      const badge = img.closest(".brand-icon");
+      if (badge) badge.remove();
+      return;
+    }
     if (!(img instanceof HTMLImageElement) || !img.hasAttribute("data-fallback") || img.dataset.fallbackDone) return;
     img.dataset.fallbackDone = "1";
     img.src = img.getAttribute("data-fallback") || FALLBACK_IMAGE;
@@ -1343,7 +1364,9 @@
 
   const searchNorm = (value) => str(value).toLowerCase().replace(/ё/g, "е").trim();
 
+  // Search row picture; "" for a product with a project icon, which then shows as the row icon.
   function productThumb(p) {
+    if (mediaUrl(p.iconImage)) return "";
     const card = isObj(p.card) ? p.card : {};
     if (clean(card.image)) return mediaUrl(card.image, true);
     const m = arr(p.media).find((item) => isObj(item) && item.type === "image");
@@ -1542,6 +1565,7 @@
     youtube,
     icons,
     featureIcon,
+    brandIcon,
     productIcon,
     trustIcon,
     games,

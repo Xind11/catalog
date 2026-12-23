@@ -47,9 +47,9 @@
 
 .detail-heading {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr);
   align-items: end;
-  gap: 14px 40px;
+  gap: 14px;
   margin-bottom: 16px;
   padding: 36px 40px;
   border-radius: var(--radius-l);
@@ -69,12 +69,99 @@
   overflow-wrap: anywhere;
 }
 
-.detail-heading p {
-  max-width: 560px;
+.detail-heading h1 .brand-icon {
+  width: 0.95em;
+  height: 0.95em;
+  border-radius: 22%;
+}
+
+/* "Also for other games": chips to the same cheat in other games, right of the name. */
+/* Kicker and name sit at the top: expanding the chip list grows the tile downwards and the
+   name stays where it was (the extra height goes to the name's row, below the name). */
+.detail-heading.has-siblings {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  grid-template-rows: auto 1fr;
+  align-items: start;
+  column-gap: 40px;
+}
+
+.detail-heading.has-siblings > .detail-kicker {
+  grid-column: 1;
+}
+
+.detail-siblings {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  align-self: start;
+  display: grid;
+  justify-items: end;
+  gap: 10px;
+  min-width: 0;
+}
+
+.detail-siblings-title {
   color: var(--muted);
-  font-size: 16px;
-  white-space: pre-wrap;
-  overflow-wrap: break-word;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.detail-siblings-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.sibling-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 36px;
+  padding: 4px 14px 4px 4px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--chip);
+  color: var(--fg);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background 0.18s;
+}
+
+.sibling-chip:hover {
+  background: var(--chip-strong);
+}
+
+.sibling-chip img {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.sibling-more {
+  padding: 4px 14px;
+  color: var(--muted);
+}
+
+/* No media: the heading is a narrow left tile, so the chips go under the name. */
+.detail-layout.is-bare > .detail-heading.has-siblings {
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: none;
+  align-content: start; /* top, so expanding the list does not push the name up */
+}
+
+.detail-layout.is-bare > .detail-heading .detail-siblings {
+  grid-column: 1;
+  grid-row: auto;
+  justify-items: start;
+  margin-top: 10px;
+}
+
+.detail-layout.is-bare > .detail-heading .detail-siblings-list {
+  justify-content: flex-start;
 }
 
 /* "Soon" chip (heading kicker and purchase tile). */
@@ -127,10 +214,6 @@
   grid-template-columns: minmax(0, 1fr);
   align-content: end;
   margin: 0;
-}
-
-.detail-layout.is-bare > .detail-heading p {
-  max-width: 640px;
 }
 
 .detail-layout.is-bare > .purchase {
@@ -799,9 +882,21 @@
     hyphens: none;
   }
 
-  .detail-heading p {
-    font-size: 15px;
-    line-height: 1.5;
+  /* Chips for other games go under the name. */
+  .detail-heading.has-siblings {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: none;
+  }
+
+  .detail-siblings {
+    grid-column: 1;
+    grid-row: auto;
+    justify-items: start;
+    margin-top: 6px;
+  }
+
+  .detail-siblings-list {
+    justify-content: flex-start;
   }
 
   /* One column: the purchase tile (first in the markup) sits above the carousel. */

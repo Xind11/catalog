@@ -2036,6 +2036,12 @@ a.help-notice:hover {
   background: var(--tile-2);
 }
 
+/* A project icon keeps its dark rounded badge here too (see .brand-icon in base.css). */
+.help-cheat-icon.brand-icon {
+  border-radius: 24%;
+  background: #0b0b0b;
+}
+
 .help-game-cover,
 .help-product-link,
 .help-notice,
