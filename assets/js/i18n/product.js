@@ -13,9 +13,9 @@
     "product.siblings.more": { ru: "Ещё {n}", en: "{n} more" }, // {n}
 
     // Switch under the media carousel: each button expands its block
-    "product.anchorNav": { ru: "Функции и требования", en: "Features and requirements" },
+    "product.anchorNav": { ru: "Функции и системные требования", en: "Features and system requirements" },
     "product.anchor.features": { ru: "Функции", en: "Features" },
-    "product.anchor.requirements": { ru: "Требования", en: "Requirements" },
+    "product.anchor.requirements": { ru: "Системные требования", en: "System requirements" },
 
     // Media carousel
     "product.media.title": { ru: "Скриншоты и видео", en: "Screenshots & video" },
@@ -30,16 +30,15 @@
     "product.media.videoTitle": { ru: "Видео продукта", en: "Product video" },
     "product.media.errorNote": { ru: "Медиа недоступно — показана заглушка", en: "Media unavailable — showing a placeholder" },
 
-    // Features block
-    "product.features.caption": {
-      ru: "Полный список функций — на одной странице.",
-      en: "The full feature list — on one page.",
+    // Features block: "36 функций в 7 разделах", search, section buttons
+    "product.features.inSections": { ru: "в {n} {noun}", en: "in {n} {noun}" }, // {n} {noun}
+    "product.features.search": { ru: "Найти функцию", en: "Find a feature" },
+    "product.features.sections": { ru: "Разделы функций", en: "Feature sections" },
+    "product.features.all": { ru: "Все функции", en: "All features" },
+    "product.features.empty": {
+      ru: "Ничего не нашлось — попробуй другое слово.",
+      en: "Nothing found — try another word.",
     },
-    "product.features.groupsCaption": {
-      ru: "Раскрой раздел, чтобы увидеть все функции внутри него.",
-      en: "Expand a section to see every feature inside it.",
-    },
-    "product.features.collapse": { ru: "Свернуть", en: "Collapse" },
 
     // Requirements block
     "product.requirements.caption": {

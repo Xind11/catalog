@@ -1,11 +1,14 @@
 /* Product page: Store.pages.product(product, section).
    Heading with breadcrumb and status badge; a media carousel (big slide with arrows, counter,
    caption and a thumbnail strip; swipe, ← →; a click on a picture opens the viewer, which flips
-   through the same pictures and keeps the carousel in step); a "Features | Requirements" switch
-   under it that expands one block at a time (#product=…&section=… kept in the address bar);
-   the sticky purchase panel (right column, first on phones) with period selection.
-   Empty parts are left out: no carousel without media, a tab only for a block with content; with
-   nothing at all the heading moves into the left column next to the purchase panel. */
+   through the same pictures and keeps the carousel in step); the purchase panel (right
+   column, first on phones) with period selection; under both, full width, a "Features |
+   Requirements" switch that expands one block at a time (a link with #product=…&section=… opens
+   and scrolls to that block once; the switch itself leaves the address alone). Features: the
+   total and a search field, the sections on the left (all or one), rows "name | description" on
+   the right; an item written "Name — description" is split there.
+   Empty parts are left out: no carousel without media, a tab only for a block with content;
+   without media the heading moves into the left column next to the purchase panel. */
 (function () {
   "use strict";
 
@@ -17,10 +20,11 @@
   const PANELS = ["features", "requirements"];
   const PANEL_IDS = { features: "product-features", requirements: "product-requirements" };
   const DEFAULT_PANEL = "features"; // open when the page loads; null = both start closed
-  // Past this many feature groups, titles shaped "PARENT · CHILD" are nested under their parent.
-  const NEST_AFTER = 20;
-  const NEST_SEPARATOR = " · ";
-  // One slow-in / slow-out curve for page scrolls and the feature-group collapse glide.
+  // The search field shows from this many features on.
+  const SEARCH_FROM = 8;
+  // "Name — description": a dash with spaces round it (em, en or hyphen) splits a feature item.
+  const FEATURE_SPLIT = /\s+[—–-]\s+/;
+  // One slow-in / slow-out curve for page scrolls and the block switch.
   const easeInOut = (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
   const EASE = "cubic-bezier(.65,0,.35,1)";
 
@@ -32,12 +36,11 @@
   let panels = []; // blocks this product has content for, in PANELS order
   let openPanel = null; // "features" | "requirements" | null
   let slide = 0; // carousel position
+  let featureFilter = "all"; // "all" or the index of the one feature section shown
 
   let scrollFrame = 0; // running page scroll (rAF id)
-  let glideFrame = 0; // running collapse glide (rAF id)
   let scrollLocked = false;
   let panelAnimation = null;
-  const groupAnimations = new WeakMap();
 
   /* -------------------------------------------------------------- helpers */
 
@@ -54,7 +57,7 @@
   }
 
   function unlockScroll() {
-    if (!scrollLocked || scrollFrame || glideFrame) return;
+    if (!scrollLocked || scrollFrame) return;
     scrollLocked = false;
     html.style.scrollBehavior = "";
   }
@@ -76,9 +79,10 @@
     return Math.round((topbar ? topbar.getBoundingClientRect().height : 90) + 12);
   }
 
-  function replaceHash(section) {
+  // Drops "&section=…" from the address once the link has been followed (see afterRender).
+  function clearSectionHash() {
     if (!product) return;
-    const next = Store.href.product(product.id, section || "");
+    const next = Store.href.product(product.id);
     if (window.location.hash === next) return;
     try {
       history.replaceState(null, "", next); // no hashchange, so no re-render
@@ -250,9 +254,9 @@
       return;
     }
     const duration = (to) => Math.min(560, Math.max(260, Math.abs(to - from) * 0.45));
-    wrap.style.overflow = "hidden";
+    wrap.classList.add("is-animating");
     const settle = () => {
-      wrap.style.overflow = "";
+      wrap.classList.remove("is-animating");
       panelAnimation = null;
     };
     if (!next) {
@@ -280,84 +284,6 @@
     if (panel && typeof panel.animate === "function") {
       panel.animate([{ opacity: 0, transform: "translateY(-6px)" }, { opacity: 1, transform: "none" }], { duration: 320, easing: "ease" });
     }
-  }
-
-  /* --------------------------------------------------------- feature groups */
-
-  function glideScroll(start, distance, duration) {
-    cancelAnimationFrame(glideFrame);
-    glideFrame = 0;
-    if (reduced()) {
-      lockScroll();
-      setScrollTop(start + distance);
-      unlockScroll();
-      return;
-    }
-    lockScroll();
-    const began = performance.now();
-    const step = (now) => {
-      const progress = Math.min(1, (now - began) / duration);
-      setScrollTop(Math.round(start + distance * easeInOut(progress)));
-      if (progress < 1) {
-        glideFrame = requestAnimationFrame(step);
-        return;
-      }
-      glideFrame = 0;
-      unlockScroll();
-    };
-    glideFrame = requestAnimationFrame(step);
-  }
-
-  // <details> snaps open and shut; animate the body instead. Closing also glides the page
-  // back to the group heading on the same duration and curve, so both read as one motion.
-  function toggleGroup(card, open) {
-    const body = card.querySelector(":scope > .help-card-body");
-    const running = groupAnimations.get(card);
-    if (running) running.cancel();
-    const closedTop = () => Math.max(0, Math.round(documentTop(card) - anchorOffset()));
-
-    if (!body || reduced() || typeof body.animate !== "function") {
-      const target = open ? window.scrollY : closedTop();
-      card.open = open;
-      if (window.scrollY > target + 1) {
-        lockScroll();
-        setScrollTop(target);
-        unlockScroll();
-      }
-      return;
-    }
-
-    const style = getComputedStyle(body);
-    const from = card.open ? body.getBoundingClientRect().height : 0;
-    card.open = true;
-    body.style.overflow = "hidden";
-    const to = open ? body.scrollHeight : 0;
-    const shut = { height: "0px", paddingTop: "0px", paddingBottom: "0px", opacity: 0 };
-    const full = {
-      height: `${open ? to : from}px`,
-      paddingTop: style.paddingTop,
-      paddingBottom: style.paddingBottom,
-      opacity: 1,
-    };
-    const scrollFrom = window.scrollY;
-    const scrollTarget = open ? scrollFrom : closedTop();
-    const scrollBy = scrollFrom > scrollTarget + 1 ? scrollTarget - scrollFrom : 0;
-    const duration = Math.min(640, Math.max(260, Math.max(Math.abs(to - from), Math.abs(scrollBy)) * 0.34));
-    const anim = body.animate(open ? [shut, full] : [full, shut], { duration, easing: EASE });
-    groupAnimations.set(card, anim);
-    // While closing, keep the document tall so the scroll position is not clamped mid-glide.
-    if (!open) document.body.style.minHeight = `${document.body.scrollHeight}px`;
-    const settle = () => {
-      body.style.overflow = "";
-      document.body.style.minHeight = "";
-      groupAnimations.delete(card);
-    };
-    anim.onfinish = () => {
-      card.open = open;
-      settle();
-    };
-    anim.oncancel = settle;
-    if (scrollBy) glideScroll(scrollFrom, scrollBy, duration);
   }
 
   /* ---------------------------------------------------------------- markup */
@@ -447,76 +373,194 @@
     );
   }
 
-  function featureItemHtml(text, index) {
-    return `<li><span class="feature-icon">${Store.featureIcon(text, index)}</span><span>${esc(text)}</span></li>`;
+  /* --------------------------------------------------------------- features */
+
+  // Section icons, picked by words in the section title (RU or EN); the first match wins.
+  const SECTION_ICONS = [
+    [["aim", "аим", "наведен"], '<circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="1.5"/><path d="M12 2v5m0 10v5M2 12h5m10 0h5"/>'],
+    [["trigger", "триггер", "flick", "флик", "стрельб", "shoot"], '<path d="m13 2-7 11h5l-1 9 8-12h-5V2Z"/>'],
+    [
+      ["esp", "есп", "визуал", "visual", "игрок", "player", "wallhack"],
+      '<circle cx="12" cy="9.5" r="3"/><path d="M7 18.5c.6-2.7 2.4-4 5-4s4.4 1.3 5 4"/><path d="M3 7.5v-3A1.5 1.5 0 0 1 4.5 3h3m9 0h3A1.5 1.5 0 0 1 21 4.5v3m0 9v3a1.5 1.5 0 0 1-1.5 1.5h-3m-9 0h-3A1.5 1.5 0 0 1 3 19.5v-3"/>',
+    ],
+    [
+      ["чамс", "chams", "подсвет", "glow", "highlight", "тепловиз", "thermal"],
+      '<path d="M12 3.5 13.7 8.3 18.5 10 13.7 11.7 12 16.5 10.3 11.7 5.5 10 10.3 8.3 12 3.5Z"/><path d="M18 15.5 18.7 17.3 20.5 18l-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7.7-1.8Z"/>',
+    ],
+    [
+      ["лут", "loot", "предмет", "item", "контейнер", "container", "ящик"],
+      '<path d="M4 10h16v8.5a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 18.5V10Z"/><path d="M4 10V8a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4v2"/><path d="M10 10v3h4v-3"/>',
+    ],
+    [["радар", "radar", "карт", "map"], '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="m12 12 5.5-5.5"/>'],
+    [["оруж", "weapon", "gun"], '<path d="M2.5 9.5h14l2-2h3V11l-3 1.5h-7.5l-1.5 4H6l1-4H2.5v-3Z"/>'],
+    [
+      ["гранат", "grenade", "раскид", "lineup"],
+      '<circle cx="11" cy="14.5" r="6"/><path d="M9 8.8V6.5h4v2.3"/><path d="M13 6.5h3.5l2 3"/><circle cx="17.5" cy="4.5" r="1.8"/>',
+    ],
+    [
+      ["скин", "skin", "инвентар", "inventory"],
+      '<path d="M12 3.5a8.5 8.5 0 1 0 0 17c1.2 0 1.8-.8 1.8-1.7 0-1.3-1.1-1.6-1.1-2.8 0-1 .8-1.6 1.9-1.6h2.2a3.7 3.7 0 0 0 3.7-3.7c0-4-3.8-7.2-8.5-7.2Z"/>' +
+        '<circle cx="8" cy="11" r="1.2" fill="currentColor" stroke="none"/><circle cx="10.5" cy="7.5" r="1.2" fill="currentColor" stroke="none"/>' +
+        '<circle cx="15" cy="7.8" r="1.2" fill="currentColor" stroke="none"/>',
+    ],
+    [
+      ["бой", "combat", "геро", "hero"],
+      '<path d="M12 3 4.5 6v5.5c0 4.6 3.1 7.9 7.5 9.5 4.4-1.6 7.5-4.9 7.5-9.5V6L12 3Z"/><path d="m9 12 2 2 4-4"/>',
+    ],
+    [
+      ["меню", "menu", "конфиг", "config", "настрой", "setting", "интерфейс", "interface"],
+      '<path d="M4 6h10M18 6h2M4 12h2m4 0h10M4 18h8m4 0h4"/><circle cx="16" cy="6" r="2"/><circle cx="8" cy="12" r="2"/><circle cx="14" cy="18" r="2"/>',
+    ],
+    [
+      ["проч", "misc", "друг", "other", "дополн", "extra", "утилит", "util"],
+      '<rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><circle cx="8" cy="12" r="1.2" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.2" fill="currentColor" stroke="none"/><circle cx="16" cy="12" r="1.2" fill="currentColor" stroke="none"/>',
+    ],
+  ];
+  const SECTION_ICON_DEFAULT =
+    '<path d="M12 3v2m0 14v2M3 12h2m14 0h2M5.6 5.6 7 7m10 10 1.4 1.4M18.4 5.6 17 7M7 17l-1.4 1.4"/><circle cx="12" cy="12" r="4"/>';
+  const ALL_ICON =
+    '<rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/>' +
+    '<rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/>';
+  const svg = (paths) => `<svg viewBox="0 0 24 24" aria-hidden="true">${paths}</svg>`;
+
+  function sectionIcon(title) {
+    const t = title && typeof title === "object" ? `${title.ru || ""} ${title.en || ""}` : String(title || "");
+    const words = t.toLowerCase();
+    const hit = SECTION_ICONS.find(([keys]) => keys.some((k) => words.includes(k)));
+    return svg(hit ? hit[1] : SECTION_ICON_DEFAULT);
   }
 
-  const featureListHtml = (items) =>
-    `<ul class="feature-list">${items.map((item, i) => featureItemHtml(item, i)).join("")}</ul>`;
+  const searchNorm = (s) => String(s).toLowerCase().replace(/ё/g, "е").replace(/\s+/g, " ").trim();
 
-  function groupCardHtml(label, meta, body, index, modifier) {
-    return (
-      `<details class="help-card full-feature-group${modifier}"><summary><div>` +
-      `<span class="help-type">${String(index + 1).padStart(2, "0")}</span><h3>${esc(label)}</h3>` +
-      `<p class="help-summary">${esc(meta)}</p></div><span class="help-toggle" aria-hidden="true">+</span></summary>` +
-      `<div class="help-card-body">${body}<button type="button" class="feature-collapse" data-feature-collapse>` +
-      `${esc(ui("product.features.collapse"))} <span aria-hidden="true">↑</span></button></div></details>`
-    );
+  function splitFeature(text) {
+    const s = String(text).trim();
+    const m = FEATURE_SPLIT.exec(s);
+    return m && m.index > 0 ? { name: s.slice(0, m.index), desc: s.slice(m.index + m[0].length) } : { name: s, desc: "" };
+  }
+
+  // Sections with at least one item in this language; a plain list is one untitled section.
+  function featureSections(p) {
+    const groups = p.featureGroups
+      .map((g) => ({ title: tr(g.title).trim() || ui("common.untitled"), icon: sectionIcon(g.title), rows: trList(g.items).map(splitFeature) }))
+      .filter((g) => g.rows.length);
+    if (groups.length) return groups;
+    const rows = trList(p.features).map(splitFeature);
+    return rows.length ? [{ title: "", icon: "", rows }] : [];
   }
 
   const featureCount = (n) => Store.count(n, "noun.feature");
 
-  function featureGroupsHtml(groups) {
-    const list = groups.map((g) => ({ title: tr(g.title).trim() || ui("common.untitled"), items: trList(g.items) }));
-    const nest = list.length > NEST_AFTER && list.some((g) => g.title.includes(NEST_SEPARATOR));
-    if (!nest) {
-      return list
-        .map((g, i) => groupCardHtml(g.title, featureCount(g.items.length), featureListHtml(g.items), i, ""))
-        .join("");
-    }
-    // Long lists: "PARENT · CHILD" titles become an outer tier, in first-seen order.
-    const parents = new Map();
-    list.forEach((g) => {
-      const at = g.title.indexOf(NEST_SEPARATOR);
-      const parent = at > 0 ? g.title.slice(0, at) : g.title;
-      const child = at > 0 ? g.title.slice(at + NEST_SEPARATOR.length) : "";
-      if (!parents.has(parent)) parents.set(parent, []);
-      parents.get(parent).push({ group: g, child });
+  function featureRowHtml(row) {
+    const text = esc(searchNorm(`${row.name} ${row.desc}`));
+    return (
+      `<li class="feature-row${row.desc ? "" : " is-name-only"}" data-feature-text="${text}">` +
+      `<span class="feature-name">${esc(row.name)}</span>${row.desc ? `<span class="feature-desc">${esc(row.desc)}</span>` : ""}</li>`
+    );
+  }
+
+  function featureSectionHtml(g, i) {
+    const head = g.title
+      ? `<div class="feature-section-head"><span class="feature-section-icon">${g.icon}</span><div><h3>${esc(g.title)}</h3>` +
+        `<p>${esc(featureCount(g.rows.length))}</p></div><span class="feature-section-mark">${g.icon}</span></div>`
+      : "";
+    return (
+      `<section class="feature-section" data-feature-section="${i}">${head}` +
+      `<ul class="feature-rows">${g.rows.map(featureRowHtml).join("")}</ul></section>`
+    );
+  }
+
+  function featureNavHtml(groups, total) {
+    const item = (key, icon, label, n) =>
+      `<button type="button" class="feature-nav-item${key === "all" ? " is-active" : ""}" data-feature-filter="${key}" ` +
+      `aria-pressed="${key === "all"}"><span class="feature-nav-icon">${icon}</span>` +
+      `<span class="feature-nav-label">${esc(label)}</span><span class="feature-nav-count" data-feature-count>${n}</span></button>`;
+    return (
+      `<div class="feature-nav" role="group" aria-label="${esc(ui("product.features.sections"))}">` +
+      item("all", svg(ALL_ICON), ui("product.features.all"), total) +
+      groups.map((g, i) => item(String(i), g.icon, g.title, g.rows.length)).join("") +
+      `</div>`
+    );
+  }
+
+  function featuresHtml(p) {
+    const groups = featureSections(p);
+    const total = groups.reduce((n, g) => n + g.rows.length, 0);
+    const many = groups.length > 1;
+    const where = many
+      ? ` ${ui("product.features.inSections", { n: groups.length, noun: Store.plural(groups.length, "noun.sectionIn") })}`
+      : "";
+    const label = esc(ui("product.features.search"));
+    const search =
+      total >= SEARCH_FROM
+        ? `<label class="search feature-search">${Store.icons.search}<input type="search" data-feature-search ` +
+          `placeholder="${label}" aria-label="${label}" autocomplete="off" spellcheck="false"></label>`
+        : "";
+    const head =
+      `<div class="feature-head"><p class="feature-total"><b>${total}</b> ` +
+      `<span>${esc(Store.plural(total, "noun.feature") + where)}</span></p>${search}</div>`;
+    const body =
+      `<div class="feature-body${many ? " has-nav" : ""}">${many ? featureNavHtml(groups, total) : ""}` +
+      `<div class="feature-sections">${groups.map(featureSectionHtml).join("")}` +
+      `<p class="feature-empty" data-feature-empty hidden>${esc(ui("product.features.empty"))}</p></div></div>`;
+    return panelHtml("features", "", head + body);
+  }
+
+  // Shows the rows that match every word of the query, in the chosen section (or all of them);
+  // the section buttons count the matches.
+  function applyFeatureFilter() {
+    const root = main();
+    const block = root && root.querySelector(`#${PANEL_IDS.features}`);
+    if (!block) return;
+    const input = block.querySelector("[data-feature-search]");
+    const words = input ? searchNorm(input.value).split(" ").filter(Boolean) : [];
+    const counts = [];
+    let shown = 0;
+    block.querySelectorAll("[data-feature-section]").forEach((section) => {
+      const i = Number(section.dataset.featureSection);
+      let n = 0;
+      section.querySelectorAll("[data-feature-text]").forEach((row) => {
+        const hit = words.every((w) => row.dataset.featureText.includes(w));
+        row.hidden = !hit;
+        if (hit) n += 1;
+      });
+      counts[i] = n;
+      const on = n > 0 && (featureFilter === "all" || featureFilter === String(i));
+      section.hidden = !on;
+      if (on) shown += n;
     });
-    return Array.from(parents, ([parent, kids], index) => {
-      const total = kids.reduce((n, k) => n + k.group.items.length, 0);
-      const body = kids
-        .map((k, i) =>
-          k.child
-            ? groupCardHtml(k.child, featureCount(k.group.items.length), featureListHtml(k.group.items), i, " is-nested")
-            : featureListHtml(k.group.items),
-        )
-        .join("");
-      const meta = `${Store.count(kids.length, "noun.section")} · ${featureCount(total)}`;
-      return groupCardHtml(parent, meta, body, index, " is-parent");
-    }).join("");
+    block.querySelectorAll("[data-feature-filter]").forEach((button) => {
+      const key = button.dataset.featureFilter;
+      const n = key === "all" ? counts.reduce((a, b) => a + b, 0) : counts[Number(key)] || 0;
+      const on = key === featureFilter;
+      button.querySelector("[data-feature-count]").textContent = String(n);
+      button.classList.toggle("is-active", on);
+      button.classList.toggle("is-empty", n === 0);
+      button.setAttribute("aria-pressed", String(on));
+    });
+    const empty = block.querySelector("[data-feature-empty]");
+    if (empty) empty.hidden = shown > 0;
+  }
+
+  // A section button: show that section (or all); if the list top is above the screen, go to it.
+  function chooseFeatureSection(key) {
+    featureFilter = key;
+    applyFeatureFilter();
+    const block = main() && main().querySelector(`#${PANEL_IDS.features}`);
+    if (block && block.getBoundingClientRect().top < anchorOffset()) scrollToElement(block);
   }
 
   function panelHtml(key, caption, body) {
     return (
       `<section class="product-section product-panel" id="${PANEL_IDS[key]}" aria-labelledby="product-tab-${key}" hidden>` +
-      `<p class="caption">${esc(caption)}</p>${body}</section>`
+      `${caption ? `<p class="caption">${esc(caption)}</p>` : ""}${body}</section>`
     );
   }
 
   // Which of the blocks have something to show.
   const HAS = {
-    features: (p) => p.featureGroups.length > 0 || trList(p.features).length > 0,
+    features: (p) => featureSections(p).length > 0,
     requirements: (p) => trList(p.requirements).length > 0,
   };
-
-  function featuresHtml(p) {
-    if (p.featureGroups.length) {
-      const body = `<div class="help-product-section-list">${featureGroupsHtml(p.featureGroups)}</div>`;
-      return panelHtml("features", ui("product.features.groupsCaption"), body);
-    }
-    return panelHtml("features", ui("product.features.caption"), featureListHtml(trList(p.features)));
-  }
 
   function requirementsHtml(p) {
     const rows = trList(p.requirements);
@@ -669,14 +713,15 @@
       `<div class="detail-heading${others ? " has-siblings" : ""}"><div class="detail-kicker"><span class="eyebrow">` +
       `${esc(ui("product.kicker", { game: gameName }))}</span>${Store.isSoon(p) ? soonBadge() : ""}</div>` +
       `${title}${others}</div>`;
-    const content =
-      mediaHtml(p) +
-      (panels.length
-        ? `${tabsHtml(panels)}<div class="product-panels" data-panels>${panels.map((k) => PANEL_HTML[k](p)).join("")}</div>`
-        : "");
-    const layout = content
-      ? `${heading}<div class="detail-layout">${purchaseHtml(p)}<div class="detail-content product-stack">${content}</div></div>`
-      : `<div class="detail-layout is-bare">${heading}${purchaseHtml(p)}</div>`;
+    const media = mediaHtml(p);
+    // The switch and its blocks span both columns under the carousel and the purchase tile.
+    const blocks = panels.length
+      ? `<div class="detail-blocks product-stack">${tabsHtml(panels)}` +
+        `<div class="product-panels" data-panels>${panels.map((k) => PANEL_HTML[k](p)).join("")}</div></div>`
+      : "";
+    const layout = media
+      ? `${heading}<div class="detail-layout">${purchaseHtml(p)}<div class="detail-content product-stack">${media}</div>${blocks}</div>`
+      : `<div class="detail-layout is-bare">${heading}${purchaseHtml(p)}${blocks}</div>`;
     return (
       `<section class="detail-page">` +
       `<div class="breadcrumb"><a href="#catalog" class="link">← ${esc(ui("product.backToCatalog"))}</a>` +
@@ -745,8 +790,7 @@
     if (tab) {
       const key = tab.dataset.productTab;
       const next = openPanel === key ? null : key;
-      setPanel(next, true);
-      replaceHash(next);
+      setPanel(next, true); // the address is left alone: a reload must not scroll down to the block
       return;
     }
     const more = t.closest("[data-siblings-more]");
@@ -767,20 +811,9 @@
       goToSlide(Number(thumb.dataset.slideTo));
       return;
     }
-    const collapse = t.closest("[data-feature-collapse]");
-    if (collapse) {
-      const card = collapse.closest("details.full-feature-group");
-      if (!card) return;
-      toggleGroup(card, false);
-      // The button disappears with the body: keep keyboard focus on the group heading.
-      const summary = card.querySelector(":scope > summary");
-      if (summary && document.activeElement === collapse) summary.focus({ preventScroll: true });
-      return;
-    }
-    const summary = t.closest(".full-feature-group > summary");
-    if (summary) {
-      e.preventDefault();
-      toggleGroup(summary.parentElement, !summary.parentElement.open);
+    const filter = t.closest("[data-feature-filter]");
+    if (filter) {
+      chooseFeatureSection(filter.dataset.featureFilter);
       return;
     }
     const period = t.closest("[data-period]");
@@ -802,7 +835,16 @@
     panels = PANELS.filter((k) => HAS[k](p));
     root.innerHTML = pageHtml(p);
     const page = root.querySelector(".detail-page");
-    if (page) page.addEventListener("click", onPageClick);
+    if (page) {
+      page.addEventListener("click", onPageClick);
+      // Typing searches every section: the choice of one section is dropped.
+      page.addEventListener("input", (e) => {
+        if (!(e.target instanceof Element) || !e.target.matches("[data-feature-search]")) return;
+        featureFilter = "all";
+        applyFeatureFilter();
+      });
+    }
+    featureFilter = "all";
     wireCarousel();
     const first = panels.includes(DEFAULT_PANEL) ? DEFAULT_PANEL : panels[0];
     setPanel(panels.includes(section) ? section : first, false);
@@ -814,9 +856,7 @@
   // Stops every running scroll animation (route change, user takes over the scroll).
   function stopScrolling() {
     cancelAnimationFrame(scrollFrame);
-    cancelAnimationFrame(glideFrame);
     scrollFrame = 0;
-    glideFrame = 0;
     unlockScroll();
   }
 
@@ -825,10 +865,10 @@
     if (panelAnimation) panelAnimation.cancel();
     product = null;
     openPanel = null;
-    document.body.style.minHeight = "";
   });
 
-  // #product=…&section=features|requirements|media: scroll to that part of the page.
+  // #product=…&section=features|requirements|media: scroll to that part of the page once, then
+  // drop the parameter, so reloading the page keeps the reader's place instead of scrolling again.
   Store.afterRender((route) => {
     if (route.name !== "product" || !route.params.section) return;
     const root = main();
@@ -836,11 +876,12 @@
     const target =
       route.params.section === "media" ? root.querySelector("#product-media") : root.querySelector(".product-tabs");
     scrollToElement(target); // a block the product has no content for is not on the page: no scroll
+    clearSectionHash();
   });
 
   // Wheel, touch or keyboard scrolling hands control back to the user.
   function userTakesOver() {
-    if (scrollFrame || glideFrame) stopScrolling();
+    if (scrollFrame) stopScrolling();
   }
 
   const SCROLL_KEYS = new Set(["ArrowUp", "ArrowDown", "PageUp", "PageDown", "Home", "End", " "]);

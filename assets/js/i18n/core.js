@@ -45,7 +45,7 @@
     "noun.product": { ru: "чит|чита|читов", en: "cheat|cheats" },
     "noun.game": { ru: "игра|игры|игр", en: "game|games" },
     "noun.feature": { ru: "функция|функции|функций", en: "feature|features" },
-    "noun.section": { ru: "раздел|раздела|разделов", en: "section|sections" },
+    "noun.sectionIn": { ru: "разделе|разделах|разделах", en: "section|sections" }, // "в 1 разделе", "в 7 разделах"
     "noun.article": { ru: "материал|материала|материалов", en: "article|articles" },
     "noun.day": { ru: "день|дня|дней", en: "day|days" },
 

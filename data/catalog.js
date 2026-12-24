@@ -1,7 +1,7 @@
 // Сгенерировано панелью управления (admin). Редактируйте через start-admin.bat
 window.STORE_DATA = {
  "schema": 1,
- "revision": "2026-12-23T11:42:20Z",
+ "revision": "2026-12-24T22:28:35Z",
  "settings": {
   "brand": {
    "name": "Xind1",
@@ -69,7 +69,12 @@ window.STORE_DATA = {
     }
    }
   ],
-  "texts": {}
+  "texts": {
+   "home.hero.text": {
+    "ru": "Функции, системные требования и скриншоты каждого чита  собраны в одном каталоге.",
+    "en": "Features, system requirements and screenshots of every cheat  in one catalog."
+   }
+  }
  },
  "games": [
   {
@@ -354,7 +359,7 @@ window.STORE_DATA = {
   },
   {
    "id": "gta-5-rp-samp",
-   "name": "GTA 5 RP, SAMP",
+   "name": "GTA 5 RP",
    "cover": "assets/media/games/gta-5-rp-samp/gta-5-rp-samp.webp",
    "tags": {
     "ru": [],
@@ -566,6 +571,20 @@ window.STORE_DATA = {
    "id": "path-of-exile",
    "name": "Path of Exile",
    "cover": "assets/media/games/path-of-exile/path-of-exile.webp",
+   "tags": {
+    "ru": [],
+    "en": []
+   },
+   "description": {
+    "ru": "",
+    "en": ""
+   },
+   "hidden": false
+  },
+  {
+   "id": "rainbow-six-siege",
+   "name": "Rainbow Six Siege",
+   "cover": "assets/media/games/rainbow-six-siege/rainbow-six-siege.webp",
    "tags": {
     "ru": [],
     "en": []
@@ -860,14 +879,273 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11 (1903–26H1)"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Клиент игры",
+      "Steam"
+     ],
+     [
+      "Режим окна",
+      "оконный, без рамки"
+     ],
+     [
+      "Спуфер",
+      "не входит"
+     ],
+     [
+      "Флешка",
+      "не нужна"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11 (1903–26H1)"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Game client",
+      "Steam"
+     ],
+     [
+      "Window mode",
+      "windowed, borderless"
+     ],
+     [
+      "Spoofer",
+      "not included"
+     ],
+     [
+      "USB drive",
+      "not needed"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Field of View — задаёт угол обзора, в пределах которого аимбот реагирует",
+       "Smooth — регулирует плавность наведения (чем выше, тем менее заметно)",
+       "Visible Check — стреляет только по видимым целям",
+       "Target Lock — фиксирует цель до её устранения",
+       "Aim Method — выбор метода наводки (Memory / Mouse)",
+       "Hitbox — выбор части тела для прицеливания (голова, грудь и т.д.)",
+       "Target Priority — приоритет выбора цели (например, ближе к прицелу)",
+       "Recoil Control — компенсирует отдачу оружия",
+       "Max Distance — ограничивает дальность работы",
+       "Humanize — включение гуманизации движения прицела",
+       "Jitter — внесение мелких дрожаний/колебаний для имитации дрожи руки",
+       "Deadzone — мёртвая зона, в которой аимбот не корректирует прицел",
+       "Reaction Min / Max — минимальная и максимальная задержка реакции перед началом наводки",
+       "Max Speed — максимальная скорость движения прицела"
+      ],
+      "en": [
+       "Field of View — sets the viewing angle within which the aimbot reacts",
+       "Smooth — adjusts aiming smoothness (higher values make it less noticeable)",
+       "Visible Check — fires only at visible targets",
+       "Target Lock — locks onto a target until it is eliminated",
+       "Aim Method — selects the aiming method (Memory / Mouse)",
+       "Hitbox — selects the body part to aim at (head, chest, etc.)",
+       "Target Priority — sets target selection priority (e.g., closest to the crosshair)",
+       "Recoil Control — compensates for weapon recoil",
+       "Max Distance — limits the operating range",
+       "Humanize — enables aim movement humanization",
+       "Jitter — adds slight tremors/oscillations to simulate hand shake",
+       "Deadzone — a dead zone where the aimbot does not adjust the crosshair",
+       "Reaction Min / Max — minimum and maximum reaction delay before aiming begins",
+       "Max Speed — maximum crosshair movement speed"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Визуал",
+      "en": "Visuals"
+     },
+     "items": {
+      "ru": [
+       "Visible Check — показывает только видимых игроков",
+       "Box — рисует рамку вокруг модели",
+       "Skeleton — отображает скелет модели",
+       "Name — показывает ник игрока",
+       "Distance — расстояние до цели",
+       "Snapline — линия от игрока к цели",
+       "Offscreen Arrows — стрелки, указывающие на врагов вне экрана",
+       "Health — индикатор здоровья",
+       "Player Status — состояние игрока (жив, ранен и т.д.)",
+       "Weapon — текущее оружие цели",
+       "Team ID — принадлежность к команде",
+       "Armor Bar — уровень брони"
+      ],
+      "en": [
+       "Visible Check — shows only visible players",
+       "Box — draws a box around the model",
+       "Skeleton — displays the model's skeleton",
+       "Name — shows the player's name",
+       "Distance — distance to the target",
+       "Snapline — line from the player to the target",
+       "Offscreen Arrows — arrows pointing to off-screen enemies",
+       "Health — health indicator",
+       "Player Status — player state (alive, wounded, etc.)",
+       "Weapon — target's current weapon",
+       "Team ID — team affiliation",
+       "Armor Bar — armor level"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Радар",
+      "en": "Radar"
+     },
+     "items": {
+      "ru": [
+       "Draw Outline / Draw Background — оформление радара",
+       "Point Style — форма меток (круг, квадрат, треугольник)",
+       "Size — размер радара",
+       "Max Distance — регулировка дальности обнаружения",
+       "Point Size — размер меток",
+       "Zoom — масштаб радара",
+       "Compass Bar — включает компас-панель"
+      ],
+      "en": [
+       "Draw Outline / Draw Background — radar styling",
+       "Point Style — marker shape (circle, square, triangle)",
+       "Size — radar size",
+       "Max Distance — detection range adjustment",
+       "Point Size — marker size",
+       "Zoom — radar scale",
+       "Compass Bar — enables the compass bar"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Лут",
+      "en": "Loot"
+     },
+     "items": {
+      "ru": [
+       "Common / Uncommon / Rare / Epic / Legendary — фильтры по редкости предметов",
+       "Список предметов — конкретные предметы (например, Equalizer, Dolabra, Aphelion Rifle и др.) с указанием ценности"
+      ],
+      "en": [
+       "Common / Uncommon / Rare / Epic / Legendary — filters based on item rarity",
+       "Item list — specific items (e.g., Equalizer, Dolabra, Aphelion Rifle, etc.) along with their value"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Объекты",
+      "en": "Objects"
+     },
+     "items": {
+      "ru": [
+       "Drones — показывает дроны (типы: Wasp, Hornet, Rocketeer, Pop, Fireball, Tick, Turret, Sentinel, Snitch, Bastion, 1Spotter, Leaper, Surveyor, Queen, Bombardier, Shredder, Matriarch, Firefly, Comet, Vaporizer, Turbine)",
+       "Containers — показывает контейнеры (Lockers, Crates, Furniture, Dumpsters, Plants, Vehicles, Weapon Cases, Shelves, Cabinets, Electronics, Servers, Wall Panels, Bags, Other, Raider Cache, Special)",
+       "World — объекты окружения (Mine, Hatch, Supply, Fuel Cell, Puzzle, Field Crate, Barricade, Grenade)",
+       "Corpse — отображает трупы противников"
+      ],
+      "en": [
+       "Drones — displays drones (types: Wasp, Hornet, Rocketeer, Pop, Fireball, Tick, Turret, Sentinel, Snitch, Bastion, 1Spotter, Leaper, Surveyor, Queen, Bombardier, Shredder, Matriarch, Firefly, Comet, Vaporizer, Turbine)",
+       "Containers — displays containers (Lockers, Crates, Furniture, Dumpsters, Plants, Vehicles, Weapon Cases, Shelves, Cabinets, Electronics, Servers, Wall Panels, Bags, Other, Raider Cache, Special)",
+       "World — environmental objects (Mine, Hatch, Supply, Fuel Cell, Puzzle, Field Crate, Barricade, Grenade)",
+       "Corpse — displays enemy corpses"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее",
+      "en": "Misc"
+     },
+     "items": {
+      "ru": [
+       "No Recoil — убирает отдачу оружия",
+       "No Spread — убирает разброс пуль",
+       "Rapid Fire — ускоряет стрельбу",
+       "Flashlight Color — изменяет цвет фонаря"
+      ],
+      "en": [
+       "No Recoil — removes weapon recoil",
+       "No Spread — removes bullet spread",
+       "Rapid Fire — increases firing speed",
+       "Flashlight Color — changes the flashlight color"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Меню и конфиги",
+      "en": "Menu and configs"
+     },
+     "items": {
+      "ru": [
+       "Config System — создание, удаление, сохранение, загрузка, экспорт и импорт конфигов",
+       "Watermark — отображение логотипа/водяного знака чита на экране",
+       "Keybind Indicator — отображение панели с назначенными горячими клавишами",
+       "Shadow Text — включение тени у текста меню/ESP для лучшей читаемости",
+       "Battle Mode — режим боя (быстрое отключение лишних элементов интерфейса для чистой картинки)",
+       "Crosshair — отображение кастомного прицела поверх игры",
+       "Menu Key — горячая клавиша открытия меню",
+       "DPI Scale — масштаб интерфейса"
+      ],
+      "en": [
+       "Config System — create, delete, save, load, export and import configurations",
+       "Watermark — displays the cheat's logo/watermark on the screen",
+       "Keybind Indicator — displays a panel showing assigned hotkeys",
+       "Shadow Text — enables text shadows (menu/ESP) for better readability",
+       "Battle Mode — combat mode (quickly hides unnecessary UI elements for a cleaner view)",
+       "Crosshair — displays a custom crosshair overlay",
+       "Menu Key — hotkey to open the menu",
+       "DPI Scale — UI scaling"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "AI-чат",
+      "en": "AI Chat"
+     },
+     "items": {
+      "ru": [
+       "AI Assistant — окно для общения со встроенным ИИ, который отвечает на вопросы о настройках чита"
+      ],
+      "en": [
+       "AI Assistant — a chat window with a built-in AI that answers questions about cheat settings"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -995,14 +1273,277 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10 (все версии), Windows 11 (21H1–26H2)"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "NVIDIA, AMD, Intel UHD"
+     ],
+     [
+      "ОЗУ",
+      "от 8 ГБ (рекомендуется 16 ГБ)"
+     ],
+     [
+      "Клиент игры",
+      "Steam"
+     ],
+     [
+      "BIOS и диск",
+      "настройка BIOS не нужна"
+     ],
+     [
+      "Secure Boot",
+      "выключать не нужно"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10 (all builds), Windows 11 (21H1–26H2)"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "NVIDIA, AMD, Intel UHD"
+     ],
+     [
+      "RAM",
+      "8 GB or more (16 GB recommended)"
+     ],
+     [
+      "Game client",
+      "Steam"
+     ],
+     [
+      "BIOS and disk",
+      "no BIOS setup required"
+     ],
+     [
+      "Secure Boot",
+      "no need to turn off"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Аимбот по игрокам — наводка только на других игроков",
+       "Аимбот по ARC — отдельная наводка на роботов ARC, независимо от аима по игрокам",
+       "Проверка видимости — наводка только на видимых, не за стенами",
+       "Игнор нокнутых — пропускает сбитых с ног, аим держится на активных целях",
+       "FOV — круг вокруг прицела, в котором аим захватывает цель",
+       "Плавность — насколько мягко прицел доводится до цели",
+       "Скорость — как быстро аим доводит прицел до кости",
+       "Липкость — насколько крепко аим держит уже захваченную цель",
+       "Фильтр целей — какие цели можно брать, приоритеты и исключения",
+       "Кость — голова, грудь или ближайшая точка",
+       "Режим аима — способ наводки, например обычный захват или скрытая коррекция",
+       "Макс. дистанция — дальше этого расстояния аим не работает",
+       "Показ FOV — круг захвата на экране",
+       "Линия к цели — линия от прицела до текущей цели",
+       "Клавиша — своя клавиша активации аима"
+      ],
+      "en": [
+       "Player aimbot — aims at other players only",
+       "ARC aimbot — a separate aimbot for ARC robots, independent of the player aimbot",
+       "Visible check — targets only enemies that are visible, not behind walls",
+       "Ignore knocked — skips downed players so aim stays on active threats",
+       "FOV — the circle around the crosshair where the aimbot can lock onto a target",
+       "Smooth — how softly the crosshair moves onto the target",
+       "Speed — how fast the aimbot moves onto the bone",
+       "Stickiness — how firmly the aimbot stays on a target once acquired",
+       "Target filter — which targets are allowed, priority and exclusion rules",
+       "Target bone — head, chest or closest point",
+       "Aim mode — how the aimbot engages, e.g. standard lock or silent correction",
+       "Max distance — the aimbot does not engage beyond this range",
+       "Draw FOV — the lock circle shown on screen",
+       "Target line — a line from the crosshair to the current target",
+       "Keybind — your own key to activate the aimbot"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP игроков",
+      "en": "Players ESP"
+     },
+     "items": {
+      "ru": [
+       "Скелет — линии костей модели, видно позу и поворот через стены",
+       "Круг на голове — отметка головы для быстрого прицеливания",
+       "Направление взгляда — короткий луч от головы, куда смотрит игрок",
+       "Имя — ник игрока",
+       "Название отряда — имя отряда игрока",
+       "Дистанция — расстояние до игрока в метрах",
+       "Статус нокаута — сбит ли игрок с ног",
+       "Оружие — что у игрока в руках",
+       "Полоска брони — текущая броня игрока",
+       "Полоска здоровья — текущее здоровье игрока",
+       "Проверка видимости",
+       "Макс. дистанция — дальше этого расстояния игроки не показываются"
+      ],
+      "en": [
+       "Skeleton — the model's bone lines, showing pose and facing through walls",
+       "Head circle — a head marker for quick targeting",
+       "View direction — a short ray from the head showing where the player looks",
+       "Name — the player's name",
+       "Squad name — the name of the player's squad",
+       "Distance — how far the player is, in meters",
+       "Knocked status — whether the player is downed",
+       "Weapon name — what the player is holding",
+       "Armor bar — the player's current armor",
+       "Health bar — the player's current health",
+       "Visible check",
+       "Max distance — players beyond this range are not shown"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP ARC",
+      "en": "ARC ESP"
+     },
+     "items": {
+      "ru": [
+       "Уязвимые точки — где у каждого юнита ARC слабые места",
+       "Название — тип юнита ARC",
+       "Дистанция — расстояние до юнита в метрах",
+       "Уровень угрозы — насколько опасен юнит, чтобы решить, вступать в бой или обойти",
+       "Стрелки за экраном — указывают на юниты вне поля зрения",
+       "Фильтр по типу — показывать только выбранные типы ARC",
+       "Макс. дистанция — дальше этого расстояния юниты не показываются"
+      ],
+      "en": [
+       "Weak points — where each ARC unit's weak spots are",
+       "Name — the ARC unit type",
+       "Distance — how far the unit is, in meters",
+       "Threat level — how dangerous the unit is, to decide whether to fight or avoid it",
+       "OOF arrows — point to units outside your view",
+       "Type filter — show only chosen ARC unit types",
+       "Max distance — units beyond this range are not shown"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP мира",
+      "en": "World ESP"
+     },
+     "items": {
+      "ru": [
+       "Трупы ARC и игроков — тела убитых юнитов и игроков сквозь стены",
+       "Точки эвакуации — где находятся выходы с карты",
+       "Предметы — подбираемые вещи сквозь стены",
+       "Контейнеры — где стоят контейнеры с лутом",
+       "Материалы — где лежит сырьё для разбора",
+       "Переносимые объекты — тела, ящики и другое, что можно нести",
+       "Мины — где установлены мины",
+       "Двери — где двери и в каком они состоянии",
+       "Название — подпись объекта",
+       "Дистанция — расстояние до объекта в метрах",
+       "Состояние — заперт, открыт или активен",
+       "Скрывать отключённые — не показывать неработающие объекты",
+       "Фильтры по типу — показывать только выбранные типы объектов",
+       "Стрелки за экраном — указывают на объекты вне поля зрения",
+       "Макс. дистанция — дальше этого расстояния объекты не показываются"
+      ],
+      "en": [
+       "ARC/player corpses — bodies of killed units and players through walls",
+       "Extraction points — where the map exits are",
+       "Pickup ESP — items you can pick up, through walls",
+       "Containers — where loot containers are",
+       "Salvage — where salvageable materials are",
+       "Carry objects — bodies, crates and other things you can carry",
+       "Mines — where mines are placed",
+       "Doors — where doors are and their state",
+       "Name — the object's label",
+       "Distance — how far the object is, in meters",
+       "State — locked, open or active",
+       "Ignore disabled — hides objects that are not working",
+       "Type filters — show only chosen object types",
+       "OOF arrows — point to objects outside your view",
+       "Max distance — objects beyond this range are not shown"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Чамсы",
+      "en": "Chams"
+     },
+     "items": {
+      "ru": [
+       "Чамсы игроков — цветные модели противников сквозь стены",
+       "Чамсы ARC — цветной просвечивающий материал на юнитах ARC",
+       "Чамсы на себя — чамсы на своей модели"
+      ],
+      "en": [
+       "Player chams — coloured enemy models through walls",
+       "ARC chams — a coloured see-through material on ARC units",
+       "Self chams — chams on your own model"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее",
+      "en": "Misc"
+     },
+     "items": {
+      "ru": [
+       "Смена FOV — обзор камеры шире стандартного предела, не путать с FOV аима",
+       "Зум камеры — приближение и отдаление сверх обычных пределов",
+       "Full Bright — без теней и тёмных зон, сцена освещена равномерно",
+       "Яркость фонарика — насколько ярко светит фонарик",
+       "Цвет фонарика — свой цвет луча",
+       "Расходники на расстоянии — использование расходников с увеличенной дистанции",
+       "Поднятие на расстоянии — поднимать союзников с увеличенной дистанции",
+       "Свой прицел — собственный стиль перекрестия поверх игры",
+       "Размер прицела — насколько крупным рисуется перекрестие",
+       "Панель статуса — небольшое окно с включёнными функциями",
+       "Размер шрифта статуса — размер текста на панели статуса",
+       "Режим боя — по клавише скрывает ESP мира, чтобы экран был чистым",
+       "Клавиша отключения — мгновенно выключает функции",
+       "Конфиги — сохранение, загрузка и удаление настроек"
+      ],
+      "en": [
+       "FOV changer — camera field of view beyond the default limit, not the aimbot FOV",
+       "Camera zoom — zoom in and out beyond the normal limits",
+       "Full bright — no shadows or dark areas, the scene is lit evenly",
+       "Flashlight brightness — how bright the flashlight is",
+       "Flashlight colour — your own beam colour",
+       "Long distance consumable — use consumables from an extended range",
+       "Long distance revive — revive teammates from an extended range",
+       "Custom crosshair — your own crosshair style over the game",
+       "Crosshair size — how large the crosshair is drawn",
+       "Status overlay — a small panel with the active features",
+       "Status font size — text size on the status overlay",
+       "Combat mode — a hotkey hides world ESP so the screen stays clean",
+       "Disable hotkey — turns features off instantly",
+       "Config system — save, load and delete settings"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -1098,14 +1639,227 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11 (1909–26H2)"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "ОЗУ",
+      "от 16 ГБ"
+     ],
+     [
+      "Виртуализация",
+      "SVM/VT-x включена в BIOS"
+     ],
+     [
+      "Hyper-V",
+      "выключен на AMD, включён на Intel"
+     ],
+     [
+      "BIOS и диск",
+      "на Intel — UEFI и GPT"
+     ],
+     [
+      "Secure Boot",
+      "выключен"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11 (1909–26H2)"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "RAM",
+      "16 GB or more"
+     ],
+     [
+      "Virtualization",
+      "SVM/VT-x enabled in BIOS"
+     ],
+     [
+      "Hyper-V",
+      "off on AMD, on on Intel"
+     ],
+     [
+      "BIOS and disk",
+      "on Intel: UEFI and GPT"
+     ],
+     [
+      "Secure Boot",
+      "off"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Аимбот — включение и клавиша наведения",
+       "Тип аима — Mouse (через мышь) или Memory (через память игры)",
+       "Плавность — насколько мягко прицел доводится до цели (ползунок)",
+       "Отрисовка FOV — круг зоны аима на экране",
+       "Радиус FOV — радиус, в котором аим ищет цель (ползунок)",
+       "Предикт — упреждение по движущейся цели",
+       "Точка предикта — точка, куда аим целится с упреждением",
+       "Линия до цели — линия к текущей цели",
+       "Фиксация цели — аим не переключается с выбранной цели",
+       "Проверка видимости — аим только по видимым целям",
+       "Аим по сбитым — наводится и на сбитых с ног игроков",
+       "Макс. дистанция аима — предел дальности целей (ползунок)",
+       "Кости цели — в какие части тела целиться",
+       "Аим по дронам — наведение на дронов, своя макс. дистанция (ползунок)",
+       "Аим по уязвимым местам — наведение на слабые точки (WeakSpot)"
+      ],
+      "en": [
+       "Aimbot — on/off and aim key",
+       "Aim type — Mouse (via the mouse) or Memory (via game memory)",
+       "Smooth — how softly the crosshair moves onto the target (slider)",
+       "Draw FOV — draws the aimbot circle on screen",
+       "FOV radius — the radius in which the aimbot looks for a target (slider)",
+       "Prediction — aims ahead of a moving target",
+       "Prediction dot — a dot at the predicted aim point",
+       "Target line — a line to the current target",
+       "Target lock — stays on the chosen target",
+       "Vischeck — aims only at visible targets",
+       "Aim knocked — also aims at knocked-down players",
+       "Max aim distance — distance limit for targets (slider)",
+       "Target bones — which body parts to aim at",
+       "Drone aim — aims at drones, with its own max distance (slider)",
+       "WeakSpot aim — aims at weak spots"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Визуал",
+      "en": "Visuals"
+     },
+     "items": {
+      "ru": [
+       "Имя — ник игрока (цвета для видимых и невидимых)",
+       "Бокс — рамка вокруг игрока (цвета для видимых и невидимых)",
+       "Скелет — линии костей модели (цвета для видимых и невидимых)",
+       "Отряд — метка отряда игрока (цвета для видимых и невидимых)",
+       "Дистанция — расстояние до игрока (цвета для видимых и невидимых)",
+       "Оружие — оружие в руках игрока",
+       "Здоровье — уровень здоровья игрока",
+       "Броня — уровень брони игрока",
+       "Показ сбитых — отображение сбитых с ног игроков",
+       "Макс. дистанция — дальность отрисовки ESP (ползунок)",
+       "Стрелки — указатели на игроков за пределами экрана, дальность ползунком",
+       "Радар — мини-радар на экране; масштаб и макс. дальность показа ползунками",
+       "Боевой режим — включается клавишей; для каждого объекта мира можно выбрать, показывать ли его в этом режиме"
+      ],
+      "en": [
+       "Name — the player's nickname (visible and invisible colour)",
+       "Box — a frame around the player (visible and invisible colour)",
+       "Skeleton — the model's bone lines (visible and invisible colour)",
+       "Squad — the player's squad marker (visible and invisible colour)",
+       "Distance — distance to the player (visible and invisible colour)",
+       "Weapon — the weapon in the player's hands",
+       "Health — the player's health",
+       "Armor — the player's armour",
+       "Show knocked — shows knocked-down players",
+       "Max distance — ESP draw range (slider)",
+       "Arrows — pointers to players outside the screen, range by slider",
+       "Radar — an on-screen radar; scale and max show distance by sliders",
+       "Battle mode — toggled by key; for each world object you choose whether it stays visible in this mode"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее",
+      "en": "Misc"
+     },
+     "items": {
+      "ru": [
+       "Мгновенное попадание — пуля долетает до цели мгновенно",
+       "Ускоренные анимации — ускорение анимаций персонажа, скорость ползунком",
+       "Локальный анти-аим",
+       "Смена фонарика",
+       "Компенсация разброса — уменьшает разброс оружия"
+      ],
+      "en": [
+       "Instant hit — bullets reach the target instantly",
+       "Faster animations — speeds up animations, speed by slider",
+       "Local anti-aim",
+       "Flashlight changer",
+       "Spread compensation — compensates weapon spread"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Мир и лут",
+      "en": "World and loot"
+     },
+     "items": {
+      "ru": [
+       "Ящики — ящики с лутом на карте",
+       "Дроны — дроны на карте, можно включить иконку",
+       "Ловушки — ловушки на карте",
+       "Выпавшие предметы — предметы, лежащие на земле",
+       "Трупы — тела убитых",
+       "Утиль — объекты для разбора (Salvage)",
+       "Переносимые объекты — предметы, которые можно нести (Carryable)",
+       "Станции снабжения — точки снабжения на карте",
+       "Настройка каждого объекта — точка, название, цвет, дистанция, ограничение дальности с макс. дистанцией (ползунок) и показ в боевом режиме"
+      ],
+      "en": [
+       "Crates — loot crates on the map",
+       "Drones — drones on the map, with an optional icon",
+       "Traps — traps on the map",
+       "Dropped items — items lying on the ground",
+       "Corpse — dead bodies",
+       "Salvage — salvageable objects",
+       "Carryable — objects you can carry",
+       "Supply station — supply stations on the map",
+       "Per-object settings — dot, name, colour, distance, distance limit with max distance (slider) and show in battle mode, set separately for each object"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Меню и конфиги",
+      "en": "Menu and configs"
+     },
+     "items": {
+      "ru": [
+       "Конфиги — сохранение, загрузка, удаление и обмен настройками",
+       "Язык — английский, русский или китайский",
+       "Перевод названий лута — названия предметов на выбранном языке",
+       "Размер шрифта — размер текста оверлея",
+       "FPS оверлея — частота кадров оверлея (ползунок)"
+      ],
+      "en": [
+       "Configs — save, load, delete and share",
+       "Language — English, Russian or Chinese",
+       "Translate loot names — loot names in the chosen language",
+       "Font size — size of the overlay text",
+       "Overlay FPS — the overlay frame rate (slider)"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -1233,14 +1987,273 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Клиент игры",
+      "Steam"
+     ],
+     [
+      "Режим окна",
+      "без рамки, оконный"
+     ],
+     [
+      "Спуфер",
+      "не входит"
+     ],
+     [
+      "Флешка",
+      "не нужна"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Game client",
+      "Steam"
+     ],
+     [
+      "Window mode",
+      "borderless, windowed"
+     ],
+     [
+      "Spoofer",
+      "not included"
+     ],
+     [
+      "USB drive",
+      "not needed"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Клавиши и режим — две клавиши активации; режим: всегда или при удержании",
+       "Тип аимбота — векторный, телепорт пули или скрытый",
+       "Цели — боты, союзники",
+       "Тип выбора кости — выбранная, ближайшая или случайная кость",
+       "Выбранные кости — голова, шея, тело, таз и другие",
+       "Проверка видимости — аим берёт только видимые цели",
+       "Зона захвата — размер; границу и фон зоны можно показывать на экране",
+       "Плавность наводки — насколько мягко прицел доводится до цели",
+       "Максимальная дистанция — дальше неё аим цели не берёт"
+      ],
+      "en": [
+       "Keybinds and mode — first and second keybind; mode: always or on hold",
+       "Aim type — memory, bullet TP or silent",
+       "Targets — bots, teammates",
+       "Find bone type — selected, closest or random bone",
+       "Bones selection — head, neck, body, pelvis and more",
+       "Visibility check — the aimbot only takes visible targets",
+       "FOV — size of the capture zone; its border and background can be drawn on screen",
+       "Smoothness — how softly the crosshair moves onto the target",
+       "Max distance — targets beyond it are ignored"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP игроков и ботов",
+      "en": "Players and bots ESP"
+     },
+     "items": {
+      "ru": [
+       "Рамка — обычная или угловая",
+       "Заливка рамки — однотонная или градиент",
+       "Скелет — линии костей модели; круг головы, заливка круга головы, толщина",
+       "Линия взгляда — куда смотрит цель; начальный и конечный цвет, длина",
+       "Линия до врага — сверху, снизу или из центра экрана",
+       "Полоска здоровья — однотонная, по здоровью или градиент",
+       "Никнейм — имя игрока",
+       "Дистанция — расстояние до цели",
+       "Предпросмотр ESP — как будет выглядеть ESP с текущими настройками",
+       "Показ ботов — отрисовка ботов",
+       "Показ союзников — отрисовка своих",
+       "Проверка видимости — свои цвета для видимых и невидимых игроков и ботов",
+       "Прозрачность ботов — боты рисуются бледнее",
+       "Максимальная дистанция — дальше неё цели не отрисовываются"
+      ],
+      "en": [
+       "Bounding box — box or corner",
+       "Fill box — static or gradient",
+       "Skeleton — the model's bone lines; head circle, filled head circle, thickness",
+       "View line — where the target is looking; start colour, end colour, length",
+       "Line to enemy — from the top, bottom or center of the screen",
+       "Health bar — static, health-based or gradient",
+       "Name — the player's name",
+       "Distance — distance to the target",
+       "ESP preview — how the ESP looks with the current settings",
+       "Draw BOTs — show bots",
+       "Draw teammates — show your teammates",
+       "Visibility check — separate colours for visible and invisible players and AI",
+       "Bot transparency — bots are drawn fainter",
+       "Max distance — targets beyond it are not drawn"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP предметов",
+      "en": "Items ESP"
+     },
+     "items": {
+      "ru": [
+       "Количество — показ числа предметов",
+       "Дистанция — расстояние до предмета",
+       "Объекты — трупы, УАЗ-67, аирдроп, аномалии и другие",
+       "Контейнеры — оружейные, военные, медицинские, промышленные ящики и другие",
+       "Скрывать обысканные — уже обысканные контейнеры не показываются",
+       "Предметы — оружие, боеприпасы, медикаменты, снаряжение и другие",
+       "Максимальная дистанция — дальше неё предметы не отрисовываются",
+       "Вид предметов — текст, картинка или текст и картинка",
+       "Картинка — тип (силуэт или изображение), размер, непрозрачность, обводка: форма, стиль, толщина"
+      ],
+      "en": [
+       "Show count — shows the item count",
+       "Show distance — distance to the item",
+       "Objects — corpses, UAZ-67, airdrop, anomalies and more",
+       "Containers — weapon crates, military crates, medical crates, industrial and more",
+       "Hide looted — already looted containers are hidden",
+       "Items — weapons, ammunition, medicines, equipment and more",
+       "Max distance — items beyond it are not drawn",
+       "Item style — text, picture or text + picture",
+       "Picture — source (silhouette or image), size, opacity, outline: shape, style, thickness"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее",
+      "en": "Misc"
+     },
+     "items": {
+      "ru": [
+       "Нет отдачи — оружие не уводит при стрельбе",
+       "Нет разброса — пули летят точно в прицел",
+       "Нет тряски — прицел не покачивается",
+       "Показать количество патронов"
+      ],
+      "en": [
+       "No recoil — the weapon does not kick when firing",
+       "No spread — bullets go exactly where you aim",
+       "No sway — the sight does not sway",
+       "Show ammo count"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Радар",
+      "en": "Radar"
+     },
+     "items": {
+      "ru": [
+       "Радар — мини-карта с метками: игроки, союзники, ИИ, предметы",
+       "Кольца дистанции — круги расстояния на радаре",
+       "Сектор обзора — конус направления взгляда на радаре",
+       "Масштаб маркеров по дистанции — размер метки зависит от расстояния",
+       "Размер, масштаб и прозрачность — вид радара на экране",
+       "Максимальная дистанция — дальше неё цели на радаре не показываются",
+       "Маркер на краю радара — цели за пределами радиуса показываются на краю"
+      ],
+      "en": [
+       "Radar — a mini-map with markers: players, teammates, AI, items",
+       "Distance rings — range circles on the radar",
+       "FOV cone — the view cone on the radar",
+       "Scale by distance — marker size depends on distance",
+       "Size, zoom and transparency — how the radar looks on screen",
+       "Max distance — targets beyond it are not shown on the radar",
+       "Show on rim — targets outside the radius are shown on the rim"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Индикаторы вне экрана",
+      "en": "Off-screen indicators"
+     },
+     "items": {
+      "ru": [
+       "Индикаторы вне экрана — указывают на игроков и ботов за краем экрана; дистанция, радиус, размер"
+      ],
+      "en": [
+       "Off-screen indicators — point to players and bots beyond the screen edge; distance, range, size"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Настройки меню",
+      "en": "Menu settings"
+     },
+     "items": {
+      "ru": [
+       "Клавиша меню — открывает и закрывает меню",
+       "Клавиша выгрузки — выгружает чит из игры",
+       "Прицел — отрисовка прицела на экране",
+       "Масштаб DPI — размер интерфейса",
+       "Вертикальная синхронизация — VSync для отрисовки",
+       "Ограничение FPS — лимит частоты кадров"
+      ],
+      "en": [
+       "Menu key — opens and closes the menu",
+       "Unload key — unloads the cheat from the game",
+       "Crosshair — draws a crosshair on screen",
+       "DPI scale — interface size",
+       "VSync — vertical sync for rendering",
+       "FPS limit — caps the frame rate"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Конфиги",
+      "en": "Configs"
+     },
+     "items": {
+      "ru": [
+       "Конфиги — создание, удаление, загрузка и сохранение",
+       "Поделиться — обмен конфигом"
+      ],
+      "en": [
+       "Configs — create, delete, load and save",
+       "Share — share a config"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -1414,14 +2427,299 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11 (21H2–26H2)"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Клиент игры",
+      "лаунчер игры или Steam"
+     ],
+     [
+      "Режим окна",
+      "оконный"
+     ],
+     [
+      "Спуфер",
+      "не входит"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11 (21H2–26H2)"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Game client",
+      "game launcher or Steam"
+     ],
+     [
+      "Window mode",
+      "windowed"
+     ],
+     [
+      "Spoofer",
+      "not included"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "ESP",
+      "en": "ESP"
+     },
+     "items": {
+      "ru": [
+       "Игроки — игроки и дистанция до них; максимальная дистанция, скрытие своей группы/гильдии, отдельные цвета союзников и врагов",
+       "Мобы — максимальная дистанция и цвет",
+       "Сундуки с добычей — название, дистанция и редкость (необычный, редкий, эпический, легендарный); скрытие пустых, цвет, максимальная дистанция",
+       "Выпавшая добыча — название и дистанция; цвет, максимальная дистанция",
+       "Рыбные места — дистанция, цвет, максимальная дистанция",
+       "Виспы — дистанция и фильтр: соло, дуо, группа; максимальная дистанция",
+       "Подземелья — случайные, осквернённые, Хеллгейты и Туманы; цвет по типу, дистанция, максимальная дистанция",
+       "Следы охоты — дистанция, цвет, максимальная дистанция",
+       "Кристальные боссы — дистанция и тир; цвет, максимальная дистанция",
+       "Ящики контрабандистов — дистанция, цвет, максимальная дистанция",
+       "Контрабандисты в клетках — дистанция; скрытие открытых, цвет, максимальная дистанция",
+       "Мобы у сундуков — дистанция, цвет, максимальная дистанция",
+       "События — дистанция, цвет, максимальная дистанция",
+       "Радиус агро — круговой оверлей на земле",
+       "ESP предметов и заклинаний — экипировка, заклинания и перезарядки игроков; размер и позиция иконок, смещение X/Y"
+      ],
+      "en": [
+       "Players — players and the distance to them; max distance, hide party/guild, friendly color and enemy color",
+       "Mobs — max distance and color",
+       "Loot chests — name, distance and rarity (Uncommon / Rare / Epic / Legendary); hide empty, color, max distance",
+       "Loot drops — name and distance; color, max distance",
+       "Fishing zones — distance, color, max distance",
+       "Wisps — distance and a filter: Solo / Duo / Party; max distance",
+       "Dungeons — random, corrupted, Hellgate and Mists; color per type, distance, max distance",
+       "Hunt tracks — distance, color, max distance",
+       "Crystal bosses — distance and tier; color, max distance",
+       "Smuggler crates — distance, color, max distance",
+       "Caged smugglers — distance; hide open ones, color, max distance",
+       "Chest mobs — distance, color, max distance",
+       "Events — distance, color, max distance",
+       "Aggro radius — circle overlay on the ground",
+       "Item / spell ESP — player equipment, player spells and cooldowns; icon size and position, offset X / Y"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Ресурсы",
+      "en": "Resources"
+     },
+     "items": {
+      "ru": [
+       "Дерево — узлы и ресурсные мобы; диапазон тиров от 1 до 8, тир с зачарованием, заряды, дистанция; скрытие истощённых, цвет, максимальная дистанция",
+       "Волокно — узлы и ресурсные мобы; диапазон тиров от 1 до 8, тир с зачарованием, заряды, дистанция; скрытие истощённых, цвет, максимальная дистанция",
+       "Руда — узлы и ресурсные мобы; диапазон тиров от 1 до 8, тир с зачарованием, заряды, дистанция; скрытие истощённых, цвет, максимальная дистанция",
+       "Камень — узлы и ресурсные мобы; диапазон тиров от 1 до 8, тир с зачарованием, заряды, дистанция; скрытие истощённых, цвет, максимальная дистанция",
+       "Шкуры — только ресурсные мобы; диапазон тиров от 1 до 8, тир с зачарованием, заряды, дистанция; скрытие истощённых, цвет, максимальная дистанция"
+      ],
+      "en": [
+       "Wood — nodes + resource mobs; min / max tier (1-8), tier+enchant, charges, distance; hide depleted, color, max distance",
+       "Fiber — nodes + resource mobs; min / max tier (1-8), tier+enchant, charges, distance; hide depleted, color, max distance",
+       "Ore — nodes + resource mobs; min / max tier (1-8), tier+enchant, charges, distance; hide depleted, color, max distance",
+       "Rock — nodes + resource mobs; min / max tier (1-8), tier+enchant, charges, distance; hide depleted, color, max distance",
+       "Hide — resource mobs only; min / max tier (1-8), tier+enchant, charges, distance; hide depleted, color, max distance"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Порталы",
+      "en": "Portals"
+     },
+     "items": {
+      "ru": [
+       "ESP порталов — дистанция и количество слотов; цвет, максимальная дистанция",
+       "AVA-карта — интерактивная карта порталов: список порталов с сортировкой по дистанции, карта зоны с маркерами, количество сундуков (большая группа / Авалонские), иконки подземелий, поиск по названию зоны",
+       "Все зоны — полный каталог из 400 зон: таблица «зона / тир / сундуки / ресурсы», поиск по названию зоны"
+      ],
+      "en": [
+       "Portal ESP — distance and slots; color, max distance",
+       "AVA map — interactive portal map: portal list (sorted by distance), zone map with markers, chest count (Big Group / Avalonian), dungeon icons, zone name search",
+       "All zones — full catalog (400 zones): a Zone / Tier / Chests / Resources table, zone name search"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Автозащита",
+      "en": "Auto Def"
+     },
+     "items": {
+      "ru": [
+       "Автозащита — включение и горячая клавиша переключения; приоритет: сначала фласка или сначала защита",
+       "Зелье — выбор фласки (HP, мана, защита, очищение); порог HP, порог маны, падение HP в %; очищение от стана, рута, сайленса и замедления",
+       "Cleric Cowl (шлем) — порог HP и активация при стане; своя клавиша",
+       "Mist Caller Hood (шлем) — порог HP; своя клавиша",
+       "Guardian Helmet (шлем) — обнаружение DoT на себе, обнаружение союзников и порог HP союзника; своя клавиша",
+       "Graveguard Helmet (шлем) — порог HP союзника, автоматический выбор цели; своя клавиша",
+       "Soldier Helmet (шлем) — порог HP; своя клавиша",
+       "Cleric Robe (броня) — порог HP; своя клавиша",
+       "Arbiter Robe (броня) — минимум союзников с низким HP, порог HP, можно учитывать себя; своя клавиша",
+       "Astral Q (оружие) — порог HP союзника, можно учитывать себя, автоматический выбор цели; своя клавиша",
+       "Astral W (оружие) — минимум союзников под контролем, можно учитывать себя; своя клавиша",
+       "Astral Q+W (оружие) — все настройки Q и W вместе"
+      ],
+      "en": [
+       "Auto Def — on/off with a toggle hotkey; priority: flask first or defense first",
+       "Potion — flask selection (HP / Mana / Def / Cleanse); HP threshold, mana threshold, HP drop %; cleanse triggers: stun, root, silence, slow",
+       "Cleric Cowl (helmet) — HP threshold, activate on stun; key bind",
+       "Mist Caller Hood (helmet) — HP threshold; key bind",
+       "Guardian Helmet (helmet) — self DoT detection, ally detection, ally HP threshold; key bind",
+       "Graveguard Helmet (helmet) — ally HP threshold, auto target selection; key bind",
+       "Soldier Helmet (helmet) — HP threshold; key bind",
+       "Cleric Robe (armor) — HP threshold; key bind",
+       "Arbiter Robe (armor) — min allies with low HP, HP threshold, include self; key bind",
+       "Astral Q (weapon) — ally HP threshold, include self, auto target selection; key bind",
+       "Astral W (weapon) — min CC allies, include self; key bind",
+       "Astral Q+W (weapon) — all Q + W settings"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Бой и авто PvP",
+      "en": "Combat and Auto PvP"
+     },
+     "items": {
+      "ru": [
+       "Авто PvP — режим: автоматически по отмеченной цели под контролем или по горячей клавише; клавиши запуска и остановки (паники), максимальная дистанция",
+       "Отметка цели — выбор метки от 1 до 9",
+       "Требовать жёсткий контроль — каст только по цели под жёстким контролем",
+       "Быстрый каст — режим подтверждения каста: авто, всегда или никогда",
+       "Автоматический выбор цели",
+       "Автоатака после каста",
+       "Внутренний кастинг",
+       "Назначение клавиш — Q, W, E, нагрудник, шлем, автоатака",
+       "Поддерживаемое оружие — Hellfire Hands, Spiked Gauntlets, Soulscythe, Mistpiercer, Longbow, Energy Shaper, Big Frost, Dawnsong, Permafrost Prism, Snow Staff, Rot Staff",
+       "Условия каста — только по отмеченным целям и только если цель в радиусе заклинания",
+       "SpeedCaster — поддержка нагрудника SpeedCaster",
+       "Мультикаст — поддержка мультикаста и повторного каста",
+       "Наземные заклинания — наведение заклинаний по земле",
+       "Заклинания по цели — наведение заклинаний на объект-цель",
+       "Каст при Alt+Tab — внутреннее выполнение заклинаний, когда окно игры не в фокусе",
+       "Автоубийство мобов — убивает мобов, которые сбивают с маунта на маршруте, мешают сбору ресурсов или рыбалке; внутренний бой",
+       "Мобы рядом с целью — бить только мобов рядом с текущим ресурсом или рыбой и враждебных мобов рядом с выбранным ресурсом",
+       "Только мобы со шкурами — убивать только мобов, с которых добываются шкуры",
+       "Пропускать после нокдауна",
+       "Возврат на маршрут — после убийства моба",
+       "Автоеда",
+       "Ротация Q / W / E — способности применяются по очереди",
+       "Проверка цели и очистка мёртвых целей"
+      ],
+      "en": [
+       "Auto PvP — mode: auto on marked CC or hotkey; trigger hotkey and stop / panic hotkey, max distance",
+       "Mark selection — choose a mark from 1 to 9",
+       "Require hard CC — casts only on a target under hard CC",
+       "Quick cast — cast confirm mode: Auto / Always / Never",
+       "Auto target selection",
+       "Auto attack after cast",
+       "Internal casting",
+       "Key binds — Q, W, E, chest, head and auto attack keys",
+       "Supported weapons — Hellfire Hands, Spiked Gauntlets, Soulscythe, Mistpiercer, Longbow, Energy Shaper, Big Frost, Dawnsong, Permafrost Prism, Snow Staff, Rot Staff",
+       "Cast conditions — cast only on marked targets and only if spell range reaches the target",
+       "SpeedCaster — SpeedCaster chest support",
+       "Multi-cast — multi-cast / recast support",
+       "Ground spells — ground spell targeting",
+       "Target spells — target-object spell targeting",
+       "Cast in Alt+Tab — internal spell execution while the game window is out of focus",
+       "Auto kill mobs — kills mobs that dismount you on a route or interrupt gathering or fishing; internal combat",
+       "Mobs near the target — kill mobs near the current resource / fish target only, and hostile mobs near the selected resource",
+       "Only hide mobs — kill only mobs that give hides",
+       "Skip after knockdown",
+       "Return to route — after a kill",
+       "Auto eat",
+       "Q / W / E rotation — abilities are used in turn",
+       "Target validation and dead target cleanup"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Боты",
+      "en": "Bots"
+     },
+     "items": {
+      "ru": [
+       "Автомаршрут — запись маршрута и показ его на экране; радиус точки маршрута",
+       "Автодвижение — по маршруту со стартом, паузой и стопом; можно двигаться ЛКМ",
+       "Транспортировка",
+       "Сохранённые маршруты — использовать, переименовать, удалить",
+       "Автосбор — радиус сбора, фильтр ресурсов через ESP; пропуск опасных мобов, возврат на маршрут, блокировка застрявшего ресурса, автоеда",
+       "Авторыбалка на маршруте — рыбалка по маршруту, обнаружение рыбы на 17 м",
+       "Автозаброс, автоподсечка и автовытягивание — с автоповтором",
+       "Облов точки — облавливать всю точку, переходить к следующей и возвращаться на маршрут после рыбалки",
+       "Транспортный бот — из города или в город: банк отправления, перемещение между городами, банк назначения; старт только из банка, калибровка банка"
+      ],
+      "en": [
+       "Auto route — record a route and show it on screen; waypoint radius",
+       "Auto movement — along the route with start / pause and stop; can use LMB for movement",
+       "Transport",
+       "Saved routes — use, rename, delete",
+       "Auto gather — gather radius, resource filter via ESP; skips dangerous mobs, returns to the route, blocks a stuck resource, auto eat",
+       "Auto fishing on route — fish along the route, fish detection at 17 m",
+       "Auto cast, auto hook and auto reel — with auto repeat",
+       "Fish entire spot — fish out the whole spot, move to the next spot and return to the route after fishing",
+       "Transport bot — from / to city: departure bank, travel between cities, destination bank; start from bank only, bank calibration"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее",
+      "en": "Misc"
+     },
+     "items": {
+      "ru": [
+       "Камера — максимальный зум",
+       "Боевой режим — скрывает весь ESP, кроме игроков; переключается клавишей",
+       "Автоотклонение — автоматически отклоняет приглашения в группу",
+       "Городская перегрузка — отключает отображение игроков в городе",
+       "Удаление тумана — туман убирается автоматически",
+       "Оповещение об игроках — дистанция обнаружения, длительность, цвет",
+       "Радар — дальность, размер, масштаб иконок; ориентация относительно камеры, фиксация позиции",
+       "Автолут — сетка, ряды, смещение X/Y, задержка"
+      ],
+      "en": [
+       "Camera — max zoom",
+       "Combat mode — hides all ESP except players; toggle key",
+       "Auto decline — auto declines party invites",
+       "City overload — disables player rendering in cities",
+       "Fog removal — fog is removed automatically",
+       "Player alert — detection distance, duration, color",
+       "Radar — range, size, icon scale; camera relative, lock position",
+       "Autoloot — grid display, rows, offset X/Y, delay"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -1853,14 +3151,207 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11 (все версии)"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Клиент игры",
+      "Steam"
+     ],
+     [
+      "Режим окна",
+      "оконный, без рамки"
+     ],
+     [
+      "Спуфер",
+      "не входит"
+     ],
+     [
+      "Флешка",
+      "не нужна"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11 (all builds)"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Game client",
+      "Steam"
+     ],
+     [
+      "Window mode",
+      "windowed, borderless"
+     ],
+     [
+      "Spoofer",
+      "not included"
+     ],
+     [
+      "USB drive",
+      "not needed"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Field of View — угол зоны, внутри которой аимбот будет захватывать цель",
+       "Smooth — плавность наведения",
+       "Hitbox — выбор части тела, куда будет наводиться аимбот (голова, корпус и т.д.)",
+       "Bone Mode — способ выбора конкретной кости модели для наведения",
+       "Visible Check — аимбот работает только по видимым целям",
+       "Max Distance — максимальная дистанция, на которой аимбот будет активен",
+       "Prediction — упреждение движения и полёта пули",
+       "Recoil Control — компенсация отдачи оружия",
+       "Humanize — делает движения менее «роботизированными»",
+       "Jitter — микродвижения, чтобы скрыть автоприцеливание",
+       "Deadzones — зоны, в которых аимбот не работает",
+       "Reaction Min / Max — задержка реакции аимбота",
+       "Max Speed — максимальная скорость наведения"
+      ],
+      "en": [
+       "Field of View — the angle of the area within which the aimbot will lock onto a target",
+       "Smooth — aiming smoothness",
+       "Hitbox — selection of the body part the aimbot targets (head, torso, etc.)",
+       "Bone Mode — method for selecting the specific model bone to target",
+       "Visible Check — the aimbot targets only visible enemies",
+       "Max Distance — the maximum distance at which the aimbot remains active",
+       "Prediction — compensation for movement and bullet travel time",
+       "Recoil Control — weapon recoil compensation",
+       "Humanize — makes movements less \"robotic\"",
+       "Jitter — micro-movements to mask the auto-aiming",
+       "Deadzones — zones where the aimbot does not function",
+       "Reaction Min / Max — aimbot reaction delay",
+       "Max Speed — maximum aiming speed"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Визуал",
+      "en": "Visuals"
+     },
+     "items": {
+      "ru": [
+       "Box — рисует коробку вокруг игрока",
+       "Legend Name — показывает легенду противника",
+       "Player Name — показывает никнейм",
+       "Skeleton — рисует скелет модели",
+       "Distance — показывает расстояние до цели",
+       "Snapline — линия от игрока к цели",
+       "Weapon — показывает оружие противника",
+       "Offscreen Arrows — стрелки, указывающие на врагов вне экрана",
+       "Health — отображение здоровья",
+       "Glow — подсветка модели"
+      ],
+      "en": [
+       "Box — draws a box around the player",
+       "Legend Name — shows the opponent's Legend name",
+       "Player Name — shows the nickname",
+       "Skeleton — draws the model's skeleton",
+       "Distance — shows the distance to the target",
+       "Snapline — a line from the player to the target",
+       "Weapon — shows the opponent's weapon",
+       "Offscreen Arrows — arrows pointing to enemies off-screen",
+       "Health — displays health",
+       "Glow — highlights the model"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Радар",
+      "en": "Radar"
+     },
+     "items": {
+      "ru": [
+       "Draw Outline — добавляет контур вокруг радара",
+       "Draw Background — включает фон под радаром",
+       "Point Style — стиль отображения игроков/объектов на радаре: точки, стрелки, квадраты",
+       "Size — общий размер радара на экране (ширина/высота)",
+       "Max Distance — максимальная дистанция, на которой радар будет показывать цели",
+       "Point Size — размер точек/иконок",
+       "Zoom — масштаб радара: уменьшает или увеличивает отображаемую область"
+      ],
+      "en": [
+       "Draw Outline — adds an outline around the radar",
+       "Draw Background — enables the background behind the radar",
+       "Point Style — display style for players/objects on the radar: dots, arrows, or squares",
+       "Size — overall size of the radar on the screen (width/height)",
+       "Max Distance — maximum distance at which the radar displays targets",
+       "Point Size — size of the dots/icons",
+       "Zoom — radar scale: zooms in or out on the displayed area"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Лут",
+      "en": "Loot"
+     },
+     "items": {
+      "ru": [
+       "Weapons — показывает оружие",
+       "Gear — броня, шлемы, рюкзаки",
+       "Healing — аптечки, шприцы, батарейки",
+       "Ammo — типы боеприпасов",
+       "Attachments — прицелы, магазины, стабилизаторы",
+       "Icon Size — размер отображаемых значков"
+      ],
+      "en": [
+       "Weapons — shows weapons",
+       "Gear — armor, helmets, backpacks",
+       "Healing — medkits, syringes, batteries",
+       "Ammo — ammo types",
+       "Attachments — sights, magazines, stabilizers",
+       "Icon Size — size of displayed icons"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Меню и конфиги",
+      "en": "Menu and configs"
+     },
+     "items": {
+      "ru": [
+       "Config System — создание, удаление, сохранение и загрузка настроек"
+      ],
+      "en": [
+       "Config System — creating, deleting, saving, and loading settings"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -1971,7 +3462,166 @@ window.STORE_DATA = {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Кнопка наводки — горячая клавиша активации аимбота (например, RButton)",
+       "Проверка видимости — работает только по видимым целям",
+       "Пропускать упавших — игнорирует лежащих игроков",
+       "Кость наведения — выбор зоны прицеливания: голова, грудь, бедро",
+       "Радиус работы — угол захвата цели (FOV)",
+       "Скорость наводки — скорость перемещения прицела (1–10)",
+       "Неточность наводки — добавляет искусственный разброс",
+       "Макс. дистанция — максимальная дистанция работы аима (0–600)",
+       "Круг FOV — отрисовывает радиус работы на экране",
+       "Цель наводки — подсвечивает выбранную цель",
+       "Прицел — рисует статический прицел"
+      ],
+      "en": [
+       "Bind key — hotkey for aimbot activation (e.g. RButton)",
+       "Visible check — works only on visible targets",
+       "Ignore knocked — skips knocked/downed players",
+       "Aimbot bone — target hitbox selection: head, chest, pelvis",
+       "Working FOV — target acquisition angle (FOV radius)",
+       "Aimbot speed — aim movement speed (1–10)",
+       "Aimbot inaccuracy — adds artificial spread for legit behavior",
+       "Working distance — maximum aimbot distance (0–600)",
+       "Draw FOV — draws the FOV circle on screen",
+       "Draw target — highlights the current target",
+       "Draw crosshair — draws a static crosshair"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Визуал: игроки",
+      "en": "Visuals: players"
+     },
+     "items": {
+      "ru": [
+       "Бокс — отрисовывает рамку вокруг игрока",
+       "Имя — показывает никнейм игрока",
+       "Здоровье — отображает уровень HP",
+       "Оружие — показывает текущее оружие игрока",
+       "Скелет — рисует каркас модели игрока",
+       "Хитбокс — отображает хитбокс персонажа",
+       "Дистанция — расстояние до игрока; лимит дальности ESP игроков 0–1000 м"
+      ],
+      "en": [
+       "Box — draws a 2D box around the player",
+       "Name — displays the player’s nickname",
+       "Health — shows the HP value or bar",
+       "Weapon — displays the player’s current weapon",
+       "Skeleton — draws the player’s bone structure",
+       "Hitbox — displays the player’s hitbox",
+       "Distance — distance to the player; player ESP range limit 0–1000 m"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Лут",
+      "en": "Loot"
+     },
+     "items": {
+      "ru": [
+       "Оружие — подсвечивает выброшенное оружие",
+       "Патроны — показывает боеприпасы",
+       "Хилки — подсвечивает медицинские предметы",
+       "Экипировка — отображает броню и одежду",
+       "Гранаты — показывает взрывчатые предметы",
+       "Модули — подсвечивает модули и обвесы",
+       "Мин. уровень — фильтр минимального уровня ценности предметов",
+       "Дистанция — расстояние до предмета; радиус ESP предметов 0–1000 м"
+      ],
+      "en": [
+       "Weapons — highlights dropped weapons",
+       "Ammo — shows ammunition",
+       "Heal — highlights medical items",
+       "Equipment — displays armor and clothing",
+       "Grenades — shows explosive items",
+       "Attachments — highlights weapon attachments",
+       "Minimum level — filters loot by minimum rarity level",
+       "Distance — distance to the item; loot ESP radius 0–1000 m"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Визуал: трупы",
+      "en": "Visuals: corpses"
+     },
+     "items": {
+      "ru": [
+       "Трупы — подсвечивает тела игроков",
+       "Дистанция — расстояние до трупа; радиус ESP трупов 0–1000 м"
+      ],
+      "en": [
+       "Corpses — highlights player corpses",
+       "Distance — distance to the corpse; corpse ESP radius 0–1000 m"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Радар",
+      "en": "Radar"
+     },
+     "items": {
+      "ru": [
+       "Показывать игроков — отображает игроков на радаре",
+       "Имя игрока — показывает никнеймы на радаре",
+       "Направление игрока — отображает вектор взгляда",
+       "Дистанция до игрока — показывает расстояние до цели",
+       "Показывать лут — отображает предметы на радаре",
+       "Название лута — показывает название предмета",
+       "Дистанция до лута — расстояние до предмета",
+       "Мин. уровень лута — фильтр ценности предметов",
+       "Размер — размер окна радара (50–250 px)",
+       "Дальность отрисовки — радиус работы радара (50–400 м)"
+      ],
+      "en": [
+       "Show players — displays players on the radar",
+       "Player names — shows player nicknames",
+       "Player direction — displays the view direction",
+       "Player distance — shows the distance to the player",
+       "Show loot — displays loot on the radar",
+       "Loot name — shows the item name",
+       "Loot distance — distance to the loot",
+       "Loot minimum level — filters loot by rarity",
+       "Size — radar window size (50–200 px)",
+       "Draw distance — radar working radius (50–400 m)"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Меню и настройки",
+      "en": "Menu and settings"
+     },
+     "items": {
+      "ru": [
+       "Цвета — свои цвета рамки для видимых, скрытых за препятствием и упавших игроков, цвета скелета, трупов и элементов наводки (FOV, прицел, маркер цели); прозрачность хитбокса 0–255",
+       "Язык — переключение языка интерфейса (English / Русский)",
+       "Клавиша меню — горячая клавиша открытия меню чита",
+       "Клавиша выгрузки — кнопка полной выгрузки чита из игры",
+       "Режим боя — отдельный режим с боевыми настройками, включается своей горячей клавишей"
+      ],
+      "en": [
+       "Colors — box colors for visible, hidden and knocked players, plus skeleton, corpse and aimbot visuals colors (FOV, crosshair, target marker); hitbox transparency 0–255",
+       "Language — interface language (English / Russian)",
+       "Menu key — hotkey to open the menu",
+       "Unload key — key to fully unload the cheat",
+       "Battle mode — a separate combat configuration mode with its own hotkey"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -2115,14 +3765,249 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11 (64-бит, кроме 26H1 и 26H2)"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Клиент игры",
+      "лаунчер игры или Steam"
+     ],
+     [
+      "Спуфер",
+      "не входит, не нужен"
+     ],
+     [
+      "Флешка",
+      "нужна"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11 (64-bit, except 26H1 and 26H2)"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "Game client",
+      "game launcher or Steam"
+     ],
+     [
+      "Spoofer",
+      "not included, not needed"
+     ],
+     [
+      "USB drive",
+      "required"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Общее",
+      "en": "General"
+     },
+     "items": {
+      "ru": [
+       "Веб-радар — открывается в браузере на ПК или смартфоне",
+       "Привязка к аккаунту — ник владельца отображается в шапке",
+       "Язык интерфейса — русский и английский, переключение на лету"
+      ],
+      "en": [
+       "Web radar — opens in a browser on a PC or smartphone",
+       "Account binding — the owner's nickname is shown in the header",
+       "Interface language — Russian and English, switchable on the fly"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Игроки",
+      "en": "Players"
+     },
+     "items": {
+      "ru": [
+       "ЧВК/Скав — позиция, HP, оружие и тип патронов, броня, шлем, дистанция, направление взгляда, ник, команда, уровень",
+       "HP-силуэт — отображается как HUD-оверлей",
+       "Своя линия прицела — куда направлен ваш прицел на карте",
+       "След движения — траектория перемещения"
+      ],
+      "en": [
+       "PMC/Scav — position, HP, weapon and ammo type, armor, helmet, distance, view direction, nickname, team, level",
+       "HP silhouette — shown as a HUD overlay",
+       "Own aim line — where your crosshair points on the map",
+       "Movement trail — the path you have moved along"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ИИ",
+      "en": "AI"
+     },
+     "items": {
+      "ru": [
+       "Боты, «актёры», боссы со свитой и элита — отдельные тумблеры видимости",
+       "Метки на ИИ — бейдж подтипа, дистанция, стрелка направления взгляда",
+       "Трупы ИИ — показываются отдельно от игроков",
+       "Линии прицела боссов и обычных ботов — включаются раздельно",
+       "Цвет подтипа — ЧВК / Дикий / Бот, каждый своим цветом на карте",
+       "Размер маркеров — маркеры ИИ и маркеры трупов регулируются слайдерами"
+      ],
+      "en": [
+       "Bots, \"actors\", bosses with escorts and elites — separate visibility toggles",
+       "AI labels — subtype badge, distance, view direction arrow",
+       "AI corpses — shown separately from players",
+       "Aim lines of bosses and regular bots — toggled separately",
+       "Subtype colour — PMC / Scav / Bot, each in its own colour on the map",
+       "Marker size — AI markers and corpse markers are adjusted with sliders"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Команда",
+      "en": "Team"
+     },
+     "items": {
+      "ru": [
+       "Подсветка союзников — союзники выделены на карте",
+       "Линии между союзниками — визуальные связи команды"
+      ],
+      "en": [
+       "Teammate highlight — allies are highlighted on the map",
+       "Lines between teammates — visual links within the team"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Лут",
+      "en": "Loot"
+     },
+     "items": {
+      "ru": [
+       "Тумблеры лута — общий выключатель плюс раздельные: контейнеры, наземный лут, дефбоксы",
+       "Фильтр по цене — слайдер и ручной ввод в $ (по умолчанию 35 000)",
+       "Подписи — названия контейнеров, названия предметов, цена лута",
+       "HUD ближайшего лута",
+       "Строгий режим — только известный лут, без контейнеров и мусора",
+       "Сундуки трупов ЧВК — с оценкой цены"
+      ],
+      "en": [
+       "Loot toggles — a master switch plus separate ones: containers, ground loot, def boxes",
+       "Price filter — slider and manual input in $ (35,000 by default)",
+       "Labels — container names, item names, loot price",
+       "Nearest loot HUD",
+       "Strict mode — only known loot, without containers and junk",
+       "PMC corpse chests — with an estimated value"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Гранаты и мины",
+      "en": "Grenades and mines"
+     },
+     "items": {
+      "ru": [
+       "Гранаты — отображаются на радаре",
+       "Мины и клейморы — отдельные сигналы на карте"
+      ],
+      "en": [
+       "Grenades — shown on the radar",
+       "Mines and claymores — separate alerts on the map"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Карты",
+      "en": "Maps"
+     },
+     "items": {
+      "ru": [
+       "Автоопределение карты — поддержаны все 6: Ферма, Долина, Нортридж, Арсенал, Телецентр (с разделением по этажам), Аэропорт"
+      ],
+      "en": [
+       "Map auto-detection — all 6 supported: Farm, Valley, Northridge, Armory, TV Station (split by floors), Airport"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Визуал",
+      "en": "Visuals"
+     },
+     "items": {
+      "ru": [
+       "Яркость карты — регулируется слайдером",
+       "Линии и метки — толщина линии прицела, длина штриха и пробела пунктира, длина метки направления настраиваются слайдерами",
+       "Цвета маркеров — полная настройка: маркеры игрока, ботов, союзников, сундуков трупов, гранат, лута, следа движения, подписи цены",
+       "Цвета линий прицела — отдельные для всех 4 линий (своя / ЧВК / ИИ / боссы) и для подтипов ботов"
+      ],
+      "en": [
+       "Map brightness — adjusted with a slider",
+       "Lines and markers — aim line thickness, dash and gap length, direction marker length are set with sliders",
+       "Marker colours — full customisation: player, bots, allies, corpse chests, grenades, loot, movement trail, price labels",
+       "Aim line colours — separate for all 4 lines (own / PMC / AI / bosses) and for bot subtypes"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Меню и конфиги",
+      "en": "Menu and configs"
+     },
+     "items": {
+      "ru": [
+       "Готовые пресеты — Minimal / Medium / Full",
+       "Свои пресеты — сохранение собственных настроек",
+       "Экспорт / импорт — перенос настроек между устройствами",
+       "Reset all — сброс на значения по умолчанию"
+      ],
+      "en": [
+       "Ready-made presets — Minimal / Medium / Full",
+       "Custom presets — save your own settings",
+       "Export / Import — move settings between devices",
+       "Reset all — back to default values"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее",
+      "en": "Misc"
+     },
+     "items": {
+      "ru": [
+       "Мобильная версия — портретная и альбомная раскладка, адаптивные панели",
+       "Обновление в реальном времени — позиции обновляются постоянно, оптимизировано под низкий трафик (актуально для мобильного интернета)",
+       "Форма обратной связи — категория, заголовок и описание уходят напрямую разработчикам",
+       "Не виден на стриме — поверх окна игры ничего не рисуется, радар не попадает в захват стрима"
+      ],
+      "en": [
+       "Mobile version — portrait and landscape layouts, adaptive panels",
+       "Real-time updates — positions update continuously, optimised for low traffic (useful on mobile internet)",
+       "Feedback form — category, title and description go straight to the developers",
+       "Stream-proof — nothing is drawn over the game window, so the radar does not show up in stream capture"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -2234,14 +4119,209 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11 (все версии)"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Клиент игры",
+      "лаунчер игры или Steam"
+     ],
+     [
+      "Режим окна",
+      "оконный, без рамки"
+     ],
+     [
+      "Спуфер",
+      "не входит"
+     ],
+     [
+      "Флешка",
+      "не нужна"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11 (all builds)"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Game client",
+      "game launcher or Steam"
+     ],
+     [
+      "Window mode",
+      "windowed, borderless"
+     ],
+     [
+      "Spoofer",
+      "not included"
+     ],
+     [
+      "USB drive",
+      "not needed"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Визуал",
+      "en": "Visuals"
+     },
+     "items": {
+      "ru": [
+       "Visible Check — изменение цвета ESP в зависимости от того, виден игрок или за стеной",
+       "Box — отображение прямоугольной рамки (бокса) вокруг модели персонажа",
+       "Skeleton — отображение скелета игрока/бота",
+       "Name — отображение никнейма игрока",
+       "Distance — отображение расстояния до цели",
+       "Offscreen Arrows — указатели/стрелочки на экране, показывающие направление на врагов вне поля зрения",
+       "Health — отображение уровня здоровья (HP)",
+       "Level — отображение уровня игрока",
+       "Party — подсвечивание/обозначение сокомандников или групп",
+       "Weapon — отображение оружия, находящегося в руках у противника",
+       "Price — отображение общей стоимости снаряжения противника",
+       "Armor — отображение надетой брони и её состояния"
+      ],
+      "en": [
+       "Visible Check — change ESP color based on whether the player is visible or behind a wall",
+       "Box — display a rectangular frame (box) around the character model",
+       "Skeleton — display the player/bot skeleton",
+       "Name — display the player's nickname",
+       "Distance — display the distance to the target",
+       "Offscreen Arrows — on-screen indicators/arrows showing the direction of enemies outside the field of view",
+       "Health — display health level (HP)",
+       "Level — display player level",
+       "Party — highlight/mark teammates or groups",
+       "Weapon — display the weapon held by the enemy",
+       "Price — display the total value of the enemy's equipment",
+       "Armor — display equipped armor and its condition"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Лут",
+      "en": "Loot"
+     },
+     "items": {
+      "ru": [
+       "Трупы — отображение погибших игроков и ботов",
+       "Bot Corpse — отдельное включение отображения трупов ботов",
+       "Предметы — включение отображения предметов на карте",
+       "Common / Rare / Epic / Legendary / Mythic / Red — фильтрация и подсветка предметов по их ценности/редкости (обычные, редкие, эпические, легендарные, мифические, красные)",
+       "Count — отображение количества предметов в стопке/контейнере",
+       "Max Distance — максимальное расстояние, на котором подсвечивается лут",
+       "Min Price — минимальная стоимость предметов, начиная с которой они будут отображаться (фильтр по цене)",
+       "Font Size — размер шрифта надписей лута"
+      ],
+      "en": [
+       "Corpses — display dead players and bots",
+       "Bot Corpse — toggle display of bot corpses",
+       "Items — toggle display of items on the map",
+       "Common / Rare / Epic / Legendary / Mythic / Red — filter and highlight items based on rarity/value (Common, Rare, Epic, Legendary, Mythic, Red)",
+       "Count — display item quantity in a stack or container",
+       "Max Distance — maximum distance at which loot is highlighted",
+       "Min Price — minimum item value for display (price filter)",
+       "Font Size — font size for loot labels"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Меню и конфиги",
+      "en": "Menu and configs"
+     },
+     "items": {
+      "ru": [
+       "Config System — создание, сохранение, загрузка и удаление конфига",
+       "Export / Import — экспорт и импорт готовых конфигураций",
+       "Watermark — отображение логотипа/водяного знака чита на экране",
+       "Keybind Indicator — отображение панели с назначенными горячими клавишами",
+       "Shadow Text — включение тени у текста меню/ESP для лучшей читаемости",
+       "Battle Mode — режим боя (быстрое отключение лишних элементов интерфейса для чистой картинки)",
+       "Crosshair — отображение кастомного прицела поверх игры",
+       "Menu Key — назначение клавиши для открытия/закрытия меню чита",
+       "DPI Scale — масштабирование размера интерфейса меню"
+      ],
+      "en": [
+       "Config System — create, save, load, and delete configurations",
+       "Export / Import — export and import existing configurations",
+       "Watermark — display the cheat's logo/watermark on the screen",
+       "Keybind Indicator — display a panel showing assigned hotkeys",
+       "Shadow Text — enable text shadows (menu/ESP) for better readability",
+       "Battle Mode — combat mode (quickly hide unnecessary interface elements for a cleaner view)",
+       "Crosshair — display a custom crosshair overlay",
+       "Menu Key — assign a key to open/close the cheat menu",
+       "DPI Scale — scale the size of the menu interface"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "AI-чат",
+      "en": "AI Chat"
+     },
+     "items": {
+      "ru": [
+       "AI Assistant — чат с искусственным интеллектом для автоматической подборки и настройки параметров чита"
+      ],
+      "en": [
+       "AI Assistant — an AI-powered chat for automatically selecting and configuring cheat settings"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Радар",
+      "en": "Radar"
+     },
+     "items": {
+      "ru": [
+       "Draw Outline — отображение контура/рамки вокруг окна радара",
+       "Draw Background — включение тёмного фона радара",
+       "Point Style — стиль точек врагов (например, Circle: кружочки)",
+       "Size — размер окна радара на экране",
+       "Max Distance — максимальный радиус сканирования радара",
+       "Point Size — размер точек, обозначающих врагов",
+       "Zoom — масштаб отображения карты на радаре",
+       "Compass Bar — полоса компаса с маркерами врагов"
+      ],
+      "en": [
+       "Draw Outline — displays an outline/border around the radar window",
+       "Draw Background — enables the dark radar background",
+       "Point Style — style of enemy points (e.g., Circle)",
+       "Size — size of the radar window on the screen",
+       "Max Distance — maximum radar scanning radius",
+       "Point Size — size of the points representing enemies",
+       "Zoom — map display scale on the radar",
+       "Compass Bar — compass bar with enemy markers"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -2345,14 +4425,277 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11 (все версии)"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Клиент игры",
+      "лаунчер игры или Steam"
+     ],
+     [
+      "Режим окна",
+      "оконный, без рамки"
+     ],
+     [
+      "Спуфер",
+      "не входит"
+     ],
+     [
+      "Флешка",
+      "не нужна"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11 (all builds)"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Game client",
+      "game launcher or Steam"
+     ],
+     [
+      "Window mode",
+      "windowed, borderless"
+     ],
+     [
+      "Spoofer",
+      "not included"
+     ],
+     [
+      "USB drive",
+      "not needed"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Field of View — радиус (угол обзора), в пределах которого аимбот будет захватывать цели",
+       "Smooth — плавность наводки прицела (чем выше значение, тем более естественно выглядит движение прицела)",
+       "Visible Check — проверка видимости: аимбот срабатывает только на тех врагов, которые находятся в прямой видимости",
+       "Target Lock — фиксация прицела на одной цели до её уничтожения",
+       "Target — выбор типа целей для захвата (игроки и боты)",
+       "Aim Method — метод наведения",
+       "Hitbox — выбор кости для наведения аимбота",
+       "Target Priority — приоритет выбора цели",
+       "Max Distance — максимальная дистанция работы аимбота",
+       "Humanize — включение гуманизации движения прицела",
+       "Jitter — внесение мелких дрожаний/колебаний для имитации дрожи руки",
+       "Deadzone — мёртвая зона, в которой аимбот не корректирует прицел",
+       "Reaction Min / Max — минимальная и максимальная задержка реакции перед началом наводки",
+       "Max Speed — максимальная скорость движения прицела"
+      ],
+      "en": [
+       "Field of View — the radius (or viewing angle) within which the aimbot will lock onto targets",
+       "Smooth — aim smoothing (higher values result in more natural-looking aim movement)",
+       "Visible Check — visibility check: the aimbot only targets enemies within direct line of sight",
+       "Target Lock — locks the aim onto a single target until it is eliminated",
+       "Target — select target types to lock onto (players and bots)",
+       "Aim Method — aiming method",
+       "Hitbox — select the specific bone for the aimbot to target",
+       "Target Priority — target selection priority",
+       "Max Distance — maximum operating range for the aimbot",
+       "Humanize — toggle aim movement humanization",
+       "Jitter — adds slight tremors or oscillations to simulate hand shake",
+       "Deadzone — a dead zone where the aimbot does not adjust the aim",
+       "Reaction Min / Max — minimum and maximum reaction delay before aiming begins",
+       "Max Speed — maximum speed of aim movement"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Визуал",
+      "en": "Visuals"
+     },
+     "items": {
+      "ru": [
+       "Visible Check — изменение цвета ESP в зависимости от того, виден игрок или за стеной",
+       "Box — отображение прямоугольной рамки (бокса) вокруг модели персонажа",
+       "Skeleton — отображение скелета игрока/бота",
+       "Name — отображение никнейма игрока",
+       "Distance — отображение расстояния до цели",
+       "Offscreen Arrows — указатели/стрелочки на экране, показывающие направление на врагов вне поля зрения",
+       "Health — отображение уровня здоровья (HP)",
+       "Level — отображение уровня игрока",
+       "Party — подсвечивание/обозначение сокомандников или групп",
+       "Weapon — отображение оружия, находящегося в руках у противника",
+       "Price — отображение общей стоимости снаряжения противника",
+       "Armor — отображение надетой брони и её состояния"
+      ],
+      "en": [
+       "Visible Check — change ESP color based on whether the player is visible or behind a wall",
+       "Box — display a rectangular frame (box) around the character model",
+       "Skeleton — display the player/bot skeleton",
+       "Name — display the player's nickname",
+       "Distance — display the distance to the target",
+       "Offscreen Arrows — on-screen indicators/arrows showing the direction of enemies outside the field of view",
+       "Health — display health level (HP)",
+       "Level — display player level",
+       "Party — highlight/mark teammates or groups",
+       "Weapon — display the weapon held by the enemy",
+       "Price — display the total value of the enemy's equipment",
+       "Armor — display equipped armor and its condition"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Лут",
+      "en": "Loot"
+     },
+     "items": {
+      "ru": [
+       "Трупы — отображение погибших игроков и ботов",
+       "Bot Corpse — отдельное включение отображения трупов ботов",
+       "Предметы — включение отображения предметов на карте",
+       "Common / Rare / Epic / Legendary / Mythic / Red — фильтрация и подсветка предметов по их ценности/редкости (обычные, редкие, эпические, легендарные, мифические, красные)",
+       "Count — отображение количества предметов в стопке/контейнере",
+       "Max Distance — максимальное расстояние, на котором подсвечивается лут",
+       "Min Price — минимальная стоимость предметов, начиная с которой они будут отображаться (фильтр по цене)",
+       "Font Size — размер шрифта надписей лута"
+      ],
+      "en": [
+       "Corpses — display dead players and bots",
+       "Bot Corpse — toggle display of bot corpses",
+       "Items — toggle display of items on the map",
+       "Common / Rare / Epic / Legendary / Mythic / Red — filter and highlight items based on rarity/value (Common, Rare, Epic, Legendary, Mythic, Red)",
+       "Count — display item quantity in a stack or container",
+       "Max Distance — maximum distance at which loot is highlighted",
+       "Min Price — minimum item value for display (price filter)",
+       "Font Size — font size for loot labels"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Радар",
+      "en": "Radar"
+     },
+     "items": {
+      "ru": [
+       "Draw Outline — отображение контура/рамки вокруг окна радара",
+       "Draw Background — включение тёмного фона радара",
+       "Point Style — стиль точек врагов (например, Circle: кружочки)",
+       "Size — размер окна радара на экране",
+       "Max Distance — максимальный радиус сканирования радара",
+       "Point Size — размер точек, обозначающих врагов",
+       "Zoom — масштаб отображения карты на радаре",
+       "Compass Bar — полоса компаса с маркерами врагов"
+      ],
+      "en": [
+       "Draw Outline — displays an outline/border around the radar window",
+       "Draw Background — enables the dark radar background",
+       "Point Style — style of enemy points (e.g., Circle)",
+       "Size — size of the radar window on the screen",
+       "Max Distance — maximum radar scanning radius",
+       "Point Size — size of the points representing enemies",
+       "Zoom — map display scale on the radar",
+       "Compass Bar — compass bar with enemy markers"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее",
+      "en": "Misc"
+     },
+     "items": {
+      "ru": [
+       "FOV Changer — изменение угла обзора (камеры) в игре",
+       "Free Camera — свободная камера (отделение камеры от тела персонажа для разведки)",
+       "No Recoil — полное отключение отдачи при стрельбе",
+       "Instant ADS — мгновенное прицеливание (вход в режим прицеливания без задержки)",
+       "No Sway — отключение покачивания оружия/прицела",
+       "Auto Mode — переключение любого оружия (включая одиночное) в автоматический режим стрельбы",
+       "Fast Reload — ускоренная перезарядка",
+       "Fast Magazine — мгновенная смена/зарядка магазинов"
+      ],
+      "en": [
+       "FOV Changer — adjusts the in-game field of view (camera)",
+       "Free Camera — detaches the camera from the character's body for scouting purposes",
+       "No Recoil — completely eliminates weapon recoil when firing",
+       "Instant ADS — instantly enters Aim Down Sights mode without delay",
+       "No Sway — eliminates weapon or scope sway",
+       "Auto Mode — switches any weapon (including semi-automatic ones) to automatic fire mode",
+       "Fast Reload — speeds up the reloading process",
+       "Fast Magazine — instantly changes or loads magazines"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Меню и конфиги",
+      "en": "Menu and configs"
+     },
+     "items": {
+      "ru": [
+       "Config System — создание, сохранение, загрузка и удаление конфига",
+       "Export / Import — экспорт и импорт готовых конфигураций",
+       "Watermark — отображение логотипа/водяного знака чита на экране",
+       "Keybind Indicator — отображение панели с назначенными горячими клавишами",
+       "Shadow Text — включение тени у текста меню/ESP для лучшей читаемости",
+       "Battle Mode — режим боя (быстрое отключение лишних элементов интерфейса для чистой картинки)",
+       "Crosshair — отображение кастомного прицела поверх игры",
+       "Menu Key — назначение клавиши для открытия/закрытия меню чита",
+       "DPI Scale — масштабирование размера интерфейса меню"
+      ],
+      "en": [
+       "Config System — create, save, load, and delete configurations",
+       "Export / Import — export and import existing configurations",
+       "Watermark — display the cheat's logo/watermark on the screen",
+       "Keybind Indicator — display a panel showing assigned hotkeys",
+       "Shadow Text — enable text shadows (menu/ESP) for better readability",
+       "Battle Mode — combat mode (quickly hide unnecessary interface elements for a cleaner view)",
+       "Crosshair — display a custom crosshair overlay",
+       "Menu Key — assign a key to open/close the cheat menu",
+       "DPI Scale — scale the size of the menu interface"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "AI-чат",
+      "en": "AI Chat"
+     },
+     "items": {
+      "ru": [
+       "AI Assistant — чат с искусственным интеллектом для автоматической подборки и настройки параметров чита (например, быстрая настройка незаметного/легитного аимбота по запросу)"
+      ],
+      "en": [
+       "AI Assistant — an AI-powered chat for automatically selecting and configuring cheat settings (e.g., quickly setting up a subtle/legit aimbot upon request)"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -2472,14 +4815,165 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОЗУ",
+      "от 16 ГБ"
+     ],
+     [
+      "Виртуализация",
+      "SVM/VT-x включена в BIOS"
+     ],
+     [
+      "Hyper-V",
+      "выключен"
+     ],
+     [
+      "BIOS и диск",
+      "UEFI или Legacy, GPT или MBR"
+     ],
+     [
+      "Secure Boot",
+      "выключен"
+     ]
+    ],
+    "en": [
+     [
+      "RAM",
+      "16 GB or more"
+     ],
+     [
+      "Virtualization",
+      "SVM/VT-x enabled in BIOS"
+     ],
+     [
+      "Hyper-V",
+      "off"
+     ],
+     [
+      "BIOS and disk",
+      "UEFI or Legacy, GPT or MBR"
+     ],
+     [
+      "Secure Boot",
+      "off"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Радар",
+      "en": "Radar"
+     },
+     "items": {
+      "ru": [
+       "Ссылка на радар — радаром можно поделиться по ссылке",
+       "Следить за игроком — карта следует за вами",
+       "Вернуться к игроку — быстро вернуть карту к себе",
+       "Поворот карты — карта поворачивается вместе с вами",
+       "Полноэкранный режим — радар на весь экран",
+       "Автоопределение карты — текущая карта выбирается сама",
+       "Масштаб текста и иконок — размер подписей и значков",
+       "Язык — русский, английский или китайский"
+      ],
+      "en": [
+       "Radar link — you can share the radar by link",
+       "Follow player — the map follows you",
+       "Return to player — snaps the map back to you",
+       "Rotate map — the map turns with you",
+       "Fullscreen — the radar fills the screen",
+       "Auto detect map — the current map is picked automatically",
+       "Text/icons scale — size of labels and icons",
+       "Languages — Russian, English or Chinese"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Игроки",
+      "en": "Players"
+     },
+     "items": {
+      "ru": [
+       "Враги — показ вражеских игроков на карте",
+       "Ники — имена игроков",
+       "Направление взгляда — куда смотрит игрок",
+       "Мёртвые игроки — показ убитых игроков",
+       "Оружие — оружие игрока",
+       "Цена — стоимость снаряжения игрока",
+       "Мгновенное попадание"
+      ],
+      "en": [
+       "Show enemies — enemy players on the map",
+       "Show nicknames — players' names",
+       "Show look direction — where each player is looking",
+       "Show dead players — shows killed players",
+       "Show weapon — the player's weapon",
+       "Show price — the value of the player's gear",
+       "Instant hit"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ИИ",
+      "en": "AI"
+     },
+     "items": {
+      "ru": [
+       "ИИ — показ ботов",
+       "Боссы — показ боссов",
+       "Цена ИИ — стоимость снаряжения ботов",
+       "Мёртвый ИИ — показ убитых ботов",
+       "Оружие ИИ — оружие ботов"
+      ],
+      "en": [
+       "Show AI — shows AI bots",
+       "Show bosses — shows bosses",
+       "Show AI price — the value of the bots' gear",
+       "Show dead AI — shows killed bots",
+       "Show AI weapon — the bots' weapons"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Лут",
+      "en": "Loot"
+     },
+     "items": {
+      "ru": [
+       "Контейнеры с лутом — контейнеры на карте",
+       "Цены — стоимость предметов",
+       "Редкость — обычные, необычные, редкие, фиолетовые, золотые, красные"
+      ],
+      "en": [
+       "Loot container — loot containers on the map",
+       "Show prices — item values",
+       "Rarity — Common, Uncommon, Rare, Purple, Gold, Red"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Цвета",
+      "en": "Colors"
+     },
+     "items": {
+      "ru": [
+       "Цвета — свои цвета для врагов, союзников, ИИ, мёртвых врагов, мёртвого ИИ и боссов"
+      ],
+      "en": [
+       "Colors — separate colours for enemies, team, AI, dead enemies, dead AI and bosses"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -2575,14 +5069,167 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "NVIDIA, AMD, Intel Arc"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "NVIDIA, AMD, Intel Arc"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Визуал",
+      "en": "Visuals"
+     },
+     "items": {
+      "ru": [
+       "ESP — враги, NPC, ресурсы для сбора, сундуки и объекты строительства сквозь стены; настраивается максимальная дистанция",
+       "Показ за экраном — указатели на цели за пределами экрана",
+       "Отладочные имена",
+       "Радар — показывает все объекты вокруг вас, дистанция настраивается",
+       "Фильтры персонажей — какие персонажи показываются в ESP",
+       "Фильтры предметов для сбора — какие ресурсы и предметы показываются в ESP",
+       "Режим строителя — визуализация для строительства: точки размещения, ресурсы рядом и границы построек"
+      ],
+      "en": [
+       "ESP — enemies, NPCs, collectible resources, chests and construction objects through walls, with a max distance setting",
+       "Show Offscreen — markers for targets outside the screen",
+       "Debug Names",
+       "Radar — shows all objects around you, with configurable distance",
+       "Character Filters — which characters the ESP shows",
+       "Collectable Filters — which collectables the ESP shows",
+       "Builder Mode — visuals for the construction system: placement points, nearby resources and building boundaries"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Бой",
+      "en": "Combat"
+     },
+     "items": {
+      "ru": [
+       "Изменение урона — меняет наносимый урон",
+       "Kill Aura — автоматически атакует всех ближайших врагов в заданном радиусе",
+       "Rapid Fire — усиленный режим атаки с мульти-хитом",
+       "Глупые враги — враги не атакуют",
+       "Магнетизер"
+      ],
+      "en": [
+       "Damage Changer — changes the damage you deal",
+       "Kill Aura — automatically attacks all nearby enemies within a set radius",
+       "Rapid Fire — an enhanced attack mode with multi-hit",
+       "Dumb Enemies — enemies don't attack",
+       "Magnetizer"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Игрок",
+      "en": "Player"
+     },
+     "items": {
+      "ru": [
+       "Noclip — свободный полёт сквозь стены, землю и любые препятствия",
+       "Бесконечная выносливость — выносливость не расходуется",
+       "Бессмертие — персонаж неуязвим",
+       "Без перезарядки навыков — навыки без кулдауна",
+       "Заполнение ульты — ультимейт заряжается сразу",
+       "Peeking Effect",
+       "Авто-лут — автоматически собирает ближайшие предметы, сундуки, добычу с монстров и ресурсы",
+       "Фильтры лута — собирать только нужные ресурсы"
+      ],
+      "en": [
+       "Noclip — free flight through walls, ground and any obstacles",
+       "Infinite Stamina — stamina never runs out",
+       "Godmode — your character is invincible",
+       "Remove Skill CD — skills have no cooldown",
+       "Fill Ultimate — the ultimate is charged at once",
+       "Peeking Effect",
+       "Auto Loot — automatically collects nearby items, chests, monster drops and resources",
+       "Loot Filters — collect only the resources you need"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Телепорты",
+      "en": "Teleports"
+     },
+     "items": {
+      "ru": [
+       "Телепорт к квесту — сам находит цель текущего квеста и мгновенно переносит к ней",
+       "Телепорт к объектам — телепорт к любому объекту на карте",
+       "Свои точки телепорта — сохранение любых координат для быстрого возврата",
+       "Режим цикла",
+       "Показ цели — отмечает цель телепорта на экране",
+       "Показ точек — отмечает точки телепорта на экране"
+      ],
+      "en": [
+       "Quest Teleport — finds the current quest objective and instantly moves you there",
+       "Entity Teleport — teleport to any object on the map",
+       "Custom TP Points — save any coordinates for a quick return",
+       "Loop Mode",
+       "Draw Target — marks the teleport target on screen",
+       "Draw Points — marks teleport points on screen"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее",
+      "en": "Misc"
+     },
+     "items": {
+      "ru": [
+       "Изменение FOV — меняет угол обзора камеры",
+       "Снятие лимита FPS — убирает ограничение частоты кадров",
+       "Авто-головоломки — автоматически решает головоломки",
+       "Авто-пропуск диалогов — автоматически пропускает и перематывает диалоги",
+       "Скорость игры — меняет скорость игры",
+       "Свой прицел — собственное перекрестие на экране",
+       "Ватермарка — надпись чита на экране"
+      ],
+      "en": [
+       "FOV Changer — changes the camera field of view",
+       "FPS Unlocker — removes the frame rate cap",
+       "Auto Puzzle — solves puzzles automatically",
+       "Auto Skip Dialogue — automatically skips and fast-forwards dialogues",
+       "Game Speed — changes the game speed",
+       "Custom Crosshair — your own crosshair on screen",
+       "Watermark — the cheat's label on screen"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -2726,14 +5373,165 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Игрок",
+      "en": "Player"
+     },
+     "items": {
+      "ru": [
+       "Режим бога — персонаж не получает урон",
+       "Быстрые атаки — ускоряет атаки",
+       "Мультицель — атаки бьют сразу по нескольким целям",
+       "Смена стихии — меняет стихию атак персонажа",
+       "Всегда крит — каждый удар критический",
+       "Бесконечный навык — навык можно применять без ограничений",
+       "Бесконечная ульта — ультимейт всегда готов",
+       "Noclip — полёт сквозь стены и объекты",
+       "Модификатор движения",
+       "Ускорение",
+       "Бесконечная выносливость — выносливость не расходуется",
+       "Мгновенная смена персонажа — переключение между персонажами без задержки"
+      ],
+      "en": [
+       "God Mode — your character takes no damage",
+       "Rapid Fire — makes attacks faster",
+       "Multi Target — attacks hit several targets at once",
+       "Element Changer — changes the element of your character's attacks",
+       "Always Crit — every hit is a critical hit",
+       "Infinite Skill — use the skill without limits",
+       "Infinite Ultimate — the ultimate is always ready",
+       "Noclip — fly through walls and objects",
+       "Movement Modifier",
+       "Accelerate",
+       "Infinite Stamina — stamina is never used up",
+       "Instant Avatar Swap — switch characters with no delay"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Мир",
+      "en": "World"
+     },
+     "items": {
+      "ru": [
+       "Тупые враги — враги перестают атаковать",
+       "Автодиалоги — диалоги пролистываются автоматически",
+       "Притягивание мобов — стягивает врагов в одну точку рядом с вами",
+       "Килл-аура — автоматически убивает врагов вокруг",
+       "Скорость игры — ускоряет или замедляет игру",
+       "Телепорт к квесту — перемещение к цели задания",
+       "Телепорт к сундукам — перемещение к сундукам",
+       "Телепорт к Aurylene",
+       "Телепорт к бабочкам",
+       "Поклонение Aurylene",
+       "Автолут — автоматически подбирает предметы",
+       "Автоактивация телепортов — автоматически открывает точки телепорта",
+       "Автообработка кризисов",
+       "ESP",
+       "Авторазрушение — автоматически разрушает разрушаемые объекты",
+       "Автоголоволомки — автоматически решает головоломки",
+       "Телепорт по карте — перемещение в выбранную точку карты",
+       "Ярлыки интерфейса"
+      ],
+      "en": [
+       "Dumb Enemies — enemies stop attacking",
+       "Auto Talk — dialogues are skipped automatically",
+       "Mob Vacuum — pulls enemies into one spot next to you",
+       "Kill Aura — automatically kills enemies around you",
+       "Game Speed — speeds the game up or slows it down",
+       "Quest Teleport — teleports you to the quest objective",
+       "Chest Teleport — teleports you to chests",
+       "Aurylene Teleport",
+       "Butterfly Teleport",
+       "Worship Aurylene",
+       "Auto Loot — picks up items automatically",
+       "Auto Activate Teleports — unlocks teleport points automatically",
+       "Auto Handle Crisis",
+       "ESP",
+       "Auto Destroy — automatically breaks destructible objects",
+       "Auto Puzzle — solves puzzles automatically",
+       "Map Teleport — teleports you to a chosen point on the map",
+       "UI Shortcuts"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Телепорты",
+      "en": "Teleports"
+     },
+     "items": {
+      "ru": [
+       "Свои телепорты — сохранение своих точек и перемещение к ним"
+      ],
+      "en": [
+       "Custom Teleports — save your own points and teleport to them"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Карта",
+      "en": "Map"
+     },
+     "items": {
+      "ru": [
+       "Интерактивная карта"
+      ],
+      "en": [
+       "Interactive Map"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Визуал",
+      "en": "Visuals"
+     },
+     "items": {
+      "ru": [
+       "Без цензуры — убирает цензуру в игре",
+       "Разблокировка FPS — снимает ограничение кадров",
+       "Смена FOV — меняет угол обзора камеры",
+       "Смена профиля",
+       "Пропуск катсцен — пропускает катсцены",
+       "Скрыть урон — убирает цифры урона",
+       "Автогайды",
+       "Скан без перезарядки — сканирование без кулдауна"
+      ],
+      "en": [
+       "Uncensor — removes in-game censorship",
+       "FPS Unlock — removes the frame rate cap",
+       "FOV Changer — changes the camera's field of view",
+       "Profile Changer",
+       "Skip Cutscene — skips cutscenes",
+       "Hide Damage — hides damage numbers",
+       "Auto Guides",
+       "No Scan Cooldown — scanning without cooldown"
+      ]
+     }
+    }
+   ],
    "media": [],
    "offers": [
     {
@@ -2780,14 +5578,173 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "любая"
+     ],
+     [
+      "Клиент игры",
+      "Steam"
+     ],
+     [
+      "Режим окна",
+      "без рамки, оконный"
+     ],
+     [
+      "Спуфер",
+      "не входит"
+     ],
+     [
+      "Флешка",
+      "не нужна"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "any"
+     ],
+     [
+      "Game client",
+      "Steam"
+     ],
+     [
+      "Window mode",
+      "borderless, windowed"
+     ],
+     [
+      "Spoofer",
+      "not included"
+     ],
+     [
+      "USB drive",
+      "not needed"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Клавиша и режим — аим по клавише: при удержании или всегда",
+       "Кость — голова, шея, тело, таз",
+       "Адаптивный круг FOV",
+       "Круг FOV — размер зоны захвата; границу и фон круга можно рисовать на экране",
+       "Плавность — насколько мягко прицел доводится до цели",
+       "Максимальная дистанция — дальше неё аим цели не берёт"
+      ],
+      "en": [
+       "Keybind and type — aim on a key: on hold or always",
+       "Target bone — head, neck, body, pelvis",
+       "Adaptive FOV",
+       "FOV circle — size of the capture zone; its border and background can be drawn on screen",
+       "Smoothness — how softly the crosshair moves onto the target",
+       "Max distance — targets beyond it are ignored"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP игроков",
+      "en": "Players ESP"
+     },
+     "items": {
+      "ru": [
+       "Стиль ESP — с фоном или без фона",
+       "Бокс 2Д — коробка или по углам",
+       "Фон бокса — статический или градиентный",
+       "Линии к игрокам — линия до игрока; цвет и позиция",
+       "Полоска здоровья — статическая, по уровню здоровья или градиент",
+       "Скелет — линии костей модели; толщина, круг у головы",
+       "Ники — имена игроков",
+       "Оружие в руках — чем вооружён игрок",
+       "Имя команды — название команды игрока",
+       "Дистанция — расстояние до игрока",
+       "Показ членов команды — отображать и своих союзников",
+       "Максимальная дистанция — дальше неё игроки не отрисовываются"
+      ],
+      "en": [
+       "ESP style — with or without background",
+       "Bounding box — 2D box, full or corners",
+       "Fill box — static or gradient",
+       "Line to enemy — a line to the player; colour and position",
+       "Health bar — static, health-based or gradient",
+       "Skeleton — the model's bone lines; thickness, head circle",
+       "Name — player names",
+       "Current weapon — the weapon in the player's hands",
+       "Team name — the player's team name",
+       "Distance — distance to the player",
+       "Show team — also draw your own teammates",
+       "Max distance — players beyond it are not drawn"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Настройки меню",
+      "en": "Menu settings"
+     },
+     "items": {
+      "ru": [
+       "Клавиша меню — открывает и закрывает меню",
+       "Клавиша выгрузки — выгружает чит из игры",
+       "Размер UI — масштаб интерфейса (DPI)",
+       "Лимит FPS — ограничение частоты кадров",
+       "Тема — тёмная или светлая",
+       "Вотермарка — водяной знак на экране",
+       "Язык меню — английский, русский, китайский"
+      ],
+      "en": [
+       "Menu keybind — opens and closes the menu",
+       "Unload keybind — unloads the cheat from the game",
+       "DPI scale — interface size",
+       "FPS limit — caps the frame rate",
+       "Theme — dark or light",
+       "Watermark — an on-screen watermark",
+       "Menu language — English, Russian, Chinese"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Конфиги",
+      "en": "Configs"
+     },
+     "items": {
+      "ru": [
+       "Конфиги — создание, загрузка, переименование и удаление конфигов"
+      ],
+      "en": [
+       "Configurations — create, load, rename and delete configs"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -2875,14 +5832,147 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11"
+     ],
+     [
+      "Процессор",
+      "64-бит"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11"
+     ],
+     [
+      "CPU",
+      "64-bit"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Визуал → Игроки",
+      "en": "Visuals → Players"
+     },
+     "items": {
+      "ru": [
+       "Фракция USSR — показ игроков фракции СССР",
+       "Фракция US — показ игроков фракции США",
+       "Фракция FIA — показ игроков фракции FIA",
+       "Бокс — рамка вокруг игрока",
+       "Заливка бокса — рамка заполняется цветом",
+       "Дистанция — расстояние до игрока",
+       "Название фракции — подпись фракции игрока",
+       "Оружие — оружие в руках игрока",
+       "Полоска здоровья — шкала HP игрока",
+       "Трупы — показ тел убитых игроков",
+       "Скелет — линии костей модели",
+       "Макс. дистанция — дальше неё игроки не показываются",
+       "Прицел — перекрестие в центре экрана"
+      ],
+      "en": [
+       "USSR Faction — show players of the USSR faction",
+       "US Faction — show players of the US faction",
+       "FIA Faction — show players of the FIA faction",
+       "Draw Box — a box around the player",
+       "Box Fill — the box is filled with colour",
+       "Distance — distance to the player",
+       "Faction Name — the player's faction label",
+       "Weapon — the weapon the player is holding",
+       "Health Bar — the player's HP bar",
+       "Dead Body — shows the bodies of killed players",
+       "Skeleton ESP — the model's bone lines",
+       "Max Distance — players beyond it are not shown",
+       "Crosshair — a crosshair in the centre of the screen"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Визуал → Техника",
+      "en": "Visuals → Vehicles"
+     },
+     "items": {
+      "ru": [
+       "ESP техники — показ транспорта",
+       "Дистанция до техники — расстояние до транспорта",
+       "Макс. дистанция — дальше неё техника не показывается"
+      ],
+      "en": [
+       "Vehicle ESP — shows vehicles",
+       "Vehicle Distance — distance to the vehicle",
+       "Max Distance — vehicles beyond it are not shown"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Визуал → Предметы",
+      "en": "Visuals → Items"
+     },
+     "items": {
+      "ru": [
+       "Мины — показ мин",
+       "Базы — показ баз",
+       "Дистанция — расстояние до объекта",
+       "Макс. дистанция — дальше неё объекты не показываются"
+      ],
+      "en": [
+       "Mines — shows mines",
+       "Bases — shows bases",
+       "Show Distance — distance to the object",
+       "Max Distance — objects beyond it are not shown"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее",
+      "en": "Misc"
+     },
+     "items": {
+      "ru": [
+       "Бесконечная выносливость — бег без усталости",
+       "Без отдачи — оружие не уводит при стрельбе",
+       "Полёт — перемещение по воздуху"
+      ],
+      "en": [
+       "Infinite Stamina — run without getting tired",
+       "No recoil — the gun does not kick when firing",
+       "Fly — move through the air"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Фильтр объектов",
+      "en": "Entity Filter"
+     },
+     "items": {
+      "ru": [
+       "Найденные в мире",
+       "ESP выбранных — ESP только для выбранных объектов",
+       "Включить ESP — показ отфильтрованных объектов",
+       "Дистанция — расстояние до объекта"
+      ],
+      "en": [
+       "Found in world",
+       "Esp selected — ESP only for the selected entities",
+       "Enable ESP — shows the filtered entities",
+       "Show distance — distance to the entity"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -2962,14 +6052,373 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "любая"
+     ],
+     [
+      "Клиент игры",
+      "Steam"
+     ],
+     [
+      "Режим окна",
+      "без рамки, оконный"
+     ],
+     [
+      "Спуфер",
+      "не входит"
+     ],
+     [
+      "Флешка",
+      "не нужна"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "any"
+     ],
+     [
+      "Game client",
+      "Steam"
+     ],
+     [
+      "Window mode",
+      "borderless, windowed"
+     ],
+     [
+      "Spoofer",
+      "not included"
+     ],
+     [
+      "USB drive",
+      "not needed"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Клавиша и режим — клавиша наведения; при удержании клавиши или постоянное наведение",
+       "Фиксация на игроке — аим держит захваченную цель",
+       "Проверка видимости — аим берёт только видимые цели",
+       "Плавность наведения — насколько мягко прицел доводится до цели",
+       "Максимальная дистанция цели — дальше неё аим цели не берёт",
+       "Дроны и зомби — аим может целиться в дронов и зомби",
+       "Выбор цели — выбранная кость или ближайшая кость",
+       "Кости для наведения — голова, шея, грудь, таз и другие",
+       "Выбранная кость — голова, шея, грудь, живот",
+       "Круг зоны захвата — радиус зоны и толщина круга на экране"
+      ],
+      "en": [
+       "Aim key and mode — aim key; on hold or always aim",
+       "Player lock — the aimbot stays on the locked target",
+       "Visibility check — the aimbot only takes visible targets",
+       "Smooth factor — how softly the crosshair moves onto the target",
+       "Max target distance — targets beyond it are ignored",
+       "Target drones and zombies — the aimbot can aim at drones and zombies",
+       "Target selection — selected bone or closest bone",
+       "Target bones — head, neck, chest, pelvis and more",
+       "Selected bone — head, neck, chest, stomach",
+       "FOV circle — radius of the capture zone and thickness of the circle"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP игроков",
+      "en": "Players ESP"
+     },
+     "items": {
+      "ru": [
+       "Показ союзников — отрисовка своих",
+       "Проверка видимости — отличает видимые цели от скрытых за препятствием",
+       "Имя — имя игрока",
+       "Дистанция — расстояние до игрока",
+       "Иконка",
+       "Название оружия — чем вооружён игрок",
+       "Патроны — сколько патронов у игрока",
+       "Скелет — линии костей модели",
+       "Линия взгляда — куда смотрит цель; длина линии",
+       "Рамка — обычная или угловая",
+       "Заливка рамки — градиент или сплошная",
+       "Полоса здоровья — сплошная, по значению, градиент, число здоровья; показ всегда или только при ненулевом значении"
+      ],
+      "en": [
+       "Draw teammates — show your teammates",
+       "Visibility check — tells visible targets from those behind cover",
+       "Name — the player's name",
+       "Distance — distance to the player",
+       "Icon",
+       "Weapon name — the weapon in the player's hands",
+       "Ammo — how much ammo the player has",
+       "Skeleton — the model's bone lines",
+       "Sight line — where the target is looking; line length",
+       "Bounding box — box or corner style",
+       "Filled box — gradient or solid",
+       "Health bar — solid, value based, gradient, health text; shown always or only when non-zero"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP зомби",
+      "en": "Zombies ESP"
+     },
+     "items": {
+      "ru": [
+       "Проверка видимости — отличает видимые цели от скрытых за препятствием",
+       "Имя — имя зомби",
+       "Дистанция — расстояние до зомби",
+       "Иконка",
+       "Скелет — линии костей модели",
+       "Линия взгляда — куда смотрит цель; длина линии",
+       "Рамка — обычная или угловая",
+       "Заливка рамки — градиент или сплошная",
+       "Полоса здоровья — сплошная, по значению, градиент, число здоровья; показ всегда или только при ненулевом значении"
+      ],
+      "en": [
+       "Visibility check — tells visible targets from those behind cover",
+       "Name — the zombie's name",
+       "Distance — distance to the zombie",
+       "Icon",
+       "Skeleton — the model's bone lines",
+       "Sight line — where the target is looking; line length",
+       "Bounding box — box or corner style",
+       "Filled box — gradient or solid",
+       "Health bar — solid, value based, gradient, health text; shown always or only when non-zero"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP дронов",
+      "en": "Drones ESP"
+     },
+     "items": {
+      "ru": [
+       "Показ союзных дронов — отрисовка дронов своей команды",
+       "Проверка видимости — отличает видимые цели от скрытых за препятствием",
+       "Имя — имя дрона",
+       "Дистанция — расстояние до дрона",
+       "Иконка",
+       "Рамка — обычная или угловая",
+       "Заливка рамки — градиент или сплошная",
+       "Полоса здоровья — сплошная, по значению, градиент, число здоровья; показ всегда или только при ненулевом значении"
+      ],
+      "en": [
+       "Draw teammates — show your team's drones",
+       "Visibility check — tells visible targets from those behind cover",
+       "Name — the drone's name",
+       "Distance — distance to the drone",
+       "Icon",
+       "Bounding box — box or corner style",
+       "Filled box — gradient or solid",
+       "Health bar — solid, value based, gradient, health text; shown always or only when non-zero"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP оружия",
+      "en": "Weapons ESP"
+     },
+     "items": {
+      "ru": [
+       "Дистанция отрисовки — дальше неё оружие не показывается",
+       "Категории оружия — штурмовые винтовки, снайперские винтовки, пистолеты-пулемёты, ручные пулемёты, дробовики, пистолеты, гранаты, прочее",
+       "Название предмета — с выбором цвета названия",
+       "Дистанция — расстояние до предмета",
+       "Иконка — значок предмета",
+       "Бомба — метка бомбы и дистанция до неё",
+       "Таймер взрыва — время до взрыва бомбы, также полосой"
+      ],
+      "en": [
+       "Render distance — weapons beyond it are not shown",
+       "Weapon categories — assault rifles, sniper rifles, submachine guns, light machine guns, shotguns, pistols, grenades, other",
+       "Name — item name, with a colour setting",
+       "Distance — distance to the item",
+       "Icon — the item's icon",
+       "Bomb — bomb marker and distance to it",
+       "Explosion timer — time until the bomb goes off, also as a timer bar"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Камера (эксплойты)",
+      "en": "Camera (exploits)"
+     },
+     "items": {
+      "ru": [
+       "Свободная камера — по клавише; клавиши вперёд, назад, вправо, влево и скорость движения",
+       "Изменение угла обзора — FOV камеры",
+       "Ночное зрение — включается по клавише"
+      ],
+      "en": [
+       "Freecam — on a key; forward, backward, right and left keys, movement speed",
+       "FOV changer — changes the camera field of view",
+       "Night vision — toggled on a key"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Оружие (эксплойты)",
+      "en": "Weapons (exploits)"
+     },
+     "items": {
+      "ru": [
+       "Без отдачи — оружие не уводит при стрельбе",
+       "Без отдачи камеры — камеру не трясёт при стрельбе",
+       "Без разброса — пули летят точно в прицел",
+       "Без покачивания — прицел не покачивается",
+       "Без толчка оружия",
+       "Мгновенная перезарядка",
+       "Перезарядка при пустом магазине — сама перезаряжает, когда кончились патроны",
+       "Автоматический огонь — стрельба очередью при зажатой кнопке",
+       "Скорострельность — своя скорострельность, интервал между выстрелами"
+      ],
+      "en": [
+       "No recoil — the weapon does not kick when firing",
+       "No camera recoil — the camera does not shake when firing",
+       "No spread — bullets go exactly where you aim",
+       "No sway — the sight does not sway",
+       "No weapon kick",
+       "Instant reload",
+       "Reload on empty — reloads by itself when the magazine runs dry",
+       "Full auto — fires continuously while the trigger is held",
+       "Custom fire rate — your own fire rate, interval between shots"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Интерфейс",
+      "en": "HUD"
+     },
+     "items": {
+      "ru": [
+       "Прицел — стиль (плюс, круг, точка, косой крест и другие), размер, толщина",
+       "Собственное здоровье — своё здоровье на экране",
+       "Патроны — свои патроны на экране",
+       "Уменьшать непрозрачность при наведении — радиус наведения, показ круга",
+       "Масштаб DPI — 100%, 125%, 150%",
+       "Показ FPS — счётчик кадров на экране",
+       "Клавиша меню — открывает и закрывает меню",
+       "Клавиша выгрузки — выгружает чит из игры"
+      ],
+      "en": [
+       "Crosshair — style (plus, circle, dot, X cross and more), size, thickness",
+       "Self health — your own health on screen",
+       "Ammo — your own ammo on screen",
+       "Reduce opacity when hovered — hovering radius, show circle",
+       "DPI scale — 100%, 125%, 150%",
+       "Show FPS — frame counter on screen",
+       "Menu key — opens and closes the menu",
+       "Unload key — unloads the cheat from the game"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Радар",
+      "en": "Radar"
+     },
+     "items": {
+      "ru": [
+       "Радар — мини-карта с метками: противники, союзники, боты, зомби",
+       "Кольца дистанции — круги расстояния на радаре",
+       "Угол обзора — сектор взгляда на радаре",
+       "Масштаб маркеров на границе — размер по дистанции",
+       "Индикатор высоты — выше или ниже цель; порог перепада высоты",
+       "Стиль маркеров — капля или точка",
+       "Маркеры за радиусом — скрыть, точка или стрелка",
+       "Радиус обзора — общий, горизонтальный и вертикальный радиус",
+       "Непрозрачность — прозрачность радара",
+       "Размер маркеров — величина меток"
+      ],
+      "en": [
+       "Radar — a mini-map with markers: enemies, teammates, bots, zombies",
+       "Distance rings — range circles on the radar",
+       "Field of view — the view sector on the radar",
+       "Scale edge markers by distance — size depends on distance",
+       "Height indicator — whether the target is above or below; height difference threshold",
+       "Marker style — drop or dot",
+       "Edge markers — hidden, dot or arrow",
+       "Range — overall, horizontal and vertical radius",
+       "Opacity — radar opacity",
+       "Marker size — size of the markers"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Конфиги",
+      "en": "Configs"
+     },
+     "items": {
+      "ru": [
+       "Конфиги — создание, загрузка, сохранение, переименование и удаление"
+      ],
+      "en": [
+       "Configs — create new, launch, save, edit name and remove"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Настройки меню",
+      "en": "Menu settings"
+     },
+     "items": {
+      "ru": [
+       "Тема — тёмная или светлая",
+       "Вотермарка — водяной знак на экране",
+       "Режим компоновки блоков — расположение блоков меню",
+       "Язык меню",
+       "Список обновлений — что изменилось в версиях",
+       "Срок действия подписки — когда закончится подписка",
+       "Длительность сессии — сколько длится текущая сессия"
+      ],
+      "en": [
+       "Theme — dark or light",
+       "Watermark — an on-screen watermark",
+       "Layout mode — arrangement of the menu blocks",
+       "Menu language",
+       "Update list — what changed in each version",
+       "Subscription expiration — when the subscription ends",
+       "Session duration — how long the current session has lasted"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -3097,14 +6546,177 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11 (все версии)"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Клиент игры",
+      "Steam"
+     ],
+     [
+      "Режим окна",
+      "оконный, без рамки"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11 (all builds)"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Game client",
+      "Steam"
+     ],
+     [
+      "Window mode",
+      "windowed, borderless"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Field of View — радиус зоны захвата цели (20–360)",
+       "FOV Circle — отображение зоны захвата на экране",
+       "Hitbox — выбор части тела (голова, шея, тело, руки, ноги)",
+       "Bone Mode — режим выбора кости: выбранная или ближайшая",
+       "Visible Check — работает только по видимым целям",
+       "Max Distance — максимальная дистанция работы (1–500 м)",
+       "Smooth — сглаживание движения при наведении (1–20)"
+      ],
+      "en": [
+       "Field of View — target acquisition radius (20–360)",
+       "FOV Circle — displays the acquisition zone on screen",
+       "Hitbox — selects the body part (head, neck, torso, arms, legs)",
+       "Bone Mode — bone selection mode: specific or nearest",
+       "Visible Check — targets only visible enemies",
+       "Max Distance — maximum operating range (1–500 m)",
+       "Smooth — movement smoothing when aiming (1–20)"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Визуал",
+      "en": "Visuals"
+     },
+     "items": {
+      "ru": [
+       "Visible Check — разный цвет для видимых/невидимых",
+       "Box — коробка вокруг игрока (обычная, углы, заливка, 3D)",
+       "Name — никнейм игрока",
+       "Skeleton — скелет модели",
+       "Distance — расстояние до игрока",
+       "Snapline — линия до игрока; цель линии (голова, тело, ноги) и режим (все игроки / цель аимбота)",
+       "Offscreen Arrows — стрелки за пределами экрана",
+       "Health — полоска здоровья"
+      ],
+      "en": [
+       "Visible Check — different colors for visible/invisible players",
+       "Box — box around the player (standard, corners, filled, 3D)",
+       "Name — player nickname",
+       "Skeleton — model skeleton",
+       "Distance — distance to the player",
+       "Snapline — line to the player; line target (head, body, feet) and mode (all players / aimbot target)",
+       "Offscreen Arrows — off-screen arrows",
+       "Health — health bar"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Радар",
+      "en": "Radar"
+     },
+     "items": {
+      "ru": [
+       "Radar — радар на экране; настраиваются контур, фон, стиль точек (квадрат, круг, треугольник), размер радара, дистанция отображения, размер точек и масштаб"
+      ],
+      "en": [
+       "Radar — on-screen radar; adjustable outline, background, point style (square, circle, triangle), radar size, display range, point size and zoom"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее",
+      "en": "Misc"
+     },
+     "items": {
+      "ru": [
+       "No Recoil — убирает отдачу",
+       "No Spread — убирает разброс пуль",
+       "No Sway — убирает покачивание оружия",
+       "Rapid Fire — увеличивает скорострельность",
+       "Fast Reload — ускоренная перезарядка"
+      ],
+      "en": [
+       "No Recoil — removes recoil",
+       "No Spread — eliminates bullet spread",
+       "No Sway — removes weapon sway",
+       "Rapid Fire — increases fire rate",
+       "Fast Reload — speeds up reloading"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Меню и конфиги",
+      "en": "Menu and configs"
+     },
+     "items": {
+      "ru": [
+       "Config System — создание / сохранение / загрузка / удаление конфигов",
+       "Watermark — водяной знак",
+       "Keybind Indicator — панель активных биндов на экране",
+       "Shadow Text — тень текста интерфейса",
+       "Hide From Capture — скрытие от OBS / Discord / Game Bar",
+       "Battle Mode — минималистичный режим для боя",
+       "Crosshair — кастомный прицел с настройкой цвета",
+       "Menu Key — клавиша открытия меню",
+       "DPI Scale — масштаб интерфейса"
+      ],
+      "en": [
+       "Config System — create / save / load / delete configs",
+       "Watermark — watermark",
+       "Keybind Indicator — on-screen active keybind display",
+       "Shadow Text — UI text shadow",
+       "Hide From Capture — hide from OBS / Discord / Game Bar",
+       "Battle Mode — minimalist combat mode",
+       "Crosshair — custom crosshair with color settings",
+       "Menu Key — menu toggle key",
+       "DPI Scale — UI scale"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -3224,14 +6836,273 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "любая"
+     ],
+     [
+      "Клиент игры",
+      "Steam (лаунчер: Black Ops 7, Warzone)"
+     ],
+     [
+      "Режим окна",
+      "без рамки, оконный"
+     ],
+     [
+      "Спуфер",
+      "не входит"
+     ],
+     [
+      "Флешка",
+      "не нужна"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "any"
+     ],
+     [
+      "Game client",
+      "Steam (launcher: Black Ops 7, Warzone)"
+     ],
+     [
+      "Window mode",
+      "borderless, windowed"
+     ],
+     [
+      "Spoofer",
+      "not included"
+     ],
+     [
+      "USB drive",
+      "not needed"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Клавиша и режим — аим по клавише: всегда или при удержании",
+       "Тип аима — вектор или сайлент",
+       "Цели — игроки, боты, нокнутые, своя команда",
+       "Тип поиска кости — выбранная, ближайшая или случайная кость",
+       "Выбор кости — голова, шея, грудь, таз и другие",
+       "Приоритет костей — порядок, в котором аим выбирает кости",
+       "Предугадывание — аим учитывает движение цели",
+       "Хуманизация — естественное покачивание прицела",
+       "Контроль отдачи — система компенсации отдачи (RCS)",
+       "Круг FOV — размер зоны захвата; границу и фон круга можно рисовать на экране",
+       "Плавность — насколько мягко прицел доводится до цели",
+       "Задержка смены цели — пауза перед переключением на следующую цель",
+       "Проверка видимости — аим берёт только видимые цели",
+       "Максимальная дистанция — дальше неё аим цели не берёт"
+      ],
+      "en": [
+       "Keybind and mode — aim on a key: always or on hold",
+       "Aim type — memory or silent",
+       "Targets — players, bots, knocked players, teammates",
+       "Find bone type — selected, closest or random bone",
+       "Bones selection — head, neck, chest, pelvis and more",
+       "Bone priority — the order in which the aimbot picks bones",
+       "Prediction — the aimbot leads the target's movement",
+       "Humanization — natural sway of the crosshair",
+       "Recoil control system — compensates weapon recoil (RCS)",
+       "FOV circle — size of the capture zone; its border and background can be drawn on screen",
+       "Smooth — how softly the crosshair moves onto the target",
+       "Target switch delay — pause before switching to the next target",
+       "Visibility check — the aimbot only takes visible targets",
+       "Max distance — targets beyond it are ignored"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP игроков",
+      "en": "Players ESP"
+     },
+     "items": {
+      "ru": [
+       "Рамка — обычная или угловая",
+       "Заливка рамки — однотонная или градиент",
+       "Скелет — линии костей модели; толщина, круг у головы",
+       "Линия взгляда — куда смотрит игрок; начальный и конечный цвет",
+       "Линия к врагу — линия до игрока; позиция и цвет",
+       "Полоска здоровья — запас здоровья игрока",
+       "Полоска брони — запас брони игрока",
+       "Никнеймы — имена игроков",
+       "Оружие в руках — чем вооружён игрок",
+       "Имя команды — название команды игрока",
+       "Дистанция — расстояние до игрока",
+       "Цвета по командам — каждая команда своим цветом",
+       "Нокнутые — показ игроков в нокауте",
+       "Боты — показ ботов",
+       "Проверка видимости — отличает видимых игроков от скрытых за препятствием",
+       "Максимальная дистанция — дальше неё игроки не отрисовываются"
+      ],
+      "en": [
+       "Bounding box — full box or corners",
+       "Fill box — static or gradient",
+       "Skeleton — the model's bone lines; thickness, head circle",
+       "View line — where the player is looking; start and end colour",
+       "Line to enemy — a line to the player; position and colour",
+       "Health bar — the player's remaining health",
+       "Shield bar — the player's armour",
+       "Nicknames — player names",
+       "Weapon names — the weapon in the player's hands",
+       "Team name — the player's team name",
+       "Distance — distance to the player",
+       "Team colors — each team in its own colour",
+       "Draw knocked — show knocked-down players",
+       "Draw bots — show bots",
+       "Visibility check — tells visible players from those behind cover",
+       "Max distance — players beyond it are not drawn"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP мира",
+      "en": "World ESP"
+     },
+     "items": {
+      "ru": [
+       "Дистанция — расстояние до предмета",
+       "Прозрачность — прозрачность меток предметов",
+       "Максимальная дистанция — дальше неё предметы не отрисовываются",
+       "Оружие и сундуки — по редкости: обычные, необычные, редкие, эпические, легендарные",
+       "Другие предметы — выброшенные предметы, патроны, броня, экипировка, деньги"
+      ],
+      "en": [
+       "Show distance — distance to the item",
+       "Transparency — opacity of the item labels",
+       "Max distance — items beyond it are not drawn",
+       "Weapons and chests — by rarity: common, uncommon, rare, epic, legendary",
+       "Other items — dropped items, ammo, armor, equipment, money"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Радар",
+      "en": "Radar"
+     },
+     "items": {
+      "ru": [
+       "Радар — мини-карта с метками: враги, команда, боты, нокнутые, предметы",
+       "Позиция и размер — где на экране стоит радар и какого он размера",
+       "Дистанция — расстояние до отмеченных объектов"
+      ],
+      "en": [
+       "Radar — a mini-map with markers: enemies, teammates, bots, knocked players, loot",
+       "Position settings — where the radar sits on screen and its size",
+       "Show distance — distance to the marked entities"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Стрелки вне экрана",
+      "en": "Off-screen arrows"
+     },
+     "items": {
+      "ru": [
+       "Стрелки вне экрана — указывают на врагов, команду, ботов и нокнутых за краем экрана",
+       "Позиция и радиус — где и на каком радиусе рисуются стрелки",
+       "Дистанция — расстояние до цели у стрелки"
+      ],
+      "en": [
+       "Off-screen arrows — point to enemies, teammates, bots and knocked players beyond the screen edge",
+       "Position and radius settings — where and at what radius the arrows are drawn",
+       "Show distance — distance to the target next to the arrow"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Боевой режим",
+      "en": "Battle mode"
+     },
+     "items": {
+      "ru": [
+       "Боевой режим — по клавише разом скрывает выбранные визуалы",
+       "Что скрывать — игроков, союзников, нокнутых, ботов, предметы, объекты мира, радар, стрелки вне экрана"
+      ],
+      "en": [
+       "Battle mode — hides the selected visuals at once on a key",
+       "What to hide — players, teammates, knocked players, bots, items, world items, radar, off-screen arrows"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Настройки меню",
+      "en": "Menu settings"
+     },
+     "items": {
+      "ru": [
+       "Клавиша меню — открывает и закрывает меню",
+       "Клавиша выгрузки — выгружает меню из игры",
+       "Размер меню — масштаб интерфейса (DPI)",
+       "Вертикальная синхронизация — VSync для отрисовки",
+       "Тема — тёмная или светлая",
+       "Вотермарка — водяной знак на экране",
+       "Язык меню — английский, русский, китайский"
+      ],
+      "en": [
+       "Menu keybind — opens and closes the menu",
+       "Unload keybind — unloads the menu from the game",
+       "DPI scale — menu size",
+       "VSync — vertical sync for rendering",
+       "Theme — dark or light",
+       "Watermark — an on-screen watermark",
+       "Menu language — English, Russian, Chinese"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Конфиги",
+      "en": "Configs"
+     },
+     "items": {
+      "ru": [
+       "Конфиги — создание, загрузка, сохранение, переименование и удаление",
+       "Обмен конфигами — поделиться конфигом с друзьями по уникальному ключу или получить чужой"
+      ],
+      "en": [
+       "Configs — create, launch, save, edit name and remove",
+       "Config sharing — share a config with friends via a unique key or get a shared one"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -3327,14 +7198,181 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11 (1909–26H2)"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "ОЗУ",
+      "от 16 ГБ"
+     ],
+     [
+      "Виртуализация",
+      "SVM/VT-x включена в BIOS"
+     ],
+     [
+      "Hyper-V",
+      "выключен на AMD"
+     ],
+     [
+      "Secure Boot",
+      "включён"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11 (1909–26H2)"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "RAM",
+      "16 GB or more"
+     ],
+     [
+      "Virtualization",
+      "SVM/VT-x enabled in BIOS"
+     ],
+     [
+      "Hyper-V",
+      "off on AMD"
+     ],
+     [
+      "Secure Boot",
+      "on"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Аимбот — включение и клавиша наведения",
+       "Отрисовка FOV — круг зоны аима на экране, свой цвет",
+       "Радиус FOV — радиус, в котором аим ищет цель",
+       "Плавность — насколько мягко прицел доводится до цели, значение настраивается",
+       "Прицел — отрисовка перекрестия на экране",
+       "Точка предикта — точка, куда аим целится с упреждением",
+       "Линия до цели — линия к текущей цели",
+       "Макс. дистанция аима — предел дальности целей",
+       "Предикт — упреждение по движущейся цели",
+       "Проверка видимости — аим только по видимым целям",
+       "Хуманайз — наводка выглядит как у человека",
+       "Кости цели — голова, шея, грудь, руки, таз",
+       "Задержка смены цели — пауза перед переключением на следующую цель"
+      ],
+      "en": [
+       "Aimbot — on/off and aim key",
+       "Draw FOV — draws the aimbot circle on screen, colour adjustable",
+       "FOV radius — the radius in which the aimbot looks for a target",
+       "Smooth — how softly the crosshair moves onto the target, value adjustable",
+       "Draw crosshair — draws a crosshair on screen",
+       "Prediction dot — a dot at the predicted aim point",
+       "Target line — a line to the current target",
+       "Max aim distance — distance limit for targets",
+       "Prediction — aims ahead of a moving target",
+       "Target visible check — aims only at visible targets",
+       "Humanize aimbot — makes the aiming look human",
+       "Target bones — head, neck, chest, arms, pelvis",
+       "Target switch delay — a pause before switching to the next target"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP",
+      "en": "ESP"
+     },
+     "items": {
+      "ru": [
+       "Бокс — рамка вокруг игрока (цвета для видимых и невидимых)",
+       "Угловой бокс — рамка только по углам",
+       "Метка ботов — помечает ботов",
+       "Дистанция — расстояние до игрока (цвет)",
+       "Полоска здоровья — здоровье игрока",
+       "Убийства, ранг и ID команды — каждый со своим цветом",
+       "Ник — имя игрока (цвет)",
+       "Скелет — линии костей модели (цвета для видимых и невидимых)",
+       "Оружие в руках — текущее оружие игрока (цвет)",
+       "Показ союзников — ESP и на своей команде",
+       "Показ сбитых — отображение сбитых с ног игроков",
+       "Только видимые — ESP только по видимым игрокам",
+       "Макс. дистанция ESP — от 10 до 1000 м",
+       "Радар — радар на экране; макс. дальность показа и масштаб",
+       "Стрелки за экраном — дугой или треугольником; дальность и цвета для видимых и невидимых",
+       "Боевой режим — включается клавишей"
+      ],
+      "en": [
+       "Box — a frame around the player (visible/invisible colour)",
+       "Corner box — a frame drawn only at the corners",
+       "Bot tag — marks bots",
+       "Distance — distance to the player (colour)",
+       "Healthbar — the player's health bar",
+       "Kills, rank and team ID — each in its own colour",
+       "Nickname — the player's name (colour)",
+       "Skeleton — the model's bone lines (visible/invisible colour)",
+       "Active weapon — the weapon in the player's hands (colour)",
+       "Show teammates — also draws your teammates",
+       "Show downed — shows downed players",
+       "Show only visible — ESP only for visible players",
+       "Max ESP distance — 10 to 1000 m",
+       "Radar — an on-screen radar; max show distance and scale",
+       "Off arrows — arc or triangle; range and visible/invisible colours",
+       "Battle mode — toggled by key"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Предметы",
+      "en": "Items"
+     },
+     "items": {
+      "ru": [
+       "Предметы — общий переключатель показа предметов",
+       "Категории — броня, патроны, оружие, ящики, разное, летальное, тактическое, полевые улучшения, деньги, медицина, серии убийств, наборы перков",
+       "Настройка категорий — включение, название, дистанция, макс. дальность (1–1000 м) и цвет для каждой категории"
+      ],
+      "en": [
+       "Items master — the main switch for item display",
+       "Categories — armor, ammo, weapon, crate, misc, lethal, tactical, field upgrade, money, medical, killstreak, perk pack",
+       "Item settings — on/off, name, distance, max item distance (1–1000 m) and colour for each category"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Меню и конфиги",
+      "en": "Menu and configs"
+     },
+     "items": {
+      "ru": [
+       "FPS оверлея — показ и настройка частоты кадров оверлея",
+       "Конфиги — сохранённые наборы настроек"
+      ],
+      "en": [
+       "Overlay FPS — shows and sets the overlay frame rate",
+       "Configs — saved settings presets"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -3502,14 +7540,283 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "любая"
+     ],
+     [
+      "Клиент игры",
+      "Steam (лаунчер: Steam, Epic Games, Xbox)"
+     ],
+     [
+      "Режим окна",
+      "без рамки, оконный"
+     ],
+     [
+      "Спуфер",
+      "не входит"
+     ],
+     [
+      "Флешка",
+      "не нужна"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "any"
+     ],
+     [
+      "Game client",
+      "Steam (launcher: Steam, Epic Games, Xbox)"
+     ],
+     [
+      "Window mode",
+      "borderless, windowed"
+     ],
+     [
+      "Spoofer",
+      "not included"
+     ],
+     [
+      "USB drive",
+      "not needed"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Клавиша активации — кнопка, по которой работает аим",
+       "Цели — игроки, животные, люди (NPC)",
+       "Кость — голова, шея, тело, таз",
+       "Адаптивный круг FOV",
+       "Круг FOV — размер зоны захвата; границу и фон круга можно рисовать на экране",
+       "Плавность — насколько мягко прицел доводится до цели",
+       "Максимальная дистанция — дальше неё аим цели не берёт"
+      ],
+      "en": [
+       "Keybind — the key that activates the aimbot",
+       "Target — players, animals, human NPCs",
+       "Bone — head, neck, body, pelvis",
+       "Adaptive FOV",
+       "FOV circle — size of the capture zone; its border and background can be drawn on screen",
+       "Smoothness — how softly the crosshair moves onto the target",
+       "Max distance — targets beyond it are ignored"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP игроков",
+      "en": "Players ESP"
+     },
+     "items": {
+      "ru": [
+       "Стиль ESP — с фоном или без фона",
+       "Бокс 2Д — коробка или по углам",
+       "Фон бокса — статический или градиентный",
+       "Полоска здоровья — статичная, по уровню здоровья или градиентная",
+       "Линия взгляда — куда смотрит цель; начальный и конечный цвет",
+       "Линии к игрокам — линия до игрока; цвет и позиция",
+       "Скелет — линии костей модели; толщина, круг головы",
+       "Ники — имена игроков",
+       "Дистанция — расстояние до игрока",
+       "Максимальная дистанция — дальше неё цели не отрисовываются"
+      ],
+      "en": [
+       "ESP style — with or without background",
+       "Bounding box — 2D box, full or corners",
+       "Fill box — static or gradient",
+       "Health bar — static, health-based or gradient",
+       "View line — where the target is looking; start and end colour",
+       "Line to enemy — a line to the player; colour and position",
+       "Skeleton — the model's bone lines; thickness, head circle",
+       "Name — player names",
+       "Distance — distance to the player",
+       "Max distance — targets beyond it are not drawn"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP животных",
+      "en": "Wildlife ESP"
+     },
+     "items": {
+      "ru": [
+       "Стиль ESP — с фоном или без фона",
+       "Бокс 2Д — коробка или по углам",
+       "Фон бокса — статический или градиентный",
+       "Полоска здоровья — статичная, по уровню здоровья или градиентная",
+       "Линии к животным — линия до животного; цвет и позиция",
+       "Названия — названия животных",
+       "Дистанция — расстояние до животного",
+       "Максимальная дистанция — дальше неё цели не отрисовываются"
+      ],
+      "en": [
+       "ESP style — with or without background",
+       "Bounding box — 2D box, full or corners",
+       "Fill box — static or gradient",
+       "Health bar — static, health-based or gradient",
+       "Line to enemy — a line to the animal; colour and position",
+       "Name — animal names",
+       "Distance — distance to the animal",
+       "Max distance — targets beyond it are not drawn"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP людей (NPC)",
+      "en": "Human NPC ESP"
+     },
+     "items": {
+      "ru": [
+       "Стиль ESP — с фоном или без фона",
+       "Бокс 2Д — коробка или по углам",
+       "Фон бокса — статический или градиентный",
+       "Полоска здоровья — статичная, по уровню здоровья или градиентная",
+       "Линия взгляда — куда смотрит цель; начальный и конечный цвет",
+       "Линии к людям — линия до NPC; цвет и позиция",
+       "Скелет — линии костей модели; толщина, круг головы",
+       "Имена — имена NPC",
+       "Дистанция — расстояние до NPC",
+       "Максимальная дистанция — дальше неё цели не отрисовываются"
+      ],
+      "en": [
+       "ESP style — with or without background",
+       "Bounding box — 2D box, full or corners",
+       "Fill box — static or gradient",
+       "Health bar — static, health-based or gradient",
+       "View line — where the target is looking; start and end colour",
+       "Line to enemy — a line to the NPC; colour and position",
+       "Skeleton — the model's bone lines; thickness, head circle",
+       "Name — NPC names",
+       "Distance — distance to the NPC",
+       "Max distance — targets beyond it are not drawn"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP предметов",
+      "en": "Items ESP"
+     },
+     "items": {
+      "ru": [
+       "Дистанция — расстояние до объекта",
+       "Максимальная дистанция — дальше неё объекты не отрисовываются",
+       "Верстаки — рабочие станции, созданные предметы, станции крафта",
+       "Хранилища — сундуки и выброшенные предметы: обычный, деревянный, металлический, общий сундук, сундук изгнанников, случайный кристальный, сундук каравана, сундуки Чёрной Руки, Серого Лотоса, легендарный, с монетами, столицы дарфари, дарфари, псов и прочие"
+      ],
+      "en": [
+       "Distance — distance to the object",
+       "Max distance — objects beyond it are not drawn",
+       "Workbenches — work stations, crafted items, crafting stations",
+       "Storages — chests and dropped items: chest, wood chest, metal chest, generic chest, Exiles chest, random crystal chest, journey caravan chest, Blackhand chest, Grey lotus chest, legendaries chest, coins chest, Darfari capital chest, Darfari chest, Dogs chest and other"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее",
+      "en": "Misc"
+     },
+     "items": {
+      "ru": [
+       "Спидхак — ускорение передвижения (x1.8)",
+       "Изменение угла обзора — FOV камеры"
+      ],
+      "en": [
+       "Speedhack — faster movement (x1.8)",
+       "FOV changer — changes the camera field of view"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Боевой режим",
+      "en": "Battle mode"
+     },
+     "items": {
+      "ru": [
+       "Боевой режим — по клавише разом скрывает выбранные визуалы",
+       "Что скрывать — игроков, животных, людей (NPC), предметы"
+      ],
+      "en": [
+       "Battle mode — hides the selected visuals at once on a key",
+       "What to hide — players, wildlife, human NPCs, items"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Настройки меню",
+      "en": "Menu settings"
+     },
+     "items": {
+      "ru": [
+       "Клавиша меню — открывает и закрывает меню",
+       "Клавиша выгрузки — выгружает чит из игры",
+       "Размер UI — масштаб интерфейса (DPI)",
+       "Лимит FPS — ограничение частоты кадров",
+       "Тема — тёмная или светлая",
+       "Вотермарка — водяной знак на экране",
+       "Язык меню — английский, русский, китайский"
+      ],
+      "en": [
+       "Menu keybind — opens and closes the menu",
+       "Unload keybind — unloads the cheat from the game",
+       "DPI scale — interface size",
+       "FPS limit — caps the frame rate",
+       "Theme — dark or light",
+       "Watermark — an on-screen watermark",
+       "Menu language — English, Russian, Chinese"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Конфиги",
+      "en": "Configs"
+     },
+     "items": {
+      "ru": [
+       "Конфиги — создание, загрузка, переименование и удаление конфигов"
+      ],
+      "en": [
+       "Configurations — create, load, rename and delete configs"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -3604,7 +7911,194 @@ window.STORE_DATA = {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Очеловечивание — наводка, похожая на движения человека",
+       "Плавность — насколько мягко прицел доводится до цели",
+       "FOV — радиус, в котором аим ищет цель",
+       "Хитбоксы — выбор частей тела для наводки",
+       "После N пуль — аим включается после заданного числа выстрелов",
+       "Фильтры — только враги, только видимые, без наводки при ослеплении",
+       "Показ FOV и цели — круг FOV и текущая цель на экране",
+       "Смена цели — задержка перед переходом на новую цель",
+       "Компенсация отдачи — сила настраивается",
+       "Автономная компенсация — гасит отдачу и без аима"
+      ],
+      "en": [
+       "Humanizer — aiming that looks like a human’s movement",
+       "Smoothing — how softly the crosshair moves onto the target",
+       "FOV — the radius in which the aimbot looks for a target",
+       "Hitboxes — choose which body parts to aim at",
+       "After N bullets — the aimbot kicks in after a set number of shots",
+       "Filters — enemies only, visible only, no aiming while flashed",
+       "FOV and target display — the FOV circle and current target on screen",
+       "Target switch — delay before moving to a new target",
+       "Recoil compensation — adjustable strength",
+       "Standalone compensation — controls recoil even without the aimbot"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Триггер",
+      "en": "Trigger"
+     },
+     "items": {
+      "ru": [
+       "Триггербот — выстрел, когда прицел на противнике",
+       "Режимы — «как автовыстрел» и «липкий»",
+       "Задержки — до выстрела и после него, в миллисекундах"
+      ],
+      "en": [
+       "Triggerbot — fires when the crosshair is on an enemy",
+       "Modes — “auto fire” and “sticky”",
+       "Delays — before and after the shot, in milliseconds"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Оружие",
+      "en": "Weapons"
+     },
+     "items": {
+      "ru": [
+       "Группы оружия — свои настройки для пистолетов, винтовок, снайперских, ПП и дробовиков",
+       "Отдельные стволы — свои параметры для AK-47, M4A4, M4A1-S и любого другого оружия"
+      ],
+      "en": [
+       "Weapon groups — separate settings for pistols, rifles, snipers, SMGs and shotguns",
+       "Individual guns — own settings for the AK-47, M4A4, M4A1-S and any other weapon"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP",
+      "en": "ESP"
+     },
+     "items": {
+      "ru": [
+       "Враги и команда — отдельные настройки для каждой стороны",
+       "Бокс — рамка вокруг игрока",
+       "Скелет — линии костей модели",
+       "Голова — отметка головы",
+       "Вне поля зрения — указатели на игроков за краем экрана",
+       "Здоровье и броня — полоски у каждого игрока",
+       "Имя, оружие и расстояние — подписи рядом с игроком",
+       "Патроны — сколько осталось в магазине",
+       "Состояние — ослепление, набор сапёра, бомба, гранаты и заложник",
+       "Звук — отметка игроков, которые шумят",
+       "Только видимые — показывать только тех, кого видно",
+       "Предпросмотр — вид ESP прямо в меню"
+      ],
+      "en": [
+       "Enemies and team — separate settings for each side",
+       "Box — a frame around the player",
+       "Skeleton — the model’s bone lines",
+       "Head — a head marker",
+       "Out of view — pointers to players beyond the screen edge",
+       "Health and armor — bars for every player",
+       "Name, weapon and distance — labels next to the player",
+       "Ammo — rounds left in the magazine",
+       "Status — flash, defuse kit, bomb, grenades and hostage",
+       "Sound — marks players who make noise",
+       "Visible only — show only players you can see",
+       "Preview — see the ESP right in the menu"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Радар",
+      "en": "Radar"
+     },
+     "items": {
+      "ru": [
+       "Радар — отдельное окно с игроками",
+       "Цвета — свои для врагов и союзников, можно только врагов",
+       "Вид — масштаб, размер и прозрачность",
+       "Карта — подложка с картой уровня"
+      ],
+      "en": [
+       "Radar — a separate window showing players",
+       "Colours — separate for enemies and teammates, or enemies only",
+       "Look — zoom, size and opacity",
+       "Map — the level map underneath"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Гранаты",
+      "en": "Grenades"
+     },
+     "items": {
+      "ru": [
+       "Помощник раскидок — готовый список позиций для каждой карты",
+       "Свои раскидки — добавляйте собственные позиции"
+      ],
+      "en": [
+       "Lineup helper — a ready-made list of spots for every map",
+       "Custom lineups — add your own spots"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее",
+      "en": "Misc"
+     },
+     "items": {
+      "ru": [
+       "Обход захвата экрана — меню и визуалы не попадают в запись и стрим",
+       "Список биндов — какие функции на каких клавишах",
+       "Список наблюдателей — кто сейчас смотрит за вами",
+       "Информация о бомбе — окно с состоянием бомбы",
+       "Прогресс ослепления — индикатор вашего ослепления",
+       "Снайперский прицел — перекрестие на снайперских винтовках без прицела"
+      ],
+      "en": [
+       "Screen capture bypass — the menu and visuals stay out of recordings and streams",
+       "Keybind list — which features are on which keys",
+       "Spectator list — who is watching you right now",
+       "Bomb info — a window with the bomb’s status",
+       "Flash progress — an indicator of how flashed you are",
+       "Sniper crosshair — a crosshair on sniper rifles when not scoped"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Меню и конфиги",
+      "en": "Menu and configs"
+     },
+     "items": {
+      "ru": [
+       "Клавиши меню и скрытия — назначаются свои",
+       "Выгрузка — отключить чит, не закрывая игру",
+       "Конфиги — создание, загрузка, избранное и поиск",
+       "Обмен по коду — добавить чужой конфиг по коду",
+       "Сброс — вернуть настройки по умолчанию",
+       "Язык и тема — русский или английский, тёмная тема"
+      ],
+      "en": [
+       "Menu and hide keys — set your own",
+       "Unload — turn the cheat off without closing the game",
+       "Configs — create, load, favourites and search",
+       "Share by code — add someone else’s config by code",
+       "Reset — back to default settings",
+       "Language and theme — Russian or English, dark theme"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -3723,7 +8217,234 @@ window.STORE_DATA = {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Плавность — насколько мягко прицел доводится до цели",
+       "FOV — радиус, в котором аим ищет цель",
+       "Хитбоксы — выбор частей тела для наводки",
+       "После N пуль — аим включается после заданного числа выстрелов",
+       "Фильтры — только враги, только видимые, без наводки при ослеплении",
+       "Показ FOV и цели — круг FOV и текущая цель на экране",
+       "Задержки — при смене цели и перед выстрелом",
+       "Компенсация отдачи — сила настраивается",
+       "Автономная компенсация — гасит отдачу и без аима"
+      ],
+      "en": [
+       "Smoothing — how softly the crosshair moves onto the target",
+       "FOV — the radius in which the aimbot looks for a target",
+       "Hitboxes — choose which body parts to aim at",
+       "After N bullets — the aimbot kicks in after a set number of shots",
+       "Filters — enemies only, visible only, no aiming while flashed",
+       "FOV and target display — the FOV circle and current target on screen",
+       "Delays — on target switch and before the shot",
+       "Recoil compensation — adjustable strength",
+       "Standalone compensation — controls recoil even without the aimbot"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Триггер",
+      "en": "Trigger"
+     },
+     "items": {
+      "ru": [
+       "Триггербот — выстрел, когда прицел на противнике",
+       "Режимы — «как автовыстрел» и «липкий»",
+       "Задержки — до выстрела и после него, в миллисекундах"
+      ],
+      "en": [
+       "Triggerbot — fires when the crosshair is on an enemy",
+       "Modes — “auto fire” and “sticky”",
+       "Delays — before and after the shot, in milliseconds"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Оружие",
+      "en": "Weapons"
+     },
+     "items": {
+      "ru": [
+       "Группы оружия — свои настройки для пистолетов, винтовок, снайперских, ПП и дробовиков",
+       "Отдельные стволы — свои параметры для AK-47, M4A4, M4A1-S и любого другого оружия"
+      ],
+      "en": [
+       "Weapon groups — separate settings for pistols, rifles, snipers, SMGs and shotguns",
+       "Individual guns — own settings for the AK-47, M4A4, M4A1-S and any other weapon"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP",
+      "en": "ESP"
+     },
+     "items": {
+      "ru": [
+       "Бокс — рамка вокруг игрока",
+       "Скелет — линии костей модели",
+       "Голова — отметка головы",
+       "Здоровье и броня — полоски у каждого игрока",
+       "Имя, оружие и расстояние — подписи рядом с игроком",
+       "Состояние — ослепление, набор сапёра, бомба и гранаты у игрока",
+       "Звук — отметка игроков, которые шумят",
+       "Предметы — бомба, оружие и гранаты на земле",
+       "Фильтры — только враги, только видимые",
+       "Предпросмотр — вид ESP прямо в меню"
+      ],
+      "en": [
+       "Box — a frame around the player",
+       "Skeleton — the model’s bone lines",
+       "Head — a head marker",
+       "Health and armor — bars for every player",
+       "Name, weapon and distance — labels next to the player",
+       "Status — flash, defuse kit, bomb and grenades the player carries",
+       "Sound — marks players who make noise",
+       "Items — bomb, weapons and grenades on the ground",
+       "Filters — enemies only, visible only",
+       "Preview — see the ESP right in the menu"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Чамсы",
+      "en": "Chams"
+     },
+     "items": {
+      "ru": [
+       "Чамсы игроков — заливка моделей цветом",
+       "Материалы — матовый, металлический, со свечением",
+       "Своя модель — чамсы на оружие в руках, рукава и перчатки"
+      ],
+      "en": [
+       "Player chams — models filled with colour",
+       "Materials — flat, metallic, glowing",
+       "Your own model — chams on the weapon in hand, sleeves and gloves"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Радар",
+      "en": "Radar"
+     },
+     "items": {
+      "ru": [
+       "Радар — отдельное окно с игроками",
+       "Цвета — свои для врагов и союзников, можно только врагов",
+       "Вид — масштаб, размер и прозрачность",
+       "Карта — подложка с картой уровня"
+      ],
+      "en": [
+       "Radar — a separate window showing players",
+       "Colours — separate for enemies and teammates, or enemies only",
+       "Look — zoom, size and opacity",
+       "Map — the level map underneath"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Гранаты",
+      "en": "Grenades"
+     },
+     "items": {
+      "ru": [
+       "Предсказание траектории — для своей гранаты и уже брошенных",
+       "Помощник раскидок — позиции для бросков на каждой карте",
+       "Свои раскидки — тип гранаты, прыжок и длина разбега"
+      ],
+      "en": [
+       "Trajectory prediction — for your own grenade and ones already thrown",
+       "Lineup helper — throw spots for every map",
+       "Custom lineups — grenade type, jump and run-up length"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Инвентарь и скины",
+      "en": "Inventory and skins"
+     },
+     "items": {
+      "ru": [
+       "Скинченджер — любой скин на любое оружие",
+       "Ножи — замена модели ножа и скин на нём",
+       "Наклейки — до четырёх на оружие",
+       "Брелки — подвески на оружие",
+       "Именной ярлык — своё название оружия",
+       "Износ и паттерн — точная настройка вида скина",
+       "StatTrak — счётчик с любым числом",
+       "Видят другие — игроки с XONE видят ваши скины, даже кастомные"
+      ],
+      "en": [
+       "Skin changer — any skin on any weapon",
+       "Knives — swap the knife model and its skin",
+       "Stickers — up to four per weapon",
+       "Charms — keychains on your weapons",
+       "Name tag — your own weapon name",
+       "Wear and pattern — fine-tune how the skin looks",
+       "StatTrak — a counter with any number",
+       "Others see them — players with XONE see your skins, even custom ones"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее",
+      "en": "Misc"
+     },
+     "items": {
+      "ru": [
+       "Банихоп — распрыжка в соревновательном режиме",
+       "Список биндов — какие функции на каких клавишах",
+       "Список наблюдателей — кто сейчас смотрит за вами",
+       "Информация о бомбе — окно с состоянием бомбы",
+       "Прогресс ослепления — индикатор вашего ослепления",
+       "Снайперский прицел — перекрестие на снайперских винтовках без прицела"
+      ],
+      "en": [
+       "Bunny hop — bhop in competitive mode",
+       "Keybind list — which features are on which keys",
+       "Spectator list — who is watching you right now",
+       "Bomb info — a window with the bomb’s status",
+       "Flash progress — an indicator of how flashed you are",
+       "Sniper crosshair — a crosshair on sniper rifles when not scoped"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Меню и конфиги",
+      "en": "Menu and configs"
+     },
+     "items": {
+      "ru": [
+       "Клавиши меню и скрытия — назначаются свои",
+       "Конфиги — сохранение, загрузка, копирование и удаление",
+       "Папка конфигов — открывается прямо из меню",
+       "Сброс — вернуть настройки по умолчанию",
+       "Язык и тема — русский или английский, тёмная тема"
+      ],
+      "en": [
+       "Menu and hide keys — set your own",
+       "Configs — save, load, copy and delete",
+       "Config folder — opens straight from the menu",
+       "Reset — back to default settings",
+       "Language and theme — Russian or English, dark theme"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -3914,7 +8635,196 @@ window.STORE_DATA = {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Аимбот — доводка прицела до противника",
+       "Настройки по оружию — свой набор параметров аимбота для каждого оружия (AK-47, P2000 и др.)",
+       "Отключение по условиям — аимбот не срабатывает сквозь дым, при ослеплении и в прыжке",
+       "Автоволл — наводка и на противников за простреливаемыми стенами",
+       "Автовыстрел — оружие стреляет само, когда прицел на цели",
+       "Показ FOV — рисует на экране круг зоны действия аимбота, цвет настраивается",
+       "Минимальный урон — аимбот срабатывает, только если выстрел нанесёт не меньше заданного урона",
+       "Шанс попадания — минимальная вероятность попадания для срабатывания, в процентах",
+       "Хитбоксы — части тела для наводки: голова, шея, грудь, живот и др.",
+       "FOV — размер зоны вокруг прицела, в которой аимбот ищет цель",
+       "Плавность — насколько мягко прицел доводится до цели",
+       "Контроль отдачи (RCS) — гасит отдачу при стрельбе очередью, со своими зоной (RCS FOV) и плавностью (RCS smooth)",
+       "Задержка выстрела — пауза перед выстрелом после наведения на цель",
+       "Задержка после убийства — пауза перед переходом к следующей цели",
+       "Удержание цели — аимбот не переключается на другую цель, пока не закончит с текущей",
+       "Блокировка мыши"
+      ],
+      "en": [
+       "Aimbot — pulls your crosshair onto the enemy",
+       "Per-weapon configs — a separate set of aimbot settings for each weapon (AK-47, P2000 and more)",
+       "Disable when — the aimbot stays off through smoke, while flashed and mid-jump",
+       "Auto wall — also targets enemies behind walls that bullets can go through",
+       "Auto fire — the weapon fires by itself once the crosshair is on the target",
+       "Draw FOV — draws the aimbot's working circle on screen, colour adjustable",
+       "Min damage — works only when the shot would deal at least the set damage",
+       "Hit chance — the minimum hit probability required, in percent",
+       "Hitboxes — body parts to aim at: head, neck, chest, stomach and more",
+       "FOV — the size of the area around the crosshair where the aimbot looks for a target",
+       "Smoothing — how softly the crosshair moves onto the target",
+       "Recoil control (RCS) — compensates recoil while spraying, with its own FOV (RCS FOV) and smoothing (RCS smooth)",
+       "Shot delay — a pause before firing once the crosshair is on target",
+       "Kill delay — a pause before switching to the next target after a kill",
+       "Lock target — the aimbot sticks to the current target instead of switching",
+       "Lock mouse"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Рейдж-аимбот",
+      "en": "Rage aimbot"
+     },
+     "items": {
+      "ru": [
+       "Рейдж-аимбот — наводка на любую цель в зоне FOV до 180°, весь раздел включается общим тумблером Master switch",
+       "Банихоп — автоматические прыжки подряд без потери скорости",
+       "Автострейф — сам поворачивает в прыжке для набора скорости, есть доп. настройки",
+       "Точная ходьба — замедляет шаг, чтобы стрельба оставалась точной",
+       "Быстрая остановка — мгновенно гасит скорость, когда отпускаете клавиши движения",
+       "Perfect Silent — наводка без видимого поворота камеры: пули летят в цель, а прицел на экране не дёргается",
+       "Антиаим — искажает положение вашей модели для противников, чтобы в вас было труднее попасть",
+       "Настройки по оружию — свой набор параметров рейджбота для каждого оружия (например, Scout)",
+       "Хитскан — какие части тела проверять для выстрела: голова, живот и др.",
+       "Масштаб точек — насколько далеко от центра хитбокса брать точки прицеливания, отдельно для головы и тела",
+       "Минимальный урон — выстрел, только если он нанесёт не меньше заданного урона",
+       "Смена минимального урона — второе значение минимального урона, включается по клавише",
+       "Шанс попадания — выстрел только при заданной вероятности попадания, в процентах",
+       "Принудительный выстрел",
+       "Автоприцел — снайперская винтовка сама открывает прицел перед выстрелом",
+       "Автостоп — персонаж сам останавливается перед выстрелом ради точности",
+       "Автостоп между выстрелами — остановка и между выстрелами, а не только перед первым"
+      ],
+      "en": [
+       "Rage aimbot — aims at any target within an FOV of up to 180°, the whole tab has a Master switch",
+       "Bunnyhop — automatic back-to-back jumps without losing speed",
+       "Auto strafer — strafes for you mid-air to build speed, has extra settings",
+       "Accurate walk — slows your walk so shooting stays accurate",
+       "Quick stop — kills your speed instantly when you release the movement keys",
+       "Perfect silent — aims without visibly turning your view: bullets hit the target while your crosshair stays still",
+       "Anti-aim — distorts your model's angles for enemies so you are harder to hit",
+       "Per-weapon configs — a separate rage setup for each weapon (e.g. Scout)",
+       "Hitscan — which body parts are checked for a shot: head, stomach and more",
+       "Point scale — how far from the hitbox centre aim points are taken, separately for head and body",
+       "Min damage — fires only if the shot deals at least the set damage",
+       "Min damage override — a second min damage value switched on by a key",
+       "Hit chance — fires only at the set hit probability, in percent",
+       "Force shoot",
+       "Auto scope — the sniper rifle scopes in by itself before the shot",
+       "Auto stop — your character stops by itself before the shot for accuracy",
+       "Auto stop between shots — also stops between shots, not only before the first one"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP",
+      "en": "ESP"
+     },
+     "items": {
+      "ru": [
+       "Рамка — прямоугольник вокруг противника, виден сквозь стены",
+       "Имя — ник игрока над противником",
+       "Полоса здоровья — шкала HP сбоку от противника, от зелёного к красному",
+       "Оружие — значок оружия противника под ним",
+       "Флаги — метка брони и шлема (HK) рядом с рамкой",
+       "Полоса патронов — горизонтальная шкала под противником",
+       "Урон по попаданию — число нанесённого урона над целью"
+      ],
+      "en": [
+       "Box — a rectangle around each enemy, visible through walls",
+       "Name — the player's nickname above the enemy",
+       "Health bar — an HP bar beside the enemy, from green to red",
+       "Weapon — an icon of the enemy's weapon below them",
+       "Flags — an armour-and-helmet marker (HK) next to the box",
+       "Ammo bar — a horizontal bar below the enemy",
+       "Hit damage — the damage dealt shown above the target"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Чамсы",
+      "en": "Chams"
+     },
+     "items": {
+      "ru": [
+       "Чамсы — окраска моделей противников цветом, видна сквозь стены: плоская или объёмная заливка, свои цвета для видимой и скрытой за укрытием части",
+       "Свечение — светящийся контур вокруг моделей противников"
+      ],
+      "en": [
+       "Chams — colours enemy models, visible through walls: flat or shaded fill, with separate colours for the visible and the hidden parts",
+       "Glow — a glowing outline around enemy models"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Визуал",
+      "en": "Visuals"
+     },
+     "items": {
+      "ru": [
+       "Цвет мира — перекраска карты в свой оттенок, вплоть до тёмного ночного режима",
+       "Цвет неба — свой цвет неба",
+       "Траектория гранаты — линия полёта брошенной гранаты с отскоками и меткой места падения",
+       "Выброшенное оружие — подсветка оружия, лежащего на земле, с его значком и полосой патронов",
+       "Вид от третьего лица — камера за спиной персонажа",
+       "След движения — цветная пунктирная линия по пути вашего персонажа"
+      ],
+      "en": [
+       "World colour — tints the map in a colour of your choice, down to a dark night mode",
+       "Sky colour — a custom sky colour",
+       "Grenade trajectory — the flight path of a thrown grenade with bounces and a landing marker",
+       "Dropped weapons — glow on weapons lying on the ground, with their icon and ammo bar",
+       "Third person — the camera behind your character",
+       "Movement trail — a colourful dotted line along your character's path"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Инвентарь и скины",
+      "en": "Inventory and skins"
+     },
+     "items": {
+      "ru": [
+       "Скины перчаток — модель перчаток, раскраска из списка, сид узора и износ",
+       "Скины ножей — замена ножа и его раскраски",
+       "Скины оружия — раскраски для оружия"
+      ],
+      "en": [
+       "Glove skins — glove model, paint kit from a list, pattern seed and wear",
+       "Knife skins — changes your knife and its finish",
+       "Weapon skins — finishes for your guns"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее",
+      "en": "Misc"
+     },
+     "items": {
+      "ru": [
+       "Список наблюдателей — кто сейчас смотрит за вами"
+      ],
+      "en": [
+       "Spectator list — who is watching you right now"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -4112,14 +9022,185 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10 (все версии), Windows 11 (все версии, включая 26H1 и 26H2)"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Клиент игры",
+      "Steam"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10 (all builds), Windows 11 (all builds, including 26H1 and 26H2)"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "Game client",
+      "Steam"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "ESP игроков",
+      "en": "Player ESP"
+     },
+     "items": {
+      "ru": [
+       "Дистанция — расстояние до игрока",
+       "Оружие — что у игрока в руках",
+       "Инвентарь — что лежит у игрока в инвентаре",
+       "Ник — имя игрока",
+       "Бокс — рамка вокруг игрока",
+       "Здоровье — уровень здоровья игрока",
+       "Скелет — линии костей модели",
+       "Трупы — тела убитых игроков"
+      ],
+      "en": [
+       "Distance — how far away the player is",
+       "Weapon — what the player is holding",
+       "Inventory — what the player carries in the inventory",
+       "Nickname — the player's name",
+       "Box — a frame around the player",
+       "Health — the player's health level",
+       "Skeleton — the model's bone lines",
+       "Corpses — bodies of killed players"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP зомби",
+      "en": "Zombie ESP"
+     },
+     "items": {
+      "ru": [
+       "Дистанция — расстояние до зомби",
+       "Имя — название зомби",
+       "Бокс — рамка вокруг зомби",
+       "Здоровье — уровень здоровья зомби",
+       "Скелет — линии костей модели"
+      ],
+      "en": [
+       "Distance — how far away the zombie is",
+       "Nickname — the zombie's name",
+       "Box — a frame around the zombie",
+       "Health — the zombie's health level",
+       "Skeleton — the model's bone lines"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP мира: предметы",
+      "en": "World ESP: items"
+     },
+     "items": {
+      "ru": [
+       "Дистанция — расстояние до предмета",
+       "Качество — состояние предмета",
+       "Расходники",
+       "Обвесы",
+       "Взрывчатка",
+       "Медикаменты",
+       "Магазины",
+       "Автозапчасти",
+       "Рюкзаки",
+       "Стройматериалы",
+       "Химия",
+       "Одежда",
+       "Оружие",
+       "Предметы",
+       "Напитки",
+       "Тайники",
+       "Еда",
+       "Патроны"
+      ],
+      "en": [
+       "Distance — how far away the item is",
+       "Show quality — the item's condition",
+       "Consumables",
+       "Attachments",
+       "Explosives",
+       "Medicines",
+       "Magazines",
+       "Car items",
+       "Backpack",
+       "Building",
+       "Chemical",
+       "Clothes",
+       "Weapons",
+       "Items",
+       "Drink",
+       "Stash",
+       "Food",
+       "Ammo"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP мира: транспорт и животные",
+      "en": "World ESP: entities"
+     },
+     "items": {
+      "ru": [
+       "ESP машин — транспорт на карте",
+       "Дистанция до машин — расстояние до транспорта",
+       "ESP животных — животные на карте",
+       "Дистанция до животных — расстояние до животных"
+      ],
+      "en": [
+       "Cars ESP — vehicles on the map",
+       "Cars distance — how far away the vehicles are",
+       "Animals ESP — animals on the map",
+       "Animals distance — how far away the animals are"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Сайлент аим — пули летят в цель без видимого поворота прицела",
+       "Клавиша аима — кнопка включения наведения",
+       "Кость прицеливания — голова, шея или грудь",
+       "Круг FOV — зона захвата аима на экране",
+       "Свой FOV — настраиваемый радиус, в котором аим ищет цель",
+       "Аим по игрокам — наведение на игроков",
+       "Аим по зомби — наведение на зомби"
+      ],
+      "en": [
+       "Silent aimbot — bullets hit the target without visibly moving your crosshair",
+       "Aimbot key bind — the key that turns aiming on",
+       "Bone target — head, neck or chest",
+       "Draw FOV circle — shows the aim area on screen",
+       "Custom FOV — an adjustable radius in which the aimbot looks for a target",
+       "Target player — the aimbot locks onto players",
+       "Target zombie — the aimbot locks onto zombies"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -4206,7 +9287,192 @@ window.STORE_DATA = {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Визуал: персонажи",
+      "en": "Visuals: characters"
+     },
+     "items": {
+      "ru": [
+       "Выжившие — подсветка выживших",
+       "Зомби — подсветка зомби",
+       "Никнейм — показывает никнеймы игроков",
+       "Оружие — показывает оружие игрока",
+       "Здоровье — показывает уровень здоровья",
+       "Скелет — показывает скелет (кости) модели игрока",
+       "Лут — показывает экипировку и лут игрока",
+       "Дистанция — расстояние до игрока и ограничение максимальной дистанции отображения"
+      ],
+      "en": [
+       "Survivor — survivor ESP",
+       "Zombie — zombie ESP",
+       "Nickname — displays player nicknames",
+       "Weapon — displays the equipped weapon",
+       "Health — displays player health",
+       "Skeleton — displays the player skeleton (bone ESP)",
+       "Loot — displays the player’s equipped loot",
+       "Distance — distance to players and the maximum ESP range"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Визуал: прочее",
+      "en": "Visuals: other"
+     },
+     "items": {
+      "ru": [
+       "Автомобили — подсветка автомобилей, расстояние до них и максимальная дистанция отображения",
+       "Животные — подсветка животных, расстояние до них и максимальная дистанция отображения",
+       "Трупы выживших — подсветка трупов выживших",
+       "Трупы зомби — подсветка трупов зомби",
+       "Лут на трупах — показывает лут на трупах",
+       "Дистанция до трупов — расстояние до трупов и максимальная дистанция отображения"
+      ],
+      "en": [
+       "Car — vehicle ESP with the distance and a maximum ESP range",
+       "Animals — animal ESP with the distance and a maximum ESP range",
+       "Survivor corpses — displays dead survivor bodies",
+       "Zombie corpses — displays zombie corpses",
+       "Corpse loot — displays loot dropped on corpses",
+       "Corpse distance — distance to corpses and the maximum ESP range"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Игнорировать зомби — игнорирует зомби при поиске целей",
+       "Игнорировать игроков — игнорирует игроков при поиске целей",
+       "Тип аимбота — режим работы: mouse или magic bullet",
+       "Кость — кость, в которую наводится аим",
+       "Клавиша аимбота — клавиша активации аимбота",
+       "Скорость мыши — скорость наведения",
+       "FOV — угол обзора, область поиска целей",
+       "Дистанция — максимальная дистанция поиска целей"
+      ],
+      "en": [
+       "Ignore zombies — ignores zombies when searching for targets",
+       "Ignore players — ignores players when searching for targets",
+       "Aimbot type — aiming mode: mouse or magic bullet",
+       "Bone — selects the target bone",
+       "Aimbot key — sets the aimbot activation key",
+       "Mouse speed — adjusts the aiming speed",
+       "FOV — the aimbot field of view",
+       "Distance — the maximum targeting distance"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Лут",
+      "en": "Loot"
+     },
+     "items": {
+      "ru": [
+       "Содержимое контейнеров — показывает лут внутри контейнеров",
+       "Одежда — подсвечивает одежду",
+       "Патроны и магазины — подсвечивает патроны и магазины",
+       "Оружие — подсвечивает оружие",
+       "Медикаменты — подсвечивает медикаменты",
+       "Еда — подсвечивает еду",
+       "Напитки — подсвечивает напитки",
+       "Тайники — подсвечивает тайники",
+       "Контейнеры — подсвечивает контейнеры",
+       "Мебель — подсвечивает мебель",
+       "Кемпинг — подсвечивает предметы для кемпинга",
+       "Наборы — подсвечивает ремонтные наборы (Tool Kit)",
+       "Колёса — подсвечивает автомобильные колёса",
+       "Рации — подсвечивает рации",
+       "Оптика — подсвечивает оптические прицелы и бинокли",
+       "Глушители — подсвечивает глушители",
+       "Гранаты — подсвечивает гранаты",
+       "Прочее — подсвечивает прочие предметы",
+       "Дистанция — расстояние до предметов и максимальная дистанция отображения"
+      ],
+      "en": [
+       "Loot inside — displays loot inside containers",
+       "Clothes — displays clothing",
+       "Ammo & magazines — displays ammunition and magazines",
+       "Weapon — displays weapons",
+       "Medicines — displays medical items",
+       "Food — displays food",
+       "Drinks — displays drinks",
+       "Stash — displays stashes",
+       "Containers — displays containers",
+       "Furniture — displays furniture",
+       "Camping — displays camping equipment",
+       "Kit — displays repair kits / tool kits",
+       "Car wheel — displays vehicle wheels",
+       "Radio — displays radios",
+       "Optics — displays optics (scopes, sights, binoculars)",
+       "Suppressor — displays suppressors",
+       "Grenade — displays grenades",
+       "Other — displays miscellaneous loot",
+       "Distance — distance to loot and the maximum ESP range"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее",
+      "en": "Misc"
+     },
+     "items": {
+      "ru": [
+       "Отрисовка FOV — показывает область действия аимбота",
+       "Прицел — показывает прицел",
+       "Цель аима — показывает текущую цель аимбота",
+       "Яркость — увеличение яркости, уровень настраивается",
+       "Удаление травы — удаляет траву",
+       "Вид от третьего лица — разблокирует вид от третьего лица",
+       "Клавиша меню — клавиша открытия меню",
+       "Ядерные пули (RISK) — усиленные пули с настраиваемой силой; экспериментальная функция, использование может быть небезопасным"
+      ],
+      "en": [
+       "Draw FOV — displays the aimbot FOV circle",
+       "Draw crosshair — displays a crosshair",
+       "Draw aim target — highlights the current aimbot target",
+       "Brightness — adjusts world brightness, with adjustable intensity",
+       "Remove grass — removes grass rendering",
+       "Unlock third person — unlocks the third-person camera",
+       "Menu bind key — sets the menu hotkey",
+       "Nuclear bullets (RISK) — high-power bullets with adjustable power; an experimental, risky feature"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Радар",
+      "en": "Radar"
+     },
+     "items": {
+      "ru": [
+       "Игроки — показывает игроков на радаре",
+       "Зомби — показывает зомби на радаре",
+       "Направление — показывает направление взгляда целей",
+       "Имя — показывает имена целей",
+       "Дистанция — показывает расстояние до целей",
+       "Дальность отрисовки — максимальная дистанция отображения на радаре",
+       "Размер — размер радара"
+      ],
+      "en": [
+       "Show players — displays players on the radar",
+       "Show zombies — displays zombies on the radar",
+       "Directions — displays the direction each target is facing",
+       "Name — displays target names",
+       "Distance — displays the distance to targets",
+       "Draw distance — sets the radar detection range",
+       "Size — adjusts the radar size"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -4318,14 +9584,221 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10 (20H2, 21H2, 22H2), Windows 11 (23H2, 24H2, 25H2, 26H2)"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "любая"
+     ],
+     [
+      "Клиент игры",
+      "Steam"
+     ],
+     [
+      "Режим окна",
+      "оконный"
+     ],
+     [
+      "Виртуализация",
+      "Intel VT или AMD-V/SVM, а также VT-d включены в BIOS"
+     ],
+     [
+      "Hyper-V",
+      "нужен"
+     ],
+     [
+      "Спуфер",
+      "не нужен"
+     ],
+     [
+      "Флешка",
+      "не нужна"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10 (20H2, 21H2, 22H2), Windows 11 (23H2, 24H2, 25H2, 26H2)"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "any"
+     ],
+     [
+      "Game client",
+      "Steam"
+     ],
+     [
+      "Window mode",
+      "windowed"
+     ],
+     [
+      "Virtualization",
+      "Intel VT or AMD-V/SVM, plus VT-d, enabled in BIOS"
+     ],
+     [
+      "Hyper-V",
+      "required"
+     ],
+     [
+      "Spoofer",
+      "not needed"
+     ],
+     [
+      "USB drive",
+      "not needed"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Кость — выбор кости для наводки",
+       "FOV — радиус срабатывания наводки",
+       "Дистанция аима — дальность наводки",
+       "Показ FOV — отображает радиус наводки",
+       "Наводка на зомби — аим срабатывает и на заражённых",
+       "Автосмена цели — автоматически меняет цель"
+      ],
+      "en": [
+       "Aim bone — pick the bone to aim at",
+       "Aimbot FOV — the aim trigger radius",
+       "Aimbot distance — aim distance",
+       "Draw aim FOV — displays the aim radius",
+       "Target zombies — the aim also works on the infected",
+       "Auto target — switches the target automatically"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Визуал",
+      "en": "Visuals"
+     },
+     "items": {
+      "ru": [
+       "Бокс игрока — рамка вокруг игрока",
+       "Здоровье игрока — уровень HP игрока",
+       "Имя игрока — имя (ник) игрока",
+       "Скелет игрока — линии костей модели",
+       "Оружие игрока — оружие в руках игрока",
+       "Дистанция до игрока — расстояние до игрока",
+       "Инвентарь игрока — показывает инвентарь игрока",
+       "Стрелки вне поля зрения — стрелки на игроков вне поля зрения, радиус стрелок настраивается",
+       "Бокс зомби — рамка вокруг заражённого",
+       "Имя зомби — имя заражённого",
+       "Дистанция до зомби — расстояние до заражённого"
+      ],
+      "en": [
+       "Player box — a box around the player",
+       "Player health — the player's HP",
+       "Player name — the player's name",
+       "Player skeleton — the model's bone lines",
+       "Player weapon — the weapon in the player's hands",
+       "Player distance — distance to the player",
+       "Player inventory — shows the player's inventory",
+       "Out of FOV arrows — arrows for players outside the field of view, arrow radius is adjustable",
+       "Zombie box — a box around the infected",
+       "Zombie name — the infected's name",
+       "Zombie distance — distance to the infected"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Мир и лут",
+      "en": "World and loot"
+     },
+     "items": {
+      "ru": [
+       "Радар",
+       "Иконки — отображает иконки в ESP",
+       "Ближайшие города — ближайшие поселения",
+       "Животные — ESP на животных",
+       "Транспорт — ESP на транспорт",
+       "Дальность отрисовки — максимальное расстояние до объекта для отображения",
+       "Лут — отображает предметы и их состояние; дальность лута и радиус показа названий настраиваются",
+       "Трупы — ESP на трупы",
+       "Обломки — обломки транспорта",
+       "Категории лута — инструменты, оружие, модули оружия, медицина, одежда, еда и напитки"
+      ],
+      "en": [
+       "Radar",
+       "Use icons — shows icons in ESP",
+       "Nearest cities — the nearest settlements",
+       "Animals — animal ESP",
+       "Vehicles — vehicle ESP",
+       "Max distance — max distance to an object for display",
+       "Loot — shows items and their condition; loot distance and item-name radius are adjustable",
+       "Corpses — corpse ESP",
+       "Wrecks — vehicle wrecks",
+       "Loot categories — tools, weapons, weapon attachments, medicine, clothing, food and drinks"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее",
+      "en": "Misc"
+     },
+     "items": {
+      "ru": [
+       "Светлая ночь — ночью светло",
+       "Без травы — убирает траву",
+       "Свободная камера — debug-камера, скорость полёта настраивается"
+      ],
+      "en": [
+       "Bright night — nights are bright",
+       "No grass — removes grass",
+       "Debug camera — a free camera with adjustable flight speed"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Меню и конфиги",
+      "en": "Menu and configs"
+     },
+     "items": {
+      "ru": [
+       "Клавиша меню — открывает меню",
+       "Panic-клавиша — клавиша отключения софта",
+       "Клавиша Battle Mode — включает battle mode",
+       "Конфиги — сохранение и загрузка настроек",
+       "Отключение — принудительное отключение софта",
+       "Язык — смена языка меню"
+      ],
+      "en": [
+       "Menu bind — the menu key",
+       "Panic bind — a key that shuts the software off",
+       "BattleMode bind — the battle mode toggle key",
+       "Configs — save and load settings",
+       "Shutdown — force shutdown of the software",
+       "Language — change the menu language"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -4429,14 +9902,159 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "Клиент игры",
+      "Steam, Epic Games Store, Microsoft Store"
+     ],
+     [
+      "Примечание",
+      "открытие всех убийц и выживших — только в версии Microsoft Store"
+     ]
+    ],
+    "en": [
+     [
+      "Game client",
+      "Steam, Epic Games Store, Microsoft Store"
+     ],
+     [
+      "Note",
+      "unlocking all killers and survivors works on Microsoft Store only"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Скины и косметика",
+      "en": "Skins and cosmetics"
+     },
+     "items": {
+      "ru": [
+       "Все скины — разблокировка всех скинов персонажей и оружия",
+       "Все персонажи — разблокировка всех убийц и выживших (только MS)",
+       "Брелоки, карточки и баннеры — полный доступ к кастомизации",
+       "Невышедшие скины — доступ к скинам до официального релиза"
+      ],
+      "en": [
+       "All Skins — unlock every character and weapon skin",
+       "All Characters — unlock all killers and survivors (MS only)",
+       "Charms, Cards & Banners — full customization access",
+       "Unreleased Skins — access skins before they're officially released"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Постоянная разблокировка",
+      "en": "Permanent unlocker"
+     },
+     "items": {
+      "ru": [
+       "Legacy Injector — разблокировка и применение оригинальной легаси-косметики",
+       "Инжектор престижа",
+       "Очередь престижа"
+      ],
+      "en": [
+       "Legacy Injector — unlock and apply original legacy cosmetics",
+       "Prestige Injector",
+       "Prestige Queue"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Экспериментальное",
+      "en": "Experimental"
+     },
+     "items": {
+      "ru": [
+       "Изменение FOV — настройка поля зрения",
+       "Авто-скиллчек — сам проходит проверки навыка, тайминг настраивается",
+       "Авто-палета — сам роняет палету, когда убийца в радиусе",
+       "Авто Dead Hard — сам активирует Dead Hard при замахе убийцы",
+       "Свободная камера — полёт камерой на WASD/QE",
+       "Без чёрных полос — убирает чёрные полосы на ультрашироких мониторах",
+       "Расширенная инфо в лобби — подробные данные об игроках в лобби",
+       "Внутриигровой оверлей — статус подбора матча и информация об игре",
+       "Обход SSL"
+      ],
+      "en": [
+       "FOV Changer — adjust your field of view",
+       "Auto Skillcheck — automatically hits skill checks with configurable timing",
+       "Auto Pallet — auto-drops pallets when the killer is in range",
+       "Auto Dead Hard — auto-activates Dead Hard on the killer's swing",
+       "Freecam — fly the camera freely with WASD/QE",
+       "Anti-Blackbars — removes black bars on ultrawide displays",
+       "Advanced Lobby Info — view detailed player info in the lobby",
+       "In-Game Overlay — shows matchmaking status and game info",
+       "SSL Bypass"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Спуфер аккаунта",
+      "en": "Account spoofer"
+     },
+     "items": {
+      "ru": [
+       "Уровень, ранг, престиж и валюта — свои значения",
+       "Выбор региона — более 15 регионов серверов",
+       "Подмена ивентов — более 75 ивентов (Halloween, Anniversary, Lunar, Map Showcase и другие)"
+      ],
+      "en": [
+       "Level, rank, prestige and currencies — set your own values",
+       "Region selection — 15+ server regions",
+       "Event spoofing — 75+ events (Halloween, Anniversary, Lunar, Map Showcase and more)"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Редактор сохранений",
+      "en": "Save editor"
+     },
+     "items": {
+      "ru": [
+       "Инвентарь, перки, аддоны и подношения — редактирование для каждого персонажа, и выживших, и убийц",
+       "Престиж и уровни Кровавой сети — изменение значений",
+       "Рандомизация — быстрая генерация билда"
+      ],
+      "en": [
+       "Inventory, perks, add-ons and offerings — edit them per character, for both survivors and killers",
+       "Prestige and bloodweb levels — adjust the values",
+       "Randomization tools — quick loadout generation"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее",
+      "en": "Misc"
+     },
+     "items": {
+      "ru": [
+       "Discord Rich Presence — показ Nyxia Unlocker в профиле Discord, пока программа открыта",
+       "Отключение логов игры — логи не отправляются в BHVR",
+       "Без цензуры Xbox — чат в игре без цензуры",
+       "Отключение kill switch предметов — обход удалённого отключения предметов",
+       "Сохранение билдов — автосохранение и восстановление наборов"
+      ],
+      "en": [
+       "Discord Rich Presence — show Nyxia Unlocker on your Discord profile while the app is open",
+       "Disable Game Logs — prevent logs from being sent to BHVR",
+       "Remove Xbox Censor — uncensored in-game chat",
+       "Disable Item Kill Switch — bypass remote item disabling",
+       "Loadout Saver — auto-save and restore your loadouts"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -4555,7 +10173,144 @@ window.STORE_DATA = {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Визуал: убийца",
+      "en": "Visuals: killer"
+     },
+     "items": {
+      "ru": [
+       "Ранг — отображает ранг убийцы",
+       "Перки — отображает перки убийцы",
+       "Аддоны — отображает аддоны убийцы",
+       "Никнейм — отображает никнейм убийцы",
+       "Персонаж — отображает персонажа убийцы",
+       "Скелет — отображает скелет (каркас модели) убийцы",
+       "Дистанция — отображает расстояние до убийцы"
+      ],
+      "en": [
+       "Rank — displays the killer’s rank",
+       "Perks — displays the killer’s perks",
+       "Add-ons — displays the killer’s add-ons",
+       "Nickname — displays the killer’s nickname",
+       "Character — displays the killer’s character model",
+       "Skeleton — displays the killer’s skeleton (bone ESP)",
+       "Distance — displays the distance to the killer"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Визуал: выжившие",
+      "en": "Visuals: survivors"
+     },
+     "items": {
+      "ru": [
+       "Ранг — отображает ранг выжившего",
+       "Перки — отображает перки выжившего",
+       "Аддоны — отображает аддоны выжившего",
+       "Никнейм — отображает никнейм выжившего",
+       "Персонаж — отображает персонажа выжившего",
+       "Скелет — отображает скелет модели выжившего",
+       "Дистанция — отображает расстояние до выжившего"
+      ],
+      "en": [
+       "Rank — displays the survivor’s rank",
+       "Perks — displays the survivor’s perks",
+       "Add-ons — displays the survivor’s add-ons",
+       "Nickname — displays the survivor’s nickname",
+       "Character — displays the survivor’s character model",
+       "Skeleton — displays the survivor’s skeleton (bone ESP)",
+       "Distance — displays the distance to the survivor"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Визуал: объекты",
+      "en": "Visuals: objects"
+     },
+     "items": {
+      "ru": [
+       "Тотемы — отображение тотемов с расстоянием и лимитом дальности; можно скрыть обычные (тусклые) тотемы",
+       "Генераторы — отображение генераторов с расстоянием и лимитом дальности",
+       "Прогресс ремонта — отображает прогресс ремонта генераторов",
+       "Ловушки — отображение ловушек с расстоянием и лимитом дальности; можно скрыть обезвреженные",
+       "Люк — отображение люка с расстоянием и лимитом дальности",
+       "Статус люка — открыт или закрыт",
+       "Ивентовые объекты — отображение объектов события с расстоянием и лимитом дальности",
+       "Сундуки — отображение сундуков с расстоянием и лимитом дальности; можно скрыть уже обысканные",
+       "Поддоны — отображение поддонов с расстоянием и лимитом дальности; можно скрыть дальние",
+       "Окна — отображение окон с расстоянием и лимитом дальности; можно скрыть дальние",
+       "Разрушаемые стены — отображение разрушаемых стен с расстоянием и лимитом дальности",
+       "Выходные ворота — отображение выходных ворот с расстоянием и лимитом дальности"
+      ],
+      "en": [
+       "Totems — totem ESP with distance and a maximum range; dull (non-hex) totems can be hidden",
+       "Generators — generator ESP with distance and a maximum range",
+       "Repair progress — displays generator repair progress",
+       "Traps — trap ESP with distance and a maximum range; disarmed traps can be hidden",
+       "Hatch — hatch ESP with distance and a maximum range",
+       "Hatch status — open or closed",
+       "Event objects — event object ESP with distance and a maximum range",
+       "Chests — chest ESP with distance and a maximum range; already searched chests can be hidden",
+       "Pallets — pallet ESP with distance and a maximum range; distant pallets can be hidden",
+       "Windows — window ESP with distance and a maximum range; distant windows can be hidden",
+       "Breakable walls — breakable wall ESP with distance and a maximum range",
+       "Exit gates — exit gate ESP with distance and a maximum range"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Клавиша — клавиша активации аимбота",
+       "Кость убийцы — часть тела, в которую наводится аим при игре за убийцу",
+       "Кость выжившего — часть тела, в которую наводится аим при игре за выжившего",
+       "FOV — угол обзора, в пределах которого аимбот ищет цель",
+       "Скорость — скорость наведения",
+       "Показ FOV — отображает область работы аимбота",
+       "Цель аима — отображает текущую цель",
+       "Прицел — отображает прицел"
+      ],
+      "en": [
+       "Bind — sets the activation key",
+       "Killer bone — target bone when playing as the killer",
+       "Survivor bone — target bone when playing as the survivor",
+       "FOV — the field of view in which the aimbot searches for targets",
+       "Speed — sets the aiming speed",
+       "Show FOV — displays the aimbot FOV circle",
+       "Show aim target — highlights the current target",
+       "Show crosshair — displays a crosshair on the screen"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее",
+      "en": "Misc"
+     },
+     "items": {
+      "ru": [
+       "Авто скиллчеки — автоматически проходит проверки реакции (Skill Checks); действие Skill Check в настройках игры должно быть назначено на пробел",
+       "По шансу — идеальные проверки проходят не всегда, а с заданной вероятностью",
+       "Тип скиллчеков — выбор типа прохождения Skill Check, например обычное попадание или попадание в бонусную зону",
+       "Шанс бонусной зоны — вероятность попадания в бонусную зону Great в режиме «По шансу»: при значении 60 примерно 60% проверок дают Great"
+      ],
+      "en": [
+       "Auto Skill Checks — completes Skill Checks automatically; the in-game Skill Check action must be bound to Space",
+       "By chance — perfect Skill Checks happen only with the set probability, not every time",
+       "Skill Check type — selects the Skill Check mode or hit type",
+       "Bonus zone chance — chance of hitting the Great (bonus) zone in By chance mode: 60 means about 60% of checks end as Great"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -4699,14 +10454,253 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10 (все версии), Windows 11 (все версии, включая 26H1 и 26H2)"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Клиент игры",
+      "Steam, Epic Games, Microsoft Store (Xbox)"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10 (all builds), Windows 11 (all builds, including 26H1 and 26H2)"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "Game client",
+      "Steam, Epic Games, Microsoft Store (Xbox)"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "ESP и аура: выжившие и убийца",
+      "en": "ESP/Aura: survivors and killer"
+     },
+     "items": {
+      "ru": [
+       "Имя — ник игрока",
+       "Аура — подсветка силуэта сквозь стены, как игровая аура",
+       "Скелет — линии костей модели",
+       "Состояние здоровья — здоров, ранен или при смерти",
+       "Прогресс ослепления — шкала ослепления фонариком",
+       "Цвет красного пятна — смена цвета красного свечения убийцы",
+       "Процент вырывания — насколько выживший вырвался с плеча убийцы",
+       "Вкл/выкл для каждого элемента — каждый пункт ESP включается отдельно"
+      ],
+      "en": [
+       "Name — the player's nickname",
+       "Aura — an in-game style outline visible through walls",
+       "Skeleton — the model's bone lines",
+       "Health state — healthy, injured or dying",
+       "Show blind progress — the flashlight blind meter",
+       "Change Red Stain color — recolor the killer's red stain",
+       "Show wiggle percentage — how far the survivor has wiggled off the killer's shoulder",
+       "On/Off toggle per element — each ESP element can be switched on separately"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP и аура: объекты",
+      "en": "ESP/Aura: objects"
+     },
+     "items": {
+      "ru": [
+       "Окна",
+       "Паллеты",
+       "Тотемы",
+       "Генераторы",
+       "Ловушки",
+       "Люк",
+       "Ворота выхода",
+       "Сундуки",
+       "Шкафы",
+       "Крюки",
+       "Разрушаемые объекты",
+       "Шкатулки Сенобита",
+       "Предметы"
+      ],
+      "en": [
+       "Windows",
+       "Pallets",
+       "Totems",
+       "Generators",
+       "Traps",
+       "Hatch",
+       "Escape doors",
+       "Chests",
+       "Lockers",
+       "Hooks",
+       "Breakables",
+       "Cenobite boxes",
+       "Items"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее: основное",
+      "en": "Misc: main"
+     },
+     "items": {
+      "ru": [
+       "Анлок всего — все перки, аддоны, подношения, скины, брелоки и баннеры",
+       "Анлок DLC — открывает всех персонажей (только клиент MS Store / Xbox)",
+       "Уровень престижа",
+       "Прицел — перекрестие на экране, нужно для работы аимбота",
+       "Без интро — мгновенно пропускает заставку при загрузке в матч",
+       "Освещение — изменение освещения на карте",
+       "Изменение FOV — свой угол обзора",
+       "Легит-спидхак — небольшое ускорение передвижения",
+       "Растянутое разрешение — включение/отключение чёрных полос при игре на растянутом разрешении",
+       "Свободная камера — полёт камерой по карте",
+       "Авто-готовность — автоматически нажимает «Готов» в лобби"
+      ],
+      "en": [
+       "Unlock all — perks, add-ons, offerings, skins, keychains, banners",
+       "Unlock DLC — unlocks all characters (MS Store / Xbox client only)",
+       "Prestige level",
+       "Crosshair — an on-screen crosshair, required for the aimbot to work",
+       "No intro — instantly skips the part where you have just loaded into the match",
+       "Lighting — changes the lighting on the map",
+       "FOV changer — set a custom field of view",
+       "Legit speedhack — a mild movement speed boost",
+       "Stretched resolution — enable/disable black bars when playing on a stretched resolution",
+       "Freecam — fly the camera across the map",
+       "Auto ready — automatically readies up in the lobby"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее: выживший",
+      "en": "Misc: survivor"
+     },
+     "items": {
+      "ru": [
+       "Без прерывания — вас нельзя стащить с генератора",
+       "Магический фонарик — ослепление убийцы даже сквозь стены (до 10 м, нужно быть в поле зрения убийцы)",
+       "Авто-мунвок",
+       "Аимбот фонарика — автонаведение фонарика на убийцу",
+       "Иммунитет к капканам — капканы Траппера на вас не срабатывают",
+       "Свои следы — показ собственных следов",
+       "Авто-скиллчек — 3 режима: отлично, хорошо, случайно",
+       "Починка всех генераторов — мгновенно чинит все генераторы на карте",
+       "Починка выбранного генератора — мгновенно чинит выбранный генератор",
+       "Лечение всех выживших — мгновенно лечит всех выживших в матче",
+       "Лечение выбранного выжившего — мгновенно лечит выбранного выжившего",
+       "Телепорт к объекту — мгновенное перемещение к объектам",
+       "Удалённая починка — чинит генераторы, не подходя к ним",
+       "Быстрое самолечение — быстро лечит себя, заряды аптечки бесконечны",
+       "Быстрое лечение другого — быстро лечит выбранного выжившего, заряды аптечки бесконечны",
+       "Скорость действий — быстрее перепрыгивание через окна и паллеты",
+       "Авто-побег — мгновенный побег из матча"
+      ],
+      "en": [
+       "No interrupt — you cannot be pulled away from the generator",
+       "Magic flashlight — blind the killer even through walls (10 m limit, you must be in the killer's field of view)",
+       "Auto moonwalk",
+       "Flashlight aimbot — automatically aims the flashlight at the killer",
+       "Trap immunity — immunity to the Trapper's traps",
+       "Show own footsteps — displays your own footsteps",
+       "Auto skill check — 3 modes: Great, Good, Random",
+       "Repair all generators — instantly repairs all generators on the map",
+       "Repair selected generator — instantly repairs the selected generator",
+       "Heal all survivors — instantly heals all survivors in the match",
+       "Heal selected survivor — instantly heals the selected survivor",
+       "Teleport to object — instantly teleports you to objects",
+       "Remote repair — repairs generators without being near them",
+       "Force heal self — fast self-heal with infinite medkit charges",
+       "Force heal other — fast heal of the selected survivor with infinite medkit charges",
+       "Action speed — faster vaulting through windows and pallets",
+       "Auto escape — escape from a match instantly"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее: убийца",
+      "en": "Misc: killer"
+     },
+     "items": {
+      "ru": [
+       "Аимбот",
+       "Иммунитет к ослеплению — фонарики и вспышки вас не ослепляют",
+       "Мгновенные топоры",
+       "Увеличенные хитбоксы — по выжившим проще попасть",
+       "Бесконечный выпад — атака-выпад без ограничения длительности",
+       "Без кулдауна атаки — нет паузы после удара"
+      ],
+      "en": [
+       "Aimbot",
+       "Immune to blindness — flashlights and flashes don't blind you",
+       "Instant hatchets",
+       "Increased hitboxes — survivors are easier to hit",
+       "Infinite attack lunge — the lunge attack has no time limit",
+       "No attack cooldown — no pause after a hit"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Инфо до начала матча",
+      "en": "Info before the match"
+     },
+     "items": {
+      "ru": [
+       "Ник убийцы",
+       "Персонаж",
+       "Перки",
+       "Аддоны",
+       "Открыть профиль — если играете в Steam"
+      ],
+      "en": [
+       "Killer nickname",
+       "Character",
+       "Perks",
+       "Addons",
+       "Open profile — if playing on Steam"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Меню и конфиги",
+      "en": "Menu and configs"
+     },
+     "items": {
+      "ru": [
+       "Клавиша меню — смена клавиши открытия меню",
+       "ESP DPI — размер текста ESP",
+       "Снятие лимита FPS — отключает ограничение кадров",
+       "Сохранение/загрузка — сохранить и загрузить конфиг"
+      ],
+      "en": [
+       "Menu bind — change the key that opens the menu",
+       "ESP DPI — ESP text size",
+       "FPS unlocker — removes the FPS limit",
+       "Save/Load — save and load a config"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -4786,14 +10780,263 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11 (21H2–26H2)"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Клиент игры",
+      "Steam"
+     ],
+     [
+      "Режим окна",
+      "оконный"
+     ],
+     [
+      "Спуфер",
+      "не входит"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11 (21H2–26H2)"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Game client",
+      "Steam"
+     ],
+     [
+      "Window mode",
+      "windowed"
+     ],
+     [
+      "Spoofer",
+      "not included"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "ESP",
+      "en": "ESP"
+     },
+     "items": {
+      "ru": [
+       "Бокс — рамка вокруг героя: полная, угловая или 3D; цвет",
+       "Полоска здоровья — цвет настраивается",
+       "Текст HP — здоровье числом; цвет",
+       "Дистанция — расстояние до героя; цвет",
+       "Скелет — линии костей модели; цвет",
+       "Игнорировать тиммейтов — ESP не рисуется на своих",
+       "Максимальная дистанция — от 0 до 1000",
+       "Проверка видимости — отдельный цвет для видимых целей",
+       "Души — дистанция от 10 до 500; цвет",
+       "Выпавшие души — дистанция от 10 до 1000",
+       "Имя — ник игрока; цвет",
+       "Уровень — точками или текстом LVL; размер текста от 8 до 30, цвет",
+       "Имя героя — цвет",
+       "Инвентарь — предметы героя; масштаб от 5 до 25",
+       "Способности — снизу, сверху, слева или справа от героя; масштаб от 5 до 25",
+       "Нейтралы — нейтральные мобы: квадрат, 3D-круг или ромб; цвет, дистанция до 100, масштаб от 0.3 до 3.0"
+      ],
+      "en": [
+       "Box — box ESP: Full / Corner / 3D Box mode; color",
+       "Health bar — color is adjustable",
+       "HP text — health as a number; color",
+       "Distance — distance to the hero; color",
+       "Skeleton — the model's bone lines; color",
+       "Ignore teammates — no ESP on your own team",
+       "Max distance — 0–1000",
+       "Visible check — a separate color for visible targets",
+       "Souls — soul max distance 10–500; color",
+       "Dropped souls — dropped souls distance 10–1000",
+       "Name ESP — the player's name; color",
+       "Level — dots or LVL text; level text size 8–30, level color",
+       "Hero name — color",
+       "Inventory — the hero's items; inventory scale 5–25",
+       "Abilities — ability position: bottom / top / left / right; ability scale 5–25",
+       "Neutrals — neutral mobs: Square / 3D Floor Circle / Diamond style; color, neutral max distance 0–100, scale 0.3–3.0"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Аимбот — по клавише",
+       "Аимбот на души — по своей клавише",
+       "Сквозь стены — аим и на цели за стенами",
+       "FOV — радиус от 1 до 500, в котором аим ищет цель; круг FOV на экране, цвет",
+       "Кость — голова, тело, шея, ноги, случайно или по курсору",
+       "Захват цели — ближайший, по курсору или авто",
+       "Полу-легит",
+       "Показ цели — отмечает текущую цель; цвет",
+       "Максимальная дистанция — от 0 до 1000",
+       "Сглаживание — от 1 до 30, насколько мягко прицел доводится до цели"
+      ],
+      "en": [
+       "Aimbot — on a keybind",
+       "Souls aimbot — on its own keybind",
+       "Aimbot through wall — also aims at targets behind walls",
+       "FOV — the radius (1–500) in which the aimbot looks for a target; show FOV circle, color",
+       "Bone — Head / Body / Neck / Legs / Random / Cursor",
+       "Target lock — Nearest / Cursor / Auto",
+       "Semi-Legit",
+       "Show target — marks the current target; color",
+       "Max distance — 0–1000",
+       "Smooth — 1–30, how softly the crosshair moves onto the target"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Сайлент аим",
+      "en": "Silent aim"
+     },
+     "items": {
+      "ru": [
+       "Сайлент аим — попадание без видимого поворота прицела; по клавише",
+       "Сайлент на души — по своей клавише",
+       "Сквозь стены — сайлент и по целям за стенами",
+       "FOV — радиус от 1 до 500; круг FOV на экране, цвет",
+       "Кость — голова, тело, шея, ноги, случайно или по курсору",
+       "Захват цели — ближайший, по курсору или авто",
+       "Полу-легит",
+       "Показ цели — отмечает текущую цель; цвет",
+       "Максимальная дистанция — от 0 до 1000",
+       "Magic Bullet"
+      ],
+      "en": [
+       "Silent aim — hits without visibly moving the crosshair; on a keybind",
+       "Souls silent aim — on its own keybind",
+       "Silent through wall — also hits targets behind walls",
+       "FOV — radius 1–500; show FOV circle, color",
+       "Bone — Head / Body / Neck / Legs / Random / Cursor",
+       "Target lock — Nearest / Cursor / Auto",
+       "Semi-Legit",
+       "Show target — marks the current target; color",
+       "Max distance — 0–1000",
+       "Magic Bullet"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Автокилл душ",
+      "en": "AutoKill Soul"
+     },
+     "items": {
+      "ru": [
+       "AutoKill Soul — автоматическая стрельба по душам; по клавише",
+       "Смещение тайминга — от −200 до 200 мс",
+       "Максимальная дистанция — от 10 до 500",
+       "Сглаживание — от 1 до 15",
+       "Показ цели — отмечает цель; цвет"
+      ],
+      "en": [
+       "AutoKill Soul — shoots souls automatically; on a keybind",
+       "Timing offset — -200 to 200 ms",
+       "AutoSoul max distance — 10–500",
+       "AutoSoul smooth — 1–15",
+       "AutoSoul show target — marks the target; color"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее",
+      "en": "Misc"
+     },
+     "items": {
+      "ru": [
+       "Bunny Hop — непрерывные прыжки",
+       "Идеальная активная перезарядка — активная перезарядка в точный момент",
+       "Идеальный дэшджамп — прыжок после рывка в точный момент",
+       "Авто парирование — дистанция от 3 до 15",
+       "Оповещение об атаке босса — надпись на экране; позиция X и Y в %, размер текста"
+      ],
+      "en": [
+       "Bunny Hop — continuous jumping",
+       "Perfect active reload — active reload at exactly the right moment",
+       "Perfect dashjump — the jump after a dash at exactly the right moment",
+       "Auto parry — parry distance 3–15",
+       "Boss attack alert — on-screen text; position X % and Y %, text size"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Радар",
+      "en": "Radar"
+     },
+     "items": {
+      "ru": [
+       "Радар — размер от 100 до 500, дальность от 30 до 500",
+       "Позиция — в любом углу экрана или свободное перетаскивание",
+       "Направление взгляда — куда смотрят герои",
+       "Имена героев — размер текста от 8 до 20",
+       "Размер игрока — метка от 8 до 40",
+       "Прозрачность — от 50 до 255",
+       "Конус FOV — угол обзора на радаре"
+      ],
+      "en": [
+       "Radar — radar size 100–500, range 30–500",
+       "Position — top left / top right / bottom left / bottom right, or free drag",
+       "View direction — where heroes are looking",
+       "Hero names — text size 8–20",
+       "Player size — 8–40",
+       "Opacity — 50–255",
+       "FOV cone — the field of view on the radar"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Контроль отдачи",
+      "en": "Recoil compensation"
+     },
+     "items": {
+      "ru": [
+       "Компенсация отдачи — по клавише или всегда активна",
+       "Режим — реактивный или по паттерну; пресеты паттерна: линейный, диагональ влево, диагональ вправо, S-кривая",
+       "Сила — скорость от 1 до 1000 px/s, множитель x10 от 1 до 30, максимальная отдача до 500 px",
+       "Тайминги — раскрутка до 500 мс, задержка активации до 500 мс, затухание до 300 мс"
+      ],
+      "en": [
+       "Recoil compensation — on a keybind or always active",
+       "Mode — Reactive / Pattern; pattern presets: Linear, Diagonal-L, Diagonal-R, S-Curve",
+       "Strength — speed 1–1000 px/s, multiplier x10 1–30, max recoil 0–500 px",
+       "Timings — windup 0–500 ms, activation delay 0–500 ms, winddown 0–300 ms"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -5069,14 +11312,231 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11 (все версии)"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Клиент игры",
+      "Steam"
+     ],
+     [
+      "Режим окна",
+      "оконный, без рамки"
+     ],
+     [
+      "Спуфер",
+      "не входит"
+     ],
+     [
+      "Флешка",
+      "не нужна"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11 (all builds)"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Game client",
+      "Steam"
+     ],
+     [
+      "Window mode",
+      "windowed, borderless"
+     ],
+     [
+      "Spoofer",
+      "not included"
+     ],
+     [
+      "USB drive",
+      "not needed"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Field of View — радиус/зона вокруг прицела, в пределах которой аимбот будет захватывать цель",
+       "Smooth — скорость движения прицела к цели",
+       "Prediction — просчитывает движение цели и наводится туда, куда она направляется",
+       "Target Lock — удерживает прицел на выбранной цели",
+       "Hitbox — выбор части тела, куда будет целиться аимбот (например, Head, Body — голова или тело)",
+       "Target Priority — выбор приоритетной цели",
+       "Max Distance — расстояние, дальше которого аимбот не будет реагировать на врагов",
+       "Humanize (Гуманизация) — делает работу аимбота более естественной, имитируя человеческую реакцию и движения мыши",
+       "Jitter — добавляет микро-колебания прицела",
+       "Deadzone — зона, в которой аимбот не будет корректировать прицел",
+       "Reaction Min / Max (Мин/Макс время реакции) — задержка в миллисекундах перед тем, как аимбот начнет наводиться на цель",
+       "Max Speed (Макс. скорость) — ограничение скорости поворота камеры"
+      ],
+      "en": [
+       "Field of View — the radius/area around the crosshair within which the aimbot will lock onto a target",
+       "Smooth — the speed at which the crosshair moves toward the target",
+       "Prediction — calculates the target's movement and aims toward where the target is heading",
+       "Target Lock — keeps the crosshair locked onto the selected target",
+       "Hitbox — selection of the specific body part the aimbot will target (e.g., Head, Body)",
+       "Target Priority — selection of which target to prioritize",
+       "Max Distance — the maximum distance beyond which the aimbot will not react to enemies",
+       "Humanize — makes the aimbot's behavior appear more natural by simulating human reaction times and mouse movements",
+       "Jitter — adds micro-oscillations (slight tremors) to the crosshair",
+       "Deadzone — an area within which the aimbot will not make any adjustments to the crosshair",
+       "Reaction Min / Max — a delay (in milliseconds) before the aimbot begins moving toward the target",
+       "Max Speed — a limit on the speed at which the camera (view) can rotate"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Визуал",
+      "en": "Visuals"
+     },
+     "items": {
+      "ru": [
+       "Show Teammates — показывать также союзников",
+       "Box — рисует прямоугольник вокруг модели игрока",
+       "Player Name — показывает никнейм игрока",
+       "Hero Name — показывает имя персонажа (героя)",
+       "Distance — показывает расстояние до игрока",
+       "Level — показывает уровень игрока",
+       "Skeleton — рисует скелет (кости) персонажа, чтобы видеть его позу и анимации сквозь стены",
+       "Snapline — рисует линию от вашего персонажа до врага",
+       "Offscreen Arrows — показывает стрелки по краям экрана, указывая, где находится враг вне поля зрения",
+       "Health — показывает полосу здоровья врага",
+       "Eye Direction — показывает линию, куда смотрит враг",
+       "Souls — показывает количество душ у игрока",
+       "KDA — показывает статистику убийств/смертей/помощи",
+       "Ult Tracker — отслеживает готовность ультимативной способности врага",
+       "Rejuv / Rebirth — показывает наличие особых баффов или возможности возрождения",
+       "Status Effects — отображает текущие эффекты на игроке",
+       "Glow — подсветка моделей игроков; настройка цвета свечения (статичный, по команде и т.д.)",
+       "Preview (Превью) — окно справа, показывающее, как настройки визуала выглядят на манекене"
+      ],
+      "en": [
+       "Show Teammates — includes allies in the display",
+       "Box — draws a rectangle around the player model",
+       "Player Name — displays the player's nickname",
+       "Hero Name — displays the character (hero) name",
+       "Distance — shows the distance to the player",
+       "Level — shows the player's level",
+       "Skeleton — draws the character's skeleton (bones), allowing you to see their pose and animations through walls",
+       "Snapline — draws a line from your character to the enemy",
+       "Offscreen Arrows — displays arrows along the edges of the screen to indicate the location of enemies outside your field of view",
+       "Health — shows the enemy's health bar",
+       "Eye Direction — displays a line indicating where the enemy is looking",
+       "Souls — shows the number of souls a player has",
+       "KDA — displays kill/death/assist statistics",
+       "Ult Tracker — tracks the readiness of an enemy's ultimate ability",
+       "Rejuv / Rebirth — indicates the presence of specific buffs or resurrection capabilities",
+       "Status Effects — displays the current status effects active on a player",
+       "Glow — glow effect on player models; configurable glow color (static, team-based, etc.)",
+       "Preview — a window on the right that shows how your visual settings appear on a dummy model"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Мир и радар",
+      "en": "World and radar"
+     },
+     "items": {
+      "ru": [
+       "Radar — мини-радар; настраиваются обводка, фон/карта, стиль и размер отметок, размер окна, масштаб (Max Distance) и приближение (Zoom)",
+       "View Direction — показывает конус зрения вашего персонажа на радаре",
+       "Spectator List — показывает, кто в данный момент смотрит на вас"
+      ],
+      "en": [
+       "Radar — mini-radar; adjustable outline, background/map, marker style and size, window size, scale (Max Distance) and zoom",
+       "View Direction — displays your character's field-of-view cone on the radar",
+       "Spectator List — shows who is currently spectating you"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Объекты",
+      "en": "Objects"
+     },
+     "items": {
+      "ru": [
+       "Objectives — отмечает на карте важные игровые цели (например, боссов, защитные турели, хранителей и т.д.)",
+       "Creeps — подсвечивает нейтральных мобов или обычных солдат",
+       "Pickups — подсвечивает различные бусты, руны, ящики с лутом и прочие полезные предметы на карте",
+       "Camp Timers — таймеры респавна нейтральных монстров/лагерей"
+      ],
+      "en": [
+       "Objectives — marks important in-game objectives on the map (e.g., bosses, defensive turrets, guardians, etc.)",
+       "Creeps — highlights neutral mobs or standard enemy units",
+       "Pickups — highlights various boosts, runes, loot crates, and other useful items on the map",
+       "Camp Timers — respawn timers for neutral monsters/camps"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Меню и конфиги",
+      "en": "Menu and configs"
+     },
+     "items": {
+      "ru": [
+       "Config System — создать или удалить, сохранить или загрузить, экспортировать в файл или импортировать конфиг (поделиться настройками с другим пользователем)",
+       "Watermark — показывает водяной знак/логотип софта на экране",
+       "Keybind Indicator — индикатор клавиши, на которую открывается меню",
+       "Shadow Text — тень у текста в меню",
+       "Hide From Capture — скрывает меню чита при стриминге или записи экрана (OBS, захват экрана)",
+       "Battle Mode — режим боя (скрывает лишние элементы интерфейса)",
+       "Crosshair — настройки или включение собственного прицела",
+       "VSync — вертикальная синхронизация",
+       "High Performance — режим высокой производительности",
+       "Menu Key — клавиша, которой открывается это меню (по умолчанию Insert/Home)",
+       "DPI Scale — масштаб интерфейса меню под разрешение экрана",
+       "Language — переключение языка интерфейса"
+      ],
+      "en": [
+       "Config System — create or delete, save or load, export to a file or import a configuration (to share settings with another user)",
+       "Watermark — displays a watermark/logo of the software on the screen",
+       "Keybind Indicator — an indicator for the key used to open the menu",
+       "Shadow Text — adds a shadow to the text within the menu",
+       "Hide From Capture — hides the cheat menu during streaming or screen recording (e.g., in OBS or via screen capture)",
+       "Battle Mode — combat mode (hides unnecessary interface elements)",
+       "Crosshair — settings for enabling or configuring a custom crosshair",
+       "VSync — vertical synchronization",
+       "High Performance — high-performance mode",
+       "Menu Key — the key used to open this menu (default is Insert/Home)",
+       "DPI Scale — scales the menu interface according to the screen resolution",
+       "Language — switches the interface language"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -5176,18 +11636,155 @@ window.STORE_DATA = {
     "mode": "cover"
    },
    "description": {
-    "ru": "WEB MAP · Показ лута · Противников",
+    "ru": "Стрельба в голову · Просвет стен",
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОЗУ",
+      "от 16 ГБ"
+     ],
+     [
+      "Режим окна",
+      "любой, кроме полноэкранного"
+     ],
+     [
+      "Виртуализация",
+      "SVM/VT-x включена в BIOS"
+     ],
+     [
+      "Hyper-V",
+      "выключен"
+     ],
+     [
+      "Secure Boot",
+      "включён"
+     ],
+     [
+      "Примечание",
+      "на ноутбуках отключить встроенную видеокарту в BIOS"
+     ]
+    ],
+    "en": [
+     [
+      "RAM",
+      "16 GB or more"
+     ],
+     [
+      "Window mode",
+      "any except fullscreen"
+     ],
+     [
+      "Virtualization",
+      "SVM/VT-x enabled in BIOS"
+     ],
+     [
+      "Hyper-V",
+      "off"
+     ],
+     [
+      "Secure Boot",
+      "on"
+     ],
+     [
+      "Note",
+      "on laptops, disable the integrated GPU in BIOS"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Аимбот — включение; две клавиши наведения",
+       "Тип аима — статичный или по кривой траектории",
+       "FOV — радиус, в котором аим ищет цель",
+       "Отрисовка FOV — круг зоны аима на экране",
+       "Плавность — насколько мягко прицел доводится до цели",
+       "Кость — голова, шея или тело",
+       "Ближайшая кость — аим в ближайшую к прицелу кость",
+       "Принудительная кость — аим в заданную кость по отдельной клавише",
+       "Только видимые — аим только по видимым целям",
+       "Фиксация цели — аим не переключается с выбранной цели",
+       "Фиксация на сбитых — аим продолжает держать сбитых с ног"
+      ],
+      "en": [
+       "Aimbot — on/off; two aim keys",
+       "Aim type — static or curved",
+       "FOV — the radius in which the aimbot looks for a target",
+       "Draw FOV — draws the aimbot circle on screen",
+       "Smooth — how softly the crosshair moves onto the target",
+       "Bone — head, neck or body",
+       "Nearest — aims at the bone nearest to the crosshair",
+       "Force bone — aims at a set bone while the force key is held",
+       "Only visible — aims only at visible targets",
+       "Lock target — stays on the chosen target",
+       "Lock knocked — keeps aiming at knocked-down players"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Визуал",
+      "en": "Visuals"
+     },
+     "items": {
+      "ru": [
+       "Дальность отрисовки — дальность ESP (ползунок)",
+       "Бокс — рамка вокруг игрока (цвета для видимых и невидимых)",
+       "Скелет — линии костей модели (цвета для видимых и невидимых), толщина ползунком",
+       "Здоровье — уровень здоровья игрока",
+       "Линия — линия от вас к игроку",
+       "Ник — имя игрока (цвет)",
+       "Дистанция — расстояние до игрока (цвет)",
+       "Команда — номер команды игрока",
+       "Убийства — число убийств игрока",
+       "Радар — радар на экране; размер ползунком, цвет меток игроков"
+      ],
+      "en": [
+       "Draw distance — ESP range (slider)",
+       "ESP box — a frame around the player (visible and invisible colour)",
+       "ESP skeleton — the model's bone lines (visible and invisible colour), thickness by slider",
+       "ESP health — the player's health",
+       "ESP line — a line from you to the player",
+       "ESP nick — the player's name (colour)",
+       "ESP distance — distance to the player (colour)",
+       "ESP team — the player's team number",
+       "ESP kills — the player's kill count",
+       "Radar — an on-screen radar; size by slider, colour of player marks"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Меню и конфиги",
+      "en": "Menu and configs"
+     },
+     "items": {
+      "ru": [
+       "Конфиги — загрузка, удаление и обмен конфигами",
+       "Показ FPS — счётчик кадров",
+       "Ограничение FPS — лимит кадров (ползунок)",
+       "Язык — английский или китайский"
+      ],
+      "en": [
+       "Configs — load, delete and share configs",
+       "Show FPS — frame-rate counter",
+       "FPS locker — frame-rate limit (slider)",
+       "Language settings — English or Chinese"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -5309,6 +11906,253 @@ window.STORE_DATA = {
       "ru": "",
       "en": ""
      },
+     "url": "https://funpay.com/lots/offer?id=45662031"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=45662278"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=45662340"
+    }
+   ],
+   "helpNotice": null,
+   "iconImage": "assets/media/brands/ancient.webp"
+  },
+  {
+   "id": "ancient-web-map-delta-force",
+   "gameId": "delta-force",
+   "name": "Ancient Web Map",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "WEB MAP · Показ лута · Противников",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [
+     [
+      "ОЗУ",
+      "от 16 ГБ"
+     ],
+     [
+      "Виртуализация",
+      "SVM/VT-x включена в BIOS"
+     ],
+     [
+      "Hyper-V",
+      "выключен"
+     ],
+     [
+      "BIOS и диск",
+      "UEFI или Legacy, GPT или MBR"
+     ],
+     [
+      "Secure Boot",
+      "выключен"
+     ],
+     [
+      "Примечание",
+      "радар открывается в браузере, на ПК и телефоне"
+     ]
+    ],
+    "en": [
+     [
+      "RAM",
+      "16 GB or more"
+     ],
+     [
+      "Virtualization",
+      "SVM/VT-x enabled in BIOS"
+     ],
+     [
+      "Hyper-V",
+      "off"
+     ],
+     [
+      "BIOS and disk",
+      "UEFI or Legacy, GPT or MBR"
+     ],
+     [
+      "Secure Boot",
+      "off"
+     ],
+     [
+      "Note",
+      "the radar opens in a browser, on desktop and mobile"
+     ]
+    ]
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Игроки и ИИ",
+      "en": "Players and AI"
+     },
+     "items": {
+      "ru": [
+       "Враги и союзники — показ в реальном времени",
+       "ИИ и боссы — показ обычных ботов и боссов",
+       "Статус — отдельные метки для живых, сбитых и мёртвых",
+       "Ники — имена игроков",
+       "Оружие — текущее оружие в руках",
+       "Патроны — текущий и максимальный боезапас",
+       "Здоровье — здоровье и здоровье в нокауте",
+       "Защита — уровень шлема и бронежилета",
+       "Убийства — число убийств",
+       "ID команды и отряда — номера команды и отряда",
+       "Дистанция — расстояние до каждой цели",
+       "Направление взгляда — куда смотрит игрок",
+       "Этаж — показ, выше или ниже текущего этажа цель",
+       "Цвет видимых — отдельные цвета для видимых целей",
+       "Цвета команд — враги из одной команды окрашиваются одинаково",
+       "Игроки в технике — правильная позиция внутри транспорта"
+      ],
+      "en": [
+       "Enemies and teammates — real-time display",
+       "AI and bosses — display of regular AI enemies and bosses",
+       "Status markers — separate markers for alive, knocked and dead targets",
+       "Nicknames — player nicknames",
+       "Weapon — the currently equipped weapon",
+       "Ammo — current and maximum ammunition",
+       "Health — health and knocked health",
+       "Armor — helmet and body armour levels",
+       "Kills — kill count",
+       "Team and squad IDs — team and squad numbers",
+       "Distance — distance to each target",
+       "Facing direction — where the player is facing",
+       "Floor indicator — whether a target is above or below your floor",
+       "Visible colour — separate colours for visible targets",
+       "Team colours — enemies from the same team are grouped by colour automatically",
+       "Players in vehicles — correct positioning inside vehicles"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Лут",
+      "en": "Loot"
+     },
+     "items": {
+      "ru": [
+       "Лут на картах Операций — лут показывается только в режиме Операций",
+       "Категории — оружие, обвесы, патроны, ресурсы, расходники, ключ-карты, MandelBricks, рюкзаки, шлемы, бронежилеты, сундуки, трупы, компьютеры, контейнеры, сейфы, неизвестные предметы для диагностики",
+       "Включение категорий — каждая категория включается отдельно",
+       "Названия — названия предметов",
+       "Цена — стоимость предмета или контейнера",
+       "Фильтр редкости — уровни от 1 до 6",
+       "Фильтр минимальной цены — скрывает дешёвый лут",
+       "Дистанция — общая макс. дальность и свой предел для каждой категории",
+       "Цвет и размер текста — свои для каждой категории",
+       "Предметы и контейнеры — настраиваются отдельно",
+       "Фильтр по этажу — лут только с нужного этажа"
+      ],
+      "en": [
+       "Operations loot — loot is shown only on Operations maps",
+       "Categories — weapons, attachments, ammunition, resources, consumables, keycards, MandelBricks, backpacks, helmets, body armour, chests, dead bodies, computers, containers, safes, unknown items for diagnostics",
+       "Category toggles — enable or disable each category separately",
+       "Names — item names",
+       "Value — item or container value",
+       "Rarity filter — levels 1 to 6",
+       "Minimum price filter — hides cheaper loot",
+       "Distance — a global maximum plus a limit for each category",
+       "Colour and text size — set for each category",
+       "Items and containers — separate settings",
+       "Floor filter — loot filtering by floor"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Радар",
+      "en": "Radar"
+     },
+     "items": {
+      "ru": [
+       "Карты — поддержка 22 карт Delta Force",
+       "Автоопределение карты — текущая карта выбирается сама, можно выбрать вручную",
+       "Этажи и слои — поддержка нескольких этажей и слоёв карты, отдельные фильтры для игроков и лута",
+       "Калибровка — точная привязка мира к карте и встроенный инструмент калибровки новых карт",
+       "Относительные координаты — режим для ещё не откалиброванных карт",
+       "Слежение за игроком — карта следует за вами, быстрый возврат к себе",
+       "Свободное перемещение — мышью или касанием",
+       "Поворот карты — по направлению взгляда игрока",
+       "Зум — кнопками, колесом мыши или жестами",
+       "Полноэкранный режим — радар на весь экран",
+       "Панель управления — сворачиваемая нижняя панель",
+       "Размер меток и текста — настраивается",
+       "Ваш обзор — направление и угол обзора вашего игрока"
+      ],
+      "en": [
+       "Maps — support for 22 Delta Force maps",
+       "Map detection — automatic current map detection, manual selection available",
+       "Floors and layers — multiple floors and map layers, separate floor filters for players and loot",
+       "Calibration — accurate world-to-map calibration and a built-in calibration tool for new maps",
+       "Relative coordinates — a mode for maps not yet calibrated",
+       "Player tracking — the map follows you, quick recentering",
+       "Free movement — move the map with a mouse or touchscreen",
+       "Map rotation — optional rotation by your facing",
+       "Zoom — buttons, mouse wheel or touch gestures",
+       "Fullscreen — fullscreen mode",
+       "Control panel — collapsible bottom panel",
+       "Marker and text size — adjustable",
+       "Your view — your direction and field of view on the map"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Интерфейс",
+      "en": "Interface"
+     },
+     "items": {
+      "ru": [
+       "Ссылка на радар — радаром можно поделиться по ссылке",
+       "Счётчики — число игроков, ИИ и лута",
+       "Статус подключения — показывает, подключён ли клиент и идёт ли матч",
+       "Цвета — свои цвета для каждого типа целей и цвета редкости для предметов и контейнеров",
+       "Сохранение настроек — в браузере",
+       "Язык — русский, английский, китайский",
+       "Устройства — компьютер и мобильные устройства"
+      ],
+      "en": [
+       "Radar link — you can share the radar by link",
+       "Counters — player, AI and loot counters",
+       "Connection status — client status and a notice when you're not in a match",
+       "Colours — custom colours for every target type and rarity colours for items and containers",
+       "Settings storage — saved in the browser",
+       "Language — Russian, English and Chinese",
+       "Devices — desktop and mobile support"
+      ]
+     }
+    }
+   ],
+   "media": [],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
      "url": "https://funpay.com/lots/offer?id=80068391"
     },
     {
@@ -5347,14 +12191,231 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10 (все версии), Windows 11 (21H1–26H2)"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "NVIDIA, AMD, Intel UHD"
+     ],
+     [
+      "ОЗУ",
+      "от 8 ГБ (рекомендуется 16 ГБ)"
+     ],
+     [
+      "Клиент игры",
+      "Steam Global, официальный лаунчер"
+     ],
+     [
+      "BIOS и диск",
+      "настройка BIOS не нужна"
+     ],
+     [
+      "Secure Boot",
+      "выключать не нужно"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10 (all builds), Windows 11 (21H1–26H2)"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "NVIDIA, AMD, Intel UHD"
+     ],
+     [
+      "RAM",
+      "8 GB or more (16 GB recommended)"
+     ],
+     [
+      "Game client",
+      "Steam Global, official launcher"
+     ],
+     [
+      "BIOS and disk",
+      "no BIOS setup required"
+     ],
+     [
+      "Secure Boot",
+      "no need to turn off"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "FOV — круг вокруг прицела, в котором аим захватывает цель",
+       "Плавность — насколько мягко прицел доводится до цели",
+       "Скорость — как быстро аим доводит прицел до кости",
+       "Липкость — насколько крепко аим держит уже захваченную цель",
+       "Фильтр аима — какие цели брать: по дистанции, видимости, команде или приоритету",
+       "Выбор кости — ближайшая точка, голова, шея или грудь",
+       "Две клавиши аима — два независимых бинда, работают и на кнопках геймпада без переназначения",
+       "Проверка видимости — наводка только на видимых, не за стенами",
+       "Игнор нокнутых — пропускает сбитых с ног, аим держится на активных целях",
+       "Показ FOV — круг захвата на экране",
+       "Линия к цели — линия от прицела до текущей цели"
+      ],
+      "en": [
+       "FOV — the circle around the crosshair where the aimbot can lock onto a target",
+       "Smooth — how softly the crosshair moves onto the target",
+       "Speed — how fast the aimbot moves onto the bone",
+       "Stickiness — how firmly the aimbot stays on a target once acquired",
+       "Aimbot filter — which targets to engage: by distance, visibility, team or priority",
+       "Bone selection — closest point, head, neck or chest",
+       "Two aimbot keybinds — two independent binds, also on native controller buttons with no remapping",
+       "Visible check — targets only enemies that are visible, not behind walls",
+       "Ignore knocked — skips downed players so aim stays on active threats",
+       "Draw FOV — the lock circle shown on screen",
+       "Target line — a line from the crosshair to the current target"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP игроков",
+      "en": "Player ESP"
+     },
+     "items": {
+      "ru": [
+       "Скелет — линии костей модели, видно позу и поворот через стены",
+       "Круг на голове — отметка головы для быстрого прицеливания",
+       "Бокс — 2D- или 3D-рамка вокруг игрока",
+       "Дистанция — расстояние до игрока в метрах",
+       "Имя — ник игрока",
+       "Номер команды — к какой команде относится игрок",
+       "Оружие — что у игрока в руках",
+       "Направление взгляда — короткий луч от головы, куда смотрит игрок",
+       "Полоска здоровья — текущее здоровье игрока",
+       "Снэплайны — линии от экрана к игрокам",
+       "Нокаут — сбит ли игрок с ног",
+       "Шлем — название и уровень шлема противника",
+       "Броня — название и уровень брони противника",
+       "Нагрудная сумка — название и уровень разгрузки противника",
+       "Герой — каким героем (оперативником) играет противник",
+       "Проверка видимости",
+       "Макс. дистанция — дальше этого расстояния игроки не показываются",
+       "Настройка вида — свои цвета, размер, прозрачность и яркость ESP"
+      ],
+      "en": [
+       "Skeleton — the model's bone lines, showing pose and facing through walls",
+       "Head circle — a head marker for quick targeting",
+       "Box — a 2D or 3D box around the player",
+       "Distance — how far the player is, in meters",
+       "Name — the player's name",
+       "Team number — which team the player is on",
+       "Weapon — what the player is holding",
+       "View direction — a short ray from the head showing where the player looks",
+       "Health bar — the player's current health",
+       "Snaplines — lines from the screen to players",
+       "Show knocked — whether the player is downed",
+       "Helmet — the name and level of the enemy's helmet",
+       "Armor — the name and level of the enemy's armor",
+       "Chest bag — the name and level of the enemy's chest rig",
+       "Hero name — which hero the enemy is playing",
+       "Visible check",
+       "Max distance — players beyond this range are not shown",
+       "Look settings — custom colours, ESP size, transparency and brightness"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Лут",
+      "en": "Loot"
+     },
+     "items": {
+      "ru": [
+       "Название предмета — подпись над лутом",
+       "Редкость — уровень редкости предмета",
+       "Дистанция — расстояние до предмета в метрах",
+       "Цена — стоимость предмета в игре",
+       "Фильтр по цене — скрывает лут дешевле заданной суммы",
+       "Макс. дистанция — дальше этого расстояния лут не показывается",
+       "Трупы игроков — лут на телах убитых игроков",
+       "Трупы ИИ — лут на телах убитых ботов",
+       "Компьютеры — где стоят компьютеры и терминалы для взлома"
+      ],
+      "en": [
+       "Item name — a label over the loot",
+       "Rarity — the item's rarity tier",
+       "Distance — how far the item is, in meters",
+       "Price — the item's in-game value",
+       "Minimum price filter — hides loot below a set value",
+       "Max distance — loot beyond this range is not shown",
+       "Player corpses — loot on bodies of killed players",
+       "AI corpses — loot on bodies of killed bots",
+       "Computers — where hackable computers and terminals are"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Чамсы",
+      "en": "Chams"
+     },
+     "items": {
+      "ru": [
+       "Цели чамсов — игроки, ИИ, оружие, руки или своя модель, на выбор",
+       "Стиль — статичный цвет с выбором в палитре или переливающийся RGB"
+      ],
+      "en": [
+       "Applies to — players, AI, weapon, hands or yourself, your choice",
+       "Style — a static colour picked in a colour picker or cycling RGB"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее",
+      "en": "Misc"
+     },
+     "items": {
+      "ru": [
+       "Мгновенное попадание — пуля без полёта и падения, попадает туда, куда целишься, в момент выстрела",
+       "Смена FOV камеры — обзор шире стандартного предела",
+       "Вид от третьего лица — включается своей клавишей",
+       "Размер рук — масштаб рук в кадре отдельно по осям X, Y и Z",
+       "Размер оружия — масштаб оружия в кадре отдельно по осям X, Y и Z",
+       "Свой прицел — собственное перекрестие поверх игры",
+       "Режим боя — по клавише скрывает выбранные категории ESP: игроков, ИИ, предметы и другие",
+       "Обход шифрования — чит работает в обход внутренних проверок шифрования игры",
+       "Конфиги — сохранение, загрузка и удаление настроек"
+      ],
+      "en": [
+       "Instant hit — no bullet travel time or drop, shots land where you aim the moment you fire",
+       "Camera FOV changer — field of view beyond the default limit",
+       "Third person view — switched on with its own hotkey",
+       "Arms scale offset — viewmodel arm size, separately on the X, Y and Z axes",
+       "Weapon scale offset — viewmodel weapon size, separately on the X, Y and Z axes",
+       "Enable crosshair — your own crosshair over the game",
+       "Combat mode — a hotkey hides chosen ESP categories: players, AI, items and more",
+       "Encryption bypass — the software works past the game's internal encryption checks",
+       "Config system — save, load and delete settings"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -5426,14 +12487,193 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11 (все версии)"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Клиент игры",
+      "Steam"
+     ],
+     [
+      "Режим окна",
+      "оконный, без рамки"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11 (all builds)"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Game client",
+      "Steam"
+     ],
+     [
+      "Window mode",
+      "windowed, borderless"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Тип — режим работы (Memory / Silent)",
+       "FOV — угол захвата цели",
+       "Сглаживание — плавность наведения аима",
+       "Хитбокс — выбор части тела для прицеливания (голова, тело и т.д.)",
+       "Режим кости — выбор конкретной кости модели персонажа",
+       "Макс. дистанция — регулировка дальности работы аимбота",
+       "Humanize — включает систему «очеловечивания» аимбота",
+       "Jitter — небольшие микродвижения при наведении, чтобы не выглядеть идеально",
+       "Deadzone — зона, в которой аимбот не двигает прицел, пока цель не выйдет за её пределы",
+       "Reaction Min / Max — минимальная и максимальная задержка реакции перед наведением",
+       "Max Speed — максимальная скорость наведения"
+      ],
+      "en": [
+       "Type — operating mode (Memory / Silent)",
+       "FOV — target acquisition angle",
+       "Smoothing — smoothness of aim movement",
+       "Hitbox — selection of the body part to target (head, body, etc.)",
+       "Bone Mode — selection of a specific character model bone",
+       "Max Distance — adjustment of the aimbot's operating range",
+       "Humanize — activates the aimbot's \"humanization\" system",
+       "Jitter — slight micro-movements during aiming to avoid looking perfect",
+       "Deadzone — a zone where the aimbot does not move the crosshair until the target exits it",
+       "Reaction Min / Max — minimum and maximum reaction delay before aiming",
+       "Max Speed — maximum aiming speed"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Визуал",
+      "en": "Visuals"
+     },
+     "items": {
+      "ru": [
+       "Бокс — рисует рамку вокруг модели",
+       "Скелет — показывает линии костей персонажа",
+       "Имя — отображает ник/тип цели",
+       "Пати — выделяет членов команды",
+       "Дистанция — показывает расстояние до цели",
+       "Направление взгляда — рисует линию направления взгляда игрока",
+       "Здоровье — отображает HP"
+      ],
+      "en": [
+       "Box — draws a frame around the model",
+       "Skeleton — shows the character's bone lines",
+       "Name — displays the target's nickname or type",
+       "Party — highlights team members",
+       "Distance — shows the distance to the target",
+       "Look Direction — draws a line indicating the player's line of sight",
+       "Health — displays HP"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Лут",
+      "en": "Loot"
+     },
+     "items": {
+      "ru": [
+       "Трупы — показывает трупы",
+       "Трупы ботов — отображает только трупы ботов",
+       "Контейнеры — показывает контейнеры",
+       "Сейф — выделяет сейфы",
+       "Скрыть пустые — не показывает пустые контейнеры",
+       "Скрыть открытые — скрывает уже лутанные контейнеры",
+       "Лут — показывает предметы",
+       "Категории ценности — обычный / редкий / эпический / легендарный",
+       "Короткое отображение — сокращённый формат",
+       "Броня — показывает уровень брони",
+       "Кол-во — количество предметов"
+      ],
+      "en": [
+       "Corpses — shows corpses",
+       "Bot corpses — displays only bot corpses",
+       "Containers — shows containers",
+       "Safe — highlights safes",
+       "Hide empty — does not show empty containers",
+       "Hide open — hides already looted containers",
+       "Loot — shows items",
+       "Rarity categories — Common / Rare / Epic / Legendary",
+       "Short display — abbreviated format",
+       "Armor — shows armor level",
+       "Quantity — item count"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Радар",
+      "en": "Radar"
+     },
+     "items": {
+      "ru": [
+       "Размер — регулировка окна радара",
+       "Макс. дистанция — дальность обнаружения",
+       "Масштаб — увеличение/уменьшение",
+       "Размер точки — размер маркеров",
+       "Стиль точки — круг/квадрат/треугольник"
+      ],
+      "en": [
+       "Size — adjusts the radar window size",
+       "Max. distance — detection range",
+       "Scale — zoom in/out",
+       "Dot size — marker size",
+       "Dot style — circle/square/triangle"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Меню и конфиги",
+      "en": "Menu and configs"
+     },
+     "items": {
+      "ru": [
+       "Конфиги — создание, удаление, сохранение и загрузка",
+       "Тень текста — улучшает читаемость",
+       "Водяной знак — отображает логотип чита",
+       "Список биндов — показывает горячие клавиши"
+      ],
+      "en": [
+       "Configs — create, delete, save and load",
+       "Text shadow — improves readability",
+       "Watermark — displays the cheat's logo",
+       "Bind list — shows hotkeys"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -5561,12 +12801,58 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11 (все версии)"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Клиент игры",
+      "Steam"
+     ],
+     [
+      "Режим окна",
+      "оконный, без рамки"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11 (all builds)"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Game client",
+      "Steam"
+     ],
+     [
+      "Window mode",
+      "windowed, borderless"
+     ]
+    ]
    },
    "features": {
-    "ru": [],
-    "en": []
+    "ru": [
+     "Chams — накладывает яркий цвет на модели игроков, делая их хорошо заметными сквозь стены и другие препятствия"
+    ],
+    "en": [
+     "Chams — applies a bright color to player models, making them clearly visible through walls and other obstacles"
+    ]
    },
    "featureGroups": [],
    "media": [
@@ -5874,14 +13160,193 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "только Windows 10"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Клиент игры",
+      "Steam (лаунчер: Steam, Epic Games)"
+     ],
+     [
+      "Режим окна",
+      "без рамки, оконный"
+     ],
+     [
+      "Спуфер",
+      "не входит"
+     ],
+     [
+      "Флешка",
+      "не нужна"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10 only"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Game client",
+      "Steam (launcher: Steam, Epic Games)"
+     ],
+     [
+      "Window mode",
+      "borderless, windowed"
+     ],
+     [
+      "Spoofer",
+      "not included"
+     ],
+     [
+      "USB drive",
+      "not needed"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Клавиша и режим — аим по клавише: переключение или удержание",
+       "Круг FOV — отрисовка границы зоны захвата",
+       "Цели — игроки и боты",
+       "Проверка видимости — аим берёт только видимые цели",
+       "Кость — голова, шея, тело, таз",
+       "Скорость наводки — насколько быстро аим доводит прицел до цели"
+      ],
+      "en": [
+       "Keybind and mode — aim on a key: toggle or hold",
+       "Draw FOV border — draws the border of the capture zone",
+       "Targets — players and bots",
+       "Visible check — the aimbot only takes visible targets",
+       "Bone — head, neck, body, pelvis",
+       "Smooth — how fast the aimbot moves onto the target"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP игроков",
+      "en": "Players ESP"
+     },
+     "items": {
+      "ru": [
+       "Бокс 2Д — коробка или по углам",
+       "Фон бокса — статический или градиентный",
+       "Ники — имена игроков",
+       "Оружие в руках — чем вооружён игрок",
+       "Скелет — линии костей модели; толщина",
+       "Дистанция — расстояние до игрока",
+       "Проверка видимости — отличает видимых игроков от скрытых за препятствием",
+       "Линии к игрокам — от верха, центра или низа экрана",
+       "Скрыть ботов — боты не отрисовываются",
+       "Дистанция отрисовки — дальше неё игроки не показываются"
+      ],
+      "en": [
+       "2D player box — box or corners",
+       "Box filled — static or gradient",
+       "Nickname — player names",
+       "Weapon in hands — the weapon the player is holding",
+       "Skeleton — the model's bone lines; thickness",
+       "Distance — distance to the player",
+       "Visibility check — tells visible players from those behind cover",
+       "Player lines — from the top middle, center or bottom middle of the screen",
+       "Hide BOT — bots are not drawn",
+       "Render distance — players beyond it are not shown"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP контейнеров",
+      "en": "Containers ESP"
+     },
+     "items": {
+      "ru": [
+       "Скрыть пустые — пустые контейнеры не показываются",
+       "Дистанция — расстояние до контейнера",
+       "Максимальная дистанция — дальше неё контейнеры не отрисовываются"
+      ],
+      "en": [
+       "Hide empty — empty containers are not shown",
+       "Show distance — distance to the container",
+       "Rendering distance — containers beyond it are not drawn"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Настройки меню",
+      "en": "Menu settings"
+     },
+     "items": {
+      "ru": [
+       "Включить частицы",
+       "Цвет акцента — основной цвет оформления меню",
+       "Тема — светлая или тёмная",
+       "Язык меню — русский, английский, китайский",
+       "Вертикальная синхронизация — VSync для отрисовки",
+       "Водяной знак — показ и позиция на экране",
+       "Показ времени — текущее время на экране",
+       "Показ FPS — счётчик кадров на экране",
+       "Масштаб DPI — размер интерфейса",
+       "Позиция уведомлений — где на экране появляются уведомления"
+      ],
+      "en": [
+       "Enable particles",
+       "Accent color — the menu's highlight colour",
+       "Theme — light or dark",
+       "Menu language — Russian, English, Chinese",
+       "VSync — vertical sync for rendering",
+       "Watermark — show it and set its position on screen",
+       "Show time — the current time on screen",
+       "Show FPS — frame counter on screen",
+       "DPI scale — interface size",
+       "Notify position — where notifications appear on screen"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Конфиги",
+      "en": "Configs"
+     },
+     "items": {
+      "ru": [
+       "Конфиги — выбор, создание, удаление, сохранение и загрузка конфигов"
+      ],
+      "en": [
+       "Configurations — select, create, delete, save and load configs"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -5969,14 +13434,187 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Клиент игры",
+      "Steam"
+     ],
+     [
+      "Режим окна",
+      "без рамки, оконный"
+     ],
+     [
+      "Спуфер",
+      "не входит"
+     ],
+     [
+      "Флешка",
+      "не нужна"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Game client",
+      "Steam"
+     ],
+     [
+      "Window mode",
+      "borderless, windowed"
+     ],
+     [
+      "Spoofer",
+      "not included"
+     ],
+     [
+      "USB drive",
+      "not needed"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Активация — включение, назначаемая клавиша или режим «Всегда»",
+       "Цель на ботов — аим наводится и на ботов",
+       "Цель на команды",
+       "Круг FOV — граница и фон круга на экране",
+       "Кость — голова, шея, тело или таз",
+       "Плавность — насколько мягко прицел доводится до цели",
+       "FOV — размер круга, в котором аим ищет цель",
+       "Дистанция — дальше неё аим не работает"
+      ],
+      "en": [
+       "Activation — Enable, a key bind or the Always mode",
+       "Target bots — the aimbot also locks onto bots",
+       "Target teams",
+       "FOV circle — border and background of the circle on screen",
+       "Bone — head, neck, body or pelvis",
+       "Smooth — how softly the crosshair moves onto the target",
+       "FOV — the size of the circle in which the aimbot looks for a target",
+       "Distance — no aiming beyond it"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP игроков",
+      "en": "Players ESP"
+     },
+     "items": {
+      "ru": [
+       "Бокс 2D — рамка вокруг игрока: коробка или углы",
+       "Заполненный бокс — заливка рамки: статическая или градиент",
+       "Полоса здоровья — статическая, по уровню здоровья или градиент",
+       "Полоса щита — статическая или по уровню щита",
+       "Линия — линия к игроку от верха, низа или центра экрана",
+       "Скелет — линии костей модели",
+       "Дистанция — расстояние до игрока",
+       "Никнейм — имя игрока",
+       "Показать ботов — ESP и для ботов",
+       "Показать команду — ESP и для своей команды",
+       "Дистанция рендеринга — дальше неё игроки не показываются"
+      ],
+      "en": [
+       "Box 2D — a frame around the player: box or corners",
+       "Box filled — frame fill: static or gradient",
+       "Health bar — static, health-based or gradient",
+       "Shield bar — static or based on the shield level",
+       "Line — a line to the player from the top centre, bottom centre or centre of the screen",
+       "Skeleton — the model's bone lines",
+       "Distance — how far away the player is",
+       "Nickname — the player's name",
+       "Show bot — ESP for bots too",
+       "Show team — ESP for your own team too",
+       "Rendering distance — players beyond it are not shown"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Предметы",
+      "en": "Items"
+     },
+     "items": {
+      "ru": [
+       "Включить — показ предметов на экране",
+       "Показать количество",
+       "Показать дистанцию — расстояние до предмета",
+       "Боевой режим",
+       "Дистанция рендеринга — дальше неё предметы не показываются",
+       "Общие — корзина характеристик, оптимизированный щит, ракетный ранец, шлем, сумка для магазинов, аптечка, хранилище щитов, оптимизированный рост",
+       "Насадки — вертикальная и угловая рукоятки, дульный тормоз, увеличенный магазин, тактический приклад, прицелы",
+       "Патроны — для ПП, винтовки, дробовика и снайперской винтовки",
+       "Оружие — пулемёт, снайперская винтовка, пистолет-пулемёт, дробовик, штурмовая винтовка"
+      ],
+      "en": [
+       "Enable — shows items on screen",
+       "Show count",
+       "Show distance — how far away the item is",
+       "Battle mode",
+       "Rendering distance — items beyond it are not shown",
+       "General — Trait Cart, OPT Shield, Jetpack, Helmet, Magazine Bag, Medkit, Shield Storage, OPT Growth",
+       "Attachments — vertical handle, angled handle, muzzle brake, extended magazine, tactical stock, scopes",
+       "Ammo — SMG, rifle, shotgun and sniper ammo",
+       "Weapons — machine gun, sniper rifle, SMG, shotgun, assault rifle"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее",
+      "en": "Misc"
+     },
+     "items": {
+      "ru": [
+       "Ограничение FPS — лимит кадров отрисовки",
+       "Язык меню — английский или китайский",
+       "Клавиша меню — открывает и закрывает меню",
+       "Клавиша выгрузки — выгружает чит из игры",
+       "Статический прицел — свой прицел в центре экрана: стиль, размер, толщина"
+      ],
+      "en": [
+       "FPS limit — caps the drawing frame rate",
+       "Menu language — English or Chinese",
+       "Menu keybind — opens and closes the menu",
+       "Unload keybind — unloads the cheat from the game",
+       "Crosshair — a static crosshair in the centre of the screen: style, size, thickness"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -6056,14 +13694,225 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10 (все версии), Windows 11 (21H1–26H2)"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "NVIDIA, AMD, Intel UHD"
+     ],
+     [
+      "ОЗУ",
+      "от 8 ГБ (рекомендуется 16 ГБ)"
+     ],
+     [
+      "Клиент игры",
+      "Epic Games"
+     ],
+     [
+      "BIOS и диск",
+      "настройка BIOS не нужна"
+     ],
+     [
+      "Secure Boot",
+      "выключать не нужно"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10 (all builds), Windows 11 (21H1–26H2)"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "NVIDIA, AMD, Intel UHD"
+     ],
+     [
+      "RAM",
+      "8 GB or more (16 GB recommended)"
+     ],
+     [
+      "Game client",
+      "Epic Games"
+     ],
+     [
+      "BIOS and disk",
+      "no BIOS setup required"
+     ],
+     [
+      "Secure Boot",
+      "no need to turn off"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Аимбот — доводит прицел до цели внутри FOV, по своей клавише",
+       "Фильтр аима — какие цели брать: по дистанции, видимости, команде или приоритету",
+       "Выбор кости — голова, ближайшая точка и другие хитбоксы",
+       "FOV — круг вокруг прицела, в котором аим захватывает цель",
+       "Плавность — насколько мягко прицел доводится до цели",
+       "Скорость — как быстро аим доводит прицел до кости",
+       "Липкость — насколько крепко аим держит уже захваченную цель",
+       "Макс. дистанция — дальше этого расстояния аим не работает",
+       "Только видимые — наводка только на тех, кого сейчас видно",
+       "Игнор нокнутых — пропускает сбитых с ног, аим держится на активных целях",
+       "Игнор ботов — не наводится на ботов",
+       "Показ FOV — круг захвата на экране",
+       "Линия к цели — линия от прицела до текущей цели"
+      ],
+      "en": [
+       "Aimbot — moves the crosshair onto a target inside the FOV, on your own keybind",
+       "Aimbot filter — which targets to engage: by distance, visibility, team or priority",
+       "Bone selection — head, closest point and other hitboxes",
+       "FOV — the circle around the crosshair where the aimbot can lock onto a target",
+       "Smooth — how softly the crosshair moves onto the target",
+       "Speed — how fast the aimbot moves onto the bone",
+       "Stickiness — how firmly the aimbot stays on a target once acquired",
+       "Max distance — the aimbot does not engage beyond this range",
+       "Visible only — aims only at targets you can see right now",
+       "Ignore knocked — skips downed players so aim stays on active threats",
+       "Ignore bot — does not aim at bots",
+       "Draw FOV — the lock circle shown on screen",
+       "Target line — a line from the crosshair to the current target"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Триггер",
+      "en": "Trigger"
+     },
+     "items": {
+      "ru": [
+       "Триггербот — выстрел, когда прицел на противнике, по своей клавише",
+       "Только дробовик — триггер стреляет, только когда в руках дробовик",
+       "Игнор нокнутых — не стреляет по сбитым с ног",
+       "Игнор ботов — не стреляет по ботам",
+       "Режим — при удержании клавиши, по переключению или всегда"
+      ],
+      "en": [
+       "Triggerbot — fires when the crosshair is on an enemy, on your own keybind",
+       "Shotgun only — the triggerbot fires only while you hold a shotgun",
+       "Ignore knocked — does not fire at downed players",
+       "Ignore bots — does not fire at bots",
+       "Mode — hold, toggle or always on"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP игроков",
+      "en": "Player ESP"
+     },
+     "items": {
+      "ru": [
+       "Скелет — линии костей модели, видно позу и поворот через стены",
+       "Круг на голове — отметка головы для быстрого прицеливания",
+       "Направление взгляда — короткий луч от головы, куда смотрит игрок",
+       "Стрелка за экраном — указывает на игрока вне поля зрения",
+       "Имя — ник игрока",
+       "Ранг — ранг игрока в рейтинговых режимах",
+       "Дистанция — расстояние до игрока в метрах",
+       "Платформа — с какой платформы играет игрок",
+       "Счёт убийств — сколько убийств у игрока",
+       "Номер команды — к какой команде относится игрок",
+       "Нокаут — сбит ли игрок с ног",
+       "Оружие — что у игрока в руках",
+       "Макс. дистанция — дальше этого расстояния игроки не показываются"
+      ],
+      "en": [
+       "Skeleton — the model's bone lines, showing pose and facing through walls",
+       "Head circle — a head marker for quick targeting",
+       "View direction — a short ray from the head showing where the player looks",
+       "OOF arrow — points to a player outside your view",
+       "Name — the player's name",
+       "Rank — the player's rank in ranked modes",
+       "Distance — how far the player is, in meters",
+       "Platform — which platform the player is on",
+       "Kill score — the player's kill count",
+       "Team index — which team the player is on",
+       "Is knocked — whether the player is downed",
+       "Weapon name — what the player is holding",
+       "Max distance — players beyond this range are not shown"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Чамсы",
+      "en": "Chams"
+     },
+     "items": {
+      "ru": [
+       "Игроки — чамсы на моделях игроков",
+       "Боты — чамсы на моделях ботов",
+       "Своя модель — чамсы на своём персонаже"
+      ],
+      "en": [
+       "Players — chams on player models",
+       "Bots — chams on bot models",
+       "Self — chams on your own character"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP мира",
+      "en": "World ESP"
+     },
+     "items": {
+      "ru": [
+       "Предметы — лут на карте с фильтром по редкости",
+       "Сундуки — где стоят сундуки",
+       "Ящики с патронами — где стоят ящики с боеприпасами",
+       "Цвета и дистанция — свой цвет и показ расстояния для объектов"
+      ],
+      "en": [
+       "Items with rarity filter — loot on the map, filtered by rarity",
+       "Chest — where chests are",
+       "Ammo box — where ammo boxes are",
+       "Colours and distance — your own colour and distance display for objects"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее",
+      "en": "Misc"
+     },
+     "items": {
+      "ru": [
+       "Смена FOV — обзор камеры шире стандартного предела, не путать с FOV аима",
+       "Режим боя — по клавише скрывает ESP мира"
+      ],
+      "en": [
+       "FOV changer — camera field of view beyond the default limit, not the aimbot FOV",
+       "Combat mode — a hotkey hides world ESP"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -6159,14 +14008,217 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11 (все версии)"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Клиент игры",
+      "Epic Games"
+     ],
+     [
+      "Режим окна",
+      "оконный, без рамки"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11 (all builds)"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Game client",
+      "Epic Games"
+     ],
+     [
+      "Window mode",
+      "windowed, borderless"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Field of View (FOV) — радиус, в пределах которого аимбот будет «захватывать» цель",
+       "Smooth — плавность наведения",
+       "Visible Check — проверка видимости",
+       "Target Lock — удерживает прицел на выбранной цели, даже если она двигается",
+       "Hitbox — выбор зоны попадания",
+       "Target Priority — приоритет цели",
+       "Humanize (Гуманизация) — настройки для придания движениям аимбота естественности",
+       "Jitter — дрожание прицела (микро-отклонения)",
+       "Deadzone — мертвая зона, в которой аимбот не реагирует на движение мыши",
+       "Reaction Min / Max — минимальное и максимальное время реакции",
+       "Max Speed — максимальная скорость поворота камеры"
+      ],
+      "en": [
+       "Field of View (FOV) — the radius within which the aimbot will \"lock onto\" a target",
+       "Smooth — the smoothness of the aim movement",
+       "Visible Check — checks whether the target is visible",
+       "Target Lock — keeps the crosshair locked onto the selected target, even as it moves",
+       "Hitbox — selection of the target area (hit zone)",
+       "Target Priority — determines which target to prioritize",
+       "Humanize — settings to make the aimbot's movements appear more natural",
+       "Jitter — adds slight, random deviations (shaking) to the crosshair",
+       "Deadzone — a \"dead\" area where the aimbot does not react to mouse movement",
+       "Reaction Min / Max — the minimum and maximum reaction time",
+       "Max Speed — the maximum speed at which the camera can turn"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Визуал",
+      "en": "Visuals"
+     },
+     "items": {
+      "ru": [
+       "Visible Check — отображать информацию только о видимых врагах",
+       "Box — рисовать прямоугольник (коробку) вокруг противника",
+       "Skeleton — отображать скелет противника",
+       "Name — показывать никнейм игрока",
+       "Distance — показывать расстояние до противника в метрах",
+       "Platform — показывать платформу, с которой играет противник (ПК, консоль и т.д.)",
+       "Rank — показывать ранг/уровень игрока",
+       "SnapLine — линия, идущая от низа экрана к противнику",
+       "Offscreen Arrows — стрелки, указывающие направление на противников, находящихся вне поля зрения",
+       "Preview — окно предпросмотра, показывающее, как будут выглядеть визуалы на игроке"
+      ],
+      "en": [
+       "Visible Check — display information only for visible enemies",
+       "Box — draw a rectangle (box) around an enemy",
+       "Skeleton — display an enemy's skeleton",
+       "Name — show a player's nickname",
+       "Distance — show the distance to an enemy in meters",
+       "Platform — show the platform the enemy is playing on (PC, console, etc.)",
+       "Rank — show a player's rank/level",
+       "SnapLine — a line extending from the bottom of the screen toward an enemy",
+       "Offscreen Arrows — arrows indicating the direction of enemies located outside your field of view",
+       "Preview — a preview window showing how the visuals will appear on a player"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Радар",
+      "en": "Radar"
+     },
+     "items": {
+      "ru": [
+       "Radar — радар на экране; настраиваются контур, фон, стиль и размер точек, размер радара, максимальная дистанция отображения объектов и масштаб",
+       "Compass Bar — компас (полоса с направлением) внутри радара"
+      ],
+      "en": [
+       "Radar — on-screen radar; adjustable outline, background, point style and size, radar size, maximum display distance for objects and zoom",
+       "Compass Bar — a compass (directional bar) within the radar"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Лут",
+      "en": "Loot"
+     },
+     "items": {
+      "ru": [
+       "Weapons — подсвечивать оружие",
+       "Ammo — подсвечивать патроны",
+       "Shields — подсвечивать щиты (зеленые/синие банки)",
+       "Healing — подсвечивать аптечки и бинты",
+       "Throwables — подсвечивать гранаты и метательные предметы",
+       "Consumables — подсвечивать расходники (рыба, бананы и т.д.)",
+       "Traps/Utility — подсвечивать ловушки и утилитарные предметы",
+       "Other — подсвечивать прочие предметы"
+      ],
+      "en": [
+       "Weapons — highlight weapons",
+       "Ammo — highlight ammo",
+       "Shields — highlight shields (green/blue potions)",
+       "Healing — highlight medkits and bandages",
+       "Throwables — highlight grenades and throwable items",
+       "Consumables — highlight consumables (fish, bananas, etc.)",
+       "Traps/Utility — highlight traps and utility items",
+       "Other — highlight other items"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Меню и конфиги",
+      "en": "Menu and configs"
+     },
+     "items": {
+      "ru": [
+       "Config System — список сохраненных конфигов: создание, удаление, сохранение, загрузка, экспорт и импорт (для передачи другим пользователям)",
+       "Watermark — показывать водяной знак чита на экране",
+       "Keybind Indicator — показывать индикатор нажатых клавиш",
+       "Shadow Text — тень у текста",
+       "Hide From Capture — скрывать меню чита при записи экрана (стриме/скриншоте)",
+       "Battle Mode — отключает лишние функции во время боя",
+       "Crosshair — встроенный прицел",
+       "Menu Key — клавиша вызова меню (по умолчанию Menu)",
+       "Spectator List — список наблюдателей (тех, кто смотрит за вами)",
+       "VSync — вертикальная синхронизация",
+       "High Performance — режим высокой производительности",
+       "DPI Scale — масштабирование интерфейса под разрешение"
+      ],
+      "en": [
+       "Config System — list of saved configurations: create, delete, save, load, export and import (for sharing with other users)",
+       "Watermark — display a cheat watermark on the screen",
+       "Keybind Indicator — show an indicator for pressed keys",
+       "Shadow Text — add a shadow to text",
+       "Hide From Capture — hide the cheat menu during screen recording, streaming, or when taking screenshots",
+       "Battle Mode — disable unnecessary features during combat",
+       "Crosshair — built-in crosshair",
+       "Menu Key — key used to open the menu (default is \"Menu\")",
+       "Spectator List — list of spectators (those watching you)",
+       "VSync — vertical synchronization",
+       "High Performance — high-performance mode",
+       "DPI Scale — scale the interface according to screen resolution"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "AI-чат",
+      "en": "AI chat"
+     },
+     "items": {
+      "ru": [
+       "AI-помощник — окно чата со встроенным искусственным интеллектом, который отвечает на вопросы о настройках читов"
+      ],
+      "en": [
+       "AI Assistant — a chat window with a built-in AI that answers questions about cheat settings"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -6278,14 +14330,179 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10 (20H2, 21H2, 22H2), Windows 11 (23H2, 24H2, 25H2, 26H2)"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Клиент игры",
+      "Epic Games"
+     ],
+     [
+      "Режим окна",
+      "полноэкранный в окне"
+     ],
+     [
+      "Спуфер",
+      "не нужен"
+     ],
+     [
+      "Флешка",
+      "не нужна"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10 (20H2, 21H2, 22H2), Windows 11 (23H2, 24H2, 25H2, 26H2)"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Game client",
+      "Epic Games"
+     ],
+     [
+      "Window mode",
+      "borderless windowed"
+     ],
+     [
+      "Spoofer",
+      "not needed"
+     ],
+     [
+      "USB drive",
+      "not needed"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Аимбот и триггер",
+      "en": "Aimbot and trigger"
+     },
+     "items": {
+      "ru": [
+       "Аимбот — наводка на противников, основная и вторая клавиша",
+       "Предсказание — упреждение по движению цели",
+       "Проверка видимости — наводка только на видимых противников",
+       "Показ FOV — рисует радиус аима на экране",
+       "Динамический FOV — меняется в зависимости от прицела",
+       "Игнор сбитых — не наводится на сбитых игроков",
+       "Игнорировать кирку",
+       "Плавность — насколько мягко прицел доводится до цели",
+       "FOV — радиус, в котором аим ищет цель",
+       "Настройки под оружие — отдельные настройки аима для снайперских винтовок, пистолетов, ПП, дробовиков и штурмовых винтовок",
+       "Триггербот — автоматический выстрел, когда прицел на противнике; можно включать по клавише",
+       "Только дробовики — триггер работает только с дробовиками"
+      ],
+      "en": [
+       "Aimbot — aims at enemies, with a main and a second aimbot key",
+       "Predictions — leads moving targets",
+       "Visible check — aims only at visible enemies",
+       "Show FOV — draws the aim radius on screen",
+       "Dynamic FOV — changes based on your scope",
+       "Ignore knocked — ignores knocked players",
+       "Ignore pickaxe",
+       "Smooth — how softly the crosshair moves onto the target",
+       "FOV — the radius in which the aimbot looks for a target",
+       "Per-weapon settings — separate aimbot settings for sniper rifles, pistols, SMGs, shotguns and assault rifles",
+       "Triggerbot — fires automatically when the crosshair is on an enemy; can work on a key",
+       "Only shotgun — the trigger works with shotguns only"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP игроков",
+      "en": "Player ESP"
+     },
+     "items": {
+      "ru": [
+       "Боксы — рамки вокруг игроков, с заливкой, тип бокса на выбор",
+       "Проверка видимости",
+       "Скелет — линии костей модели",
+       "Дистанция — расстояние до игрока",
+       "Никнейм — ник игрока",
+       "Убийства — количество убийств игрока",
+       "Оружие — оружие в руках игрока",
+       "Платформа — платформа игрока, вид отображения на выбор"
+      ],
+      "en": [
+       "Box ESP — boxes around players, with optional fill and a choice of box style",
+       "Visible check",
+       "Skeleton ESP — the model's bone lines",
+       "Distance ESP — distance to the player",
+       "Nickname ESP — the player's nickname",
+       "Kills ESP — the player's kill count",
+       "Weapon ESP — the player's weapon",
+       "Platform ESP — the player's platform, display style selectable"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Полезное ESP",
+      "en": "Useful ESP"
+     },
+     "items": {
+      "ru": [
+       "Миникарта — противники на миникарте",
+       "Стрелки — указатели на противников, FOV стрелок настраивается",
+       "Список зрителей — кто сейчас смотрит за вами",
+       "Обводка — настройки обводки"
+      ],
+      "en": [
+       "Minimap ESP — enemies on a minimap",
+       "Arrow ESP — pointers to enemies, arrow FOV is adjustable",
+       "Spectator list — who is watching you right now",
+       "Outlines — outline settings"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Меню и конфиги",
+      "en": "Menu and configs"
+     },
+     "items": {
+      "ru": [
+       "Водяной знак — ватермарка на экране",
+       "Частицы — эффект частиц в меню",
+       "Позиция уведомлений — где на экране появляются уведомления",
+       "Цвет акцентов — цвет оформления меню",
+       "Конфиги — создание, загрузка и удаление конфигов"
+      ],
+      "en": [
+       "Watermark — an on-screen watermark",
+       "Particles — a particle effect in the menu",
+       "Notify position — where notifications appear on screen",
+       "Accent color — the menu's accent colour",
+       "Configs — create, load and delete configs"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -6397,14 +14614,183 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11 (все версии)"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Клиент игры",
+      "Epic Games"
+     ],
+     [
+      "Режим окна",
+      "оконный, без рамки"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11 (all builds)"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Game client",
+      "Epic Games"
+     ],
+     [
+      "Window mode",
+      "windowed, borderless"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Визуал",
+      "en": "Visuals"
+     },
+     "items": {
+      "ru": [
+       "Visible Check — отображать информацию только о видимых врагах",
+       "Box — рисовать прямоугольник (коробку) вокруг противника",
+       "Skeleton — отображать скелет противника",
+       "Name — показывать никнейм игрока",
+       "Distance — показывать расстояние до противника в метрах",
+       "Platform — показывать платформу, с которой играет противник (ПК, консоль и т.д.)",
+       "Rank — показывать ранг/уровень игрока",
+       "SnapLine — линия, идущая от низа экрана к противнику",
+       "Offscreen Arrows — стрелки, указывающие направление на противников, находящихся вне поля зрения",
+       "Preview — окно предпросмотра, показывающее, как будут выглядеть визуалы на игроке"
+      ],
+      "en": [
+       "Visible Check — display information only for visible enemies",
+       "Box — draw a rectangle (box) around an enemy",
+       "Skeleton — display an enemy's skeleton",
+       "Name — show a player's nickname",
+       "Distance — show the distance to an enemy in meters",
+       "Platform — show the platform the enemy is playing on (PC, console, etc.)",
+       "Rank — show a player's rank/level",
+       "SnapLine — a line extending from the bottom of the screen toward an enemy",
+       "Offscreen Arrows — arrows indicating the direction of enemies located outside your field of view",
+       "Preview — a preview window showing how the visuals will appear on a player"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Радар",
+      "en": "Radar"
+     },
+     "items": {
+      "ru": [
+       "Radar — радар на экране; настраиваются контур, фон, стиль и размер точек, размер радара, максимальная дистанция отображения объектов и масштаб",
+       "Compass Bar — компас (полоса с направлением) внутри радара"
+      ],
+      "en": [
+       "Radar — on-screen radar; adjustable outline, background, point style and size, radar size, maximum display distance for objects and zoom",
+       "Compass Bar — a compass (directional bar) within the radar"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Лут",
+      "en": "Loot"
+     },
+     "items": {
+      "ru": [
+       "Weapons — подсвечивать оружие",
+       "Ammo — подсвечивать патроны",
+       "Shields — подсвечивать щиты (зеленые/синие банки)",
+       "Healing — подсвечивать аптечки и бинты",
+       "Throwables — подсвечивать гранаты и метательные предметы",
+       "Consumables — подсвечивать расходники (рыба, бананы и т.д.)",
+       "Traps/Utility — подсвечивать ловушки и утилитарные предметы",
+       "Other — подсвечивать прочие предметы"
+      ],
+      "en": [
+       "Weapons — highlight weapons",
+       "Ammo — highlight ammo",
+       "Shields — highlight shields (green/blue potions)",
+       "Healing — highlight medkits and bandages",
+       "Throwables — highlight grenades and throwable items",
+       "Consumables — highlight consumables (fish, bananas, etc.)",
+       "Traps/Utility — highlight traps and utility items",
+       "Other — highlight other items"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Меню и конфиги",
+      "en": "Menu and configs"
+     },
+     "items": {
+      "ru": [
+       "Config System — список сохраненных конфигов: создание, удаление, сохранение, загрузка, экспорт и импорт (для передачи другим пользователям)",
+       "Watermark — показывать водяной знак чита на экране",
+       "Keybind Indicator — показывать индикатор нажатых клавиш",
+       "Shadow Text — тень у текста",
+       "Hide From Capture — скрывать меню чита при записи экрана (стриме/скриншоте)",
+       "Battle Mode — отключает лишние функции во время боя",
+       "Crosshair — встроенный прицел",
+       "Menu Key — клавиша вызова меню (по умолчанию Menu)",
+       "Spectator List — список наблюдателей (тех, кто смотрит за вами)",
+       "VSync — вертикальная синхронизация",
+       "High Performance — режим высокой производительности",
+       "DPI Scale — масштабирование интерфейса под разрешение"
+      ],
+      "en": [
+       "Config System — list of saved configurations: create, delete, save, load, export and import (for sharing with other users)",
+       "Watermark — display a cheat watermark on the screen",
+       "Keybind Indicator — show an indicator for pressed keys",
+       "Shadow Text — add a shadow to text",
+       "Hide From Capture — hide the cheat menu during screen recording, streaming, or when taking screenshots",
+       "Battle Mode — disable unnecessary features during combat",
+       "Crosshair — built-in crosshair",
+       "Menu Key — key used to open the menu (default is \"Menu\")",
+       "Spectator List — list of spectators (those watching you)",
+       "VSync — vertical synchronization",
+       "High Performance — high-performance mode",
+       "DPI Scale — scale the interface according to screen resolution"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "AI-чат",
+      "en": "AI chat"
+     },
+     "items": {
+      "ru": [
+       "AI-помощник — окно чата со встроенным искусственным интеллектом, который отвечает на вопросы о настройках читов"
+      ],
+      "en": [
+       "AI Assistant — a chat window with a built-in AI that answers questions about cheat settings"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -6554,14 +14940,637 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11 (64-бит)"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD (64-бит)"
+     ],
+     [
+      "ОЗУ",
+      "от 2 ГБ"
+     ],
+     [
+      "Клиент игры",
+      "RAGE Multiplayer, последнее обновление игры"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11 (64-bit)"
+     ],
+     [
+      "CPU",
+      "Intel, AMD (64-bit)"
+     ],
+     [
+      "RAM",
+      "2 GB or more"
+     ],
+     [
+      "Game client",
+      "RAGE Multiplayer, latest game update"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Аимбот → Вектор",
+      "en": "Aimbot → Vector"
+     },
+     "items": {
+      "ru": [
+       "Вектор — векторный аим, доводит прицел до цели: угол обзора (FOV), плавность, сглаживание, время реакции, дрожание, задержка переключения цели (Target Switch Delay), тип цели, хитбоксы, приоритет транспорта, списки «Игнорировать» и «Приостановить»",
+       "Показывать FOV — круг зоны аима на экране: только при прицеливании или только с оружием; цвет, толщина, сегменты, вращение",
+       "Показывать маркер цели — отметка на текущей цели: цвет и толщина маркера",
+       "Удерживать цель — не переключается на другую цель",
+       "Только видимые цели — только те, кого видно",
+       "Только при прицеливании — работает, только когда вы целитесь"
+      ],
+      "en": [
+       "Vector — vector aimbot that moves the crosshair onto the target: FOV, smooth, easing, reaction time, jitter, target switch delay, target type, hitboxes, vehicle priority, Ignore and Pause When lists",
+       "Show FOV — the aim zone circle on screen: only while aiming or only when armed; colour, thickness, arcs, spin",
+       "Show Target Marker — a mark on the current target: marker colour and thickness",
+       "Sticky Target — stays on the current target instead of switching",
+       "Visible Targets Only — only targets in plain sight",
+       "Only While Aiming — works only while you are aiming"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Аимбот → Сайлент",
+      "en": "Aimbot → Silent"
+     },
+     "items": {
+      "ru": [
+       "Сайлент — сайлент-аим, пули идут в цель без движения прицела: угол обзора (FOV), шанс срабатывания, тип цели, хитбоксы, приоритет транспорта, списки «Игнорировать» и «Приостановить»",
+       "Показывать FOV — круг зоны аима на экране: только при прицеливании или только с оружием; цвет, толщина, сегменты, вращение",
+       "Показывать маркер цели — отметка на текущей цели: цвет и толщина маркера",
+       "Удерживать цель — не переключается на другую цель",
+       "Только видимые цели — только те, кого видно",
+       "Только при прицеливании — работает, только когда вы целитесь",
+       "Прострел — стрельба сквозь стены"
+      ],
+      "en": [
+       "Silent — silent aim, bullets go to the target without the crosshair moving: FOV, activation chance, target type, hitboxes, vehicle priority, Ignore and Pause When lists",
+       "Show FOV — the aim zone circle on screen: only while aiming or only when armed; colour, thickness, arcs, spin",
+       "Show Target Marker — a mark on the current target: marker colour and thickness",
+       "Sticky Target — stays on the current target instead of switching",
+       "Visible Targets Only — only targets in plain sight",
+       "Only While Aiming — works only while you are aiming",
+       "Wallshot — shooting through walls"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Триггер",
+      "en": "Trigger"
+     },
+     "items": {
+      "ru": [
+       "Триггер — триггербот, сам стреляет, когда прицел на цели: тип цели, задержка триггера, списки «Игнорировать» и «Приостановить»",
+       "Только видимые цели — только те, кого видно",
+       "Только при прицеливании — работает, только когда вы целитесь"
+      ],
+      "en": [
+       "Trigger — triggerbot that fires by itself when the crosshair is on a target: target type, trigger delay, Ignore and Pause When lists",
+       "Visible Targets Only — only targets in plain sight",
+       "Only While Aiming — works only while you are aiming"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Дамагер",
+      "en": "Damager"
+     },
+     "items": {
+      "ru": [
+       "Дамагер — наносит урон цели в зоне FOV: количество урона, задержка выстрела, угол обзора (FOV), тип цели, хитбоксы, приоритет транспорта, списки «Игнорировать» и «Приостановить»",
+       "Показывать FOV — круг зоны аима на экране: только при прицеливании или только с оружием; цвет, толщина, сегменты, вращение",
+       "Показывать маркер цели — отметка на текущей цели: цвет и толщина маркера",
+       "Удерживать цель — не переключается на другую цель",
+       "Только видимые цели — только те, кого видно",
+       "Только при прицеливании — работает, только когда вы целитесь",
+       "Слышимый выстрел",
+       "Невидимый выстрел"
+      ],
+      "en": [
+       "Damager — deals damage to a target inside the FOV: damage amount, shot delay, FOV, target type, hitboxes, vehicle priority, Ignore and Pause When lists",
+       "Show FOV — the aim zone circle on screen: only while aiming or only when armed; colour, thickness, arcs, spin",
+       "Show Target Marker — a mark on the current target: marker colour and thickness",
+       "Sticky Target — stays on the current target instead of switching",
+       "Visible Targets Only — only targets in plain sight",
+       "Only While Aiming — works only while you are aiming",
+       "Audible Shot",
+       "Invisible Shot"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Оружие",
+      "en": "Weapons"
+     },
+     "items": {
+      "ru": [
+       "Без отдачи — ствол не уводит при стрельбе",
+       "Без разброса — пули летят точно в прицел",
+       "Без перезарядки — стрельба без перезарядки",
+       "Бесконечные патроны — патроны не заканчиваются",
+       "Бесконечный магазин — магазин не пустеет"
+      ],
+      "en": [
+       "No Recoil — the gun does not kick when firing",
+       "No Spread — bullets go exactly where you aim",
+       "No Reload — keep shooting without reloading",
+       "Infinite Ammo — ammo never runs out",
+       "Infinite Clip — the magazine never empties"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Визуал → Игроки",
+      "en": "Visuals → Players"
+     },
+     "items": {
+      "ru": [
+       "Контур — обводка игрока: стиль, ширина, цвет, пульсация со скоростью и макс. свечением",
+       "Заливка — модель игрока залита цветом: цвет, пульсация со скоростью",
+       "2D-рамка — плоская рамка вокруг игрока: с заливкой или только углы; цвет, скругление, толщина, длина углов",
+       "3D-рамка — объёмная рамка вокруг игрока: цвет, толщина",
+       "Здоровье — полоска здоровья: цвета полной, средней и пустой шкалы, фон, длина, толщина, сегменты",
+       "Броня — полоска брони: цвета полной, средней и пустой шкалы, фон, длина, толщина, сегменты",
+       "Имя — имя игрока: цвет",
+       "Логин — логин аккаунта игрока: цвет",
+       "ID — игровой ID игрока: цвет",
+       "Фракция — фракция игрока",
+       "Зелёная зона — отметка игрока в зелёной зоне: цвет",
+       "Оружие — оружие в руках игрока: вид отображения, цвет, число патронов, заливка магазина, зеркально, затемнение",
+       "Дистанция — расстояние до игрока: цвет",
+       "Скелет — линии костей модели: цвет, толщина, затухание",
+       "Линия к цели — линия до игрока: цвет, толщина, затухание"
+      ],
+      "en": [
+       "Outline — an outline around the player: style, width, colour, pulse with speed and max glow",
+       "Fill — the player model is filled with colour: colour, pulse with speed",
+       "2D Box — a flat box around the player: filled or corners only; colour, rounding, thickness, corner length",
+       "3D Box — a 3D box around the player: colour, thickness",
+       "Health — health bar: full, half and empty colours, background, length, thickness, segments",
+       "Armor — armour bar: full, half and empty colours, background, length, thickness, segments",
+       "Name — the player's name: colour",
+       "Login — the player's account login: colour",
+       "ID — the player's in-game ID: colour",
+       "Faction — the player's faction",
+       "Green zone — marks a player who is in a green zone: colour",
+       "Weapon — the weapon the player is holding: display, colour, ammo count, ammo fill, mirrored, dimming",
+       "Distance — distance to the player: colour",
+       "Skeleton — the model's bone lines: colour, thickness, fade",
+       "Snapline — a line to the player: colour, thickness, fade"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Визуал → NPC",
+      "en": "Visuals → NPCs"
+     },
+     "items": {
+      "ru": [
+       "Контур — обводка NPC: стиль, ширина, цвет, пульсация со скоростью и макс. свечением",
+       "Заливка — модель NPC залита цветом: цвет, пульсация со скоростью",
+       "2D-рамка — плоская рамка вокруг NPC: с заливкой или только углы; цвет, скругление, толщина, длина углов",
+       "3D-рамка — объёмная рамка вокруг NPC: цвет, толщина",
+       "Здоровье — полоска здоровья: цвета полной, средней и пустой шкалы, фон, длина, толщина, сегменты",
+       "Броня — полоска брони: цвета полной, средней и пустой шкалы, фон, длина, толщина, сегменты",
+       "Имя — имя NPC: цвет",
+       "Дистанция — расстояние до NPC: цвет",
+       "Скелет — линии костей модели: цвет, толщина, затухание",
+       "Линия к цели — линия до NPC: цвет, толщина, затухание"
+      ],
+      "en": [
+       "Outline — an outline around the NPC: style, width, colour, pulse with speed and max glow",
+       "Fill — the NPC model is filled with colour: colour, pulse with speed",
+       "2D Box — a flat box around the NPC: filled or corners only; colour, rounding, thickness, corner length",
+       "3D Box — a 3D box around the NPC: colour, thickness",
+       "Health — health bar: full, half and empty colours, background, length, thickness, segments",
+       "Armor — armour bar: full, half and empty colours, background, length, thickness, segments",
+       "Name — the NPC's name: colour",
+       "Distance — distance to the NPC: colour",
+       "Skeleton — the model's bone lines: colour, thickness, fade",
+       "Snapline — a line to the NPC: colour, thickness, fade"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Визуал → Транспорт",
+      "en": "Visuals → Vehicles"
+     },
+     "items": {
+      "ru": [
+       "Контур — обводка транспорта: стиль, ширина, цвет, пульсация со скоростью и макс. свечением",
+       "Заливка — модель транспорта залита цветом: цвет, пульсация со скоростью",
+       "2D-рамка — плоская рамка вокруг транспорта: с заливкой или только углы; цвет, скругление, толщина, длина углов",
+       "3D-рамка — объёмная рамка вокруг транспорта: цвет, толщина",
+       "Имя — название транспорта: цвет",
+       "Дистанция — расстояние до транспорта: цвет",
+       "Состояние двигателя — полоска здоровья двигателя: цвета полной, средней и пустой шкалы, фон, длина, толщина, сегменты",
+       "Статус (L/E/T) — замок (L), двигатель (E), багажник (T): цвета активного и неактивного",
+       "Линия к цели — линия до транспорта: цвет, толщина, затухание"
+      ],
+      "en": [
+       "Outline — an outline around the vehicle: style, width, colour, pulse with speed and max glow",
+       "Fill — the vehicle model is filled with colour: colour, pulse with speed",
+       "2D Box — a flat box around the vehicle: filled or corners only; colour, rounding, thickness, corner length",
+       "3D Box — a 3D box around the vehicle: colour, thickness",
+       "Name — the vehicle's name: colour",
+       "Distance — distance to the vehicle: colour",
+       "Engine Health — engine health bar: full, half and empty colours, background, length, thickness, segments",
+       "Status (L/E/T) — lock (L), engine (E), trunk (T): active and inactive colours",
+       "Snapline — a line to the vehicle: colour, thickness, fade"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Визуал → Объекты",
+      "en": "Visuals → Objects"
+     },
+     "items": {
+      "ru": [
+       "Контур — обводка объекта: стиль, ширина, цвет, пульсация со скоростью и макс. свечением",
+       "Заливка — модель объекта залита цветом: цвет, пульсация со скоростью",
+       "2D-рамка — плоская рамка вокруг объекта: с заливкой или только углы; цвет, скругление, толщина, длина углов",
+       "3D-рамка — объёмная рамка вокруг объекта: цвет, толщина",
+       "Имя / хэш — название или хэш объекта: цвет, источник",
+       "Количество",
+       "Дистанция — расстояние до объекта: цвет",
+       "Линия к цели — линия до объекта: цвет, толщина, затухание",
+       "Максимальная дистанция — дальше неё объекты не показываются"
+      ],
+      "en": [
+       "Outline — an outline around the object: style, width, colour, pulse with speed and max glow",
+       "Fill — the object model is filled with colour: colour, pulse with speed",
+       "2D Box — a flat box around the object: filled or corners only; colour, rounding, thickness, corner length",
+       "3D Box — a 3D box around the object: colour, thickness",
+       "Name / Hash — the object's name or hash: colour, source",
+       "Count",
+       "Distance — distance to the object: colour",
+       "Snapline — a line to the object: colour, thickness, fade",
+       "Max Distance — objects beyond it are not shown"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Интерфейс и радар",
+      "en": "HUD and radar"
+     },
+     "items": {
+      "ru": [
+       "Фокус — радиус и минимальная прозрачность",
+       "Радар — игроки, транспорт, объекты, NPC и админы на радаре: направление, трассеры, пульсация, цвета фракций; масштаб, фон, размер, длина, ширина, интенсивность, скорость, толщина, свечение",
+       "За экраном — указатели на игроков и транспорт вне экрана: дистанция, размер, толщина, свечение",
+       "Путевые точки",
+       "Зелёные зоны — показ зелёных зон: цвет, цвет зон без стрельбы, дистанция, толщина",
+       "Администраторы рядом — предупреждение, когда рядом админ",
+       "Скрытые админы — предупреждение о скрытых админах, с экранными эффектами",
+       "Игроки рядом — кто находится поблизости",
+       "Пинг — ваш пинг на экране",
+       "Включённые функции — список активных функций на экране: направление",
+       "Прицел — свой прицел: линии, точка, круг, контур; размер, отступ, толщина, цвет, цвет контура",
+       "Лента убийств — список убийств на экране: показ убийств, количество записей, время отображения"
+      ],
+      "en": [
+       "Focus — radius and minimum opacity",
+       "Radar — players, vehicles, objects, NPCs and admins on a radar: heading, tracers, pulse, faction colours; zoom, background, size, length, width, intensity, speed, thickness, glow",
+       "Off-Screen — indicators for players and vehicles outside the screen: distance, size, thickness, glow",
+       "Waypoints",
+       "Green Zones — shows green zones: colour, no-shooting zone colour, distance, thickness",
+       "Admins Around You — a warning when an admin is nearby",
+       "Hidden Admins — a warning about hidden admins, with screen effects",
+       "Players Around You — who is nearby",
+       "Ping — your ping on screen",
+       "Enabled Features — on-screen list of active features: direction",
+       "Crosshair — a custom crosshair: lines, dot, circle, outline; size, gap, thickness, colour, outline colour",
+       "Kill Feed — on-screen list of kills: show kills, max entries, display time"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Визуал → Трассеры и попадания",
+      "en": "Visuals → Tracers and hits"
+     },
+     "items": {
+      "ru": [
+       "Трассеры пуль — линии полёта пуль: цвет, скорость полёта, скорость затухания, ширина линии",
+       "Анимация — анимированные трассеры: радуга или три своих цвета",
+       "Свечение — свечение трассеров: ширина свечения",
+       "Только локальный игрок — трассеры только ваших выстрелов",
+       "Эффекты попаданий — эффект в месте попадания: цвет, масштаб, триггер, привязка"
+      ],
+      "en": [
+       "Bullet Tracers — lines along the bullets' path: colour, flight speed, fade speed, line width",
+       "Animated — animated tracers: rainbow or three custom colours",
+       "Glow — tracer glow: glow width",
+       "Local Only — tracers for your own shots only",
+       "Hit Effects — an effect where a shot lands: colour, scale, trigger, attachment"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Визуал → Графика",
+      "en": "Visuals → Graphics"
+     },
+     "items": {
+      "ru": [
+       "Изменить время — своё время суток: час",
+       "Изменить погоду — своя погода: тип погоды",
+       "Без тумана — убирает туман",
+       "Упрощённая графика — снижение качества графики: значение",
+       "Таймцикл — тонкая настройка освещения и атмосферы: цвет солнца, неба, облаков и тумана, яркость солнца, рассеянный свет, свет на персонажах, затенение углов, экспозиция, свечение, насыщенность, виньетка, шум плёнки, глубина резкости, размытие движения и экрана, яркость неба, размер солнца, звёзды, облачность и непрозрачность облаков, размер и яркость луны, плотность, начало, дымка и непрозрачность тумана, дальность теней, тени облаков, пена, блики воды",
+       "Режим стримера"
+      ],
+      "en": [
+       "Set Time — your own time of day: hour",
+       "Set Weather — your own weather: weather type",
+       "No Fog — removes fog",
+       "Low Graphics — lower graphics quality: value",
+       "Timecycle — fine control of lighting and atmosphere: sun, sky, cloud and fog colour, sun intensity, ambient light, ped light, ambient occlusion, exposure, bloom, saturation, vignette, film noise, depth of field, motion and screen blur, sky brightness, sun size, stars, clouds and cloud opacity, moon size and brightness, fog density, fog start, haze and fog opacity, shadow distance, cloud shadows, foam, water glare",
+       "Streamer Mode"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Персонаж → Помощники",
+      "en": "Actor → Helpers"
+     },
+     "items": {
+      "ru": [
+       "Бесконечная выносливость — бег без усталости",
+       "Бесконечный кислород — можно не всплывать под водой",
+       "Очистить персонажа — убирает кровь и грязь с персонажа",
+       "Восстановить здоровье — пополняет здоровье: значение",
+       "Восстановить броню — пополняет броню: значение",
+       "Сбросить действия — прерывает текущую анимацию или действие",
+       "Самоубийство — убить своего персонажа",
+       "Возрождение — респавн персонажа: режим, без пролёта камеры",
+       "Бессмертие — персонаж не получает урон: выбор типов урона",
+       "Без урона друзьям — урон по друзьям не проходит; опция «Добивать лежачих»",
+       "Быстрые удары — ускоренный ближний бой: скорость удара, сброс после попадания",
+       "Без столкновений — проход сквозь выбранные цели",
+       "Без урона от падения — падение с высоты не ранит",
+       "Без рэгдолла — персонаж не падает от ударов и столкновений",
+       "Ремень безопасности — защита от выброса из машины, от сбивания и от вытаскивания",
+       "Защита транспорта — анти-вышвыривание и блокировка принудительной посадки",
+       "Анти-АФК — не даёт кикнуть за бездействие",
+       "Фейк лаги — имитация лагов"
+      ],
+      "en": [
+       "Unlimited Stamina — run without getting tired",
+       "Unlimited Oxygen — no need to come up for air underwater",
+       "Clean Ped — removes blood and dirt from your character",
+       "Restore Health — refills health: value",
+       "Restore Armor — refills armour: value",
+       "Clear Tasks — cancels the current animation or action",
+       "Suicide — kill your own character",
+       "Respawn — respawn your character: mode, no camera switch",
+       "Godmode — your character takes no damage: choose damage types",
+       "No Friend Damage — your hits do not damage friends; Finish Downed option",
+       "Fast Melee — faster melee: strike speed, cancel after hit",
+       "No Collision — pass through the chosen targets",
+       "No Fall — falling does not hurt you",
+       "No Ragdoll — your character does not go ragdoll from hits and crashes",
+       "Seatbelt — ejection protection, knock-off protection, prevent drag out",
+       "Vehicle Protection — anti eject and block forced passenger",
+       "Anti AFK — keeps you from being kicked for inactivity",
+       "Fake Lags — simulated lag"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Персонаж → Движение",
+      "en": "Actor → Movement"
+     },
+     "items": {
+      "ru": [
+       "Заморозить позицию — персонаж стоит на месте",
+       "Разблокировка движений — спринт, прыжки, свободное движение, управление транспортом и боевые действия, когда они заблокированы; анти-наручники",
+       "Быстрый бег — ускоренный бег: скорость",
+       "Быстрое плавание — ускоренное плавание: скорость",
+       "Скользящий бег — скорость настраивается",
+       "Суперпрыжок — очень высокий прыжок",
+       "Ноклип — полёт сквозь стены: скорость, перемещение по земле",
+       "Телепорт по указателю — телепорт в выбранную точку: цель по курсору, привязка к земле, курсор, дистанция, подсказки, вид «призрак» или «коробка», прозрачность, цвет",
+       "Телепорт к метке — перенос к метке на карте"
+      ],
+      "en": [
+       "Freeze Position — your character stays in place",
+       "Movement Unlock — sprint, jumping, directional movement, vehicle and combat controls when they are blocked; anti handcuff",
+       "Fast Run — faster running: speed",
+       "Fast Swim — faster swimming: speed",
+       "Slide Run — adjustable speed",
+       "Super Jump — a very high jump",
+       "No Clip — fly through walls: speed, warp on ground",
+       "Click Warp — teleport to the point you pick: cursor targeting, snap to ground, cursor, distance and tips, ghost or box preview, opacity, colour",
+       "Teleport To Waypoint — teleport to the map waypoint"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Персонаж → Камера",
+      "en": "Actor → Camera"
+     },
+     "items": {
+      "ru": [
+       "Соотношение сторон — своё значение",
+       "Угол обзора — своё значение FOV",
+       "Дистанция камеры — удаление камеры от персонажа",
+       "Свободная камера — камера летает отдельно от персонажа: скорость",
+       "Свободный обзор — осматриваться, не поворачивая персонажа",
+       "Отключить бездействующую камеру — без автокамеры при простое"
+      ],
+      "en": [
+       "Aspect Ratio — custom value",
+       "Field of view — custom FOV value",
+       "Camera Distance — how far the camera is from your character",
+       "Free Camera — the camera flies apart from your character: speed",
+       "Free Look — look around without turning your character",
+       "Disable Idle Camera — no idle camera when you stand still"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Персонаж → Авто-лут",
+      "en": "Actor → Auto Loot"
+     },
+     "items": {
+      "ru": [
+       "Авто-лут — сам подбирает предметы рядом: радиус, максимум предметов",
+       "Показывать радиус — круг радиуса авто-лута: цвет, толщина",
+       "Показывать цель — отметка предмета, который подбирается: цвет, пульсация со скоростью"
+      ],
+      "en": [
+       "Auto Loot — picks up nearby items by itself: radius, max items",
+       "Draw Radius — the auto loot radius circle: colour, thickness",
+       "Draw Target — marks the item being picked up: colour, pulse with speed"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Транспорт → Помощники",
+      "en": "Vehicle → Helpers"
+     },
+     "items": {
+      "ru": [
+       "Запустить двигатель — заводит двигатель",
+       "Садиться в любой транспорт",
+       "Пропуск анимации посадки — мгновенная посадка",
+       "Пропуск анимации выхода — мгновенный выход",
+       "Бессмертие — транспорт не получает урон: выбор защищённых частей",
+       "Без грязи — машина всегда чистая",
+       "Езда по воде — машина едет по поверхности воды",
+       "Починить — мгновенный ремонт",
+       "Взорвать",
+       "Перевернуть — ставит машину на колёса",
+       "Быстрая остановка — мгновенное торможение",
+       "Быстрый разворот",
+       "Максимальный тюнинг — полный тюнинг машины: тип колёс",
+       "Прыжок — машина подпрыгивает: мощность"
+      ],
+      "en": [
+       "Start Engine — starts the engine",
+       "Enter Any Vehicle",
+       "Skip Enter Anim — get in instantly",
+       "Skip Exit Anim — get out instantly",
+       "Godmode — the vehicle takes no damage: choose protected parts",
+       "No Dirt — the vehicle stays clean",
+       "Drive On Water — drive on the water's surface",
+       "Repair — instant repair",
+       "Blow Up",
+       "Flip — puts the vehicle back on its wheels",
+       "Fast Stop — instant braking",
+       "Fast Rotation",
+       "Max Tuning — fully tunes the vehicle: wheel type",
+       "Jump — makes the vehicle jump: power"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Транспорт → Движение",
+      "en": "Vehicle → Movement"
+     },
+     "items": {
+      "ru": [
+       "Заморозить позицию — транспорт стоит на месте",
+       "Гравитация — своя сила тяжести для машины: значение",
+       "Спидхак — ускорение машины: сила ускорения, игнорировать предел скорости",
+       "Полёт транспорта — машина летает: макс. скорость, ускорение"
+      ],
+      "en": [
+       "Freeze Position — the vehicle stays in place",
+       "Gravity — custom gravity for the vehicle: value",
+       "Speed Hack — boosts the vehicle: acceleration force, ignore max speed",
+       "Vehicle Fly — the vehicle flies: max speed, acceleration"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Транспорт → Автопилот",
+      "en": "Vehicle → Autopilot"
+     },
+     "items": {
+      "ru": [
+       "Автопилот — машина едет сама: скорость, дистанция остановки",
+       "Пропускать машины — останавливается перед машинами",
+       "Пропускать пешеходов — останавливается перед пешеходами",
+       "Объезжать машины",
+       "Останавливаться на светофорах",
+       "Ехать вне дорог",
+       "Использовать короткие пути",
+       "Избегать шоссе"
+      ],
+      "en": [
+       "Autopilot — the vehicle drives itself: speed, stop range",
+       "Stop For Cars — stops for cars",
+       "Stop For Peds — stops for pedestrians",
+       "Swerve Around Cars",
+       "Stop At Lights",
+       "Go Off-Road",
+       "Use Shortcut Links",
+       "Avoid Highways"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Скрипты и API",
+      "en": "Scripts and API"
+     },
+     "items": {
+      "ru": [
+       "Экзекутор — запускайте JavaScript внутри игрового клиента рядом со скриптами сервера и останавливайте его в любой момент",
+       "MCP — ИИ-ассистенты получают список скриптов, создают и редактируют их, запускают в игре и отлаживают",
+       "GTA5RP API — документированный API для чтения состояния игры, подписки на события и выполнения действий",
+       "Редактор кода — пишите JavaScript во встроенном редакторе, запускайте одним нажатием и смотрите ошибки прямо на месте",
+       "Журнал событий — удалённые вызовы и игровые события в реальном времени, фильтр по имени, копирование любой записи",
+       "RakNet — читайте пакеты в обоих направлениях, блокируйте, изменяйте или подменяйте их из своих скриптов",
+       "Свои оповещения — предупреждение на экране, когда рядом админ, или о чём угодно ещё, за чем следит ваш скрипт",
+       "Рутина сама собой — отправляйте события сервера из скрипта, и он повторит работу, которую вы каждый день делаете вручную"
+      ],
+      "en": [
+       "Executor — run your JavaScript inside the game client, next to the server's own scripts, and stop it at any moment",
+       "MCP — AI assistants list your scripts, create and edit them, run them in the game and debug them",
+       "GTA5RP API — a documented API to read game state, subscribe to events and trigger actions",
+       "Code editor — write JavaScript in the built-in editor, run it in one click and see errors right where they happen",
+       "Event logger — remote calls and game events live, filtered by name, with any entry ready to copy",
+       "RakNet — read the packets going both ways, then block, rewrite or patch them from your scripts",
+       "Alerts of your own — a warning on screen when an admin comes near, or for anything else your script watches for",
+       "The routine on its own — send the server's own events from a script and let it repeat the job you do by hand every day"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Меню и конфиги",
+      "en": "Menu and configs"
+     },
+     "items": {
+      "ru": [
+       "Свои клавиши — на любую функцию можно назначить свою клавишу",
+       "Настройка под оружие — аим и триггербот настраиваются под каждое оружие",
+       "Скрытие от захвата экрана — Leet работает вне процесса игры, на трансляциях и записях видна только игра"
+      ],
+      "en": [
+       "Hotkeys — any function can go on a key of its own",
+       "Per-weapon tuning — aim and trigger bot are tuned for every weapon",
+       "Stream-proof — Leet runs outside the game process and stays out of capture software, so streams and recordings show only the game"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -6649,14 +15658,543 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 11"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Клиент игры",
+      "alt:V (Majestic RP)"
+     ],
+     [
+      "Режим окна",
+      "оконный"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 11"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "Game client",
+      "alt:V (Majestic RP)"
+     ],
+     [
+      "Window mode",
+      "windowed"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Аимбот (Vector) — доводит прицел до цели по клавише (например, ПКМ); цель выбирается по FOV, по дистанции или по обоим сразу",
+       "Только видимые — цели только в прямой видимости",
+       "Отрисовка FOV — круг зоны захвата на экране",
+       "Упреждение — поправка на движение цели",
+       "Контроль отдачи — гасит отдачу при стрельбе",
+       "Настройки по типам оружия — отдельно для пистолетов, SMG, винтовок, пулемётов, дробовиков, шокера и снайперских винтовок",
+       "Silent-аим",
+       "Исключения аимбота"
+      ],
+      "en": [
+       "Aimbot (Vector) — pulls the crosshair onto the target on a key (e.g. RMB); the target is picked by FOV, distance or both",
+       "Visible only — targets only those in line of sight",
+       "Draw FOV — draws the capture circle on screen",
+       "Prediction — leads moving targets",
+       "Recoil control — compensates recoil while firing",
+       "Per-weapon settings — separate for pistols, SMGs, rifles, MGs, shotguns, stun gun and sniper rifles",
+       "Silent aim",
+       "Aimbot exclusions"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Триггербот",
+      "en": "Triggerbot"
+     },
+     "items": {
+      "ru": [
+       "Триггербот — сам стреляет, когда прицел наведён на цель; работает по клавише (например, ПКМ), с ограничением дистанции (1–300)",
+       "Исключения — не стрелять по админам, своей фракции и семье, а также по выбранным фракциям: LSPD, EMS, Sheriff, SANG, Government, Weazel News, FIB, The Ballas Gang, Los Santos Vagos, The Families, The Bloods Gang, Marabunta Grande"
+      ],
+      "en": [
+       "Triggerbot — fires by itself when the crosshair is on a target; works on a key (e.g. RMB), with a distance limit (1–300)",
+       "Exclusions — don't shoot admins, your own faction and family, or chosen factions: LSPD, EMS, Sheriff, SANG, Government, Weazel News, FIB, The Ballas Gang, Los Santos Vagos, The Families, The Bloods Gang, Marabunta Grande"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP: игроки",
+      "en": "ESP: players"
+     },
+     "items": {
+      "ru": [
+       "Скелет — линии костей модели",
+       "Камера",
+       "Боксы — рамка вокруг игрока: обычная или угловая",
+       "Имя — ник игрока над рамкой или под ней",
+       "Оружие — название оружия в руках",
+       "Иконка оружия — значок оружия в руках",
+       "Static ID — постоянный ID игрока на сервере",
+       "Пол — пол персонажа",
+       "Уровень — уровень игрока",
+       "Фракция — фракция игрока",
+       "Дистанция — расстояние до игрока",
+       "Полоска здоровья — слева, справа, снизу или сверху от рамки",
+       "Полоска брони — слева, справа, снизу или сверху от рамки",
+       "Цвета по статусу — свои для обычных игроков, сидящих в машине, мёртвых, админов, говорящих, лидеров, медиа, своей фракции и своей семьи",
+       "Цвет по оружию — свой цвет для каждого оружия в руках игрока, с поиском по названию",
+       "Настройки отрисовки — дальность, минимальный и максимальный размер текста и иконок"
+      ],
+      "en": [
+       "Skeleton — the model's bone lines",
+       "Camera",
+       "Box — a frame around the player: full or corner",
+       "Name — the player's name above or below the box",
+       "Weapon — the name of the weapon in hand",
+       "Weapon icon — an icon of the weapon in hand",
+       "Static ID — the player's permanent server ID",
+       "Gender — the character's gender",
+       "Level — the player's level",
+       "Faction — the player's faction",
+       "Distance — how far the player is",
+       "Health bar — left, right, below or above the box",
+       "Armor bar — left, right, below or above the box",
+       "Status colours — separate for regular players, players in a vehicle, dead players, admins, talking players, leaders, media, your faction and your family",
+       "Weapon colour — a colour for each weapon a player holds, with search by name",
+       "Drawing settings — range, min and max text and icon size"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP: транспорт",
+      "en": "ESP: vehicles"
+     },
+     "items": {
+      "ru": [
+       "Боксы — рамка вокруг машины: обычная, угловая или 3D",
+       "Владелец — владелец машины",
+       "Последний водитель — кто последним сидел за рулём",
+       "Фракция — какой фракции принадлежит машина",
+       "Модель — модель машины",
+       "Двигатель — заведён ли мотор",
+       "Замок — закрыта ли машина",
+       "Скорость — текущая скорость машины",
+       "Дистанция — расстояние до машины",
+       "Угонщик",
+       "Цвета по состоянию — свои для обычных, открытых, заведённых и открытых с заведённым мотором машин",
+       "Исключения ESP транспорта",
+       "Настройки отрисовки — дальность, размер текста, толщина линий, сила свечения, обводка текста и линий, светящаяся рамка"
+      ],
+      "en": [
+       "Box — a frame around the vehicle: full, corner or 3D",
+       "Owner — the vehicle's owner",
+       "Last driver — who drove the vehicle last",
+       "Faction — which faction the vehicle belongs to",
+       "Model — the vehicle model",
+       "Engine — whether the engine is running",
+       "Lock — whether the vehicle is locked",
+       "Speed — the vehicle's current speed",
+       "Distance — how far the vehicle is",
+       "Hijacker",
+       "State colours — separate for regular, unlocked, engine-on, and unlocked with engine on vehicles",
+       "Vehicle ESP exclusions",
+       "Drawing settings — range, text size, line thickness, glow strength, text and line outline, glowing box"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP: объекты",
+      "en": "ESP: objects"
+     },
+     "items": {
+      "ru": [
+       "Боксы — рамка вокруг объекта: обычная, угловая или 3D",
+       "Название — название объекта",
+       "Хэш — хэш модели объекта",
+       "Дистанция — расстояние до объекта",
+       "Только сохранённые — показывать лишь объекты из своего списка",
+       "Свой список объектов — добавление по названию и хэшу; в примере оружие (Carbine Rifle Mk II, Heavy Shotgun, Special Carbine Mk II, Combat MG и др.) и рюкзак",
+       "Настройки отрисовки — цвет, дальность, размер текста, толщина, сила свечения, обводка текста и линий"
+      ],
+      "en": [
+       "Box — a frame around the object: full, corner or 3D",
+       "Name — the object's name",
+       "Hash — the object's model hash",
+       "Distance — how far the object is",
+       "Saved only — show only objects from your own list",
+       "Custom object list — add by name and hash; the example lists weapons (Carbine Rifle Mk II, Heavy Shotgun, Special Carbine Mk II, Combat MG etc.) and a backpack",
+       "Drawing settings — colour, range, text size, thickness, glow strength, text and line outline"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Визуал: оверлей и стрелки за экраном",
+      "en": "Visuals: overlay and offscreen arrows"
+     },
+     "items": {
+      "ru": [
+       "Оверлей — панель на экране с числом игроков, машин, медиа и админов рядом, а также строкой Dimension",
+       "Вид оверлея — масштаб, прозрачность, фон и его рамка, ячейки строк и их рамки, иконки и их окраска, свой цвет каждой строки, цвет фона и ячеек",
+       "Стрелки за экраном — показывают, где игроки вне поля зрения; дальность, радиус, размер стрелок, обводка и свечение",
+       "Оружие у стрелки — иконка оружия игрока рядом со стрелкой; размер, отступ и обводка иконки",
+       "Цвета стрелок — свои для обычных, невидимых игроков, своей фракции, своей семьи и админов",
+       "Исключения для стрелок",
+       "Цвет по оружию — стрелка окрашивается в цвет оружия в руках игрока"
+      ],
+      "en": [
+       "Overlay — an on-screen panel counting nearby players, vehicles, media and admins, plus a Dimension row",
+       "Overlay look — scale, opacity, background and its border, row cells and their borders, icons and their tint, a colour for each row, background and cell colours",
+       "Offscreen arrows — point to players outside your view; range, radius, arrow size, outline and glow",
+       "Weapon by the arrow — the player's weapon icon next to the arrow; icon size, offset and outline",
+       "Arrow colours — separate for regular players, invisible players, your faction, your family and admins",
+       "Offscreen arrow exclusions",
+       "Weapon colour — the arrow takes the colour of the weapon the player holds"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Радар, чамсы, животные",
+      "en": "Radar, chams, animals"
+     },
+     "items": {
+      "ru": [
+       "Радар",
+       "Чамсы",
+       "ESP животных"
+      ],
+      "en": [
+       "Radar",
+       "Chams",
+       "Animal ESP"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Игрок",
+      "en": "Player"
+     },
+     "items": {
+      "ru": [
+       "Godmode — бессмертие, можно включать клавишей (например, Caps Lock)",
+       "Смена здоровья — выставить своё здоровье от 0 до 100, можно по клавише",
+       "Смена брони — выставить свою броню от 0 до 100, можно по клавише",
+       "Самоубийство — мгновенно убить своего персонажа",
+       "Без рэгдолла — персонаж не падает от ударов и падений",
+       "Бесконечная выносливость — бег без усталости",
+       "Быстрый бег",
+       "NoClip — полёт сквозь стены и объекты",
+       "Телепорт к метке — перенос к точке, отмеченной на карте",
+       "ClickWarp — телепорт в выбранное место",
+       "FreeCam — свободная камера по клавише (например, F3) с настройкой скорости",
+       "Сброс действий — прерывает текущее действие или анимацию персонажа, можно по клавише (например, средняя кнопка мыши)"
+      ],
+      "en": [
+       "Godmode — invulnerability, can be toggled with a key (e.g. Caps Lock)",
+       "Set health — sets your health from 0 to 100, can be bound to a key",
+       "Set armor — sets your armor from 0 to 100, can be bound to a key",
+       "Suicide — instantly kills your character",
+       "No ragdoll — your character doesn't fall over from hits and falls",
+       "Infinite stamina — run without getting tired",
+       "Fast run",
+       "NoClip — fly through walls and objects",
+       "Teleport to waypoint — moves you to the point marked on the map",
+       "ClickWarp — teleport to a chosen spot",
+       "FreeCam — free camera on a key (e.g. F3) with adjustable speed",
+       "Clear tasks — stops your character's current action or animation, can be bound to a key (e.g. middle mouse button)"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Транспорт",
+      "en": "Vehicles"
+     },
+     "items": {
+      "ru": [
+       "Взрыв — взорвать машину",
+       "Снять колёса — у машины отваливаются колёса",
+       "Заморозка — машина замирает на месте",
+       "Особые способности — прыжок, парашют, рампа и ускоритель для машины",
+       "Ремонт — мгновенно чинит машину",
+       "Всегда чистая — машина не пачкается",
+       "Режим дрифта — машина легче уходит в занос",
+       "Ремень безопасности — не вылетать из машины при аварии",
+       "Пуленепробиваемые шины",
+       "Без урона от столкновений — аварии не наносят урона",
+       "Убрать анимации",
+       "Управляемость — настройка поведения машины и гравитации",
+       "Ускорение по клавише — множитель силы и предел скорости при ускорении (100–500 км/ч)",
+       "Резкая остановка по клавише — с настройкой силы торможения"
+      ],
+      "en": [
+       "Explode — blows up the vehicle",
+       "Remove wheels — the vehicle's wheels come off",
+       "Freeze — the vehicle stops dead in place",
+       "Special abilities — jump, parachute, ramp and boost for the vehicle",
+       "Repair — instantly fixes the vehicle",
+       "Always clean — the vehicle never gets dirty",
+       "Drift mode — the vehicle slides into drifts more easily",
+       "Seat belt — you don't fly out of the vehicle in a crash",
+       "Bulletproof tyres",
+       "No collision damage — crashes deal no damage",
+       "Remove animations",
+       "Handling — tunes the vehicle's behaviour and gravity",
+       "Boost on a key — strength multiplier and top speed while boosting (100–500 km/h)",
+       "Instant stop on a key — with adjustable braking strength"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее: синхронизация и камера",
+      "en": "Misc: sync and camera"
+     },
+     "items": {
+      "ru": [
+       "Отключение синхронизации игрока — по клавише перестаёт передавать серверу ваше положение",
+       "Отключение синхронизации машины — то же для вашего транспорта",
+       "Подмена позиции игрока — для сервера вы смещены по трём осям (до 30 в каждую сторону), есть сброс позиции",
+       "Подмена позиции машины — то же смещение по трём осям для транспорта, есть сброс",
+       "Подмена скорости машины — сервер видит заданную скорость (0–250)",
+       "Поворот машины",
+       "Без ограничений поворота камеры",
+       "Соотношение сторон — своё соотношение сторон картинки (ширина и высота)",
+       "Соотношение сторон HUD — отдельное соотношение для интерфейса",
+       "Поле зрения — FOV камеры от 1 до 130, со скоростью смены"
+      ],
+      "en": [
+       "Disable player sync — on a key, stops sending your position to the server",
+       "Disable vehicle sync — the same for your vehicle",
+       "Spoof player position — the server sees you shifted along three axes (up to 30 each way), with a position reset",
+       "Spoof vehicle position — the same three-axis shift for your vehicle, with a reset",
+       "Spoof vehicle speed — the server sees the speed you set (0–250)",
+       "Vehicle rotation",
+       "No camera rotation limits",
+       "Aspect ratio — a custom picture aspect ratio (width and height)",
+       "HUD aspect ratio — a separate aspect ratio for the HUD",
+       "Field of view — camera FOV from 1 to 130, with change speed"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Инвентарь и скины",
+      "en": "Inventory and skins"
+     },
+     "items": {
+      "ru": [
+       "Скинченджер оружия — выбор раскраски для оружия из списка (например, Default, Iced, Ice & Snow), с поиском по названию"
+      ],
+      "en": [
+       "Weapon skin changer — pick a finish for a weapon from the list (e.g. Default, Iced, Ice & Snow), with search by name"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Оружие",
+      "en": "Weapons"
+     },
+     "items": {
+      "ru": [
+       "Бесконечные патроны",
+       "Без отдачи",
+       "Убийство с одного выстрела",
+       "Скорострельность — ускоренная стрельба, пока зажата клавиша; темп до 10",
+       "Быстрая перезарядка — ускоренная перезарядка, сила от 1 до 5"
+      ],
+      "en": [
+       "Infinite ammo",
+       "No recoil",
+       "One shot kill",
+       "Rapid fire — faster shooting while a key is held; rate up to 10",
+       "Fast reload — faster reloading, rate from 1 to 5"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Визуал: мир, погода и освещение",
+      "en": "Visuals: world, weather and lighting"
+     },
+     "items": {
+      "ru": [
+       "Без столкновений — отключает коллизию, можно по клавише",
+       "Режим «картошки» — упрощённая графика ради FPS",
+       "Без тумана",
+       "Блэкаут — отключает свет в городе",
+       "Своё время суток — часы и минуты",
+       "Погода — выбор погоды (например, ExtraSunny)",
+       "Облака — выбор типа облаков, есть сброс",
+       "Невидимая вода",
+       "Интенсивность воды",
+       "Уровень воды — поднять или опустить воду (от −100 до 100)",
+       "Редактор таймциклов — тонкая настройка освещения сцены, есть сброс всех правок",
+       "Небо — HDR, цвет и яркость неба",
+       "Солнце — цвет солнца и его диска",
+       "Свет на персонажах — цвет и сила освещения моделей",
+       "Облака в таймцикле — частота, количество и порог появления, плотность и цвета облаков",
+       "Свет"
+      ],
+      "en": [
+       "No collision — turns collision off, can be bound to a key",
+       "Potato mode — simplified graphics for more FPS",
+       "No fog",
+       "Blackout — turns the city lights off",
+       "Custom time of day — hours and minutes",
+       "Weather — pick the weather (e.g. ExtraSunny)",
+       "Clouds — pick the cloud type, with a reset",
+       "Invisible water",
+       "Water intensity",
+       "Water height — raise or lower the water (−100 to 100)",
+       "Timecycle editor — fine-tunes scene lighting, with a reset for all changes",
+       "Sky — HDR, sky colour and intensity",
+       "Sun — the colour of the sun and its disc",
+       "Ped lighting — colour and strength of light on character models",
+       "Timecycle clouds — frequency, amount and threshold of generation, density and colours",
+       "Lights"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее: эксплойты, Executor, ресурсы",
+      "en": "Misc: exploits, executor, resources"
+     },
+     "items": {
+      "ru": [
+       "Обход запрета бега — можно бегать там, где сервер это запрещает",
+       "Обход ограничения скорости в зелёной зоне",
+       "Защита от вытаскивания из машины",
+       "Защита от посадки в машину — вас нельзя затащить в машину",
+       "KillAura — атакует игроков вокруг, пока зажата клавиша; можно ограничить зоной FOV (10–360°)",
+       "Сохранённые игроки",
+       "Шлепнуть ближайшего игрока",
+       "Открыть ближайший багажник",
+       "Прервать сопровождение — освободиться, когда вас ведут",
+       "Показ зелёных зон",
+       "Анти-AFK — сервер не кикает за бездействие",
+       "Автоеда — персонаж сам ест, когда голоден",
+       "Автопрокачка навыков",
+       "Gas hijacker",
+       "Бесконечное топливо",
+       "Логгер событий — запись событий сервера, с лимитом на размер дампа массивов байтов",
+       "Скрипты",
+       "Список ресурсов — ресурсы сервера и их файлы (resource.toml, .js, шрифты и др.)"
+      ],
+      "en": [
+       "Bypass sprint block — sprint where the server forbids it",
+       "Bypass the speed limit in green zones",
+       "Block being pulled out of a vehicle",
+       "Block being put into a vehicle — nobody can force you into a car",
+       "KillAura — attacks players around you while a key is held; can be limited to a FOV zone (10–360°)",
+       "Saved players",
+       "Slap the nearest player",
+       "Open the nearest trunk",
+       "Stop escort — break free when you are being escorted",
+       "Show green zones",
+       "Anti AFK — the server doesn't kick you for idling",
+       "Auto food — your character eats by itself when hungry",
+       "Auto skill levelling",
+       "Gas hijacker",
+       "Infinite fuel",
+       "Event logger — logs server events, with a size limit for byte-array dumps",
+       "Scripts",
+       "Resource list — the server's resources and their files (resource.toml, .js, fonts etc.)"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Предметы",
+      "en": "Items"
+     },
+     "items": {
+      "ru": [
+       "Автолут — сам подбирает предметы из своего списка, телепортируясь к ним; задержка телепорта (0–6000 мс) и подбора",
+       "Пропуск предметов над землёй — не подбирать предметы, висящие над землёй",
+       "Свой список предметов — добавление по названию и хэшу"
+      ],
+      "en": [
+       "Auto loot — picks up items from your list by itself, teleporting to them; teleport delay (0–6000 ms) and loot delay",
+       "Ignore items above ground — skip items hanging above the ground",
+       "Custom item list — add by name and hash"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее: режим стримера",
+      "en": "Misc: streamer mode"
+     },
+     "items": {
+      "ru": [
+       "Подмена данных — показывает вместо настоящих свои логин, ID аккаунта, Social Club, ID игрока, логин пользователя, название сервера, онлайн и номер телефона"
+      ],
+      "en": [
+       "Data spoofing — shows your own values instead of the real login, account ID, Social Club, player ID, user login, server name, online count and phone number"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Меню и конфиги",
+      "en": "Menu and configs"
+     },
+     "items": {
+      "ru": [
+       "Поиск — поиск по функциям меню",
+       "Переподключение — быстрый реконнект к серверу, есть автопереподключение",
+       "Язык меню — английский или русский",
+       "Клавиши меню — открыть меню (например, F12), выгрузить чит, скрыть визуалы; можно отключить горячие клавиши в чате",
+       "Конфиги — сохранить, загрузить, скопировать и вставить конфиг",
+       "Темы меню — свои цвета интерфейса, копирование и вставка темы, сброс цветов",
+       "Эффекты меню — свечение и его сила",
+       "Вид меню — масштаб 50–200%, скругление углов, размер текста",
+       "Уведомления — время показа от 1 до 15 секунд"
+      ],
+      "en": [
+       "Search — search through menu functions",
+       "Reconnect — quick reconnect to the server, with auto reconnect",
+       "Menu language — English or Russian",
+       "Menu keys — open the menu (e.g. F12), unload the cheat, hide visuals; hotkeys can be turned off while typing in chat",
+       "Configs — save, load, copy and paste a config",
+       "Menu themes — custom interface colours, copy and paste a theme, reset colours",
+       "Menu effects — glow and its strength",
+       "Menu layout — scale 50–200%, corner rounding, text size",
+       "Notifications — display time from 1 to 15 seconds"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -6880,14 +16418,173 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "NVIDIA, AMD, Intel Arc"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "NVIDIA, AMD, Intel Arc"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Визуал",
+      "en": "Visuals"
+     },
+     "items": {
+      "ru": [
+       "ESP игроков — игроки видны сквозь стены",
+       "ESP NPC — NPC видны сквозь стены",
+       "ESP транспорта — транспорт виден сквозь стены",
+       "ESP животных — животные видны сквозь стены",
+       "Имя и дистанция — имя цели и расстояние до неё",
+       "Проверка видимости — отмечает, видна ли цель",
+       "Рамки — рамки вокруг целей",
+       "Стрелки за экраном — указатели на цели за пределами экрана",
+       "Оружие — какое оружие у цели",
+       "Только вооружённые — показывает только вооружённых игроков",
+       "Скелет — скелет цели",
+       "Свои цвета — настройка цветов ESP",
+       "Локальный ESP",
+       "Свои объекты — ESP для выбранных объектов"
+      ],
+      "en": [
+       "Players ESP — players shown through walls",
+       "NPC ESP — NPCs shown through walls",
+       "Vehicle ESP — vehicles shown through walls",
+       "Animals ESP — animals shown through walls",
+       "Name & Distance — the target's name and distance",
+       "Visible Check — marks whether a target is in sight",
+       "Box ESP — boxes around targets",
+       "Offscreen Arrows — markers for targets outside the screen",
+       "Weapon Info — the target's weapon",
+       "Show Only Armed — shows armed players only",
+       "Skeleton — the target's skeleton",
+       "Custom Colors — your own ESP colours",
+       "Local ESP",
+       "Custom Objects — ESP for the objects you choose"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Игнор в транспорте — не целится в игроков в транспорте",
+       "Игнор безоружных — не целится в безоружных",
+       "Игнор перезаряжающихся — не целится в тех, кто перезаряжается",
+       "Аим по животным — целится и в животных",
+       "Только видимые — аим только по видимым целям",
+       "Макс. дистанция — дальность работы аима",
+       "Задержка выстрела — пауза перед выстрелом",
+       "Векторный аим",
+       "Выбор хитбокса — часть тела, в которую целится аим",
+       "Плавность и FOV — плавность наведения и зона захвата цели",
+       "RCS — контроль отдачи",
+       "Сайлент-аим — попадания без видимого движения прицела",
+       "Psilent сквозь стены — сайлент-аим с выстрелами сквозь стены",
+       "Трассеры пуль — показывают траекторию выстрелов",
+       "Триггербот — стреляет сам, когда прицел на цели",
+       "Игнор конечностей — не целится в руки и ноги"
+      ],
+      "en": [
+       "Ignore in Vehicle — doesn't aim at players in vehicles",
+       "Ignore Unarmed — doesn't aim at unarmed players",
+       "Ignore Reloading — doesn't aim at players who are reloading",
+       "Animals Target — also aims at animals",
+       "Visible Only — aims at visible targets only",
+       "Max Distance — the aimbot's range",
+       "Delay Shot — a pause before the shot",
+       "Vector Aimbot",
+       "Hitbox Select — the body part the aimbot aims at",
+       "Smooth & FOV — aiming smoothness and the target capture area",
+       "RCS — recoil control",
+       "Silent Aimbot — hits without visible sight movement",
+       "Psilent Wallshot — silent aim that shoots through walls",
+       "Bullet Tracer — shows the paths of your shots",
+       "Triggerbot — fires on its own when the sight is on a target",
+       "Ignore Limbs — doesn't aim at arms and legs"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее",
+      "en": "Misc"
+     },
+     "items": {
+      "ru": [
+       "Noclip — свободное перемещение сквозь стены и препятствия",
+       "Сброс действий — прерывает текущее действие персонажа",
+       "Обход зелёной зоны — позволяет стрелять в зелёных зонах",
+       "Телепорт по клику — перенос в точку, куда вы кликнули",
+       "Без рэгдолла — персонаж не падает от ударов и столкновений",
+       "Множитель скорости — увеличивает скорость",
+       "Мгновенный тормоз — транспорт останавливается сразу",
+       "Прыжок",
+       "Автопилот — транспорт сам едет к метке",
+       "Лечение и броня — восстанавливает здоровье и броню",
+       "Цвет неба — смена цвета неба",
+       "Бесконечные патроны — патроны не заканчиваются",
+       "Бесконечный магазин — стрельба без перезарядки",
+       "Анти-АФК — не даёт кикнуть за бездействие",
+       "Бессмертие — персонаж неуязвим",
+       "Конфиги — сохранение и загрузка настроек",
+       "Радар — показывает цели вокруг вас",
+       "Список друзей — друзья не считаются целями"
+      ],
+      "en": [
+       "Noclip — move freely through walls and obstacles",
+       "Clear Tasks — interrupts your character's current action",
+       "Green-zone Bypass — lets you shoot in green zones",
+       "Click Warp — teleports you to the point you click",
+       "No Ragdoll — your character doesn't fall from hits and collisions",
+       "Velocity Multi — increases your speed",
+       "Instant Brake — the vehicle stops at once",
+       "Jump",
+       "Auto Pilot — the vehicle drives itself to the waypoint",
+       "Heal & Armor — restores health and armour",
+       "Sky Color — changes the sky colour",
+       "Infinite Ammo — ammo never runs out",
+       "Infinite Clip — shooting without reloading",
+       "Anti-AFK — keeps you from being kicked for inactivity",
+       "God Mode — your character is invincible",
+       "Configs — save and load your settings",
+       "Radar — shows targets around you",
+       "Friend List — friends are not treated as targets"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -6959,14 +16656,115 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "Платформа",
+      "Android"
+     ]
+    ],
+    "en": [
+     [
+      "Platform",
+      "Android"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Игрок",
+      "en": "Player"
+     },
+     "items": {
+      "ru": [
+       "Режим бога — персонаж не получает урон",
+       "Мультиудар — каждый удар засчитывается несколько раз",
+       "Бесконечная выносливость — выносливость не расходуется",
+       "Без перезарядки — навыки без кулдауна",
+       "Смена стихии — меняет стихию атак персонажа",
+       "Ходьба по воде — персонаж ходит по воде",
+       "Noclip — полёт сквозь стены и объекты",
+       "Скорость игрока — ускоряет передвижение персонажа"
+      ],
+      "en": [
+       "God Mode — your character takes no damage",
+       "Multi Hit — each hit registers several times",
+       "Infinite Stamina — stamina is never used up",
+       "No Cooldown — skills without cooldown",
+       "Element Changer — changes the element of your character's attacks",
+       "Walk On Water — your character walks on water",
+       "Noclip — fly through walls and objects",
+       "Player Speed — makes your character move faster"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Мир",
+      "en": "World"
+     },
+     "items": {
+      "ru": [
+       "Автодиалоги — диалоги пролистываются автоматически",
+       "Килл-аура — автоматически убивает врагов вокруг",
+       "Автолут — автоматически подбирает предметы",
+       "Автоактивация телепортов — автоматически открывает точки телепорта",
+       "Автоактивация статуй — автоматически активирует статуи",
+       "Заморозка врагов — враги замирают на месте",
+       "Телепорт по карте — перемещение в выбранную точку карты",
+       "Призыв сущности",
+       "Телепорт к квесту — перемещение к цели задания",
+       "Телепорт к сундукам — перемещение к сундукам",
+       "Авторазрушение — автоматически разрушает разрушаемые объекты",
+       "Телепорт к окулам — перемещение к окулам",
+       "Авточастицы",
+       "Пропуск катсцен — пропускает катсцены"
+      ],
+      "en": [
+       "Auto Talk — dialogues are skipped automatically",
+       "Kill Aura — automatically kills enemies around you",
+       "Auto Loot — picks up items automatically",
+       "Auto Activate Teleports — unlocks teleport points automatically",
+       "Auto Activate Statues — activates statues automatically",
+       "Freeze Enemies — enemies freeze in place",
+       "Map Teleport — teleports you to a chosen point on the map",
+       "Summon Entity",
+       "Quest Teleport — teleports you to the quest objective",
+       "Chest Teleport — teleports you to chests",
+       "Auto Destroy — automatically breaks destructible objects",
+       "Oculi Teleport — teleports you to Oculi",
+       "Auto Particles",
+       "Skip Cutscene — skips cutscenes"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Визуал",
+      "en": "Visuals"
+     },
+     "items": {
+      "ru": [
+       "Без цензуры — убирает цензуру в игре",
+       "Смена FOV — меняет угол обзора камеры",
+       "Смена UID — меняет отображаемый UID",
+       "Скрыть урон — убирает цифры урона",
+       "ESP"
+      ],
+      "en": [
+       "Uncensor — removes in-game censorship",
+       "FOV Changer — changes the camera's field of view",
+       "UID Changer — changes the UID shown on screen",
+       "Hide Damage — hides damage numbers",
+       "ESP"
+      ]
+     }
+    }
+   ],
    "media": [],
    "offers": [
     {
@@ -7013,14 +16811,201 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD (кроме AMD на сокете AM3)"
+     ],
+     [
+      "Видеокарта",
+      "NVIDIA, AMD, Intel Arc"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11"
+     ],
+     [
+      "CPU",
+      "Intel, AMD (except AMD on the AM3 socket)"
+     ],
+     [
+      "GPU",
+      "NVIDIA, AMD, Intel Arc"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Визуал",
+      "en": "Visuals"
+     },
+     "items": {
+      "ru": [
+       "ESP с рамками и именами — рамки и имена целей сквозь стены, дальность до 500 м",
+       "Показ дистанции — расстояние до каждой цели",
+       "Показ за экраном — указатели на цели за пределами экрана",
+       "Радар — показывает объекты вокруг вас",
+       "Режим строителя",
+       "Отладочные имена",
+       "Система конфигов — сохранение и загрузка настроек"
+      ],
+      "en": [
+       "ESP Box & Name — boxes and names of targets through walls, up to 500 m",
+       "Show Distance — the distance to each target",
+       "Show Offscreen — markers for targets outside the screen",
+       "Radar — shows objects around you",
+       "Builder Mode",
+       "Debug Names",
+       "Config System — save and load your settings"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Интерактивная карта",
+      "en": "Interactive Map"
+     },
+     "items": {
+      "ru": [
+       "Быстрый телепорт — мгновенный перенос в любую точку карты",
+       "Путевые точки",
+       "Сундуки с головоломками — сундуки за головоломками на карте",
+       "Животные — где искать животных",
+       "Местные диковинки — где собирать местные диковинки",
+       "Руда и древесина — места добычи руды и древесины",
+       "Сундуки — все сундуки на карте",
+       "Места рыбалки — точки для рыбалки на карте"
+      ],
+      "en": [
+       "Fast Teleport — instantly moves you to any point on the map",
+       "Waypoints",
+       "Puzzle Chest — chests behind puzzles, on the map",
+       "Animals — where to find animals",
+       "Local Specialities — where to gather local specialities",
+       "Ores & Wood — where to mine ore and gather wood",
+       "Chests — every chest on the map",
+       "Fishing Spots — fishing points on the map"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Бой",
+      "en": "Combat"
+     },
+     "items": {
+      "ru": [
+       "Kill Aura — автоматически атакует всех ближайших врагов в заданном радиусе",
+       "Множитель урона — увеличивает наносимый урон",
+       "Rapid Fire — усиленный режим атаки с мульти-хитом",
+       "Урон по области — атаки бьют по всем врагам в зоне",
+       "Множитель ударов — каждый удар засчитывается несколько раз",
+       "Сокращение перезарядки — навыки перезаряжаются быстрее",
+       "Бесконечная ульта — ультимейт всегда готов",
+       "Заморозка врагов — враги перестают двигаться",
+       "Магнетизер"
+      ],
+      "en": [
+       "Kill Aura — automatically attacks all nearby enemies within a set radius",
+       "Damage Multiplier — increases the damage you deal",
+       "Rapid Fire — an enhanced attack mode with multi-hit",
+       "AoE Damage — attacks hit every enemy in an area",
+       "Hit Multiplier — each hit lands several times",
+       "CD Reducer — skills recharge faster",
+       "Infinite Ultimate — the ultimate is always ready",
+       "Freeze Enemy — enemies stop moving",
+       "Magnetizer"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Игрок",
+      "en": "Player"
+     },
+     "items": {
+      "ru": [
+       "Режим полёта — свободный полёт персонажа",
+       "Бессмертие — персонаж неуязвим",
+       "Без урона от падения — падения не наносят урона",
+       "Прозрачность",
+       "Авто-лут — автоматически собирает ближайшие предметы, сундуки и ресурсы",
+       "Только видимые"
+      ],
+      "en": [
+       "Fly Mode — free flight for your character",
+       "God Mode — your character is invincible",
+       "No Fall Damage — falls deal no damage",
+       "Transparency",
+       "Auto Loot — automatically collects nearby items, chests and resources",
+       "Visible Only"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Телепорты",
+      "en": "Teleports"
+     },
+     "items": {
+      "ru": [
+       "Телепорт мышью — перенос в точку, указанную мышью",
+       "Телепорт к квесту — мгновенно переносит к активной цели квеста: NPC, зоне миссии, головоломке или точке взаимодействия",
+       "Телепорт к объектам — перенос к выбранному объекту",
+       "Свои точки телепорта — сохранение любых координат для быстрого возврата",
+       "Режим цикла",
+       "Задержка авто-телепорта — пауза между автоматическими телепортами"
+      ],
+      "en": [
+       "Mouse Teleport — teleports to the point you pick with the mouse",
+       "Quest Teleport — instantly teleports you to the active quest target: NPCs, mission zones, puzzle locations or interaction points",
+       "Entity Teleport — teleports to a chosen entity",
+       "Custom TP Points — save any coordinates for a quick return",
+       "Loop Mode",
+       "Auto TP Delay — the pause between automatic teleports"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее",
+      "en": "Misc"
+     },
+     "items": {
+      "ru": [
+       "Авто-диалоги — автоматически пропускает и перематывает диалоги",
+       "Авто-пропуск",
+       "Пропуск катсцен — катсцены пропускаются",
+       "Своё время суток — смена времени суток",
+       "Без тумана — убирает туман",
+       "Авто-феи",
+       "Смена профиля",
+       "Подмена UID — показывает на экране другой UID"
+      ],
+      "en": [
+       "Auto Dialogs — automatically skips and fast-forwards dialogues",
+       "Auto Skip",
+       "Skip Cutscenes — cutscenes are skipped",
+       "Custom Time — changes the time of day",
+       "Remove Fog — removes the fog",
+       "Auto Seelies",
+       "Profile Changer",
+       "UID Spoofer — shows a different UID on screen"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -7100,14 +17085,105 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Игрок",
+      "en": "Player"
+     },
+     "items": {
+      "ru": [
+       "Скорость игрока — ускоряет передвижение персонажа",
+       "Noclip — полёт сквозь стены и объекты",
+       "Бесконечные техники — техники без расхода очков техник"
+      ],
+      "en": [
+       "Player Speed — makes your character move faster",
+       "Noclip — fly through walls and objects",
+       "Infinite Techniques — use techniques without spending Technique Points"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Мир",
+      "en": "World"
+     },
+     "items": {
+      "ru": [
+       "Автосообщения",
+       "Автодиалоги — диалоги пролистываются автоматически",
+       "Телепорт к сундукам — перемещение к сундукам",
+       "Скорость боя — ускоряет бои",
+       "Разблокировка автобоя — автобой доступен там, где он закрыт",
+       "Тупые враги — враги перестают атаковать",
+       "ESP",
+       "Скорость мира — ускоряет или замедляет игровой мир",
+       "Автолут — автоматически подбирает предметы",
+       "Телепорт к головоломкам — перемещение к головоломкам",
+       "Телепорт к пространственным якорям — перемещение к якорям",
+       "Телепорт к метке — перемещение к метке на карте"
+      ],
+      "en": [
+       "Auto Message",
+       "Auto Talk — dialogues are skipped automatically",
+       "Chest Teleport — teleports you to chests",
+       "Battle Speed — speeds up battles",
+       "Unlock Auto Battle — auto battle becomes available where it is locked",
+       "Dumb Enemies — enemies stop attacking",
+       "ESP",
+       "World Speed — speeds the game world up or slows it down",
+       "Auto Loot — picks up items automatically",
+       "Puzzle Teleport — teleports you to puzzles",
+       "Space Anchor Teleport — teleports you to Space Anchors",
+       "Marker Teleport — teleports you to a map marker"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Визуал",
+      "en": "Visuals"
+     },
+     "items": {
+      "ru": [
+       "Смена FOV — меняет угол обзора камеры",
+       "Разблокировка FPS — снимает ограничение кадров",
+       "Без цензуры — убирает цензуру в игре",
+       "Пропуск катсцен — пропускает катсцены",
+       "Скрыть интерфейс — убирает интерфейс с экрана",
+       "Свободная камера — камера отделяется от персонажа и летает свободно",
+       "Пропуск сцен"
+      ],
+      "en": [
+       "FOV Changer — changes the camera's field of view",
+       "FPS Unlock — removes the frame rate cap",
+       "Uncensor — removes in-game censorship",
+       "Skip Cutscene — skips cutscenes",
+       "Hide UI — removes the interface from the screen",
+       "Freecam — detaches the camera so it can fly freely",
+       "Skip Scenes"
+      ]
+     }
+    }
+   ],
    "media": [],
    "offers": [
     {
@@ -7162,14 +17238,163 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "NVIDIA, AMD, Intel Arc"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "NVIDIA, AMD, Intel Arc"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Визуал",
+      "en": "Visuals"
+     },
+     "items": {
+      "ru": [
+       "ESP с рамками и именами — рамки и имена целей сквозь стены, дальность до 500 м",
+       "Показ дистанции — расстояние до каждой цели",
+       "Показ за экраном — указатели на цели за пределами экрана",
+       "Монстры — монстры в ESP",
+       "Сундуки с сокровищами — сундуки в ESP",
+       "Пространственные якоря — точки телепортации в ESP",
+       "Книги — книги в ESP",
+       "Разрушаемые объекты — разрушаемые объекты в ESP",
+       "Режим строителя"
+      ],
+      "en": [
+       "ESP Box & Name — boxes and names of targets through walls, up to 500 m",
+       "Show Distance — the distance to each target",
+       "Show Offscreen — markers for targets outside the screen",
+       "Monsters — monsters in the ESP",
+       "Treasure Chest — chests in the ESP",
+       "Space Anchor — teleport points in the ESP",
+       "Books — books in the ESP",
+       "Destroyables — destructible objects in the ESP",
+       "Builder Mode"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Бой",
+      "en": "Combat"
+     },
+     "items": {
+      "ru": [
+       "Авто-бой — бой ведётся автоматически",
+       "Разблокировка отступления — позволяет выйти из любого боя",
+       "Магнетизер",
+       "Безвредные враги — враги не наносят урона"
+      ],
+      "en": [
+       "Auto Battle — battles play out automatically",
+       "Unlock Retreat — lets you leave any battle",
+       "Magnetizer",
+       "Harmless Enemies — enemies deal no damage"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Игрок",
+      "en": "Player"
+     },
+     "items": {
+      "ru": [
+       "Скорость ходьбы — ускорение передвижения персонажа",
+       "Noclip — свободное перемещение сквозь стены, ландшафт и препятствия",
+       "Peeking"
+      ],
+      "en": [
+       "Walk Speed — faster character movement",
+       "Noclip — move freely through walls, terrain and obstacles",
+       "Peeking"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Телепорты",
+      "en": "Teleports"
+     },
+     "items": {
+      "ru": [
+       "Телепорт мышью — перенос в точку, указанную мышью",
+       "Телепорт к квесту — мгновенно переносит к активной цели квеста: NPC, зоне миссии, головоломке или точке взаимодействия",
+       "Телепорт к объектам — перенос к выбранному объекту",
+       "Свои точки телепорта — сохранение любых координат для быстрого возврата",
+       "Режим цикла",
+       "Задержка авто-телепорта — пауза между автоматическими телепортами"
+      ],
+      "en": [
+       "Mouse Teleport — teleports to the point you pick with the mouse",
+       "Quest Teleport — instantly teleports you to the active quest target: NPCs, mission zones, puzzle locations or interaction points",
+       "Entity Teleport — teleports to a chosen entity",
+       "Custom TP Points — save any coordinates for a quick return",
+       "Loop Mode",
+       "Auto TP Delay — the pause between automatic teleports"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее",
+      "en": "Misc"
+     },
+     "items": {
+      "ru": [
+       "Авто-диалоги — автоматически пропускает и перематывает диалоги",
+       "Авто-чат",
+       "Авто-пропуск",
+       "Авто-разговор",
+       "Пропуск катсцен — катсцены пропускаются",
+       "Ускорение боя — бои идут быстрее",
+       "Авто-лут — автоматически собирает ближайшие предметы, сундуки и ресурсы",
+       "Ускорение диалогов — диалоги проходят быстрее",
+       "Смена UID — показывает на экране другой UID"
+      ],
+      "en": [
+       "Auto Dialogs — automatically skips and fast-forwards dialogues",
+       "Auto Chat",
+       "Auto Skip",
+       "Auto Talk",
+       "Skip Cutscenes — cutscenes are skipped",
+       "Speedup Battle — battles go faster",
+       "Auto Loot — automatically collects nearby items, chests and resources",
+       "Speedup Dialogs — dialogues go faster",
+       "UID Changer — shows a different UID on screen"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -7249,14 +17474,229 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11 (21H2–25H2)"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Клиент игры",
+      "Steam"
+     ],
+     [
+      "Режим окна",
+      "оконный"
+     ],
+     [
+      "Спуфер",
+      "не входит"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11 (21H2–25H2)"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Game client",
+      "Steam"
+     ],
+     [
+      "Window mode",
+      "windowed"
+     ],
+     [
+      "Spoofer",
+      "not included"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "ESP игроков",
+      "en": "Player ESP"
+     },
+     "items": {
+      "ru": [
+       "Имена — ники вражеских охотников",
+       "2D-боксы — рамка вокруг вражеского охотника",
+       "Здоровье — здоровье врага",
+       "Дистанция — расстояние до врага",
+       "Оружие в руках — чем вооружён враг",
+       "Проверка видимости — виден ли враг",
+       "Аура врагов — подсветка вражеских охотников",
+       "Метка союзника — отмечает тиммейтов",
+       "Аура союзников — подсветка тиммейтов",
+       "ИИ-охотники — имена, 2D-боксы, здоровье и аура",
+       "Мёртвые охотники — ESP и аура"
+      ],
+      "en": [
+       "Names — enemy hunters' names",
+       "2D boxes — a frame around an enemy hunter",
+       "Health — the enemy's health",
+       "Distance — how far the enemy is",
+       "Held weapon — what the enemy is holding",
+       "Visibility check — whether the enemy is visible",
+       "Enemy aura — glow on enemy hunters",
+       "Teammate tag — marks your teammates",
+       "Ally aura — glow on teammates",
+       "AI hunters — names, 2D boxes, health and aura",
+       "Dead hunters — ESP and aura"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP мобов",
+      "en": "Mob ESP"
+     },
+     "items": {
+      "ru": [
+       "Боссы — ESP, здоровье и аура",
+       "Мобы — ESP, здоровье и аура; максимальная дистанция"
+      ],
+      "en": [
+       "Bosses — ESP, health and aura",
+       "Mobs — ESP, health and aura; max distance"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Предметы",
+      "en": "Items"
+     },
+     "items": {
+      "ru": [
+       "Снабжение — патроны, спецпатроны, аптечки, оружие и инструменты, расходники",
+       "Цели — улики, жетоны награды, точки эвакуации, ценности",
+       "Ловушки — растяжки, капканы, взрывоопасные бочки"
+      ],
+      "en": [
+       "Supplies — ammo, special ammo, medkits, weapons & tools, consumables",
+       "Objectives — clues, bounty tokens, extraction points, valuables",
+       "Traps — trip mines, bear traps, explosive barrels"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Выбор кости — куда наводится аим",
+       "FOV — радиус, в котором аим ищет цель",
+       "Отрисовка FOV — круг FOV на экране",
+       "Учёт баллистики — поправка на полёт пули",
+       "Target lock — захват и удержание цели"
+      ],
+      "en": [
+       "Bone selection — where the aimbot aims",
+       "FOV — the radius in which the aimbot looks for a target",
+       "Draw FOV — the FOV circle on screen",
+       "Ballistics prediction — compensates for bullet travel",
+       "Target lock — locks onto a target and holds it"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Сайлент аим",
+      "en": "Silent aim"
+     },
+     "items": {
+      "ru": [
+       "Выбор кости — куда попадает сайлент аим",
+       "Случайная кость — точка попадания выбирается случайно",
+       "Шанс попадания — процент выстрелов, которые попадут в цель",
+       "FOV — радиус, в котором сайлент аим ищет цель"
+      ],
+      "en": [
+       "Bone selection — where silent aim hits",
+       "Random bone — the hit point is chosen at random",
+       "Hit chance — the share of shots that will hit the target",
+       "FOV — the radius in which silent aim looks for a target"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Оружие",
+      "en": "Weapons"
+     },
+     "items": {
+      "ru": [
+       "No recoil — без отдачи",
+       "No spread — без разброса"
+      ],
+      "en": [
+       "No recoil — no weapon recoil",
+       "No spread — no bullet spread"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее",
+      "en": "Misc"
+     },
+     "items": {
+      "ru": [
+       "Настраиваемый FOV — угол обзора камеры",
+       "Боевой режим — переключение по бинду"
+      ],
+      "en": [
+       "Custom FOV — the camera's field of view",
+       "Combat mode — toggle keybind"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Визуал",
+      "en": "Visuals"
+     },
+     "items": {
+      "ru": [
+       "Яркость аур — насколько ярко светится подсветка",
+       "Дистанция ESP — дальше неё ESP не рисуется",
+       "Дистанция аур — дальше неё подсветка не показывается",
+       "Лимит элементов на экране — сколько меток рисуется одновременно",
+       "Подсказка дальних предметов"
+      ],
+      "en": [
+       "Aura brightness — how bright the glow is",
+       "ESP distance — no ESP beyond it",
+       "Aura distance — no glow beyond it",
+       "On-screen element limit — how many markers are drawn at once",
+       "Distant item hints"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -7400,14 +17840,173 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10 (все версии), Windows 11 (все версии, включая 26H1 и 26H2)"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Клиент игры",
+      "Steam, Microsoft Store (Xbox)"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10 (all builds), Windows 11 (all builds, including 26H1 and 26H2)"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "Game client",
+      "Steam, Microsoft Store (Xbox)"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "ESP игроков",
+      "en": "Player ESP"
+     },
+     "items": {
+      "ru": [
+       "Метка игрока",
+       "Скелет — линии костей модели",
+       "Чамсы — подсветка моделей цветом сквозь стены",
+       "Имя персонажа — имя охотника",
+       "Полоска здоровья — шкала HP рядом с игроком",
+       "2D-бокс — плоская рамка вокруг игрока",
+       "Дистанция — расстояние до игрока",
+       "Игнор команды — не показывать своих тиммейтов",
+       "Номер команды — к какой команде относится игрок"
+      ],
+      "en": [
+       "Player tag",
+       "Skeleton — the model's bone lines",
+       "Chams — colored player models seen through walls",
+       "Character name — the hunter's name",
+       "Health bar — an HP bar next to the player",
+       "Box 2D — a flat frame around the player",
+       "Distance — how far away the player is",
+       "Ignore team — hide your teammates",
+       "Team ID — which team the player belongs to"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP боссов",
+      "en": "Bosses ESP"
+     },
+     "items": {
+      "ru": [
+       "Босс Assassin",
+       "Босс Rotjaw",
+       "Босс Spider",
+       "Босс Butcher",
+       "Босс Scrapbeak",
+       "Immolator",
+       "Зомби",
+       "Meathead",
+       "Собаки",
+       "Лимит дистанции — максимальная дальность отображения"
+      ],
+      "en": [
+       "Assassin boss",
+       "Rotjaw boss",
+       "Spider boss",
+       "Butcher boss",
+       "Scrapbeak boss",
+       "Immolator",
+       "Zombie",
+       "Meathead",
+       "Dog",
+       "Distance limit — maximum display range"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP объектов",
+      "en": "Object ESP"
+     },
+     "items": {
+      "ru": [
+       "Амулеты трейтов",
+       "Мелкий лут",
+       "Ящики снабжения",
+       "Точки эвакуации",
+       "Улики — подсказки, ведущие к логову босса",
+       "Лимит дистанции — максимальная дальность отображения"
+      ],
+      "en": [
+       "Trait charm",
+       "Small loot",
+       "Supply box",
+       "Extraction",
+       "Clue — clues that lead to the boss lair",
+       "Distance limit — maximum display range"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Аимбот — автонаведение на цель",
+       "Проверка видимости — только по видимым целям",
+       "FOV — радиус, в котором аим ищет цель",
+       "Плавность — насколько мягко прицел доводится до цели",
+       "Выбор кости — в какую часть тела целиться",
+       "Клавиша аима — кнопка включения наведения",
+       "Лимит дистанции — максимальная дальность работы аима"
+      ],
+      "en": [
+       "Aimbot — automatic aiming at the target",
+       "Visible check — only targets in plain sight",
+       "FOV — the radius in which the aimbot looks for a target",
+       "Smooth — how softly the crosshair moves onto the target",
+       "Bone selection — which body part to aim at",
+       "Aim key — the key that turns aiming on",
+       "Distance limit — maximum range of the aimbot"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Меню и конфиги",
+      "en": "Menu and configs"
+     },
+     "items": {
+      "ru": [
+       "Клавиша меню — кнопка открытия меню",
+       "Сохранить конфиг — сохраняет текущие настройки",
+       "Загрузить конфиг — возвращает сохранённые настройки",
+       "Свои настройки"
+      ],
+      "en": [
+       "Menu key — the key that opens the menu",
+       "Save config — saves the current settings",
+       "Load config — restores saved settings",
+       "Custom settings"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -7487,14 +18086,163 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11 (21H2–25H2)"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Клиент игры",
+      "Steam"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11 (21H2–25H2)"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Game client",
+      "Steam"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Magic Bullet (Silent Aimbot) — пули попадают в цели внутри FOV, в том числе сквозь некоторые стены и объекты; настраиваются цели (игроки, боссы, обычные и особые зомби, можно несколько сразу), радиус FOV (на экране — круг у прицела), рабочая дистанция (до 300 м) и клавиша активации; текущая цель помечается надписью AIM TARGET"
+      ],
+      "en": [
+       "Magic Bullet (Silent Aimbot) — bullets hit targets inside the FOV, including through some walls and objects; configurable targets (players, bosses, common and special zombies, several at once), FOV radius (shown as a circle round the crosshair), working distance (up to 300 m) and activation key; the current target is marked AIM TARGET"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP: игроки, зомби и боссы",
+      "en": "ESP: players, zombies and bosses"
+     },
+     "items": {
+      "ru": [
+       "Зомби (Infected) — ESP на обычных зомби; включается отдельно, своя дальность отрисовки (до 1000 м)",
+       "Особые зомби (Infected Boss) — ESP на особых зомби; включается отдельно, своя дальность отрисовки (до 1000 м)",
+       "Игроки — ESP на других охотников; включается отдельно, своя дальность отрисовки (до 1000 м)",
+       "Боссы — ESP на боссов; включается отдельно, своя дальность отрисовки (до 1000 м)",
+       "Рамки — прямоугольник вокруг цели; цвет задаётся отдельно для каждого типа целей",
+       "Head Dot — точка на голове цели",
+       "Чамсы — модель цели видна сквозь стены и объекты в виде светящегося контура, без заливки",
+       "Чамсы с заливкой — модель полностью закрашена ярким цветом, хорошо видна в тумане и в темноте",
+       "Дистанция — расстояние до цели в метрах",
+       "Команда — номер команды игрока",
+       "Опыт — очки опыта игрока",
+       "Уровень — уровень игрока",
+       "Ник — имя игрока",
+       "Здоровье — уровень здоровья игрока",
+       "Visible Check — цели окрашиваются разными цветами в зависимости от того, видны они или нет",
+       "Скелет — линии костей модели"
+      ],
+      "en": [
+       "Infected — ESP on common zombies; switched on separately, with its own draw distance (up to 1000 m)",
+       "Infected Boss — ESP on special zombies; switched on separately, with its own draw distance (up to 1000 m)",
+       "Players — ESP on other hunters; switched on separately, with its own draw distance (up to 1000 m)",
+       "Bosses — ESP on bosses; switched on separately, with its own draw distance (up to 1000 m)",
+       "Boxes — a rectangle round the target; the colour is set separately for each target type",
+       "Head Dot — a dot on the target's head",
+       "Chams — the target's model is visible through walls and objects as a glowing outline, without fill",
+       "Chams Filled — the model is fully filled with a bright colour, easy to see in fog and darkness",
+       "Distance — range to the target in metres",
+       "Team — the player's team number",
+       "EXP — the player's experience points",
+       "Level — the player's level",
+       "Nickname — the player's name",
+       "Health — the player's health level",
+       "Visible Check — targets are coloured differently depending on whether they are visible",
+       "Skeleton — the model's bone lines"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Лут и предметы на карте",
+      "en": "Loot and items on the map"
+     },
+     "items": {
+      "ru": [
+       "Ящики с лечением — метки на ящиках с лечением; цвет настраивается",
+       "Ящики с патронами — метки на ящиках с патронами; цвет настраивается",
+       "Улики — метки улик (подсказок) на карте; цвет настраивается",
+       "Предметы мира — метки предметов, лежащих на карте; цвет настраивается",
+       "Кассы — метки кассовых аппаратов",
+       "Плакаты",
+       "Сумки с монетами — метки сумок с деньгами",
+       "Сумки с материалами — метки сумок с материалами",
+       "Чертежи — метки чертежей на карте",
+       "Навыки",
+       "Дистанция — расстояние до предмета в метрах; дальность отрисовки предметов настраивается (до 1000 м)"
+      ],
+      "en": [
+       "Health Boxes — markers on healing supply boxes; colour configurable",
+       "Ammo Boxes — markers on ammo boxes; colour configurable",
+       "Hints — markers on clues on the map; colour configurable",
+       "World Items — markers on items lying on the map; colour configurable",
+       "Cash Registers — markers on cash registers",
+       "Posters",
+       "Coin Bags — markers on coin purses",
+       "Material Bags — markers on material bags",
+       "Blueprints — markers on blueprints on the map",
+       "Skills",
+       "Distance — range to the item in metres; item draw distance is configurable (up to 1000 m)"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее",
+      "en": "Misc"
+     },
+     "items": {
+      "ru": [
+       "Наблюдатели — показывает, кто за вами наблюдает",
+       "Режим отладки",
+       "Общая дальность отрисовки — единый предел дальности для всего ESP",
+       "Язык интерфейса — меню можно переключить на другой язык",
+       "Лаунчер Phoenix — все подписки в одном приложении, чит запускается прямо из него; показывает параметры системы и аппаратные идентификаторы"
+      ],
+      "en": [
+       "Spectators — shows who is spectating you",
+       "Debug Mode",
+       "Global Draw Distance — one range limit for all ESP",
+       "Interface language — the menu can be switched to another language",
+       "Phoenix launcher — all subscriptions in one app, the cheat starts straight from it; shows system parameters and hardware IDs"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -7638,12 +18386,68 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11 (21H2–24H2)"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Клиент игры",
+      "Steam"
+     ],
+     [
+      "Спуфер",
+      "встроен"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11 (21H2–24H2)"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Game client",
+      "Steam"
+     ],
+     [
+      "Spoofer",
+      "built in"
+     ]
+    ]
    },
    "features": {
-    "ru": [],
-    "en": []
+    "ru": [
+     "X-Ray Chams — модели противников подсвечиваются сквозь стены и объекты окружения; так проще заметить охотников на сложных локациях, в тумане и при плохой видимости",
+     "Режимы чамсов — Glow Chams (мягкая обводка контура в стиле X-Ray) или Full Chams (яркая полная закраска моделей); стиль выбирается под свои предпочтения и условия видимости",
+     "Цвета по типам целей — игроки, боссы, обычные и особые зомби подсвечиваются разными цветами",
+     "Дальность отображения — игроки и боссы подсвечиваются на большой дистанции, а зомби и особые противники только вблизи, чтобы экран оставался читаемым",
+     "HWID Spoofer — встроенный спуфер для обхода аппаратных блокировок (бана по железу); доступен прямо из лаунчера и работает в связке с основным софтом",
+     "Лаунчер Phoenix — все подписки в одном приложении, софт запускается прямо из лаунчера без сторонних инжекторов; показывает параметры системы и аппаратные идентификаторы"
+    ],
+    "en": [
+     "X-Ray Chams — enemy models are highlighted through walls and environmental objects, making hunters easier to spot on complex maps, in fog and in low visibility",
+     "Chams modes — Glow Chams (soft X-Ray style outline) or Full Chams (bright full colouring of the models); pick the style that suits you and the visibility",
+     "Colours by target type — players, bosses, normal and special zombies are highlighted in different colours",
+     "Display range — players and bosses are highlighted at long range, zombies and special enemies only nearby, so the screen stays readable",
+     "HWID Spoofer — built-in spoofer that helps bypass hardware bans; available straight from the launcher and works together with the main software",
+     "Phoenix launcher — all subscriptions in one app, the software starts straight from the launcher without third-party injectors; shows system parameters and hardware IDs"
+    ]
    },
    "featureGroups": [],
    "media": [
@@ -7741,12 +18545,78 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11 (22H2–25H2)"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Клиент игры",
+      "Steam"
+     ],
+     [
+      "Режим окна",
+      "оконный"
+     ],
+     [
+      "Спуфер",
+      "не входит"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11 (22H2–25H2)"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Game client",
+      "Steam"
+     ],
+     [
+      "Window mode",
+      "windowed"
+     ],
+     [
+      "Spoofer",
+      "not included"
+     ]
+    ]
    },
    "features": {
-    "ru": [],
-    "en": []
+    "ru": [
+     "Открыть карту",
+     "Авто здоровье",
+     "Авто мана",
+     "Авто энергетический щит",
+     "Спидхак — ускорение",
+     "Конфиги — сохранить, загрузить или сбросить конфиг",
+     "Свой масштаб"
+    ],
+    "en": [
+     "Open map",
+     "Auto health",
+     "Auto mana",
+     "Auto energy shield",
+     "Speedhack — speed-up",
+     "Configs — save / load / reset config",
+     "Custom scale"
+    ]
    },
    "featureGroups": [],
    "media": [
@@ -7828,14 +18698,543 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 11"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Клиент игры",
+      "alt:V (Majestic RP)"
+     ],
+     [
+      "Режим окна",
+      "оконный"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 11"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "Game client",
+      "alt:V (Majestic RP)"
+     ],
+     [
+      "Window mode",
+      "windowed"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Аимбот (Vector) — доводит прицел до цели по клавише (например, ПКМ); цель выбирается по FOV, по дистанции или по обоим сразу",
+       "Только видимые — цели только в прямой видимости",
+       "Отрисовка FOV — круг зоны захвата на экране",
+       "Упреждение — поправка на движение цели",
+       "Контроль отдачи — гасит отдачу при стрельбе",
+       "Настройки по типам оружия — отдельно для пистолетов, SMG, винтовок, пулемётов, дробовиков, шокера и снайперских винтовок",
+       "Silent-аим",
+       "Исключения аимбота"
+      ],
+      "en": [
+       "Aimbot (Vector) — pulls the crosshair onto the target on a key (e.g. RMB); the target is picked by FOV, distance or both",
+       "Visible only — targets only those in line of sight",
+       "Draw FOV — draws the capture circle on screen",
+       "Prediction — leads moving targets",
+       "Recoil control — compensates recoil while firing",
+       "Per-weapon settings — separate for pistols, SMGs, rifles, MGs, shotguns, stun gun and sniper rifles",
+       "Silent aim",
+       "Aimbot exclusions"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Триггербот",
+      "en": "Triggerbot"
+     },
+     "items": {
+      "ru": [
+       "Триггербот — сам стреляет, когда прицел наведён на цель; работает по клавише (например, ПКМ), с ограничением дистанции (1–300)",
+       "Исключения — не стрелять по админам, своей фракции и семье, а также по выбранным фракциям: LSPD, EMS, Sheriff, SANG, Government, Weazel News, FIB, The Ballas Gang, Los Santos Vagos, The Families, The Bloods Gang, Marabunta Grande"
+      ],
+      "en": [
+       "Triggerbot — fires by itself when the crosshair is on a target; works on a key (e.g. RMB), with a distance limit (1–300)",
+       "Exclusions — don't shoot admins, your own faction and family, or chosen factions: LSPD, EMS, Sheriff, SANG, Government, Weazel News, FIB, The Ballas Gang, Los Santos Vagos, The Families, The Bloods Gang, Marabunta Grande"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP: игроки",
+      "en": "ESP: players"
+     },
+     "items": {
+      "ru": [
+       "Скелет — линии костей модели",
+       "Камера",
+       "Боксы — рамка вокруг игрока: обычная или угловая",
+       "Имя — ник игрока над рамкой или под ней",
+       "Оружие — название оружия в руках",
+       "Иконка оружия — значок оружия в руках",
+       "Static ID — постоянный ID игрока на сервере",
+       "Пол — пол персонажа",
+       "Уровень — уровень игрока",
+       "Фракция — фракция игрока",
+       "Дистанция — расстояние до игрока",
+       "Полоска здоровья — слева, справа, снизу или сверху от рамки",
+       "Полоска брони — слева, справа, снизу или сверху от рамки",
+       "Цвета по статусу — свои для обычных игроков, сидящих в машине, мёртвых, админов, говорящих, лидеров, медиа, своей фракции и своей семьи",
+       "Цвет по оружию — свой цвет для каждого оружия в руках игрока, с поиском по названию",
+       "Настройки отрисовки — дальность, минимальный и максимальный размер текста и иконок"
+      ],
+      "en": [
+       "Skeleton — the model's bone lines",
+       "Camera",
+       "Box — a frame around the player: full or corner",
+       "Name — the player's name above or below the box",
+       "Weapon — the name of the weapon in hand",
+       "Weapon icon — an icon of the weapon in hand",
+       "Static ID — the player's permanent server ID",
+       "Gender — the character's gender",
+       "Level — the player's level",
+       "Faction — the player's faction",
+       "Distance — how far the player is",
+       "Health bar — left, right, below or above the box",
+       "Armor bar — left, right, below or above the box",
+       "Status colours — separate for regular players, players in a vehicle, dead players, admins, talking players, leaders, media, your faction and your family",
+       "Weapon colour — a colour for each weapon a player holds, with search by name",
+       "Drawing settings — range, min and max text and icon size"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP: транспорт",
+      "en": "ESP: vehicles"
+     },
+     "items": {
+      "ru": [
+       "Боксы — рамка вокруг машины: обычная, угловая или 3D",
+       "Владелец — владелец машины",
+       "Последний водитель — кто последним сидел за рулём",
+       "Фракция — какой фракции принадлежит машина",
+       "Модель — модель машины",
+       "Двигатель — заведён ли мотор",
+       "Замок — закрыта ли машина",
+       "Скорость — текущая скорость машины",
+       "Дистанция — расстояние до машины",
+       "Угонщик",
+       "Цвета по состоянию — свои для обычных, открытых, заведённых и открытых с заведённым мотором машин",
+       "Исключения ESP транспорта",
+       "Настройки отрисовки — дальность, размер текста, толщина линий, сила свечения, обводка текста и линий, светящаяся рамка"
+      ],
+      "en": [
+       "Box — a frame around the vehicle: full, corner or 3D",
+       "Owner — the vehicle's owner",
+       "Last driver — who drove the vehicle last",
+       "Faction — which faction the vehicle belongs to",
+       "Model — the vehicle model",
+       "Engine — whether the engine is running",
+       "Lock — whether the vehicle is locked",
+       "Speed — the vehicle's current speed",
+       "Distance — how far the vehicle is",
+       "Hijacker",
+       "State colours — separate for regular, unlocked, engine-on, and unlocked with engine on vehicles",
+       "Vehicle ESP exclusions",
+       "Drawing settings — range, text size, line thickness, glow strength, text and line outline, glowing box"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP: объекты",
+      "en": "ESP: objects"
+     },
+     "items": {
+      "ru": [
+       "Боксы — рамка вокруг объекта: обычная, угловая или 3D",
+       "Название — название объекта",
+       "Хэш — хэш модели объекта",
+       "Дистанция — расстояние до объекта",
+       "Только сохранённые — показывать лишь объекты из своего списка",
+       "Свой список объектов — добавление по названию и хэшу; в примере оружие (Carbine Rifle Mk II, Heavy Shotgun, Special Carbine Mk II, Combat MG и др.) и рюкзак",
+       "Настройки отрисовки — цвет, дальность, размер текста, толщина, сила свечения, обводка текста и линий"
+      ],
+      "en": [
+       "Box — a frame around the object: full, corner or 3D",
+       "Name — the object's name",
+       "Hash — the object's model hash",
+       "Distance — how far the object is",
+       "Saved only — show only objects from your own list",
+       "Custom object list — add by name and hash; the example lists weapons (Carbine Rifle Mk II, Heavy Shotgun, Special Carbine Mk II, Combat MG etc.) and a backpack",
+       "Drawing settings — colour, range, text size, thickness, glow strength, text and line outline"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Визуал: оверлей и стрелки за экраном",
+      "en": "Visuals: overlay and offscreen arrows"
+     },
+     "items": {
+      "ru": [
+       "Оверлей — панель на экране с числом игроков, машин, медиа и админов рядом, а также строкой Dimension",
+       "Вид оверлея — масштаб, прозрачность, фон и его рамка, ячейки строк и их рамки, иконки и их окраска, свой цвет каждой строки, цвет фона и ячеек",
+       "Стрелки за экраном — показывают, где игроки вне поля зрения; дальность, радиус, размер стрелок, обводка и свечение",
+       "Оружие у стрелки — иконка оружия игрока рядом со стрелкой; размер, отступ и обводка иконки",
+       "Цвета стрелок — свои для обычных, невидимых игроков, своей фракции, своей семьи и админов",
+       "Исключения для стрелок",
+       "Цвет по оружию — стрелка окрашивается в цвет оружия в руках игрока"
+      ],
+      "en": [
+       "Overlay — an on-screen panel counting nearby players, vehicles, media and admins, plus a Dimension row",
+       "Overlay look — scale, opacity, background and its border, row cells and their borders, icons and their tint, a colour for each row, background and cell colours",
+       "Offscreen arrows — point to players outside your view; range, radius, arrow size, outline and glow",
+       "Weapon by the arrow — the player's weapon icon next to the arrow; icon size, offset and outline",
+       "Arrow colours — separate for regular players, invisible players, your faction, your family and admins",
+       "Offscreen arrow exclusions",
+       "Weapon colour — the arrow takes the colour of the weapon the player holds"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Радар, чамсы, животные",
+      "en": "Radar, chams, animals"
+     },
+     "items": {
+      "ru": [
+       "Радар",
+       "Чамсы",
+       "ESP животных"
+      ],
+      "en": [
+       "Radar",
+       "Chams",
+       "Animal ESP"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Игрок",
+      "en": "Player"
+     },
+     "items": {
+      "ru": [
+       "Godmode — бессмертие, можно включать клавишей (например, Caps Lock)",
+       "Смена здоровья — выставить своё здоровье от 0 до 100, можно по клавише",
+       "Смена брони — выставить свою броню от 0 до 100, можно по клавише",
+       "Самоубийство — мгновенно убить своего персонажа",
+       "Без рэгдолла — персонаж не падает от ударов и падений",
+       "Бесконечная выносливость — бег без усталости",
+       "Быстрый бег",
+       "NoClip — полёт сквозь стены и объекты",
+       "Телепорт к метке — перенос к точке, отмеченной на карте",
+       "ClickWarp — телепорт в выбранное место",
+       "FreeCam — свободная камера по клавише (например, F3) с настройкой скорости",
+       "Сброс действий — прерывает текущее действие или анимацию персонажа, можно по клавише (например, средняя кнопка мыши)"
+      ],
+      "en": [
+       "Godmode — invulnerability, can be toggled with a key (e.g. Caps Lock)",
+       "Set health — sets your health from 0 to 100, can be bound to a key",
+       "Set armor — sets your armor from 0 to 100, can be bound to a key",
+       "Suicide — instantly kills your character",
+       "No ragdoll — your character doesn't fall over from hits and falls",
+       "Infinite stamina — run without getting tired",
+       "Fast run",
+       "NoClip — fly through walls and objects",
+       "Teleport to waypoint — moves you to the point marked on the map",
+       "ClickWarp — teleport to a chosen spot",
+       "FreeCam — free camera on a key (e.g. F3) with adjustable speed",
+       "Clear tasks — stops your character's current action or animation, can be bound to a key (e.g. middle mouse button)"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Транспорт",
+      "en": "Vehicles"
+     },
+     "items": {
+      "ru": [
+       "Взрыв — взорвать машину",
+       "Снять колёса — у машины отваливаются колёса",
+       "Заморозка — машина замирает на месте",
+       "Особые способности — прыжок, парашют, рампа и ускоритель для машины",
+       "Ремонт — мгновенно чинит машину",
+       "Всегда чистая — машина не пачкается",
+       "Режим дрифта — машина легче уходит в занос",
+       "Ремень безопасности — не вылетать из машины при аварии",
+       "Пуленепробиваемые шины",
+       "Без урона от столкновений — аварии не наносят урона",
+       "Убрать анимации",
+       "Управляемость — настройка поведения машины и гравитации",
+       "Ускорение по клавише — множитель силы и предел скорости при ускорении (100–500 км/ч)",
+       "Резкая остановка по клавише — с настройкой силы торможения"
+      ],
+      "en": [
+       "Explode — blows up the vehicle",
+       "Remove wheels — the vehicle's wheels come off",
+       "Freeze — the vehicle stops dead in place",
+       "Special abilities — jump, parachute, ramp and boost for the vehicle",
+       "Repair — instantly fixes the vehicle",
+       "Always clean — the vehicle never gets dirty",
+       "Drift mode — the vehicle slides into drifts more easily",
+       "Seat belt — you don't fly out of the vehicle in a crash",
+       "Bulletproof tyres",
+       "No collision damage — crashes deal no damage",
+       "Remove animations",
+       "Handling — tunes the vehicle's behaviour and gravity",
+       "Boost on a key — strength multiplier and top speed while boosting (100–500 km/h)",
+       "Instant stop on a key — with adjustable braking strength"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее: синхронизация и камера",
+      "en": "Misc: sync and camera"
+     },
+     "items": {
+      "ru": [
+       "Отключение синхронизации игрока — по клавише перестаёт передавать серверу ваше положение",
+       "Отключение синхронизации машины — то же для вашего транспорта",
+       "Подмена позиции игрока — для сервера вы смещены по трём осям (до 30 в каждую сторону), есть сброс позиции",
+       "Подмена позиции машины — то же смещение по трём осям для транспорта, есть сброс",
+       "Подмена скорости машины — сервер видит заданную скорость (0–250)",
+       "Поворот машины",
+       "Без ограничений поворота камеры",
+       "Соотношение сторон — своё соотношение сторон картинки (ширина и высота)",
+       "Соотношение сторон HUD — отдельное соотношение для интерфейса",
+       "Поле зрения — FOV камеры от 1 до 130, со скоростью смены"
+      ],
+      "en": [
+       "Disable player sync — on a key, stops sending your position to the server",
+       "Disable vehicle sync — the same for your vehicle",
+       "Spoof player position — the server sees you shifted along three axes (up to 30 each way), with a position reset",
+       "Spoof vehicle position — the same three-axis shift for your vehicle, with a reset",
+       "Spoof vehicle speed — the server sees the speed you set (0–250)",
+       "Vehicle rotation",
+       "No camera rotation limits",
+       "Aspect ratio — a custom picture aspect ratio (width and height)",
+       "HUD aspect ratio — a separate aspect ratio for the HUD",
+       "Field of view — camera FOV from 1 to 130, with change speed"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Инвентарь и скины",
+      "en": "Inventory and skins"
+     },
+     "items": {
+      "ru": [
+       "Скинченджер оружия — выбор раскраски для оружия из списка (например, Default, Iced, Ice & Snow), с поиском по названию"
+      ],
+      "en": [
+       "Weapon skin changer — pick a finish for a weapon from the list (e.g. Default, Iced, Ice & Snow), with search by name"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Оружие",
+      "en": "Weapons"
+     },
+     "items": {
+      "ru": [
+       "Бесконечные патроны",
+       "Без отдачи",
+       "Убийство с одного выстрела",
+       "Скорострельность — ускоренная стрельба, пока зажата клавиша; темп до 10",
+       "Быстрая перезарядка — ускоренная перезарядка, сила от 1 до 5"
+      ],
+      "en": [
+       "Infinite ammo",
+       "No recoil",
+       "One shot kill",
+       "Rapid fire — faster shooting while a key is held; rate up to 10",
+       "Fast reload — faster reloading, rate from 1 to 5"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Визуал: мир, погода и освещение",
+      "en": "Visuals: world, weather and lighting"
+     },
+     "items": {
+      "ru": [
+       "Без столкновений — отключает коллизию, можно по клавише",
+       "Режим «картошки» — упрощённая графика ради FPS",
+       "Без тумана",
+       "Блэкаут — отключает свет в городе",
+       "Своё время суток — часы и минуты",
+       "Погода — выбор погоды (например, ExtraSunny)",
+       "Облака — выбор типа облаков, есть сброс",
+       "Невидимая вода",
+       "Интенсивность воды",
+       "Уровень воды — поднять или опустить воду (от −100 до 100)",
+       "Редактор таймциклов — тонкая настройка освещения сцены, есть сброс всех правок",
+       "Небо — HDR, цвет и яркость неба",
+       "Солнце — цвет солнца и его диска",
+       "Свет на персонажах — цвет и сила освещения моделей",
+       "Облака в таймцикле — частота, количество и порог появления, плотность и цвета облаков",
+       "Свет"
+      ],
+      "en": [
+       "No collision — turns collision off, can be bound to a key",
+       "Potato mode — simplified graphics for more FPS",
+       "No fog",
+       "Blackout — turns the city lights off",
+       "Custom time of day — hours and minutes",
+       "Weather — pick the weather (e.g. ExtraSunny)",
+       "Clouds — pick the cloud type, with a reset",
+       "Invisible water",
+       "Water intensity",
+       "Water height — raise or lower the water (−100 to 100)",
+       "Timecycle editor — fine-tunes scene lighting, with a reset for all changes",
+       "Sky — HDR, sky colour and intensity",
+       "Sun — the colour of the sun and its disc",
+       "Ped lighting — colour and strength of light on character models",
+       "Timecycle clouds — frequency, amount and threshold of generation, density and colours",
+       "Lights"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее: эксплойты, Executor, ресурсы",
+      "en": "Misc: exploits, executor, resources"
+     },
+     "items": {
+      "ru": [
+       "Обход запрета бега — можно бегать там, где сервер это запрещает",
+       "Обход ограничения скорости в зелёной зоне",
+       "Защита от вытаскивания из машины",
+       "Защита от посадки в машину — вас нельзя затащить в машину",
+       "KillAura — атакует игроков вокруг, пока зажата клавиша; можно ограничить зоной FOV (10–360°)",
+       "Сохранённые игроки",
+       "Шлепнуть ближайшего игрока",
+       "Открыть ближайший багажник",
+       "Прервать сопровождение — освободиться, когда вас ведут",
+       "Показ зелёных зон",
+       "Анти-AFK — сервер не кикает за бездействие",
+       "Автоеда — персонаж сам ест, когда голоден",
+       "Автопрокачка навыков",
+       "Gas hijacker",
+       "Бесконечное топливо",
+       "Логгер событий — запись событий сервера, с лимитом на размер дампа массивов байтов",
+       "Скрипты",
+       "Список ресурсов — ресурсы сервера и их файлы (resource.toml, .js, шрифты и др.)"
+      ],
+      "en": [
+       "Bypass sprint block — sprint where the server forbids it",
+       "Bypass the speed limit in green zones",
+       "Block being pulled out of a vehicle",
+       "Block being put into a vehicle — nobody can force you into a car",
+       "KillAura — attacks players around you while a key is held; can be limited to a FOV zone (10–360°)",
+       "Saved players",
+       "Slap the nearest player",
+       "Open the nearest trunk",
+       "Stop escort — break free when you are being escorted",
+       "Show green zones",
+       "Anti AFK — the server doesn't kick you for idling",
+       "Auto food — your character eats by itself when hungry",
+       "Auto skill levelling",
+       "Gas hijacker",
+       "Infinite fuel",
+       "Event logger — logs server events, with a size limit for byte-array dumps",
+       "Scripts",
+       "Resource list — the server's resources and their files (resource.toml, .js, fonts etc.)"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Предметы",
+      "en": "Items"
+     },
+     "items": {
+      "ru": [
+       "Автолут — сам подбирает предметы из своего списка, телепортируясь к ним; задержка телепорта (0–6000 мс) и подбора",
+       "Пропуск предметов над землёй — не подбирать предметы, висящие над землёй",
+       "Свой список предметов — добавление по названию и хэшу"
+      ],
+      "en": [
+       "Auto loot — picks up items from your list by itself, teleporting to them; teleport delay (0–6000 ms) and loot delay",
+       "Ignore items above ground — skip items hanging above the ground",
+       "Custom item list — add by name and hash"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее: режим стримера",
+      "en": "Misc: streamer mode"
+     },
+     "items": {
+      "ru": [
+       "Подмена данных — показывает вместо настоящих свои логин, ID аккаунта, Social Club, ID игрока, логин пользователя, название сервера, онлайн и номер телефона"
+      ],
+      "en": [
+       "Data spoofing — shows your own values instead of the real login, account ID, Social Club, player ID, user login, server name, online count and phone number"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Меню и конфиги",
+      "en": "Menu and configs"
+     },
+     "items": {
+      "ru": [
+       "Поиск — поиск по функциям меню",
+       "Переподключение — быстрый реконнект к серверу, есть автопереподключение",
+       "Язык меню — английский или русский",
+       "Клавиши меню — открыть меню (например, F12), выгрузить чит, скрыть визуалы; можно отключить горячие клавиши в чате",
+       "Конфиги — сохранить, загрузить, скопировать и вставить конфиг",
+       "Темы меню — свои цвета интерфейса, копирование и вставка темы, сброс цветов",
+       "Эффекты меню — свечение и его сила",
+       "Вид меню — масштаб 50–200%, скругление углов, размер текста",
+       "Уведомления — время показа от 1 до 15 секунд"
+      ],
+      "en": [
+       "Search — search through menu functions",
+       "Reconnect — quick reconnect to the server, with auto reconnect",
+       "Menu language — English or Russian",
+       "Menu keys — open the menu (e.g. F12), unload the cheat, hide visuals; hotkeys can be turned off while typing in chat",
+       "Configs — save, load, copy and paste a config",
+       "Menu themes — custom interface colours, copy and paste a theme, reset colours",
+       "Menu effects — glow and its strength",
+       "Menu layout — scale 50–200%, corner rounding, text size",
+       "Notifications — display time from 1 to 15 seconds"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -8059,14 +19458,285 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Клиент игры",
+      "Steam"
+     ],
+     [
+      "Режим окна",
+      "без рамки, оконный"
+     ],
+     [
+      "Спуфер",
+      "не входит"
+     ],
+     [
+      "Флешка",
+      "не нужна"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Game client",
+      "Steam"
+     ],
+     [
+      "Window mode",
+      "borderless, windowed"
+     ],
+     [
+      "Spoofer",
+      "not included"
+     ],
+     [
+      "USB drive",
+      "not needed"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Тип наводки — векторный или скрытый",
+       "Включение — клавиша активации, режим: при удержании или всегда",
+       "Клавиша принудительной наводки — отдельная клавиша, по которой аим наводится принудительно",
+       "Удержание цели — аим не переключается с захваченной цели",
+       "Shift в голову — наводка в голову при зажатом Shift",
+       "Проверка видимости — аим только по видимым целям",
+       "Максимальная дистанция — дальше неё аим не работает",
+       "Задержка смены цели — пауза перед переключением на новую цель",
+       "Имитация человеческой наводки — сила имитации настраивается",
+       "Адаптивная зона захвата",
+       "Отрисовка зоны захвата — граница (толщина настраивается) и фон",
+       "Цели — игроки, боты, союзники",
+       "Приоритет цели — ближе к прицелу, ближе по дистанции или меньше здоровья",
+       "Выбор кости — выбранные кости (голова, шея, тело, таз...) или ближайшая кость",
+       "Упреждение — наводка с учётом движения цели, крестик упреждения с настройкой размера",
+       "Размер зоны захвата — радиус, в котором аим ищет цель",
+       "Плавность наводки — насколько мягко прицел доводится до цели",
+       "Шанс попадания"
+      ],
+      "en": [
+       "Aim type — vector or silent",
+       "Enable — key bind, activation on hold or always",
+       "Force aim key — a separate key that forces the aim",
+       "Lock target — the aimbot stays on the locked target",
+       "Shift to head — aims at the head while Shift is held",
+       "Visibility check — aims only at visible targets",
+       "Max distance — no aiming beyond it",
+       "Target switch delay — a pause before switching to a new target",
+       "Humanization system — adjustable humanization factor",
+       "Adaptive FOV",
+       "Draw FOV — border (adjustable thickness) and background",
+       "Target — players, bots, teammates",
+       "Priority — closest to centre, closest by distance or lowest health",
+       "Bone selection method — selected bones (head, neck, body, pelvis...) or closest bone",
+       "Prediction — leads moving targets, prediction cross with adjustable size",
+       "FOV size — the radius in which the aimbot looks for a target",
+       "Smoothness — how softly the crosshair moves onto the target",
+       "Chance"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Триггербот",
+      "en": "Triggerbot"
+     },
+     "items": {
+      "ru": [
+       "Триггербот — стреляет сам, когда прицел на цели; клавиша активации, режим: при удержании или всегда",
+       "Проверка видимости — стреляет только по видимым целям",
+       "Упреждение — с учётом движения цели, крестик упреждения с настройкой размера",
+       "Максимальная дистанция — дальше неё триггербот не стреляет",
+       "Зона попадания — любая, голова или голова и тело",
+       "Глубина входа в модель — насколько глубоко прицел должен зайти в модель для выстрела",
+       "Режим стрельбы — одиночный или удержание",
+       "Задержка реакции — пауза перед выстрелом",
+       "Время удержания выстрела — сколько держится кнопка выстрела",
+       "Максимальная длина очереди — сколько выстрелов подряд за раз",
+       "Пауза между выстрелами — перерыв перед следующим срабатыванием"
+      ],
+      "en": [
+       "Trigger bot — fires by itself when the crosshair is on a target; key bind, activation on hold or always",
+       "Visibility check — fires only at visible targets",
+       "Prediction — leads moving targets, prediction cross with adjustable size",
+       "Max distance — no firing beyond it",
+       "Hit zone — any, head, or head and body",
+       "Depth into model — how deep the crosshair must be inside the model to fire",
+       "Fire mode — single or hold",
+       "Reaction delay — a pause before the shot",
+       "Hold time — how long the fire button is held",
+       "Max burst — how many shots in a row at most",
+       "Cooldown — a break before the next trigger"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP игроков",
+      "en": "Players ESP"
+     },
+     "items": {
+      "ru": [
+       "Рамка — обычная или угловая",
+       "Заливка рамки — однотонная или градиент",
+       "Линия взгляда — куда смотрит игрок; начальный и конечный цвет",
+       "Линия до врага — цвет и положение",
+       "Скелет — линии костей модели; толщина, круг головы, заливка круга головы",
+       "Полоска здоровья — однотонная, по уровню здоровья или градиент",
+       "Здоровье числом — точное значение здоровья",
+       "Стиль подписей — без фона или с фоном",
+       "Имя героя — каким героем играет противник",
+       "Никнейм — имя игрока",
+       "Дистанция — расстояние до игрока",
+       "Перезарядка ультимейта — вокруг модели или на панели",
+       "Заряд ультимейта числом — сколько ультимейта накоплено",
+       "Проверка видимости — способ проверки, цвет видимых и невидимых"
+      ],
+      "en": [
+       "Bounding box — box or corner",
+       "Fill box — static or gradient",
+       "View line — where the player is looking; start and end colour",
+       "Line to enemy — colour and position",
+       "Skeleton — the model's bone lines; thickness, head circle, filled head circle",
+       "Health bar — static, health-based or gradient",
+       "Health text — the exact health value",
+       "ESP style — labels without or with background",
+       "Hero name — which hero the enemy plays",
+       "Name — the player's nickname",
+       "Distance — how far away the player is",
+       "Ultimate cooldown — around the model or on a panel",
+       "Ultimate charge text — how much ultimate is charged, as a number",
+       "Visibility check — check method, visible and invisible colours"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP структур",
+      "en": "Structures ESP"
+     },
+     "items": {
+      "ru": [
+       "Точки лечения — где на карте можно вылечиться",
+       "Заряд ультимейта",
+       "Дистанция — расстояние до объекта"
+      ],
+      "en": [
+       "Health spawner — healing points on the map",
+       "Ultimate charge",
+       "Distance — how far away the object is"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее",
+      "en": "Misc"
+     },
+     "items": {
+      "ru": [
+       "Прицел — свой прицел на экране: стиль, размер, толщина",
+       "Стрелки к врагам за экраном — радиус и размер",
+       "Свободная камера — клавиша включения, скорость камеры, ускорение, клавиша ускорения",
+       "Боевой режим — включается своей клавишей"
+      ],
+      "en": [
+       "Crosshair — a crosshair of your own on screen: style, size, thickness",
+       "Off-screen arrows — range and size",
+       "No clip — toggle key, camera speed, boost, boost key",
+       "Battle mode — toggled by its own key"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Настройки",
+      "en": "Settings"
+     },
+     "items": {
+      "ru": [
+       "Клавиша меню — открывает меню",
+       "Клавиша выгрузки — выгружает чит из игры",
+       "Масштаб интерфейса — размер меню",
+       "Вертикальная синхронизация — VSync для отрисовки",
+       "Ограничение FPS — лимит кадров отрисовки",
+       "Тема оформления — тёмная или светлая",
+       "Раскладка меню — две колонки или одна",
+       "Водяной знак — надпись чита на экране",
+       "Язык — язык меню"
+      ],
+      "en": [
+       "Menu key — opens the menu",
+       "Unload key — unloads the cheat from the game",
+       "DPI scale — the size of the menu",
+       "VSync — vertical sync for the drawing",
+       "FPS limit — caps the drawing frame rate",
+       "Theme — Murky or Sunny",
+       "Layout — two columns or one column",
+       "Watermark — the cheat's label on screen",
+       "Language — the menu language"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Конфиги",
+      "en": "Configs"
+     },
+     "items": {
+      "ru": [
+       "Создать — новый конфиг",
+       "Загрузить — применить сохранённый конфиг",
+       "Сохранить — записать текущие настройки в конфиг",
+       "Переименовать",
+       "Удалить"
+      ],
+      "en": [
+       "Create new — a new config",
+       "Launch — apply a saved config",
+       "Save — write the current settings to the config",
+       "Edit name",
+       "Remove"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -8162,14 +19832,89 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11"
+     ],
+     [
+      "Secure Boot",
+      "для части сборок выключить"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11"
+     ],
+     [
+      "Secure Boot",
+      "off for some builds"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Aimbot",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Наведение — по клавише",
+       "Зоны попадания — выбор частей тела",
+       "Область захвата — настраиваемый FOV",
+       "Профили героев — отдельные настройки для каждого героя"
+      ],
+      "en": [
+       "Aiming — key-activated",
+       "Target zones — choose body parts",
+       "Targeting area — adjustable FOV",
+       "Hero profiles — separate settings per hero"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP и радар",
+      "en": "ESP and radar"
+     },
+     "items": {
+      "ru": [
+       "Рамки — вокруг игроков",
+       "Скелет — кости моделей",
+       "Здоровье и дистанция — у каждого игрока",
+       "Радар — настраиваемый, с фильтрами"
+      ],
+      "en": [
+       "Boxes — around players",
+       "Skeleton — model bones",
+       "Health and distance — for every player",
+       "Radar — adjustable, with filters"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Чамсы",
+      "en": "Chams"
+     },
+     "items": {
+      "ru": [
+       "Подсветка моделей — цвет, прозрачность и контур",
+       "Helper — нужен для подсветки моделей"
+      ],
+      "en": [
+       "Model highlights — color, opacity and outline",
+       "Helper — required for model highlights"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -8297,14 +20042,387 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11 (21H2–26H2)"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Клиент игры",
+      "Steam, Loading Bay (лаунчер NetEase), Epic Games"
+     ],
+     [
+      "Режим окна",
+      "оконный"
+     ],
+     [
+      "Спуфер",
+      "не входит"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11 (21H2–26H2)"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Game client",
+      "Steam, Loading Bay (NetEase launcher), Epic Games"
+     ],
+     [
+      "Window mode",
+      "windowed"
+     ],
+     [
+      "Spoofer",
+      "not included"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Аимбот — наводка по бинду",
+       "Пресеты — Legit, Balanced и Rage",
+       "Точка наведения — голова, тело, руки или ноги",
+       "Выбор цели — ближайшая к прицелу, ближайшая по дистанции или с наименьшим HP",
+       "Плавность — насколько мягко прицел доводится до цели",
+       "FOV — радиус, в котором аим ищет цель; FOV-круг на экране",
+       "Предикт движения — упреждение по движению цели",
+       "Предикт баллистики снарядов — упреждение для снарядов; авто-определение скорости и гравитации снаряда",
+       "Смещение по высоте — сдвиг точки наведения вверх или вниз",
+       "Сквозь стены — выбор цели за стенами",
+       "Игнорировать тиммейтов",
+       "Игнорировать невидимых — не наводится на врагов в невидимости",
+       "Лок цели — держит выбранную цель",
+       "Задержка после килла — пауза перед следующей целью",
+       "Дистанция аима — дальше неё аим не работает",
+       "Хьюманизация — сила хьюманизации, джиттер прицела, криволинейное наведение, имитация времени реакции"
+      ],
+      "en": [
+       "Aimbot — aims on a keybind",
+       "Presets — Legit, Balanced and Rage",
+       "Aim point — aim at head, body, arms or legs",
+       "Target selection — target closest to crosshair, closest by distance or lowest HP",
+       "Aim smoothing — how softly the crosshair moves onto the target",
+       "Aim FOV — the radius in which the aimbot looks for a target; aim FOV circle on screen",
+       "Movement prediction — leads the target's movement",
+       "Projectile trajectory prediction — leads targets for projectiles; automatic projectile speed and gravity detection",
+       "Vertical aim point offset — shifts the aim point up or down",
+       "Target through walls — picks targets behind walls",
+       "Ignore teammates",
+       "Ignore invisible targets — does not aim at invisible enemies",
+       "Target lock — sticks to the chosen target",
+       "Delay after kill — a pause before the next target",
+       "Aim distance — no aiming beyond it",
+       "Aim humanization — humanization strength, aim jitter, curved aiming, reaction time simulation"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Сайлент аим",
+      "en": "Silent aim"
+     },
+     "items": {
+      "ru": [
+       "Сайлент аим — попадание без видимого поворота прицела; по бинду",
+       "Метод — перенаправление или пакетный",
+       "Точка попадания — голова, тело, руки или ноги",
+       "FOV — радиус поиска цели, FOV-круг; режимы Limited, On Screen и Unlimited",
+       "Выбор цели — ближайшая к прицелу, ближайшая по дистанции или с наименьшим HP",
+       "Задержка переключения цели",
+       "Предикт движения — упреждение по движению цели",
+       "Сквозь стены — выбор цели за стенами",
+       "Кап дистанции хита для снарядов — ограничение дальности попаданий снарядами",
+       "Шанс попадания (Hit Chance) — процент выстрелов, которые попадут в цель; задаётся диапазоном"
+      ],
+      "en": [
+       "Silent aim — hits without visibly moving the crosshair; on a keybind",
+       "Method — silent redirect or silent packet mode",
+       "Hit point — silent aim at head, body, arms or legs",
+       "Silent aim FOV — target search radius, FOV circle; Limited FOV, On Screen and Unlimited modes",
+       "Target selection — target closest to crosshair, closest by distance or lowest HP",
+       "Target switch delay",
+       "Movement prediction — leads the target's movement",
+       "Target through walls — picks targets behind walls",
+       "Projectile hit distance cap — limits how far projectile hits reach",
+       "Hit Chance — the share of shots that will hit the target; set as a hit chance range"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Триггер",
+      "en": "Trigger"
+     },
+     "items": {
+      "ru": [
+       "Триггер бот — стреляет сам, когда прицел на враге; по бинду",
+       "Способ выстрела — через функцию игры или эмуляцией ЛКМ, с автоматическим переходом на ЛКМ",
+       "Задержка выстрела",
+       "Игнорировать невидимых — не стреляет по врагам в невидимости"
+      ],
+      "en": [
+       "Trigger bot — fires by itself when the crosshair is on an enemy; on a keybind",
+       "Fire method — through the game function or by left mouse button emulation, with automatic LMB fallback",
+       "Fire delay",
+       "Ignore invisible targets — does not fire at invisible enemies"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Хил аим",
+      "en": "Heal aim"
+     },
+     "items": {
+      "ru": [
+       "Хил аим — наводка на союзников для лечения; по бинду",
+       "Точка наведения — голова или тело",
+       "Выбор союзника — ближайший к прицелу, ближайший по дистанции или с наименьшим HP",
+       "FOV хил аима",
+       "Плавность наведения",
+       "Смещение по высоте — сдвиг точки наведения вверх или вниз",
+       "Лок цели — держит выбранного союзника",
+       "Задержка переключения союзника",
+       "Хил при полном HP — оверхил и пополнение щитов; порог полного HP",
+       "Дистанция хил аима"
+      ],
+      "en": [
+       "Heal aim — aims at teammates to heal them; on a keybind",
+       "Aim point — heal at head or body",
+       "Teammate selection — teammate closest to crosshair, closest by distance or lowest HP",
+       "Heal aim FOV",
+       "Aim smoothing",
+       "Vertical aim point offset — shifts the aim point up or down",
+       "Target lock — sticks to the chosen teammate",
+       "Teammate switch delay",
+       "Heal at full HP — overheal and shield replenishment; full HP threshold",
+       "Heal aim distance"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Сайлент хил-аим",
+      "en": "Silent heal"
+     },
+     "items": {
+      "ru": [
+       "Сайлент хил — скрытный хил союзников без видимого поворота прицела; по бинду",
+       "Точка попадания — голова или тело",
+       "Выбор союзника — ближайший к прицелу, ближайший по дистанции или с наименьшим HP",
+       "FOV сайлент хила",
+       "Предикт движения союзников",
+       "Хил при полном HP — порог полного HP",
+       "Дистанция сайлент хила"
+      ],
+      "en": [
+       "Silent heal — silent teammate healing without visibly moving the crosshair; on a keybind",
+       "Hit point — heal at head or body",
+       "Teammate selection — teammate closest to crosshair, closest by distance or lowest HP",
+       "Silent heal FOV",
+       "Teammate movement prediction",
+       "Heal at full HP — full HP threshold",
+       "Silent heal distance"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP",
+      "en": "ESP"
+     },
+     "items": {
+      "ru": [
+       "ESP врагов и тиммейтов — включаются отдельно",
+       "Бокс — полный или угловой",
+       "Проверка видимости — цвет меняется, когда игрок виден",
+       "Скелет — линии костей модели",
+       "Линии до игроков",
+       "Дальность ESP — дальше неё игроки не рисуются",
+       "Цвета ESP игроков",
+       "Имя героя",
+       "Ник игрока",
+       "HP — полосой и текстом",
+       "Дистанция — расстояние до игрока",
+       "Заряд ульты — полоса заряда и индикатор готовности",
+       "Невидимые враги — отображаются с тегом [INVIS]",
+       "Режим «только видимые»",
+       "Счётчик FPS",
+       "Цвета элементов",
+       "Редактор расположения — элементы перетаскиваются мышью, есть панель предпросмотра ESP",
+       "Отступы между элементами",
+       "Смещение полосы HP",
+       "Размер полосы ульты — ширина и высота"
+      ],
+      "en": [
+       "Enemy ESP and teammate ESP — switched on separately",
+       "Box — full or corner",
+       "Visibility check — changes color when the player is visible",
+       "Skeleton — the model's bone lines",
+       "Snaplines",
+       "Player ESP distance — no players drawn beyond it",
+       "Player ESP colors",
+       "Hero name",
+       "Player name",
+       "HP — HP bar and HP text",
+       "Distance — how far the player is",
+       "Ultimate charge — ultimate charge bar and ultimate ready indicator",
+       "Invisible enemies — shown with an [INVIS] tag",
+       "Visible only mode",
+       "FPS counter",
+       "Element colors",
+       "Element layout editor — drag and drop elements, ESP preview panel",
+       "Element spacing",
+       "HP bar offset",
+       "Ultimate bar size — width and height"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP объектов",
+      "en": "Object ESP"
+     },
+     "items": {
+      "ru": [
+       "Хилпаки — дистанция и таймер возрождения",
+       "Порталы — дистанция",
+       "Цвета объектов"
+      ],
+      "en": [
+       "Health packs — Health Pack ESP with distance and respawn timer",
+       "Portals — Portal ESP with distance",
+       "Object colors"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Ультимейты",
+      "en": "Ultimates"
+     },
+     "items": {
+      "ru": [
+       "Уведомления об ультах — о зарядке и использовании ульт; позиция, длительность и цвет",
+       "Панель ульт врагов — заряд ульты каждого врага; позиция и ширина панели"
+      ],
+      "en": [
+       "Ultimate notifications — on ultimate charge and ultimate usage; notification position, duration and color",
+       "Enemy ultimate panel — ultimate charge for each enemy; panel position and width"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Эксплойты",
+      "en": "Exploits"
+     },
+     "items": {
+      "ru": [
+       "Server Anchor — фейк-лаги; бинд, визуализация точки якоря и зоны регистрации урона",
+       "Teleport Lag — фейк-пинг; бинд и интервал",
+       "Target Freeze — заморозка цели при зажатом аиме",
+       "Back-track — попадание по последней видимой позиции; длительность, FOV, отмена при дрейфе"
+      ],
+      "en": [
+       "Server Anchor — fake lag; keybind, anchor point visualization and damage registration zone visualization",
+       "Teleport Lag — fake ping; keybind and interval",
+       "Target Freeze — freeze target while the aim key is held",
+       "Back-track — hit the last visible target position; duration, FOV, cancel on drift"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее",
+      "en": "Misc"
+     },
+     "items": {
+      "ru": [
+       "Изменение FOV — угол обзора камеры, значение задаётся",
+       "Авто-комбо — движок авто-комбо за героев; авто-комбо Black Panther",
+       "Скрипты способностей — мастер-переключатель скриптов и бинды способностей",
+       "Оверлей активных биндов — какие бинды сейчас включены",
+       "Иконки героев в меню"
+      ],
+      "en": [
+       "FOV changer — the camera's field of view, FOV value is adjustable",
+       "Auto-combo — hero auto-combo engine; Black Panther auto-combo",
+       "Ability scripts — master script toggle and ability keybinds",
+       "Active keybind overlay — shows which binds are on right now",
+       "Hero icons in the menu"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Скин ченджер",
+      "en": "Skin changer"
+     },
+     "items": {
+      "ru": [
+       "Скин ченджер — база из 638 скинов, скины по героям",
+       "Редкости и иконки скинов",
+       "Поиск героя по имени"
+      ],
+      "en": [
+       "Skin changer — database of 638 skins, skins organized by hero",
+       "Skin rarities and skin icons",
+       "Search heroes by name"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Меню и конфиги",
+      "en": "Menu and configs"
+     },
+     "items": {
+      "ru": [
+       "Конфиги — система конфигов, автосохранение настроек",
+       "Safe Mode",
+       "Язык меню — русский и английский",
+       "Масштабирование интерфейса",
+       "Выгрузка софта биндом"
+      ],
+      "en": [
+       "Configs — config system, automatic settings saving",
+       "Safe Mode",
+       "Menu language — Russian and English localization",
+       "Interface scaling",
+       "Unload software keybind"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -8488,14 +20606,133 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10 (все версии), Windows 11 (все версии, включая 26H1 и 26H2)"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Клиент игры",
+      "Steam, Epic Games"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10 (all builds), Windows 11 (all builds, including 26H1 and 26H2)"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "Game client",
+      "Steam, Epic Games"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "ESP игроков",
+      "en": "Player ESP"
+     },
+     "items": {
+      "ru": [
+       "Имя героя — каким героем играет игрок",
+       "Дистанция — расстояние до игрока",
+       "Скелет — линии костей модели",
+       "Бокс — рамка вокруг игрока",
+       "Полоска здоровья — шкала HP рядом с игроком",
+       "Состояние здоровья",
+       "Только враги — ESP показывает только противников",
+       "Только видимые — ESP только на игроках в прямой видимости",
+       "Масштаб игроков — изменение размера моделей игроков, размер настраивается"
+      ],
+      "en": [
+       "Hero name — which hero the player is on",
+       "Distance — how far away the player is",
+       "Skeletons — the model's bone lines",
+       "Box — a frame around the player",
+       "Health bar — an HP bar next to the player",
+       "Health state",
+       "Show only enemies — ESP shows opponents only",
+       "Visible only — ESP only on players in direct line of sight",
+       "Change player scale — resize player models, adjustable scale"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Чамсы",
+      "en": "Chams"
+     },
+     "items": {
+      "ru": [
+       "Чамсы — подсветка моделей игроков цветом, яркость настраивается",
+       "Только видимые — чамсы только на видимых игроках"
+      ],
+      "en": [
+       "Chams — colored player models, adjustable brightness",
+       "Visible only — chams only on visible players"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Аимбот — автонаведение на цель",
+       "Клавиша аима — кнопка включения наведения",
+       "Кость прицеливания — голова, таз или ближайшая",
+       "Круг FOV — зона захвата аима на экране",
+       "Настройка FOV — радиус, в котором аим ищет цель",
+       "Плавность — насколько мягко прицел доводится до цели",
+       "Наведение на союзников — аим может брать в цель тиммейтов",
+       "Проверка видимости — только по видимым целям"
+      ],
+      "en": [
+       "Enable aimbot — automatic aiming at the target",
+       "Aimbot key bind — the key that turns aiming on",
+       "Bone target — head, pelvis or nearest",
+       "Draw FOV circle — shows the aim area on screen",
+       "FOV control — the radius in which the aimbot looks for a target",
+       "Aimbot smooth — how softly the crosshair moves onto the target",
+       "Target teammates — the aimbot can lock onto teammates",
+       "Visibility check — only targets in plain sight"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Меню и конфиги",
+      "en": "Menu and configs"
+     },
+     "items": {
+      "ru": [
+       "Клавиша меню — смена кнопки открытия меню",
+       "Сохранение/загрузка конфига — сохранить и загрузить настройки",
+       "Размер текста ESP — величина надписей ESP"
+      ],
+      "en": [
+       "Change menu bind button — change the key that opens the menu",
+       "Save/Load config — save and load your settings",
+       "ESP text size — how large the ESP labels are"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -8560,109 +20797,6 @@ window.STORE_DATA = {
    "iconImage": "assets/media/brands/fury.webp"
   },
   {
-   "id": "unnamed-internal-marvel-rivals",
-   "gameId": "marvel-rivals",
-   "name": "Unnamed Internal",
-   "hidden": false,
-   "availability": "available",
-   "icon": "letter",
-   "card": {
-    "image": "",
-    "mode": "cover"
-   },
-   "description": {
-    "ru": "Стрельба в голову · Просвет стен",
-    "en": ""
-   },
-   "requirements": {
-    "ru": [],
-    "en": []
-   },
-   "features": {
-    "ru": [],
-    "en": []
-   },
-   "featureGroups": [],
-   "media": [
-    {
-     "type": "image",
-     "url": "assets/media/products/unnamed-internal-marvel-rivals/1.webp",
-     "caption": {
-      "ru": "",
-      "en": ""
-     }
-    },
-    {
-     "type": "image",
-     "url": "assets/media/products/unnamed-internal-marvel-rivals/2.webp",
-     "caption": {
-      "ru": "",
-      "en": ""
-     }
-    },
-    {
-     "type": "image",
-     "url": "assets/media/products/unnamed-internal-marvel-rivals/3.webp",
-     "caption": {
-      "ru": "",
-      "en": ""
-     }
-    },
-    {
-     "type": "image",
-     "url": "assets/media/products/unnamed-internal-marvel-rivals/4.webp",
-     "caption": {
-      "ru": "",
-      "en": ""
-     }
-    },
-    {
-     "type": "image",
-     "url": "assets/media/products/unnamed-internal-marvel-rivals/5.webp",
-     "caption": {
-      "ru": "",
-      "en": ""
-     }
-    },
-    {
-     "type": "image",
-     "url": "assets/media/products/unnamed-internal-marvel-rivals/6.webp",
-     "caption": {
-      "ru": "",
-      "en": ""
-     }
-    }
-   ],
-   "offers": [
-    {
-     "period": "1",
-     "label": {
-      "ru": "",
-      "en": ""
-     },
-     "url": "https://funpay.com/lots/offer?id=85266096"
-    },
-    {
-     "period": "7",
-     "label": {
-      "ru": "",
-      "en": ""
-     },
-     "url": "https://funpay.com/lots/offer?id=85266174"
-    },
-    {
-     "period": "30",
-     "label": {
-      "ru": "",
-      "en": ""
-     },
-     "url": "https://funpay.com/lots/offer?id=85266254"
-    }
-   ],
-   "helpNotice": null,
-   "iconImage": "assets/media/brands/unnamed.webp"
-  },
-  {
    "id": "melonity-minecraft",
    "gameId": "minecraft",
    "name": "Melonity",
@@ -8724,14 +20858,281 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "любая"
+     ],
+     [
+      "Клиент игры",
+      "Steam (лаунчер: Steam, Epic Games, Xbox)"
+     ],
+     [
+      "Режим окна",
+      "без рамки, оконный"
+     ],
+     [
+      "Спуфер",
+      "не входит"
+     ],
+     [
+      "Флешка",
+      "не нужна"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "any"
+     ],
+     [
+      "Game client",
+      "Steam (launcher: Steam, Epic Games, Xbox)"
+     ],
+     [
+      "Window mode",
+      "borderless, windowed"
+     ],
+     [
+      "Spoofer",
+      "not included"
+     ],
+     [
+      "USB drive",
+      "not needed"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Включение — клавиша и режим: всегда или при удержании",
+       "Максимальная дистанция — дальше неё аим не работает",
+       "Цель — игроки или NPC",
+       "Кость — голова, шея, тело или таз",
+       "Адаптивный FOV",
+       "Граница и фон FOV — отрисовка зоны захвата на экране",
+       "Размер FOV — радиус, в котором аим ищет цель",
+       "Плавность — насколько мягко прицел доводится до цели",
+       "Проверка видимости — аим только по видимым целям"
+      ],
+      "en": [
+       "Enable — key bind and mode: always or on hold",
+       "Max distance — no aiming beyond it",
+       "Target — players or NPCs",
+       "Bone — head, neck, body or pelvis",
+       "Adaptive FOV",
+       "FOV border and background — the aim zone drawn on screen",
+       "FOV size — the radius in which the aimbot looks for a target",
+       "Smoothness — how softly the crosshair moves onto the target",
+       "Visibility check — aims only at visible targets"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Эксплойты",
+      "en": "Exploits"
+     },
+     "items": {
+      "ru": [
+       "Fullbright — отключает тени",
+       "Изменение FOV — меняет угол обзора камеры"
+      ],
+      "en": [
+       "Fullbright — turns shadows off",
+       "FOV changer — changes the camera's field of view"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP игроков",
+      "en": "Players ESP"
+     },
+     "items": {
+      "ru": [
+       "Стиль ESP — подписи без фона или с фоном",
+       "Рамка — вокруг игрока: обычная или угловая",
+       "Заливка рамки — однотонная или градиент",
+       "Скелет — линии костей модели; толщина, круг у головы",
+       "Линия взгляда — куда смотрит игрок; начальный и конечный цвет",
+       "Линия к врагу — позиция и цвет",
+       "Полоса здоровья — однотонная, по уровню здоровья или градиент",
+       "Текст здоровья — здоровье числом",
+       "Имя — ник игрока",
+       "Дистанция — расстояние до игрока",
+       "Показывать иконку",
+       "Показывать команду — ESP и для своей команды",
+       "Проверка видимости",
+       "Максимальная дистанция — дальше неё игроки не показываются"
+      ],
+      "en": [
+       "ESP style — labels without or with background",
+       "Bounding box — around the player: normal or corner",
+       "Box fill — solid or gradient",
+       "Skeleton — the model's bone lines; thickness, head circle",
+       "View line — where the player is looking; start and end colour",
+       "Line to enemy — position and colour",
+       "Health bar — solid, by health level or gradient",
+       "Health text — health as a number",
+       "Name — the player's nickname",
+       "Distance — how far away the player is",
+       "Show icon",
+       "Show team — ESP for your own team too",
+       "Visibility check",
+       "Max distance — players beyond it are not shown"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP NPC",
+      "en": "NPC ESP"
+     },
+     "items": {
+      "ru": [
+       "Стиль ESP — подписи без фона или с фоном",
+       "Рамка — вокруг NPC: обычная или угловая",
+       "Заливка рамки — однотонная или градиент",
+       "Скелет — линии костей модели; толщина, круг у головы",
+       "Линия взгляда — куда смотрит NPC; начальный и конечный цвет",
+       "Линия к врагу — позиция и цвет",
+       "Полоса здоровья — однотонная, по уровню здоровья или градиент",
+       "Текст здоровья — здоровье числом",
+       "Имя — имя NPC",
+       "Дистанция — расстояние до NPC",
+       "Показывать иконку",
+       "Показывать команду",
+       "Проверка видимости",
+       "Максимальная дистанция — дальше неё NPC не показываются"
+      ],
+      "en": [
+       "ESP style — labels without or with background",
+       "Bounding box — around the NPC: normal or corner",
+       "Box fill — solid or gradient",
+       "Skeleton — the model's bone lines; thickness, head circle",
+       "View line — where the NPC is looking; start and end colour",
+       "Line to enemy — position and colour",
+       "Health bar — solid, by health level or gradient",
+       "Health text — health as a number",
+       "Name — the NPC's name",
+       "Distance — how far away the NPC is",
+       "Show icon",
+       "Show team",
+       "Visibility check",
+       "Max distance — NPCs beyond it are not shown"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Предметы",
+      "en": "Items"
+     },
+     "items": {
+      "ru": [
+       "Дистанция — расстояние до предмета",
+       "Прозрачность — прозрачность меток предметов",
+       "Максимальная дистанция — дальше неё предметы не показываются",
+       "Выпавшие предметы — по редкости: обычные, необычные, редкие, отличные, эпические",
+       "Сокровища — контейнеры, переносные контейнеры, сосуды, тела, изваяния, природа, крупные объекты, мебель, персонажи, другое"
+      ],
+      "en": [
+       "Distance — how far away the item is",
+       "Transparency — how transparent the item markers are",
+       "Max distance — items beyond it are not shown",
+       "Dropped items — by rarity: common, uncommon, rare, excellent, epic",
+       "Treasures — containers, portable containers, vessels, bodies, effigies, nature, large objects, furniture, characters, other"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Боевой режим",
+      "en": "Battle mode"
+     },
+     "items": {
+      "ru": [
+       "Клавиша — включает боевой режим, который скрывает выбранные метки",
+       "Что скрывать — игроков, NPC, предметы"
+      ],
+      "en": [
+       "Keybind — turns on battle mode, which hides the chosen markers",
+       "What to hide — players, NPCs, items"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Настройки",
+      "en": "Settings"
+     },
+     "items": {
+      "ru": [
+       "Клавиша меню — открывает меню",
+       "Клавиша выгрузки — выгружает чит из игры",
+       "Статическое перекрестие — свой прицел в центре экрана",
+       "Масштаб DPI — размер меню",
+       "Вертикальная синхронизация — VSync для отрисовки",
+       "Лимит FPS — ограничение кадров отрисовки"
+      ],
+      "en": [
+       "Menu key — opens the menu",
+       "Unload key — unloads the cheat from the game",
+       "Crosshair — a static crosshair in the centre of the screen",
+       "DPI scale — the size of the menu",
+       "VSync — vertical sync for the drawing",
+       "FPS limit — caps the drawing frame rate"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Конфиги",
+      "en": "Configs"
+     },
+     "items": {
+      "ru": [
+       "Создать конфиг — сохранить текущие настройки как новый конфиг",
+       "Загрузить конфиг — применить сохранённые настройки",
+       "Переименовать конфиг",
+       "Удалить конфиг"
+      ],
+      "en": [
+       "Create config — save the current settings as a new config",
+       "Load config — apply saved settings",
+       "Rename config",
+       "Delete config"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -8819,14 +21220,315 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11 (21H2–25H2)"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Клиент игры",
+      "Steam"
+     ],
+     [
+      "Режим окна",
+      "полноэкранный"
+     ],
+     [
+      "Спуфер",
+      "не входит"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11 (21H2–25H2)"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Game client",
+      "Steam"
+     ],
+     [
+      "Window mode",
+      "fullscreen"
+     ],
+     [
+      "Spoofer",
+      "not included"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Аимбот — наводка по бинду",
+       "Лок цели — держит выбранную цель",
+       "Игнорировать тиммейтов",
+       "Подсветка цели — цвет на выбор",
+       "FOV — радиус, в котором аим ищет цель; FOV-круг на экране и его цвет",
+       "Точка наведения — голова, тело или ближайшая кость",
+       "Плавность — насколько мягко прицел доводится до цели",
+       "Дистанция аима — дальше неё аим не работает",
+       "Предикт под оружие — упреждение под текущее оружие; множитель предикта",
+       "Фильтры предикта — при стрейфе и при прыжке цели",
+       "Профили классов — Mercenary, Sorcerer, Blackarrow, Shadowstrix, Seer, Withered Knight",
+       "Локальный персонаж — определение своего персонажа и индикатор"
+      ],
+      "en": [
+       "Aimbot — aims on a keybind",
+       "Target lock — sticks to the chosen target",
+       "Ignore teammates",
+       "Target highlight — target highlight color",
+       "Aim FOV — the radius in which the aimbot looks for a target; aim FOV circle and FOV circle color",
+       "Aim point — head aim, body aim or nearest bone aim",
+       "Aim smoothness — how softly the crosshair moves onto the target",
+       "Aim distance — no aiming beyond it",
+       "Weapon-based prediction — leads targets for the current weapon; prediction scale",
+       "Prediction filtering — strafe prediction filtering and jump prediction filtering",
+       "Class profiles — Mercenary, Sorcerer, Blackarrow, Shadowstrix, Seer, Withered Knight",
+       "Local character — local character detection and indicator"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP игроков",
+      "en": "Player ESP"
+     },
+     "items": {
+      "ru": [
+       "ESP ботов",
+       "Имя — ник игрока",
+       "Класс — класс персонажа",
+       "ID команды — к какой команде относится игрок",
+       "Дистанция — расстояние до игрока",
+       "Бокс — полный или угловой",
+       "Полоса HP — здоровье игрока",
+       "Скелет — линии костей модели",
+       "Мёртвые игроки",
+       "Скрывать тиммейтов",
+       "Иконки брони — с рамками редкости; размер и прозрачность",
+       "Цвета ESP игроков",
+       "Подсветка цели — выделение бокса и скелета цели",
+       "Дальность ESP игроков",
+       "Показывать нокнутых"
+      ],
+      "en": [
+       "Bot ESP",
+       "Name — the player's name",
+       "Class tag — the character's class",
+       "Team ID — which team the player belongs to",
+       "Distance — how far the player is",
+       "Box — full or corner",
+       "HP bar — the player's health",
+       "Skeleton — the model's bone lines",
+       "Dead players",
+       "Hide teammates",
+       "Armor icons — with armor rarity borders; icon size and opacity",
+       "Player ESP colors",
+       "Target highlight — target box highlight and target skeleton highlight",
+       "Player ESP range",
+       "Show knocked"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP мобов",
+      "en": "Mob ESP"
+     },
+     "items": {
+      "ru": [
+       "Названия мобов — локализованные",
+       "Дистанция — расстояние до моба",
+       "Бокс — полный или угловой",
+       "Полоса HP — здоровье моба",
+       "Скелет — линии костей модели",
+       "Мёртвые мобы",
+       "Боссы, элита и мини-боссы — отдельные категории",
+       "Предупреждение об атаке",
+       "Hermit Sprites — обнаружение и свой цвет",
+       "Цвета ESP мобов",
+       "Подсветка цели — выделение бокса и скелета цели",
+       "Дальность ESP мобов"
+      ],
+      "en": [
+       "Mob names — localized",
+       "Distance — how far the mob is",
+       "Box — full or corner",
+       "HP bar — the mob's health",
+       "Skeleton — the model's bone lines",
+       "Dead mobs",
+       "Boss, elite and mini-boss tiers — separate categories",
+       "Attack warning",
+       "Hermit Sprites — detection and own color",
+       "Mob ESP colors",
+       "Target highlight — target box highlight and target skeleton highlight",
+       "Mob ESP range"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Лут",
+      "en": "Loot"
+     },
+     "items": {
+      "ru": [
+       "Названия предметов — локализованные",
+       "Лутаемые контейнеры — обнаружение",
+       "Иконки предметов — размер и прозрачность",
+       "Количество предметов",
+       "Дистанция до предметов",
+       "Редкость предметов — цвета редкости",
+       "Стоимость — предмета и всего стака; цвет стоимости",
+       "Фильтры редкости — Damaged, Common, Rare, Excellent, Epic, Legendary, Holy, Prismatic",
+       "Дальность ESP лута"
+      ],
+      "en": [
+       "Item names — localized",
+       "Lootable boxes — detection",
+       "Item icons — size and opacity",
+       "Item quantity",
+       "Item distance",
+       "Item rarity — rarity colors",
+       "Value — item value and stack value; value color",
+       "Rarity filters — Damaged, Common, Rare, Excellent, Epic, Legendary, Holy, Prismatic",
+       "Loot ESP range"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Сокровища",
+      "en": "Treasures"
+     },
+     "items": {
+      "ru": [
+       "Названия сокровищ — локализованные",
+       "Иконки сокровищ — размер и прозрачность",
+       "Дистанция до сокровищ",
+       "Открытые сокровища — скрывать или показывать своим цветом",
+       "Сундуки с ключом — обнаружение; префикс закрытого сундука",
+       "Средняя стоимость сокровища — с цветом",
+       "Фильтры — сундуки, залежи руды, природные объекты, контейнеры, снаряжение, ритуалы, кузницы, кораблекрушения, The Exiled, прочие сокровища",
+       "Цвета категорий сокровищ",
+       "Дальность ESP сокровищ"
+      ],
+      "en": [
+       "Treasure names — localized",
+       "Treasure icons — size and opacity",
+       "Treasure distance",
+       "Opened treasures — hide them or show them with a tint",
+       "Key-locked chests — detection; closed chest prefix",
+       "Average treasure value — with its own color",
+       "Filters — chests, ore piles, nature, containers, equipment, rituals, forges, shipwrecks, The Exiled, other treasures",
+       "Treasure category colors",
+       "Treasure ESP range"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Способности",
+      "en": "Abilities"
+     },
+     "items": {
+      "ru": [
+       "Названия и иконки способностей — размер иконок",
+       "Кулдауны — время восстановления способностей; неизвестный статус кулдауна; цвета готовой способности и способности на кулдауне",
+       "Вид — списком или панелью; фон и его цвет",
+       "Фильтр боевых навыков",
+       "Фильтр способностей тиммейтов",
+       "Дальность способностей — 25 метров"
+      ],
+      "en": [
+       "Ability names and icons — ability icon size",
+       "Ability cooldowns — unknown cooldown state; ready ability color and cooldown ability color",
+       "Layout — ability list or ability bar; ability background and its color",
+       "Combat skills filter",
+       "Teammate ability filter",
+       "Ability range — 25 meters"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP объектов",
+      "en": "Prop ESP"
+     },
+     "items": {
+      "ru": [
+       "DoomTrap — обнаружение, маркер и цвет",
+       "Дистанция до объектов",
+       "Дальность ESP объектов"
+      ],
+      "en": [
+       "DoomTrap — detection, marker and color",
+       "Prop distance",
+       "Prop ESP range"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее",
+      "en": "Misc"
+     },
+     "items": {
+      "ru": [
+       "Изменение FOV — угол обзора камеры",
+       "Боевой режим — включается биндом; в нём можно скрывать предметы, сокровища и мёртвых персонажей",
+       "VSync",
+       "Лимит FPS",
+       "Счётчик FPS",
+       "Индикатор частоты обновления",
+       "Размер текста ESP",
+       "Локализация — автоматически английская, русская или китайская",
+       "Встроенные иконки и данные локализации",
+       "Автообнаружение — игры и окна игры",
+       "Оверлей — отслеживает окно игры, клики проходят сквозь него"
+      ],
+      "en": [
+       "FOV changer — the camera's field of view",
+       "Battle mode — toggled with a keybind; can hide items, treasures and dead actors",
+       "VSync",
+       "FPS limit",
+       "FPS counter",
+       "Refresh rate indicator",
+       "ESP text size",
+       "Localization — automatic English, Russian or Chinese",
+       "Embedded icons and localization data",
+       "Auto detection — automatic game detection and game window detection",
+       "Overlay — overlay window tracking, click-through overlay"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -8962,8 +21664,18 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "Платформа",
+      "iOS"
+     ]
+    ],
+    "en": [
+     [
+      "Platform",
+      "iOS"
+     ]
+    ]
    },
    "features": {
     "ru": [],
@@ -9025,8 +21737,26 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "Платформа",
+      "Android"
+     ],
+     [
+      "Клиент игры",
+      "Mobile Legends из Google Play"
+     ]
+    ],
+    "en": [
+     [
+      "Platform",
+      "Android"
+     ],
+     [
+      "Game client",
+      "Mobile Legends from Google Play"
+     ]
+    ]
    },
    "features": {
     "ru": [],
@@ -9112,14 +21842,161 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "NVIDIA, AMD, Intel Arc"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "NVIDIA, AMD, Intel Arc"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Визуал",
+      "en": "Visuals"
+     },
+     "items": {
+      "ru": [
+       "ESP — отображение целей сквозь стены, с настройкой максимальной дистанции",
+       "Показ за экраном — указатели на цели за пределами экрана",
+       "Игнор союзников и трупов — не показывать их в ESP",
+       "Предметы — ESP предметов",
+       "Компоненты"
+      ],
+      "en": [
+       "ESP — targets shown through walls, with a max distance setting",
+       "Show Offscreen — markers for targets outside the screen",
+       "Ignore Teammates / Corpses — leaves them out of the ESP",
+       "Items — ESP for items",
+       "Components"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Бой",
+      "en": "Combat"
+     },
+     "items": {
+      "ru": [
+       "Безвредные враги — враги не наносят урона",
+       "Магнетизер"
+      ],
+      "en": [
+       "Harmless Enemies — enemies deal no damage",
+       "Magnetizer"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Игрок",
+      "en": "Player"
+     },
+     "items": {
+      "ru": [
+       "Noclip — свободное перемещение сквозь стены, ландшафт и препятствия",
+       "Без урона от падения — падения не наносят урона",
+       "Бесконечные прыжки — прыжки без ограничений, в том числе в воздухе",
+       "Скорость игрока — ускорение передвижения персонажа",
+       "Скорость планера — ускорение полёта на планере",
+       "Без преступлений",
+       "Peeking"
+      ],
+      "en": [
+       "Noclip — move freely through walls, terrain and obstacles",
+       "No Fall Damage — falls deal no damage",
+       "Infinite Jumps — jump without limit, even in mid-air",
+       "Player Speed — faster character movement",
+       "Glider Speed — faster gliding",
+       "No Crime",
+       "Peeking"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Транспорт",
+      "en": "Vehicles"
+     },
+     "items": {
+      "ru": [
+       "Без лимита скорости — снимает ограничение скорости транспорта",
+       "Игнор урона — транспорт не получает повреждений",
+       "Спавн транспорта — вызывает транспорт"
+      ],
+      "en": [
+       "No Speed Limit — removes the vehicle speed cap",
+       "Ignore Damage — the vehicle takes no damage",
+       "Vehicle Spawner — spawns vehicles"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Телепорты",
+      "en": "Teleports"
+     },
+     "items": {
+      "ru": [
+       "Телепорт мышью — перенос в точку, указанную мышью",
+       "Телепорт к квесту — мгновенно переносит к активной цели квеста: NPC, зоне миссии, головоломке или точке взаимодействия",
+       "Телепорт к объектам — перенос к выбранному объекту",
+       "Свой телепорт — перенос к своим точкам"
+      ],
+      "en": [
+       "Mouse Teleport — teleports to the point you pick with the mouse",
+       "Quest Teleport — instantly teleports you to the active quest target: NPCs, mission zones, puzzle locations or interaction points",
+       "Entities Teleport — teleports to a chosen entity",
+       "Custom Teleport — teleports to your own points"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее",
+      "en": "Misc"
+     },
+     "items": {
+      "ru": [
+       "Авто-пропуск — автоматически пропускает диалоги",
+       "FOV камеры — угол обзора камеры",
+       "Снятие лимита FPS — убирает ограничение частоты кадров"
+      ],
+      "en": [
+       "Auto Skip — automatically skips dialogues",
+       "Camera FOV — the camera's field of view",
+       "FPS Unlocker — removes the frame rate cap"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -9207,14 +22084,161 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Игрок",
+      "en": "Player"
+     },
+     "items": {
+      "ru": [
+       "Высота прыжка — меняет высоту прыжка",
+       "Режим бога — персонаж не получает урон",
+       "Скорость игрока — ускоряет передвижение персонажа",
+       "Бесконечный прыжок — можно прыгать прямо в воздухе",
+       "Без перезарядки — навыки без кулдауна",
+       "Спринт без перезарядки — спринт без кулдауна",
+       "Низкая гравитация — ослабленная гравитация для персонажа",
+       "Без розыска — уровень розыска не растёт",
+       "Мультиудар — каждый удар засчитывается несколько раз",
+       "Телепорт к квесту — перемещение к цели задания",
+       "Автовыполнение квестов — задания завершаются автоматически",
+       "Телепорт к цели транспорта",
+       "Телепорт по чекпоинтам гонки — перемещение к контрольным точкам гонки",
+       "Телепорт по карте — перемещение в выбранную точку карты",
+       "Телепорт к Oracle"
+      ],
+      "en": [
+       "Jump Height — changes how high you jump",
+       "God Mode — your character takes no damage",
+       "Player Speed — makes your character move faster",
+       "Infinite Jump — keep jumping in mid-air",
+       "No Cooldown — skills without cooldown",
+       "No Sprint Cooldown — sprint with no cooldown",
+       "Low Gravity — weaker gravity for your character",
+       "No Wanted — you never get a wanted level",
+       "Multi Hit — each hit registers several times",
+       "Quest Teleport — teleports you to the quest objective",
+       "Auto Quest Complete — completes quests automatically",
+       "Vehicle Target Teleport",
+       "Race Checkpoint Teleport — teleports you to race checkpoints",
+       "Map Teleport — teleports you to a chosen point on the map",
+       "Oracle Teleport"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Мир",
+      "en": "World"
+     },
+     "items": {
+      "ru": [
+       "ESP",
+       "Скорость мира — ускоряет или замедляет игровой мир",
+       "Тупые враги — враги перестают атаковать",
+       "Смена погоды — меняет погоду в игре",
+       "Смена времени — меняет время суток",
+       "Притягивание мобов — стягивает врагов в одну точку рядом с вами",
+       "Спавн транспорта — создаёт транспорт рядом с вами",
+       "Бессмертие транспорта — транспорт не получает урон",
+       "Заморозка мобов — враги замирают на месте",
+       "Кастомизация транспорта",
+       "Тюнинг транспорта"
+      ],
+      "en": [
+       "ESP",
+       "World Speed — speeds the game world up or slows it down",
+       "Dumb Enemies — enemies stop attacking",
+       "Weather Changer — changes the in-game weather",
+       "Time Changer — changes the time of day",
+       "Mob Vacuum — pulls enemies into one spot next to you",
+       "Vehicle Spawner — spawns a vehicle next to you",
+       "Vehicle Godmode — your vehicle takes no damage",
+       "Mob Freeze — enemies freeze in place",
+       "Vehicle Customization",
+       "Vehicle Tuning"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Телепорты",
+      "en": "Teleports"
+     },
+     "items": {
+      "ru": [
+       "Свои телепорты — сохранение своих точек и перемещение к ним"
+      ],
+      "en": [
+       "Custom Teleports — save your own points and teleport to them"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Pink Paws",
+      "en": "Pink Paws"
+     },
+     "items": {
+      "ru": [
+       "Pink Paws: эвакуация",
+       "Pink Paws: вход",
+       "Автоподбор в ограблении — автоматически подбирает добычу во время ограбления"
+      ],
+      "en": [
+       "Pink Paws Evacuate",
+       "Pink Paws Enter",
+       "Heist Auto Pickup — picks up loot automatically during a heist"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Визуал",
+      "en": "Visuals"
+     },
+     "items": {
+      "ru": [
+       "Автодиалоги — диалоги пролистываются автоматически",
+       "Пропуск катсцен — пропускает катсцены",
+       "Разблокировка FPS — снимает ограничение кадров",
+       "Без цензуры — убирает цензуру в игре",
+       "Смена FOV — меняет угол обзора камеры",
+       "Смена UID — меняет отображаемый UID",
+       "Скрыть интерфейс — убирает интерфейс с экрана",
+       "Разблокировка скинов — открывает доступ к скинам"
+      ],
+      "en": [
+       "Auto Dialogue — dialogues are skipped automatically",
+       "Skip Cutscene — skips cutscenes",
+       "FPS Unlock — removes the frame rate cap",
+       "Uncensor — removes in-game censorship",
+       "FOV Changer — changes the camera's field of view",
+       "UID Changer — changes the UID shown on screen",
+       "Hide UI — removes the interface from the screen",
+       "Unlock Skins — unlocks skins"
+      ]
+     }
+    }
+   ],
    "media": [],
    "offers": [
     {
@@ -9261,14 +22285,187 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11"
+     ],
+     [
+      "Secure Boot",
+      "для части сборок выключить"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11"
+     ],
+     [
+      "Secure Boot",
+      "off for some builds"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Aimbot",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Наведение — по клавише, с регулировкой плавности",
+       "Упреждение — поправка на движение цели",
+       "Зоны попадания — выбор частей тела для наводки",
+       "Область захвата — круг FOV или по размеру цели",
+       "Видимость — наводка только на видимые цели",
+       "Смена цели — настраиваемая задержка"
+      ],
+      "en": [
+       "Aiming — key-activated, with adjustable smoothing",
+       "Prediction — leads moving targets",
+       "Hit regions — choose which body parts to aim at",
+       "Targeting area — FOV circle or scaled to the target",
+       "Visibility — aims only at visible targets",
+       "Target switch — adjustable delay"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Flickbot и Trigger",
+      "en": "Flickbot and Trigger"
+     },
+     "items": {
+      "ru": [
+       "Flickbot — резкая наводка с выбранной скоростью",
+       "Автовыстрел — Flickbot стреляет сам",
+       "Trigger — выстрел, когда прицел попадает в выбранную зону",
+       "Атака — основная или альтернативная",
+       "Интервалы — пауза между выстрелами",
+       "Ожидание заряда — отдельные клавиши, чтобы стрелять полным зарядом"
+      ],
+      "en": [
+       "Flickbot — snaps to the target at a chosen speed",
+       "Auto shoot — Flickbot fires by itself",
+       "Trigger — fires when the crosshair enters a chosen hit region",
+       "Fire mode — primary or secondary",
+       "Shot intervals — pause between shots",
+       "Wait charge — separate binds to fire at full charge"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Бой и герои",
+      "en": "Combat and heroes"
+     },
+     "items": {
+      "ru": [
+       "Без отдачи — отдача отключена",
+       "Auto melee — удар ближнего боя по видимой цели рядом с HP ≤ 40",
+       "Genji — авторывок к цели с низким здоровьем при включённом Aimbot",
+       "Hanzo — настройка натяжения лука и траектория стрелы"
+      ],
+      "en": [
+       "No recoil — recoil removed",
+       "Auto melee — melee hit on a nearby visible target with HP ≤ 40",
+       "Genji — auto dash toward a low-health target while Aimbot is on",
+       "Hanzo — bow draw settings and arrow trajectory"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP",
+      "en": "ESP"
+     },
+     "items": {
+      "ru": [
+       "Рамки — 2D с контуром, уголками или заливкой, либо 3D",
+       "Скелет — кости моделей героев",
+       "Линии — линии к целям",
+       "Имя и дистанция — имя героя и расстояние до него",
+       "Здоровье — полоса и числовое значение",
+       "Ультимейт — заряд ультимейта у каждой цели",
+       "Фильтры и цвета — команда, видимость, дистанция, свои цвета"
+      ],
+      "en": [
+       "Boxes — 2D with outline, corners or fill, or 3D",
+       "Skeleton — hero model bones",
+       "Lines — lines to targets",
+       "Name and distance — hero name and distance to them",
+       "Health — bar and numeric value",
+       "Ultimate — each target's ultimate charge",
+       "Filters and colors — team, visibility, distance, custom colors"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Чамсы",
+      "en": "Chams"
+     },
+     "items": {
+      "ru": [
+       "Подсветка моделей — разные цвета для видимых и скрытых целей",
+       "Заливка — регулируемая прозрачность",
+       "Контур — регулируемая толщина",
+       "RGB — переливание цветов для видимых моделей"
+      ],
+      "en": [
+       "Model highlights — separate colors for visible and hidden targets",
+       "Fill — adjustable opacity",
+       "Contour — adjustable width",
+       "RGB — cycling colors for visible models"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Радар и ультимейты",
+      "en": "Radar and ultimates"
+     },
+     "items": {
+      "ru": [
+       "Радар — размер, дальность и показ союзников",
+       "Панель ультимейтов — заряд и готовность ультимейтов противников",
+       "Виджеты — двигаются при открытом меню",
+       "Круг FOV — показывает область наведения"
+      ],
+      "en": [
+       "Radar — size, range and allies",
+       "Ultimate panel — enemy ultimate charge and readiness",
+       "Widgets — movable while the menu is open",
+       "FOV circle — marks the aiming area"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Меню и конфиг",
+      "en": "Menu and config"
+     },
+     "items": {
+      "ru": [
+       "Оформление — масштаб меню и акцентный цвет",
+       "Конфиг на сервере — настройки хранятся на сервере",
+       "Reload — загрузка сохранённого конфига",
+       "Автосохранение — при закрытии меню"
+      ],
+      "en": [
+       "Appearance — menu scale and accent color",
+       "Server config — settings are stored on the server",
+       "Reload — loads the saved config",
+       "Auto-save — when the menu closes"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -9380,14 +22577,227 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11 (21H2–24H2)"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Клиент игры",
+      "Steam, Battle.net"
+     ],
+     [
+      "Режим окна",
+      "оконный"
+     ],
+     [
+      "Спуфер",
+      "не входит"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11 (21H2–24H2)"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Game client",
+      "Steam, Battle.net"
+     ],
+     [
+      "Window mode",
+      "windowed"
+     ],
+     [
+      "Spoofer",
+      "not included"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "ESP",
+      "en": "ESP"
+     },
+     "items": {
+      "ru": [
+       "Рамка — полная или по углам, режим и цвет настраиваются",
+       "Скелет — линии костей модели, цвет настраивается",
+       "Полоска HP — запас здоровья полосой, позиция и цвет настраиваются",
+       "Текст HP — здоровье числом, позиция и цвет настраиваются",
+       "Дистанция — расстояние до героя, позиция и цвет настраиваются",
+       "Имя героя — какой герой выбран, позиция и цвет настраиваются",
+       "Проверка видимости — видимые цели выделяются отдельным цветом",
+       "Макс. дистанция — до какого расстояния рисуется ESP",
+       "Показывать сегменты щита — щит, броня и барьеры, цвета брони и барьера настраиваются",
+       "Процент ульты — готовность ультимейта, масштаб и позиция текста настраиваются",
+       "Скрывать союзников — ESP только на противниках",
+       "Показывать турели",
+       "Скрывать невидимых героев",
+       "Всегда скрывать неуязвимых — персонажи, по которым нельзя попасть, не показываются",
+       "Предпросмотр ESP — как будет выглядеть ESP, прямо в меню",
+       "Активные бинды — список включённых клавиш на экране"
+      ],
+      "en": [
+       "Box — full or corner, mode and color are adjustable",
+       "Skeleton — the model's bone lines, color is adjustable",
+       "Health Bar — health shown as a bar, position and color are adjustable",
+       "Health Text — health as a number, position and color are adjustable",
+       "Distance — range to the hero, position and color are adjustable",
+       "Hero Name — which hero is picked, position and color are adjustable",
+       "Visible Check — visible targets get their own color",
+       "Max Distance — how far ESP is drawn",
+       "Show Shield Segments — shields, armor and barriers, armor and barrier colors are adjustable",
+       "Ult % — ultimate charge, text scale and position are adjustable",
+       "Ignore Teammates — ESP on enemies only",
+       "Show Turrets",
+       "Hide Invisible Heroes",
+       "Always Hide Untargetable — characters that can't be hit are not shown",
+       "ESP Preview — how the ESP will look, right in the menu",
+       "Active Keybinds — on-screen list of the active binds"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Аимбот — наводка на противников, включается по бинду",
+       "FOV — радиус, в котором аим ищет цель, круг можно показать, цвет настраивается",
+       "Захват цели — ближайший, курсор, авто или залипание",
+       "Кость — голова, тело, ноги или ближайшая к курсору",
+       "Макс. дистанция — дальше этой дистанции цели не берутся",
+       "DPI мыши / Сенса — подстройка под вашу мышь и чувствительность в игре",
+       "Плавность — насколько мягко прицел доводится до цели",
+       "Задержка смены цели — пауза перед переходом на новую цель, в мс",
+       "Стрельба сквозь стены",
+       "Упреждение — поправка на движение цели, есть безопасное упреждение и предел угла",
+       "Хил-аимбот — наводка на союзников для героев поддержки, с теми же настройками, что у аимбота",
+       "Хуманайзер — регулируемое дрожание, чтобы движение прицела было менее однообразным"
+      ],
+      "en": [
+       "Aimbot — aims at enemies, turned on with a keybind",
+       "FOV — the radius in which the aimbot looks for a target, the circle can be shown, color is adjustable",
+       "Target Lock — nearest, cursor, auto or sticky",
+       "Bone Target — head, body, legs or closest to cursor",
+       "Max Distance — targets beyond it are ignored",
+       "Mouse DPI / Game Sens — tuning for your mouse and in-game sensitivity",
+       "Smooth — how softly the crosshair moves onto the target",
+       "Target Switch Delay — pause before moving to a new target, in ms",
+       "Through Wall",
+       "Prediction — compensates for target movement, with safe prediction and a max angle",
+       "Heal Aimbot — aims at teammates for support heroes, with the same settings as the aimbot",
+       "Humanizer — adjustable jitter so crosshair movement looks less uniform"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Способности героев",
+      "en": "Hero abilities"
+     },
+     "items": {
+      "ru": [
+       "Авто-ульта — ульта срабатывает сама при нужном числе врагов в FOV ульты и в пределах дистанции, клавиша и перезарядка настраиваются",
+       "Авто-уклонение — уклонение по порогу потери HP (%), окно реакции, перезарядка и клавиша настраиваются",
+       "Авто-парирование — парирование в заданном конусе (°), перезарядка и клавиша настраиваются",
+       "Rail Trigger — выстрел из рельсотрона при заданном заряде (%) и цели в FOV, своя клавиша",
+       "Sleep Dart Helper — помощь с усыпляющим дротиком: клавиша, FOV и перезарядка",
+       "Hook Aim Helper — наводка крюка Roadhog: клавиша, FOV, макс. дистанция и скорость снаряда",
+       "Blade Helper — рывки во время Dragonblade: клавиша рывка, дальность и перезарядка"
+      ],
+      "en": [
+       "Auto-Ult — the ult fires by itself when enough enemies are in the ult FOV and within range, key and cooldown are adjustable",
+       "Auto-Evade — evades on an HP drop threshold (%), window, cooldown and key are adjustable",
+       "Auto-Parry — parries within a set cone (deg), cooldown and key are adjustable",
+       "Rail Trigger — fires the railgun at a set charge (%) with a target in FOV, own bind",
+       "Sleep Dart Helper — help with the sleep dart: key, FOV and cooldown",
+       "Hook Aim Helper — aims Roadhog's hook: key, FOV, max distance and projectile speed",
+       "Blade Helper — dashes during Dragonblade: dash key, range and cooldown"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Комбо героев",
+      "en": "Hero combos"
+     },
+     "items": {
+      "ru": [
+       "Комбо — готовые связки для героев, настраиваются FOV (°) с показом круга, авто-слежение, плавность слежения и клавиша комбо",
+       "Genji Nano-Blade",
+       "Ana Nano-Sleep",
+       "Roadhog Hook",
+       "Tracer Pulse Bomb",
+       "Reinhardt Earthshatter",
+       "Lucio Boop + Amp",
+       "Doomfist Punch",
+       "Sigma Rock Combo",
+       "Zarya Graviton Surge",
+       "Cassidy Fan Roll",
+       "Baptiste Immortality Burst",
+       "Echo Focus Combo"
+      ],
+      "en": [
+       "Combos — ready-made hero combos, with FOV (deg) and its circle, auto track, track smooth and a combo hotkey",
+       "Genji Nano-Blade",
+       "Ana Nano-Sleep",
+       "Roadhog Hook",
+       "Tracer Pulse Bomb",
+       "Reinhardt Earthshatter",
+       "Lucio Boop + Amp",
+       "Doomfist Punch",
+       "Sigma Rock Combo",
+       "Zarya Grav Surge",
+       "Cassidy Fan Roll",
+       "Baptiste Immo Burst",
+       "Echo Focus Combo"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее",
+      "en": "Misc"
+     },
+     "items": {
+      "ru": [
+       "Аптечки — показ аптечек и расстояния до них, с пределом дистанции",
+       "Оповещение об ульте — уведомление, когда противник использует ультимейт",
+       "Калибровка прицела — настройка прицела, можно перекалибровать заново"
+      ],
+      "en": [
+       "Health Packs — shows health packs and the distance to them, with a max distance",
+       "Ult Cast Alert — a notice when an enemy uses their ultimate",
+       "Aim Calibration — aim setup, can be recalibrated"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -9483,14 +22893,425 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "любая"
+     ],
+     [
+      "Клиент игры",
+      "Steam (лаунчер: Steam, Epic Games)"
+     ],
+     [
+      "Режим окна",
+      "без рамки, оконный"
+     ],
+     [
+      "Спуфер",
+      "не входит"
+     ],
+     [
+      "Флешка",
+      "не нужна"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "any"
+     ],
+     [
+      "Game client",
+      "Steam (launcher: Steam, Epic Games)"
+     ],
+     [
+      "Window mode",
+      "borderless, windowed"
+     ],
+     [
+      "Spoofer",
+      "not included"
+     ],
+     [
+      "USB drive",
+      "not needed"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Включение — клавиша, режим: всегда или при удержании",
+       "Настройки по типу оружия — общие или отдельно для AR, DMR, SR, SMG, LMG, SG, пистолетов и Panzerfaust",
+       "Тип аимбота — Memory или Silent",
+       "Выбор кости — выбранная кость (голова, шея, грудь, таз...), ближайшая кость или видимая часть модели",
+       "Упреждение — с крестиком упреждения, цвет настраивается",
+       "Аим по колёсам — наводка на колёса транспорта",
+       "В прицеле",
+       "Удержание цели — аим не переключается с захваченной цели",
+       "Контроль отдачи — гасит отдачу оружия",
+       "Компенсация покачивания — гасит покачивание прицела",
+       "Shift в голову — наводка в голову при зажатом Shift",
+       "Адаптивный FOV",
+       "Отрисовка FOV — граница и фон зоны захвата",
+       "Плавность — насколько мягко прицел доводится до цели",
+       "Размер FOV — радиус, в котором аим ищет цель",
+       "Проверка видимости — аим только по видимым целям",
+       "Максимальная дистанция — дальше неё аим не работает"
+      ],
+      "en": [
+       "Enable — key bind, activation always or on hold",
+       "Settings for each weapon type — global or separate for AR, DMR, SR, SMG, LMG, SG, pistols and Panzerfaust",
+       "Aimbot type — Memory or Silent",
+       "Bone selection method — selected bone (head, neck, chest, pelvis...), closest bone or visible mesh",
+       "Prediction — with a prediction cross, adjustable colour",
+       "Aim at wheels — targets vehicle wheels",
+       "In scope",
+       "Lock target — the aimbot stays on the locked target",
+       "Recoil control system — compensates weapon recoil",
+       "Sway compensation system — compensates crosshair sway",
+       "Shift to head — aims at the head while Shift is held",
+       "Adaptive FOV",
+       "Draw FOV — border and background of the aim zone",
+       "Smoothness — how softly the crosshair moves onto the target",
+       "FOV size — the radius in which the aimbot looks for a target",
+       "Visibility check — aims only at visible targets",
+       "Max distance — no aiming beyond it"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Скинченджер",
+      "en": "Skinchanger"
+     },
+     "items": {
+      "ru": [
+       "Скины оружия — любой скин на любое оружие",
+       "Сбросить всё — вернуть стандартные скины"
+      ],
+      "en": [
+       "Weapon skins — any skin on any weapon",
+       "Reset all — back to the default skins"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее",
+      "en": "Misc"
+     },
+     "items": {
+      "ru": [
+       "Количество наблюдателей — сколько человек смотрит за вами",
+       "Скорострельность — быстрая стрельба (рискованная функция)",
+       "Траектория Panzerfaust — полёт снаряда гранатомёта"
+      ],
+      "en": [
+       "Spectators count — how many people are watching you",
+       "Rapid fire — faster shooting (risky)",
+       "Panzerfaust trajectory — the rocket's flight path"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP игроков",
+      "en": "Players ESP"
+     },
+     "items": {
+      "ru": [
+       "Стиль ESP — подписи с фоном или без фона",
+       "Бокс 2D — рамка вокруг игрока: коробка или по углам",
+       "Фон бокса — статический или градиентный",
+       "Скелет — линии костей модели; круг у головы, затухание с дистанцией, толщина",
+       "Линия взгляда — куда смотрит игрок; цвет начала и конца линии",
+       "Линии к игрокам — цвет и позиция",
+       "Текущее оружие — с количеством патронов и состоянием перезарядки",
+       "Имена — ник игрока",
+       "Уровень",
+       "Количество наблюдателей — сколько человек смотрит за игроком",
+       "Количество убийств — сколько убийств у игрока",
+       "Номер команды — к какой команде относится игрок",
+       "Дистанция — расстояние до игрока",
+       "Показать экипировку — снаряжение игрока",
+       "Показать ботов — ESP и для ботов",
+       "Показать нокнутых — ESP и для нокнутых игроков",
+       "Показать тиммейтов — ESP и для своей команды",
+       "Разделить команды цветами — каждая команда своим цветом",
+       "Проверка видимости",
+       "Максимальная дистанция — дальше неё игроки не показываются"
+      ],
+      "en": [
+       "ESP style — labels with or without background",
+       "Bounding box — a 2D frame round the player: box or corners",
+       "Fill box — static or gradient",
+       "Skeleton — the model's bone lines; head circle, fade with distance, thickness",
+       "View line — where the player is looking; start and end colour",
+       "Line to enemy — colour and position",
+       "Current weapon — with ammo count and reload state",
+       "Name — the player's nickname",
+       "Level",
+       "Spectators — how many people are watching the player",
+       "Kills — how many kills the player has",
+       "Team ID — which team the player is in",
+       "Distance — how far away the player is",
+       "Show equip — the player's gear",
+       "Show bot — ESP for bots too",
+       "Show knocked — ESP for knocked players too",
+       "Show teammates — ESP for your own team too",
+       "Team colors — each team in its own colour",
+       "Visibility check",
+       "Max distance — players beyond it are not shown"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP мира",
+      "en": "World ESP"
+     },
+     "items": {
+      "ru": [
+       "Воздушный груз — аирдропы",
+       "Трупы игроков — ящики с лутом убитых",
+       "Предметы внутри — содержимое показывается всегда или при наведении",
+       "Полные названия предметов — без сокращений",
+       "Максимальная дистанция — дальше неё дропы не показываются"
+      ],
+      "en": [
+       "Airdrop — supply drops",
+       "Deathdrop — dead players' loot boxes",
+       "Show items inside — contents shown always or on hover",
+       "Full item names — names without abbreviations",
+       "Max distance — drops beyond it are not shown"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP транспорта",
+      "en": "Vehicles ESP"
+     },
+     "items": {
+      "ru": [
+       "Транспорт — наземный, водный и воздушный",
+       "Здоровье — состояние транспорта",
+       "Топливо — сколько топлива осталось",
+       "Дистанция — расстояние до транспорта",
+       "Максимальная дистанция — дальше неё транспорт не показывается"
+      ],
+      "en": [
+       "Vehicles — ground, water and air",
+       "Health — the vehicle's condition",
+       "Fuel — how much fuel is left",
+       "Distance — how far away the vehicle is",
+       "Max distance — vehicles beyond it are not shown"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Гранаты",
+      "en": "Grenades"
+     },
+     "items": {
+      "ru": [
+       "Имена — что за граната",
+       "Дистанция — расстояние до гранаты",
+       "Время до взрыва — таймер брошенной гранаты",
+       "Настройки цветов",
+       "Максимальная дистанция — дальше неё гранаты не показываются"
+      ],
+      "en": [
+       "Name — which grenade it is",
+       "Distance — how far away the grenade is",
+       "Time until explosion — the thrown grenade's timer",
+       "Colors settings",
+       "Max distance — grenades beyond it are not shown"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Фильтр предметов",
+      "en": "Items filter"
+     },
+     "items": {
+      "ru": [
+       "Поиск предметов — поиск по таблице для более удобного выбора предметов",
+       "Цвет для каждого предмета — свой цвет любому предмету в игре",
+       "Только выбранные предметы — показывать лишь отмеченные"
+      ],
+      "en": [
+       "Item search — search the item table to find items more easily",
+       "Per-item colour — set up a colour for each item in the game",
+       "Selected items only — show only the items you pick"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Умный лут",
+      "en": "Smart loot"
+     },
+     "items": {
+      "ru": [
+       "Умное отображение оружия (бета)",
+       "Умное отображение экипировки",
+       "Умное отображение приспособлений",
+       "Рейтинг оружия — какой рейтинг оружия показывать",
+       "Количество гранат — сколько нужно в инвентаре (Frag, Smoke, Molotov, Flash); когда набрано, ESP их больше не показывает",
+       "Количество медицины — сколько нужно в инвентаре (First aid kit, Med kit, Painkiller, Adrenaline, Energy drink, Bandage); когда набрано, ESP их больше не показывает",
+       "Количество патронов — сколько нужно в инвентаре (5.56mm, 7.62mm, 9mm, 12 Gauge, .45 ACP, Bolt); когда набрано, ESP их больше не показывает"
+      ],
+      "en": [
+       "Smart weapon (beta)",
+       "Smart equipment",
+       "Smart attachment",
+       "Weapon rating selector — sets which weapon ratings are shown",
+       "Grenades count — how many you want in the inventory (Frag, Smoke, Molotov, Flash); once reached, ESP stops showing them",
+       "Medicine count — how many you want in the inventory (First aid kit, Med kit, Painkiller, Adrenaline, Energy drink, Bandage); once reached, ESP stops showing them",
+       "Ammo count — how much you want in the inventory (5.56mm, 7.62mm, 9mm, 12 Gauge, .45 ACP, Bolt); once reached, ESP stops showing it"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Радар",
+      "en": "Radar"
+     },
+     "items": {
+      "ru": [
+       "Большая карта — радар на большой карте",
+       "Мини-карта — радар на мини-карте",
+       "Зона Panzerfaust",
+       "Зона миномёта",
+       "Размер текста — подписей на радаре",
+       "Объекты — транспорт, предметы, аирдропы и трупы",
+       "Игроки — размер маркера, цвета и номера команд, ники"
+      ],
+      "en": [
+       "Big map — radar on the big map",
+       "Mini map — radar on the minimap",
+       "Panzerfaust zone",
+       "Mortar zone",
+       "Text size — of the radar labels",
+       "Objects — vehicles, items, airdrops and death drops",
+       "Players — marker size, team colours, team numbers, player names"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "За экраном",
+      "en": "Off-screen"
+     },
+     "items": {
+      "ru": [
+       "Включение — метки игроков, которые за пределами экрана",
+       "Скрывать, если на экране — метка пропадает, когда игрок в поле зрения",
+       "Проверка видимости",
+       "Информация — номер команды и ник",
+       "Радиус и размер — где и насколько крупно рисуются метки"
+      ],
+      "en": [
+       "Enable — markers for players outside the screen",
+       "Hide if on screen — the marker disappears once the player is in view",
+       "Visibility check",
+       "Information — team ID and nickname",
+       "Range and size — where and how large the markers are drawn"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Боевой режим",
+      "en": "Battle mode"
+     },
+     "items": {
+      "ru": [
+       "Клавиша — включает боевой режим, который скрывает выбранные метки",
+       "Что скрывать — игроков, предметы, трупы, воздушные дропы, транспорт, гранаты"
+      ],
+      "en": [
+       "Keybind — turns on battle mode, which hides the chosen markers",
+       "What to hide — players, items, death drops, airdrops, vehicles, projectiles"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Настройки",
+      "en": "Settings"
+     },
+     "items": {
+      "ru": [
+       "Клавиша меню — открывает меню",
+       "Клавиша выгрузки — выгружает чит из игры",
+       "Размер UI — масштаб меню",
+       "Лимит FPS — ограничение кадров отрисовки",
+       "Тема — тёмная или светлая",
+       "Вотермарка — надпись чита на экране",
+       "Язык — EN, RU или CN"
+      ],
+      "en": [
+       "Menu keybind — opens the menu",
+       "Unload keybind — unloads the cheat from the game",
+       "DPI scale — the size of the menu",
+       "FPS limit — caps the drawing frame rate",
+       "Theme — Murky or Sunny",
+       "Watermark — the cheat's label on screen",
+       "Language — EN, RU or CN"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Конфиги",
+      "en": "Configs"
+     },
+     "items": {
+      "ru": [
+       "Создать конфиг — сохранить текущие настройки как новый конфиг",
+       "Загрузить конфиг — применить сохранённые настройки",
+       "Переименовать конфиг",
+       "Удалить конфиг"
+      ],
+      "en": [
+       "Create config — save the current settings as a new config",
+       "Load config — apply saved settings",
+       "Rename config",
+       "Delete config"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -9610,14 +23431,313 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "любая"
+     ],
+     [
+      "Клиент игры",
+      "Steam (лаунчер: Steam, Epic Games)"
+     ],
+     [
+      "Режим окна",
+      "без рамки, оконный"
+     ],
+     [
+      "Спуфер",
+      "не входит"
+     ],
+     [
+      "Флешка",
+      "не нужна"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "any"
+     ],
+     [
+      "Game client",
+      "Steam (launcher: Steam, Epic Games)"
+     ],
+     [
+      "Window mode",
+      "borderless, windowed"
+     ],
+     [
+      "Spoofer",
+      "not included"
+     ],
+     [
+      "USB drive",
+      "not needed"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "ESP игроков",
+      "en": "Players ESP"
+     },
+     "items": {
+      "ru": [
+       "Стиль ESP — подписи с фоном или без фона",
+       "Бокс 2D — рамка вокруг игрока: коробка или по углам",
+       "Фон бокса — статический или градиентный",
+       "Скелет — линии костей модели; круг у головы, затухание с дистанцией, толщина",
+       "Линия взгляда — куда смотрит игрок; цвет начала и конца линии",
+       "Линии к игрокам — цвет и позиция",
+       "Полоска здоровья — статическая, по уровню здоровья или градиент",
+       "Текущее оружие — с количеством патронов и состоянием перезарядки",
+       "Имена — ник игрока",
+       "Уровень",
+       "Количество наблюдателей — сколько человек смотрит за игроком",
+       "Количество убийств — сколько убийств у игрока",
+       "Номер команды — к какой команде относится игрок",
+       "Дистанция — расстояние до игрока",
+       "Показать экипировку — оружие, броня и состояние брони",
+       "Показать ботов — ESP и для ботов",
+       "Показать нокнутых — ESP и для нокнутых игроков",
+       "Показать тиммейтов — ESP и для своей команды",
+       "Разделить команды цветами — каждая команда своим цветом",
+       "Проверка видимости",
+       "Максимальная дистанция — дальше неё игроки не показываются"
+      ],
+      "en": [
+       "ESP style — labels with or without background",
+       "Bounding box — a 2D frame round the player: box or corners",
+       "Fill box — static or gradient",
+       "Skeleton — the model's bone lines; head circle, fade with distance, thickness",
+       "View line — where the player is looking; start and end colour",
+       "Line to enemy — colour and position",
+       "Health bar — static, health-based or gradient",
+       "Current weapon — with ammo count and reload state",
+       "Name — the player's nickname",
+       "Level",
+       "Spectators — how many people are watching the player",
+       "Kills — how many kills the player has",
+       "Team ID — which team the player is in",
+       "Distance — how far away the player is",
+       "Show equip — weapons, armour and armour condition",
+       "Show bot — ESP for bots too",
+       "Show knocked — ESP for knocked players too",
+       "Show teammates — ESP for your own team too",
+       "Team colors — each team in its own colour",
+       "Visibility check",
+       "Max distance — players beyond it are not shown"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP мира",
+      "en": "World ESP"
+     },
+     "items": {
+      "ru": [
+       "Воздушный груз — аирдропы",
+       "Трупы игроков — ящики с лутом убитых",
+       "Предметы внутри — содержимое показывается всегда или при наведении",
+       "Максимальная дистанция — дальше неё дропы не показываются"
+      ],
+      "en": [
+       "Airdrop — supply drops",
+       "Deathdrop — dead players' loot boxes",
+       "Show items inside — contents shown always or on hover",
+       "Max distance — drops beyond it are not shown"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP транспорта",
+      "en": "Vehicles ESP"
+     },
+     "items": {
+      "ru": [
+       "Транспорт — наземный, водный и воздушный",
+       "Здоровье — состояние транспорта",
+       "Топливо — сколько топлива осталось",
+       "Дистанция — расстояние до транспорта",
+       "Максимальная дистанция — дальше неё транспорт не показывается"
+      ],
+      "en": [
+       "Vehicles — ground, water and air",
+       "Health — the vehicle's condition",
+       "Fuel — how much fuel is left",
+       "Distance — how far away the vehicle is",
+       "Max distance — vehicles beyond it are not shown"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Гранаты",
+      "en": "Grenades"
+     },
+     "items": {
+      "ru": [
+       "Имена — что за граната",
+       "Дистанция — расстояние до гранаты",
+       "Время до взрыва — таймер брошенной гранаты",
+       "Настройки цветов",
+       "Максимальная дистанция — дальше неё гранаты не показываются"
+      ],
+      "en": [
+       "Name — which grenade it is",
+       "Distance — how far away the grenade is",
+       "Time until explosion — the thrown grenade's timer",
+       "Colors settings",
+       "Max distance — grenades beyond it are not shown"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Фильтр предметов",
+      "en": "Items filter"
+     },
+     "items": {
+      "ru": [
+       "Поиск предметов — поиск по таблице для более удобного выбора предметов",
+       "Цвет для каждого предмета — свой цвет любому предмету в игре",
+       "Только выбранные предметы — показывать лишь отмеченные"
+      ],
+      "en": [
+       "Item search — search the item table to find items more easily",
+       "Per-item colour — set up a colour for each item in the game",
+       "Selected items only — show only the items you pick"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Умный лут",
+      "en": "Smart loot"
+     },
+     "items": {
+      "ru": [
+       "Умное отображение оружия (бета)",
+       "Умное отображение экипировки",
+       "Умное отображение приспособлений",
+       "Рейтинг оружия — какой рейтинг оружия показывать",
+       "Количество гранат — сколько нужно в инвентаре (Frag, Smoke, Molotov, Flash); когда набрано, ESP их больше не показывает",
+       "Количество медицины — сколько нужно в инвентаре (First aid kit, Med kit, Painkiller, Adrenaline, Energy drink, Bandage); когда набрано, ESP их больше не показывает",
+       "Количество патронов — сколько нужно в инвентаре (5.56mm, 7.62mm, 9mm, 12 Gauge, .45 ACP, Bolt); когда набрано, ESP их больше не показывает"
+      ],
+      "en": [
+       "Smart weapon (beta)",
+       "Smart equipment",
+       "Smart attachment",
+       "Weapon rating selector — sets which weapon ratings are shown",
+       "Grenades count — how many you want in the inventory (Frag, Smoke, Molotov, Flash); once reached, ESP stops showing them",
+       "Medicine count — how many you want in the inventory (First aid kit, Med kit, Painkiller, Adrenaline, Energy drink, Bandage); once reached, ESP stops showing them",
+       "Ammo count — how much you want in the inventory (5.56mm, 7.62mm, 9mm, 12 Gauge, .45 ACP, Bolt); once reached, ESP stops showing it"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Эксплойты",
+      "en": "Exploits"
+     },
+     "items": {
+      "ru": [
+       "Количество наблюдателей — сколько человек смотрит за вами",
+       "No Recoil — отключение отдачи"
+      ],
+      "en": [
+       "Spectators count — how many people are watching you",
+       "No recoil — removes recoil"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Боевой режим",
+      "en": "Battle mode"
+     },
+     "items": {
+      "ru": [
+       "Клавиша активации — включает боевой режим, который скрывает выбранные метки",
+       "Что скрывать — игроков, предметы, трупы, воздушные дропы, транспорт, гранаты"
+      ],
+      "en": [
+       "Keybind — turns on battle mode, which hides the chosen markers",
+       "What to hide — players, items, death drops, airdrops, vehicles, projectiles"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Настройки",
+      "en": "Settings"
+     },
+     "items": {
+      "ru": [
+       "Клавиша меню — открывает меню",
+       "Клавиша выгрузки — выгружает чит из игры",
+       "Размер UI — масштаб меню",
+       "Лимит FPS — ограничение кадров отрисовки",
+       "Тема — тёмная или светлая",
+       "Вотермарка — надпись чита на экране",
+       "Язык — EN, RU или CN"
+      ],
+      "en": [
+       "Menu keybind — opens the menu",
+       "Unload keybind — unloads the cheat from the game",
+       "DPI scale — the size of the menu",
+       "FPS limit — caps the drawing frame rate",
+       "Theme — dark or light",
+       "Watermark — the cheat's label on screen",
+       "Language — EN, RU or CN"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Конфиги",
+      "en": "Configs"
+     },
+     "items": {
+      "ru": [
+       "Создать конфиг — сохранить текущие настройки как новый конфиг",
+       "Загрузить конфиг — применить сохранённые настройки",
+       "Переименовать конфиг",
+       "Удалить конфиг"
+      ],
+      "en": [
+       "Create config — save the current settings as a new config",
+       "Load config — apply saved settings",
+       "Rename config",
+       "Delete config"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -9673,14 +23793,253 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11 (кроме 26H1 и 26H2)"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Клиент игры",
+      "Steam"
+     ],
+     [
+      "Режим окна",
+      "любой"
+     ],
+     [
+      "Спуфер",
+      "не входит"
+     ],
+     [
+      "Флешка",
+      "не нужна"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11 (except 26H1 and 26H2)"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "Game client",
+      "Steam"
+     ],
+     [
+      "Window mode",
+      "any"
+     ],
+     [
+      "Spoofer",
+      "not included"
+     ],
+     [
+      "USB drive",
+      "not needed"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Игроки",
+      "en": "Players"
+     },
+     "items": {
+      "ru": [
+       "Позиция — игрок на карте в реальном времени",
+       "Цвет команды — команды различаются цветом",
+       "Ник и дистанция — рядом с меткой игрока",
+       "Полоса здоровья (HP) — рядом с меткой игрока",
+       "Оружие в руках — текстом и иконкой",
+       "Уровень экипировки — шлем, бронежилет и рюкзак 1, 2 или 3 уровня (значки H2, V2, B2 под ником)",
+       "Линия взгляда — направление прицела; длина задаётся отдельно для себя и для других",
+       "Значки высоты — ▲ выше / ▼ ниже вас, порог в метрах настраивается"
+      ],
+      "en": [
+       "Position — the player on the map in real time",
+       "Team colour — teams are told apart by colour",
+       "Nickname and distance — next to the player marker",
+       "Health bar (HP) — next to the player marker",
+       "Weapon in hand — as text and an icon",
+       "Gear level — helmet, vest and backpack of level 1, 2 or 3 (H2, V2, B2 badges under the nickname)",
+       "Line of sight — where the player is aiming; length is set separately for yourself and for others",
+       "Height badges — ▲ above / ▼ below you, threshold in metres is adjustable"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Транспорт",
+      "en": "Vehicles"
+     },
+     "items": {
+      "ru": [
+       "Позиция машины — транспорт отмечен на карте",
+       "Прочность — состояние машины в %",
+       "Запас топлива — в %"
+      ],
+      "en": [
+       "Vehicle position — vehicles are marked on the map",
+       "Durability — vehicle condition in %",
+       "Fuel — remaining fuel in %"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Лут",
+      "en": "Loot"
+     },
+     "items": {
+      "ru": [
+       "Иконки и точки — вблизи предметы показываются иконками, при отдалении — точками",
+       "Стопки — до 4 иконок и счётчик остальных",
+       "Фильтр лута — по предметам и категориям, поиск, кнопки «Все» / «Ни одного»",
+       "Оружие и броня — оружие (от AKM, M416 и Beryl M762 до Kar98k, AWM и Lynx AMR), шлемы и бронежилеты 1–3 уровня, рюкзаки",
+       "Расходники — лечение, бусты, гранаты",
+       "Ключи от секретных комнат — Vikendi, Taego и Deston",
+       "Особые предметы — гилли, Self AED, складной щит, миномёт, панцерфауст, дрон"
+      ],
+      "en": [
+       "Icons and dots — items show as icons up close and as dots when zoomed out",
+       "Stacks — up to 4 icons plus a counter for the rest",
+       "Loot filter — by item and category, search, \"All\" / \"None\" buttons",
+       "Weapons and armour — weapons (from AKM, M416 and Beryl M762 to Kar98k, AWM and Lynx AMR), level 1–3 helmets and vests, backpacks",
+       "Consumables — healing, boosts, grenades",
+       "Secret room keys — Vikendi, Taego and Deston",
+       "Special items — ghillie, Self AED, folding shield, mortar, Panzerfaust, drone"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Контейнеры, ящики и аирдропы",
+      "en": "Containers, crates and airdrops"
+     },
+     "items": {
+      "ru": [
+       "Позиция на карте — контейнеры, ящики и аирдропы отмечены на карте",
+       "Список содержимого — что лежит внутри",
+       "Ящики с погибших игроков — список предметов в ящике"
+      ],
+      "en": [
+       "Position on the map — containers, crates and airdrops are marked on the map",
+       "Contents list — what is inside",
+       "Death crates — the list of items in a dead player's crate"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Слои",
+      "en": "Layers"
+     },
+     "items": {
+      "ru": [
+       "Игроки, машины, лут, контейнеры — включаются отдельно",
+       "Зоны — отдельный слой на карте",
+       "Линии взгляда — отдельный слой на карте"
+      ],
+      "en": [
+       "Players, vehicles, loot, containers — toggled separately",
+       "Zones — a separate map layer",
+       "Lines of sight — a separate map layer"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Метки игроков",
+      "en": "Player labels"
+     },
+     "items": {
+      "ru": [
+       "Ник — включается во вкладке «Метки»",
+       "Дистанция — включается во вкладке «Метки»",
+       "Оружие и иконки оружия — включаются во вкладке «Метки»",
+       "HP-полоса — включается во вкладке «Метки»",
+       "Значки высоты ▲/▼ — включаются во вкладке «Метки»"
+      ],
+      "en": [
+       "Nickname — toggled in the Labels tab",
+       "Distance — toggled in the Labels tab",
+       "Weapon and weapon icons — toggled in the Labels tab",
+       "HP bar — toggled in the Labels tab",
+       "Height badges ▲/▼ — toggled in the Labels tab"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Размеры",
+      "en": "Sizes"
+     },
+     "items": {
+      "ru": [
+       "Точка игрока и маркер машины — размер настраивается",
+       "Иконка лута и точка лута при отдалении — размер настраивается",
+       "Длина линий взгляда — своей и других игроков",
+       "Порог высоты — для значков ▲/▼, в метрах"
+      ],
+      "en": [
+       "Player dot and vehicle marker — adjustable size",
+       "Loot icon and zoomed-out loot dot — adjustable size",
+       "Line of sight length — your own and other players'",
+       "Height threshold — for the ▲/▼ badges, in metres"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Интерфейс",
+      "en": "Interface"
+     },
+     "items": {
+      "ru": [
+       "Вид союзника — радар переключается на вид любого игрока своей команды",
+       "Слежение — карта двигается за выбранным игроком",
+       "Полноэкранный режим — радар на весь экран",
+       "Выбор карты — Erangel, Miramar, Taego, Deston, Vikendi, Rondo, Sanhok и другие",
+       "Сброс настроек — кнопка «Сбросить» возвращает стандартные настройки"
+      ],
+      "en": [
+       "Teammate view — switch the radar to the view of any player in your team",
+       "Follow — the map moves with the selected player",
+       "Fullscreen mode — the radar fills the whole screen",
+       "Map selection — Erangel, Miramar, Taego, Deston, Vikendi, Rondo, Sanhok and others",
+       "Reset settings — the Reset button restores the default settings"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Устройства",
+      "en": "Devices"
+     },
+     "items": {
+      "ru": [
+       "Радар в браузере — на ПК, втором мониторе или телефоне",
+       "Чистое окно игры — поверх окна PUBG ничего не рисуется"
+      ],
+      "en": [
+       "Radar in a browser — on the PC, a second monitor or a phone",
+       "Clean game window — nothing is drawn over the PUBG window"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -9784,14 +24143,193 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "любая"
+     ],
+     [
+      "Клиент игры",
+      "Steam (лаунчер: Steam, Epic Games)"
+     ],
+     [
+      "Режим окна",
+      "полноэкранный, без рамки, оконный"
+     ],
+     [
+      "Спуфер",
+      "не входит"
+     ],
+     [
+      "Флешка",
+      "не нужна"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "any"
+     ],
+     [
+      "Game client",
+      "Steam (launcher: Steam, Epic Games)"
+     ],
+     [
+      "Window mode",
+      "fullscreen, borderless, windowed"
+     ],
+     [
+      "Spoofer",
+      "not included"
+     ],
+     [
+      "USB drive",
+      "not needed"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Игроки",
+      "en": "Players"
+     },
+     "items": {
+      "ru": [
+       "Показать команду — все члены команды или только определённые",
+       "Номер команды — у каждого игрока на карте",
+       "Цвета по командам — каждая команда своим цветом",
+       "Ники — имена игроков",
+       "Дистанция — расстояние до игрока",
+       "Наименование оружия — что у игрока в руках",
+       "Патроны и перезарядка — количество патронов и статус перезарядки",
+       "Линия стрельбы",
+       "Таблица игроков — номер команды, ник, статистика (уровень, убийства, наблюдатели), оружие, патроны, дистанция, снаряжение (оружие, броня)"
+      ],
+      "en": [
+       "Show team — all team members or only selected ones",
+       "Team number — shown for each player on the map",
+       "Team color — each team in its own colour",
+       "Nickname — the players' names",
+       "Distance — how far away the player is",
+       "Weapon name — what the player is holding",
+       "Ammo count and reloading — ammo left and reload status",
+       "Show shooting line",
+       "Players table — team number, name, stats (level, kills, spectators), weapon, ammo, distance, gear (weapons, armour)"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Транспорт",
+      "en": "Vehicles"
+     },
+     "items": {
+      "ru": [
+       "Показать транспорт — машины и другая техника на карте",
+       "Показать здоровье — состояние транспорта",
+       "Показать топливо — сколько топлива осталось",
+       "Стиль — иконки, иконки с названиями или только названия; размер иконок настраивается"
+      ],
+      "en": [
+       "Show vehicles — cars and other vehicles on the map",
+       "Show health — the vehicle's condition",
+       "Show fuel — how much fuel is left",
+       "Style — icons, icons with names or names only; adjustable icon size"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Предметы",
+      "en": "Items"
+     },
+     "items": {
+      "ru": [
+       "Стиль — иконки, иконки с названиями или только названия; размер иконок настраивается",
+       "Расширенный фильтр предметов — выбор, какие предметы показывать",
+       "Предметы рядом — список ближайших предметов с названием и дистанцией; можно показать предмет на карте или проложить к нему маршрут"
+      ],
+      "en": [
+       "Style — icons, icons with names or names only; adjustable icon size",
+       "Advanced items filter — choose which items are shown",
+       "Nearby items — a list of the closest items with name and distance; show an item on the map or build a route to it"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Другое",
+      "en": "Other"
+     },
+     "items": {
+      "ru": [
+       "Показать дропы — трупы и воздушный груз",
+       "Содержимое дропов — что внутри, прямо на карте"
+      ],
+      "en": [
+       "Show drops — death boxes and airdrops",
+       "Drop contents — what is inside, right on the map"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее",
+      "en": "Misc"
+     },
+     "items": {
+      "ru": [
+       "No Recoil — отключает отдачу, включается на F6",
+       "Локальная линия взгляда — куда смотрите вы",
+       "Траектория Mortar — полёт снаряда миномёта и точка его падения"
+      ],
+      "en": [
+       "No recoil — removes recoil, toggled with F6",
+       "Local aiming line — where you are looking",
+       "Mortar trajectory — the Mortar shell's flight path and impact point"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Настройки",
+      "en": "Settings"
+     },
+     "items": {
+      "ru": [
+       "Авто-увеличение и отдаление — карта сама приближается и отдаляется",
+       "Следовать за локальным игроком — карта следует за вашим игроком",
+       "Следовать за членом команды — карта следует за выбранным тиммейтом"
+      ],
+      "en": [
+       "Auto-scaling — the map zooms in and out by itself",
+       "Follow local player — the map follows your player",
+       "Follow a team member — the map follows the chosen teammate"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -9887,14 +24425,209 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11 (1909–26H2)"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "ОЗУ",
+      "от 16 ГБ"
+     ],
+     [
+      "Режим окна",
+      "любой, кроме полноэкранного"
+     ],
+     [
+      "Виртуализация",
+      "SVM/VT-x включена в BIOS"
+     ],
+     [
+      "Hyper-V",
+      "выключен на AMD, включён на Intel"
+     ],
+     [
+      "BIOS и диск",
+      "на Intel — UEFI и GPT"
+     ],
+     [
+      "Secure Boot",
+      "выключен"
+     ],
+     [
+      "Примечание",
+      "на ноутбуках отключить встроенную видеокарту в BIOS"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11 (1909–26H2)"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "RAM",
+      "16 GB or more"
+     ],
+     [
+      "Window mode",
+      "any except fullscreen"
+     ],
+     [
+      "Virtualization",
+      "SVM/VT-x enabled in BIOS"
+     ],
+     [
+      "Hyper-V",
+      "off on AMD, on on Intel"
+     ],
+     [
+      "BIOS and disk",
+      "on Intel: UEFI and GPT"
+     ],
+     [
+      "Secure Boot",
+      "off"
+     ],
+     [
+      "Note",
+      "on laptops, disable the integrated GPU in BIOS"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Тип аима — статичный или по кривой траектории",
+       "Клавиши аима — две клавиши наведения",
+       "FOV — радиус, в котором аим ищет цель",
+       "Плавность — насколько мягко прицел доводится до цели",
+       "Отрисовка FOV — круг зоны аима на экране (цвет)",
+       "Кость — голова, шея, таз или живот",
+       "Принудительная кость — голова, шея, таз или живот по отдельной клавише",
+       "Только видимые — аим только по видимым целям",
+       "Фиксация цели — аим не переключается с выбранной цели",
+       "Фиксация на сбитых — аим продолжает держать сбитых с ног",
+       "RCS — компенсация отдачи",
+       "Предикт — упреждение по движущейся цели"
+      ],
+      "en": [
+       "AimBot type — static or curved",
+       "Aim keys — aim key 1 and aim key 2",
+       "FOV — the radius in which the aimbot looks for a target",
+       "Smooth — how softly the crosshair moves onto the target",
+       "Draw FOV — draws the aimbot circle on screen (colour)",
+       "Bone — head, neck, pelvis or stomach",
+       "Force bone — head, neck, pelvis or stomach while the force key is held",
+       "Only visible — aims only at visible targets",
+       "Lock target — stays on the chosen target",
+       "Lock knocked — keeps aiming at knocked-down players",
+       "RCS — recoil control",
+       "Prediction — aims ahead of a moving target"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP",
+      "en": "ESP"
+     },
+     "items": {
+      "ru": [
+       "Дальность отрисовки — дальность ESP (ползунок)",
+       "Бокс — рамка вокруг игрока (цвета для видимых и невидимых)",
+       "Скелет — линии костей модели (цвета для видимых и невидимых)",
+       "Дистанция — расстояние до игрока (цвет)",
+       "Ник — имя игрока (цвет)",
+       "Число зрителей — сколько человек наблюдает за игроком",
+       "Здоровье — уровень здоровья игрока",
+       "Сбитые — показ сбитых с ног игроков",
+       "Команда — номер команды игрока",
+       "Убийства — число убийств игрока",
+       "Зрители (ESP Spectator)",
+       "Показ PUBG Partner — метка игроков-партнёров PUBG",
+       "Показ ботов — отмечает ботов",
+       "Радар на миникарте — игроки на игровой миникарте"
+      ],
+      "en": [
+       "Draw distances — ESP range (slider)",
+       "ESP box — a frame around the player (visible and invisible colours)",
+       "ESP skeleton — the model's bone lines (visible and invisible colours)",
+       "ESP distance — distance to the player (colour)",
+       "ESP nick — the player's name (colour)",
+       "ESP spectator count — how many people are spectating the player",
+       "ESP health — the player's health",
+       "ESP knocked — shows knocked-down players",
+       "ESP team — the player's team number",
+       "ESP kills — the player's kill count",
+       "ESP spectator",
+       "Show PUBG partner — marks PUBG Partner players",
+       "Show bots — marks bots",
+       "MiniMap radar — players on the in-game minimap"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Мир и лут",
+      "en": "World and loot"
+     },
+     "items": {
+      "ru": [
+       "Аирдропы — ящики с самолёта (цвет)",
+       "Трупы — ящики убитых игроков (цвет)",
+       "Транспорт — машины и другая техника (цвет)",
+       "Категории лута — оружие, холодное оружие, обвесы, патроны, взрывчатка, броня, шлемы, рюкзаки, аптечки, бусты; у каждой свой цвет",
+       "Конфиги лута — сохранение и загрузка настроек только для предметов",
+       "Фильтр категорий — выбор оружия и другого лута для показа",
+       "Дистанция по категориям — отдельная дальность отрисовки для каждой категории"
+      ],
+      "en": [
+       "AirDrop — air drops (colour)",
+       "Corpse — dead players' crates (colour)",
+       "Vehicle — vehicles (colour)",
+       "Loot categories — weapons, melee weapons, attachments, ammo, bombs, armor, helmets, backpacks, heals, boosts; each with its own colour",
+       "Loot list configs — save and load configs for items only",
+       "Category filter — choose which weapons and other loot to show",
+       "Distance — separate rendering distance for each category"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Меню и конфиги",
+      "en": "Menu and configs"
+     },
+     "items": {
+      "ru": [
+       "Конфиги — сохранение, загрузка и удаление настроек",
+       "Показ FPS — счётчик кадров",
+       "Ограничение FPS — лимит кадров (ползунок)"
+      ],
+      "en": [
+       "Configs — save, load and delete settings",
+       "Show FPS — frame-rate counter",
+       "FPS locker — frame-rate limit (slider)"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -9998,14 +24731,213 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10 (все версии), Windows 11 (21H1–26H2)"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "NVIDIA, AMD, Intel UHD"
+     ],
+     [
+      "ОЗУ",
+      "от 8 ГБ (рекомендуется 16 ГБ)"
+     ],
+     [
+      "Клиент игры",
+      "Steam, Kakao"
+     ],
+     [
+      "BIOS и диск",
+      "настройка BIOS не нужна"
+     ],
+     [
+      "Secure Boot",
+      "выключать не нужно"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10 (all builds), Windows 11 (21H1–26H2)"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "NVIDIA, AMD, Intel UHD"
+     ],
+     [
+      "RAM",
+      "8 GB or more (16 GB recommended)"
+     ],
+     [
+      "Game client",
+      "Steam, Kakao"
+     ],
+     [
+      "BIOS and disk",
+      "no BIOS setup required"
+     ],
+     [
+      "Secure Boot",
+      "no need to turn off"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "ESP игроков",
+      "en": "Player ESP"
+     },
+     "items": {
+      "ru": [
+       "Скелет — линии костей модели, видно позу и поворот через стены",
+       "Круг на голове — отметка головы для быстрого прицеливания",
+       "Направление взгляда — короткий луч от головы, куда смотрит игрок",
+       "Стрелка за экраном — указывает на игрока вне поля зрения",
+       "Имя — ник игрока",
+       "Номер команды — к какой команде относится игрок",
+       "Нокаут — сбит ли игрок с ног",
+       "Дистанция — расстояние до игрока в метрах",
+       "Предмет в руках — что игрок сейчас держит",
+       "Список лута — всё, что лежит в инвентаре игрока",
+       "Макс. дистанция — дальше этого расстояния игроки не показываются"
+      ],
+      "en": [
+       "Skeleton — the model's bone lines, showing pose and facing through walls",
+       "Head circle — a head marker for quick targeting",
+       "View direction — a short ray from the head showing where the player looks",
+       "OOF arrow — points to a player outside your view",
+       "Name — the player's name",
+       "Team index — which team the player is on",
+       "Knocked — whether the player is downed",
+       "Distance — how far the player is, in meters",
+       "Held item — what the player is holding right now",
+       "Loot list — everything in the player's inventory",
+       "Max distance — players beyond this range are not shown"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP транспорта",
+      "en": "Vehicle ESP"
+     },
+     "items": {
+      "ru": [
+       "Транспорт — название и дистанция до машин",
+       "Скорость — с какой скоростью едет транспорт",
+       "Прочность — сколько здоровья осталось у транспорта",
+       "Топливо — сколько бензина осталось",
+       "Макс. дистанция — дальше этого расстояния транспорт не показывается"
+      ],
+      "en": [
+       "Vehicles — name and distance to vehicles",
+       "Velocity — how fast the vehicle is moving",
+       "Health — how much health the vehicle has left",
+       "Fuel — how much fuel is left",
+       "Max distance — vehicles beyond this range are not shown"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Предметы, лут и гранаты",
+      "en": "Items, loot and grenades"
+     },
+     "items": {
+      "ru": [
+       "Предметы — название и дистанция до лута на земле, с ограничением дальности",
+       "Ящики с убитых — название и дистанция до ящиков с лутом убитых, с ограничением дальности",
+       "Список лута — что лежит в ящике убитого",
+       "Гранаты — название и дистанция до брошенных гранат, с ограничением дальности",
+       "Таймер гранаты — отсчёт до взрыва"
+      ],
+      "en": [
+       "Items — name and distance to loot on the ground, with a range limit",
+       "Death drops — name and distance to death crates, with a range limit",
+       "Loot list — what is inside a death crate",
+       "Grenades — name and distance to thrown grenades, with a range limit",
+       "Grenade timer — countdown to the explosion"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Чамсы",
+      "en": "Chams"
+     },
+     "items": {
+      "ru": [
+       "Чамсы игроков — заливка моделей противников, выбор типа и цвета",
+       "Чамсы на себя — заливка своей модели, выбор типа и цвета",
+       "Чамсы оружия — заливка оружия, выбор типа и цвета"
+      ],
+      "en": [
+       "Player chams — enemy models filled with colour, type and colour of your choice",
+       "Self chams — your own model filled with colour, type and colour of your choice",
+       "Weapon chams — the weapon filled with colour, type and colour of your choice"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее",
+      "en": "Misc"
+     },
+     "items": {
+      "ru": [
+       "Смена FOV — обзор камеры шире стандартного предела",
+       "Число зрителей — сколько человек сейчас смотрят матч",
+       "Размер шрифта визуалов — размер подписей ESP: имён, дистанции",
+       "Прицел — своё перекрестие поверх игры",
+       "Список биндов — какие функции на каких клавишах",
+       "Режим боя — по клавише скрывает лишний ESP во время боя",
+       "Отключение — выключение функций по своей клавише"
+      ],
+      "en": [
+       "FOV changer — camera field of view beyond the default limit",
+       "Spectator count — how many people are watching the match right now",
+       "Visual font size — text size of ESP labels such as names and distance",
+       "Crosshair — your own crosshair over the game",
+       "Keybinds list — which features are on which keys",
+       "Combat mode — a hotkey hides extra ESP during fights",
+       "Disable — turns features off on your own keybind"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Меню и конфиги",
+      "en": "Menu and configs"
+     },
+     "items": {
+      "ru": [
+       "Конфиги — создание, сохранение, загрузка и удаление профилей настроек",
+       "Имя конфига — своё название для каждого профиля",
+       "Обновить — перечитать список сохранённых конфигов"
+      ],
+      "en": [
+       "Configs — create, save, load and delete settings profiles",
+       "Config name — your own name for each profile",
+       "Refresh — reload the list of saved configs"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -10101,14 +25033,449 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "любая"
+     ],
+     [
+      "Клиент игры",
+      "любая платформа (Steam, Epic Games, Xbox)"
+     ],
+     [
+      "Режим окна",
+      "без рамки, оконный"
+     ],
+     [
+      "Спуфер",
+      "не входит"
+     ],
+     [
+      "Флешка",
+      "не нужна"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "any"
+     ],
+     [
+      "Game client",
+      "any platform (Steam, Epic Games, Xbox)"
+     ],
+     [
+      "Window mode",
+      "borderless, windowed"
+     ],
+     [
+      "Spoofer",
+      "not included"
+     ],
+     [
+      "USB drive",
+      "not needed"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Клавиша активации — клавиша, по которой работает аим",
+       "Максимальная дистанция — дальше неё аим не выбирает цели",
+       "Цели — игроки, палы, NPC",
+       "Кость — голова, шея, тело или таз",
+       "Адаптивная зона захвата",
+       "Граница зоны захвата — круг FOV на экране",
+       "Фон зоны захвата — заливка внутри круга FOV",
+       "Размер зоны захвата — радиус, в котором аим ищет цель",
+       "Плавность наводки — насколько мягко прицел доводится до цели"
+      ],
+      "en": [
+       "Keybind — the key that activates the aimbot",
+       "Max distance — targets farther than this are ignored",
+       "Target — players, Pals, NPCs",
+       "Bone — head, neck, body or pelvis",
+       "Adaptive FOV",
+       "Draw FOV border — the FOV circle drawn on screen",
+       "Draw FOV background — a fill inside the FOV circle",
+       "FOV size — the radius in which the aimbot looks for a target",
+       "Smoothness — how softly the crosshair moves onto the target"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Эксплойты",
+      "en": "Exploits"
+     },
+     "items": {
+      "ru": [
+       "Бесконечное здоровье — персонаж не теряет здоровье",
+       "Бесконечная выносливость — выносливость не расходуется",
+       "Бесконечная сытость — персонаж не голодает",
+       "Модификатор атаки",
+       "Ускорение — скорость передвижения x1.8",
+       "Быстрая добыча (бета) — ресурсы добываются быстрее",
+       "Изменение угла обзора — свой FOV камеры",
+       "Свободная камера (No clip) — скорость, ускорение и клавиши движения камеры",
+       "Телепорт пала — режим, длина линии, дистанция"
+      ],
+      "en": [
+       "Infinite health — your character does not lose health",
+       "Infinite stamina — stamina is never used up",
+       "Infinite stomach — your character never gets hungry",
+       "Attack modifier",
+       "Speed hack — movement speed x1.8",
+       "Fast mining (beta) — resources are gathered faster",
+       "FOV changer — set your own camera field of view",
+       "No clip — camera speed, camera boost and movement keys",
+       "Pal teleport — mode, line length, distance"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Визуал (мир)",
+      "en": "Visuals (world)"
+     },
+     "items": {
+      "ru": [
+       "Полная яркость — убирает темноту, выбор стиля",
+       "Без травы — трава не отрисовывается",
+       "Без кустов и деревьев — кусты и деревья не отрисовываются",
+       "Без экранных эффектов — отключает глубину резкости, размытие в движении, виньетку, свечение и др."
+      ],
+      "en": [
+       "Fullbright — removes darkness, style selectable",
+       "No grass — grass is not drawn",
+       "No bushes and trees — bushes and trees are not drawn",
+       "No screen effects — turns off depth of field, motion blur, vignette, bloom and more"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Оружие",
+      "en": "Weapons"
+     },
+     "items": {
+      "ru": [
+       "Бесконечные патроны — патроны не заканчиваются",
+       "Бесконечная прочность — оружие не изнашивается"
+      ],
+      "en": [
+       "Infinite ammo — ammo never runs out",
+       "Infinite durability — weapons never wear out"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP игроков",
+      "en": "Player ESP"
+     },
+     "items": {
+      "ru": [
+       "Рамка — обычная или угловая",
+       "Заливка рамки — однотонная или градиент",
+       "Скелет — линии костей модели; круг головы (заливка, цвет), толщина",
+       "Линия взгляда — куда смотрит цель; цвет начала и конца линии",
+       "Линия до цели — линия к цели; цвет и положение",
+       "Полоска здоровья — однотонная, по уровню здоровья или градиент",
+       "Здоровье числом — запас здоровья цифрой",
+       "Имя — ник игрока",
+       "Уровень — уровень игрока",
+       "Предмет в руках — что держит игрок",
+       "Дистанция — расстояние до цели",
+       "Предпросмотр ESP — как будет выглядеть ESP, прямо в меню",
+       "Стиль ESP — без фона или с фоном",
+       "Показывать иконку",
+       "Максимальная дистанция — дальше неё игроки не отображаются"
+      ],
+      "en": [
+       "Bounding box — box or corner",
+       "Fill box — static or gradient",
+       "Skeleton — the model's bone lines; head circle (fill, colour), thickness",
+       "View line — where the target is looking; line start and end colour",
+       "Line to enemy — a line to the target; colour and position",
+       "Health bar — static, health-based or gradient",
+       "Health text — health shown as a number",
+       "Name — the player's name",
+       "Level — the player's level",
+       "Item name — what the player is holding",
+       "Distance — how far away the target is",
+       "ESP preview — see how the ESP will look, right in the menu",
+       "ESP style — no background or with background",
+       "Show icon",
+       "Max distance — players farther than this are not shown"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP палов",
+      "en": "Pal ESP"
+     },
+     "items": {
+      "ru": [
+       "Рамка — обычная или угловая",
+       "Заливка рамки — однотонная или градиент",
+       "Линия до цели — линия к цели; цвет и положение",
+       "Полоска здоровья — однотонная, по уровню здоровья или градиент",
+       "Здоровье числом — запас здоровья цифрой",
+       "Имя — имя пала",
+       "Уровень — уровень пала",
+       "Дистанция — расстояние до цели",
+       "Предпросмотр ESP — как будет выглядеть ESP, прямо в меню",
+       "Скрывать пойманных палов — не показывать уже пойманных",
+       "Стиль ESP — без фона или с фоном",
+       "Показывать иконку",
+       "Максимальная дистанция — дальше неё палы не отображаются"
+      ],
+      "en": [
+       "Bounding box — box or corner",
+       "Fill box — static or gradient",
+       "Line to enemy — a line to the target; colour and position",
+       "Health bar — static, health-based or gradient",
+       "Health text — health shown as a number",
+       "Name — the Pal's name",
+       "Level — the Pal's level",
+       "Distance — how far away the target is",
+       "ESP preview — see how the ESP will look, right in the menu",
+       "Hide captured pals — skip Pals that are already caught",
+       "ESP style — no background or with background",
+       "Show icon",
+       "Max distance — Pals farther than this are not shown"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP NPC",
+      "en": "NPC ESP"
+     },
+     "items": {
+      "ru": [
+       "Рамка — обычная или угловая",
+       "Заливка рамки — однотонная или градиент",
+       "Полоска здоровья — однотонная, по уровню здоровья или градиент",
+       "Здоровье числом — запас здоровья цифрой",
+       "Линия взгляда — куда смотрит цель; цвет начала и конца линии",
+       "Линия до цели — линия к цели; цвет и положение",
+       "Скелет — линии костей модели; круг головы (заливка, цвет), толщина",
+       "Имя — имя NPC",
+       "Уровень — уровень NPC",
+       "Дистанция — расстояние до цели",
+       "Предпросмотр ESP — как будет выглядеть ESP, прямо в меню",
+       "Стиль ESP — без фона или с фоном",
+       "Показывать иконку",
+       "Максимальная дистанция — дальше неё NPC не отображаются"
+      ],
+      "en": [
+       "Bounding box — box or corner",
+       "Fill box — static or gradient",
+       "Health bar — static, health-based or gradient",
+       "Health text — health shown as a number",
+       "View line — where the target is looking; line start and end colour",
+       "Line to enemy — a line to the target; colour and position",
+       "Skeleton — the model's bone lines; head circle (fill, colour), thickness",
+       "Name — the NPC's name",
+       "Level — the NPC's level",
+       "Distance — how far away the target is",
+       "ESP preview — see how the ESP will look, right in the menu",
+       "ESP style — no background or with background",
+       "Show icon",
+       "Max distance — NPCs farther than this are not shown"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP предметов",
+      "en": "Item ESP"
+     },
+     "items": {
+      "ru": [
+       "Дистанция — расстояние до объекта",
+       "Максимальная дистанция — дальше неё объекты не отображаются",
+       "Хранилища — точки быстрого перемещения, точки возрождения, сундуки с сокровищами",
+       "Лут — оружие, сферы для палов, броня, патроны и др.",
+       "Объекты мира — камни, яйца палов, статуи, места рыбалки и др."
+      ],
+      "en": [
+       "Distance — how far away the object is",
+       "Max distance — objects farther than this are not shown",
+       "Storages — fast travel points, respawn points, treasure boxes",
+       "Loot — weapons, Pal spheres, armour, ammo and more",
+       "World objects — rocks, Pal eggs, statues, fishing spots and more"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Подсветка (Glow)",
+      "en": "Glow"
+     },
+     "items": {
+      "ru": [
+       "Цели — игроки, палы, NPC",
+       "Режим цвета — однотонный, по здоровью или радуга",
+       "Максимальная дистанция — дальше неё подсветки нет",
+       "Заливка — силуэт заливается цветом",
+       "Толщина обводки — ширина контура",
+       "Непрозрачность — насколько плотная подсветка"
+      ],
+      "en": [
+       "Targets — players, Pals, NPCs",
+       "Colour mode — static, by health or rainbow",
+       "Max distance — no glow farther than this",
+       "Fill — the silhouette is filled with colour",
+       "Thickness — outline width",
+       "Opacity — how solid the glow is"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Радар",
+      "en": "Radar"
+     },
+     "items": {
+      "ru": [
+       "Кольца дистанции — круги расстояния на радаре",
+       "Сектор обзора — показывает, куда вы смотрите",
+       "Масштабировать метки по дистанции — дальние метки меньше",
+       "Охват радара — масштаб карты радара",
+       "Размер — размер окна радара",
+       "Прозрачность — прозрачность радара",
+       "Цели — игроки, палы, NPC, предметы",
+       "Показывать на краю радара — дальние цели прижимаются к краю",
+       "Максимальная дистанция — дальше неё цели на радаре не видны"
+      ],
+      "en": [
+       "Distance rings — range circles on the radar",
+       "FOV cone — shows where you are looking",
+       "Scale by distance — farther markers are smaller",
+       "Zoom — how much area the radar covers",
+       "Size — the radar window size",
+       "Transparency — radar transparency",
+       "Targets — players, Pals, NPCs, items",
+       "Show on rim — far targets are pinned to the radar's edge",
+       "Max distance — targets farther than this are not shown on the radar"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Указатели за экраном",
+      "en": "Off-screen indicators"
+     },
+     "items": {
+      "ru": [
+       "Отступ от центра экрана — на каком расстоянии от центра рисуются указатели",
+       "Размер — размер указателей",
+       "Максимальная дистанция — дальше неё указателей нет",
+       "Цели — игроки, палы, NPC"
+      ],
+      "en": [
+       "Range — how far from the screen centre the indicators are drawn",
+       "Size — indicator size",
+       "Max distance — no indicators farther than this",
+       "Targets — players, Pals, NPCs"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Боевой режим",
+      "en": "Battle mode"
+     },
+     "items": {
+      "ru": [
+       "Клавиша активации — по нажатию прячет выбранные визуалы",
+       "Скрыть игроков",
+       "Скрыть палов",
+       "Скрыть NPC",
+       "Скрыть предметы",
+       "Скрыть подсветку",
+       "Скрыть радар",
+       "Скрыть указатели за экраном",
+       "Скрыть зону захвата",
+       "Скрыть прицел"
+      ],
+      "en": [
+       "Keybind — hides the chosen visuals when pressed",
+       "Hide players",
+       "Hide pals",
+       "Hide NPCs",
+       "Hide items",
+       "Hide glow",
+       "Hide radar",
+       "Hide off-screen",
+       "Hide aim FOV",
+       "Hide crosshair"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Меню и конфиги",
+      "en": "Menu and configs"
+     },
+     "items": {
+      "ru": [
+       "Клавиша меню — открывает и закрывает меню",
+       "Клавиша выгрузки — полностью выгружает чит",
+       "Прицел — свой прицел на экране; стиль, размер, толщина",
+       "Масштаб интерфейса — размер меню (DPI)",
+       "VSync — вертикальная синхронизация",
+       "Ограничение FPS — лимит кадров отрисовки",
+       "Тема оформления — тёмная или светлая",
+       "Водяной знак — плашка чита на экране",
+       "Язык — английский, русский, китайский",
+       "Конфиги — создание, загрузка, сохранение, переименование и удаление"
+      ],
+      "en": [
+       "Menu key — opens and closes the menu",
+       "Unload key — fully unloads the cheat",
+       "Crosshair — a custom on-screen crosshair; style, size, thickness",
+       "DPI scale — the size of the menu",
+       "VSync — vertical sync",
+       "FPS limit — caps the frame rate",
+       "Theme — Murky (dark) or Sunny (light)",
+       "Watermark — the cheat's on-screen label",
+       "Language — English, Russian, Chinese",
+       "Configs — create, load, save, rename and delete"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -10204,14 +25571,267 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11 (21H2–25H2)"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Клиент игры",
+      "Steam, Epic Games, лаунчер игры"
+     ],
+     [
+      "Режим окна",
+      "оконный"
+     ],
+     [
+      "Спуфер",
+      "не входит"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11 (21H2–25H2)"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Game client",
+      "Steam, Epic Games, game launcher"
+     ],
+     [
+      "Window mode",
+      "windowed"
+     ],
+     [
+      "Spoofer",
+      "not included"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Автоматизация",
+      "en": "Automation"
+     },
+     "items": {
+      "ru": [
+       "Авто фласка жизни — фласка жизни пьётся сама",
+       "Авто фласка маны — фласка маны пьётся сама",
+       "Порог по энергощиту вместо жизни",
+       "Авто ESC — автоматический ESC при низком здоровье",
+       "Автонажатие клавиши — удержание или переключение, интервал настраивается"
+      ],
+      "en": [
+       "Auto Life Flask — the life flask is used for you",
+       "Auto Mana Flask — the mana flask is used for you",
+       "Energy Shield threshold instead of Life",
+       "Auto ESC — automatic ESC on low health",
+       "Auto key press — hold or toggle, the interval is adjustable"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Карта",
+      "en": "Map"
+     },
+     "items": {
+      "ru": [
+       "Раскрытие всей карты — карта открыта сразу, прозрачность неисследованного настраивается",
+       "Бесконечный зум",
+       "Убрать туман Атласа",
+       "Отдаление Атласа — с настройкой лимита",
+       "Поиск по Атласу — убежища, буст-карты, уникальные, экспедиции, замки, башни, торговцы, боссы; масштаб меток настраивается",
+       "Кратчайший маршрут до цели на Атласе",
+       "Сортировка целей по расстоянию от камеры",
+       "Фильтр по механикам на Атласе"
+      ],
+      "en": [
+       "Full map reveal — the map is open at once, unexplored area transparency is adjustable",
+       "Infinite zoom",
+       "Remove Atlas fog",
+       "Atlas zoom-out — with an adjustable limit",
+       "Atlas search — hideouts, boosted maps, unique maps, expeditions, citadels, towers, merchants, bosses; marker scale is adjustable",
+       "Shortest path to target on the Atlas",
+       "Sort targets by distance from camera",
+       "Filter by mechanics on the Atlas"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Навигация",
+      "en": "Navigation"
+     },
+     "items": {
+      "ru": [
+       "Линии до выходов",
+       "Подсказки по кампании",
+       "Авто выбор ближайшей цели",
+       "Язык HUD и кампании — авто, английский, русский или китайский"
+      ],
+      "en": [
+       "Lines to exits",
+       "Campaign hints",
+       "Auto-select nearest objective",
+       "HUD & campaign language — Auto, English, Russian or Chinese"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Монстры",
+      "en": "Monsters"
+     },
+     "items": {
+      "ru": [
+       "Полоски здоровья — обычные, магические, редкие, уникальные; размер полоски настраивается",
+       "Цифры здоровья — обычные, магические, редкие, уникальные и боссы",
+       "Опасные модификаторы редких — порог опасности (незначительный / заметный / смертельный), цвета трёх уровней, для каждого модификатора авто / показывать / скрыть",
+       "Иконки баффов монстров"
+      ],
+      "en": [
+       "Health bars — Normal, Magic, Rare, Unique; bar size is adjustable",
+       "Health numbers — Normal, Magic, Rare, Unique & Bosses",
+       "Dangerous Rare modifiers — danger threshold (Minor / Notable / Lethal), colors for the three levels, Auto / Show / Hide per modifier",
+       "Monster buff icons"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Радар",
+      "en": "Radar"
+     },
+     "items": {
+      "ru": [
+       "Монстры — обычные, магические, редкие, уникальные и боссы; форма маркера (круг / квадрат / ромб / треугольник) и размер настраиваются",
+       "Стрелки к уникальным за экраном",
+       "Тайники и механики лиг",
+       "NPC",
+       "Другие игроки",
+       "Выходы и путевые точки",
+       "Ориентиры"
+      ],
+      "en": [
+       "Monsters — Normal, Magic, Rare, Unique & Bosses; marker shape (Circle / Square / Diamond / Triangle) and size are adjustable",
+       "Off-screen arrows to Uniques",
+       "Caches and league mechanics",
+       "NPCs",
+       "Other players",
+       "Exits and waypoints",
+       "Landmarks"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Лут",
+      "en": "Loot"
+     },
+     "items": {
+      "ru": [
+       "Названия предметов на земле — размер надписи настраивается",
+       "Категории — уникальные, валюта, руны, ядра душ, камни умений, эссенции",
+       "Всё остальное с ценой"
+      ],
+      "en": [
+       "Item names on the ground — label size is adjustable",
+       "Categories — Uniques, Currency, Runes, Soul Cores, Skill Gems, Essences",
+       "All other priced items"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Цены",
+      "en": "Prices"
+     },
+     "items": {
+      "ru": [
+       "Цены дропа — свои пороги для уникальных, валюты и остального",
+       "Золотая рамка от суммы — предметы дороже порога выделяются рамкой",
+       "Автоопределение лиги",
+       "Цены наград в ритуале и рунной кузнице"
+      ],
+      "en": [
+       "Drop prices — separate thresholds for Uniques, Currency and other items",
+       "Gold border above value threshold — items worth more than the threshold get a border",
+       "Auto league detection",
+       "Reward prices in Ritual and Runic Forge"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Зона",
+      "en": "Zone"
+     },
+     "items": {
+      "ru": [
+       "Оповещение о содержимом на входе — порог: объекты / механики / ценное / пинакл",
+       "Панель со списком содержимого локации",
+       "Монолит — что даст станция, видно до открытия"
+      ],
+      "en": [
+       "Zone content alert on entry — threshold: Objects / Mechanics / Valuable / Pinnacle",
+       "Zone content list panel",
+       "Monolith — shows the station reward before opening"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "HUD",
+      "en": "HUD"
+     },
+     "items": {
+      "ru": [
+       "Статистика сессии — уровень, жизнь, опыт, убийства; угол экрана выбирается",
+       "Опыт в час — окно усреднения опыта настраивается"
+      ],
+      "en": [
+       "Session stats — Level, Life, XP, Kills; the screen corner is selectable",
+       "XP per hour — the XP averaging window is adjustable"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее",
+      "en": "Misc"
+     },
+     "items": {
+      "ru": [
+       "Пресеты — сбалансированный, контраст, минимальный, охота на боссов"
+      ],
+      "en": [
+       "Presets — Balanced, Contrast, Minimal, Boss Hunting"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -10355,14 +25975,133 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11 (21H2–25H2)"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Клиент игры",
+      "Steam, POE Launcher"
+     ],
+     [
+      "Спуфер",
+      "встроен"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11 (21H2–25H2)"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Game client",
+      "Steam, POE Launcher"
+     ],
+     [
+      "Spoofer",
+      "built in"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Визуал",
+      "en": "Visuals"
+     },
+     "items": {
+      "ru": [
+       "Постоянные полоски HP — над всеми монстрами всегда видны полоски здоровья",
+       "Раскрытие карты — вся карта текущей локации открыта сразу, без исследования",
+       "Infinity Zoom — снимает ограничение камеры: её можно отдалить намного дальше обычного",
+       "Убрать туман Атласа — на карте Атласа нет тумана, видны все области",
+       "Убрать туман Делириума — убирает туман Делириума, обзор локации остаётся чистым"
+      ],
+      "en": [
+       "Always Health Bar — health bars are always shown above all monsters",
+       "Map Revealer — the whole map of the current area is revealed at once, without exploring",
+       "Infinity Zoom — removes the camera limit, so it zooms out much further than normal",
+       "Remove Atlas Fog — no fog on the Atlas map, every area is visible",
+       "Remove Delirium Fog — removes the Delirium fog, so the view of the area stays clear"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Скрипты",
+      "en": "Scripts"
+     },
+     "items": {
+      "ru": [
+       "Авто-лечение — пьёт флакон здоровья, когда HP ниже заданного процента; настраиваются клавиша (например, 1) и режим работы: постоянно (ALWAYS) или по клавише",
+       "Авто-мана — пьёт флакон маны, когда мана ниже заданного процента; назначенная клавиша (например, 2) и режим работы настраиваются",
+       "Авто-энергощит — восстанавливает энергетический щит, когда он ниже заданного процента; назначенная клавиша (например, 1) и режим работы настраиваются",
+       "Auto ESC — когда HP ниже заданного процента, сам нажимает ESC: игра встаёт на паузу и открывается меню выхода; порог задаётся ползунком"
+      ],
+      "en": [
+       "Auto Health — drinks the life flask when HP drops below the set percentage; the key (e.g. 1) and the mode are adjustable: always on (ALWAYS) or on key press",
+       "Auto Mana — drinks the mana flask when mana drops below the set percentage; the assigned key (e.g. 2) and the mode are adjustable",
+       "Auto Energy Shield — restores energy shield when it drops below the set percentage; the assigned key (e.g. 1) and the mode are adjustable",
+       "Auto ESC — when HP drops below the set percentage, presses ESC by itself: the game pauses and the exit menu opens; the threshold is set with a slider"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Меню и конфиги",
+      "en": "Menu and configs"
+     },
+     "items": {
+      "ru": [
+       "Конфиги — сохранение, загрузка и сброс настроек (Save, Load, Reset); готовый пресет загружается одним кликом",
+       "Клавиша меню — открывает и закрывает меню (например, INSERT в режиме TOGGLE: каждое нажатие переключает)",
+       "Масштаб меню — свой размер меню, задаётся ползунком Scale, чтобы меню было удобно на любом разрешении"
+      ],
+      "en": [
+       "Configs — save, load and reset settings (Save, Load, Reset); a ready preset loads in one click",
+       "Menu key — opens and closes the menu (e.g. INSERT in TOGGLE mode: each press switches it)",
+       "Custom Scale — your own menu size, set with the Scale slider, so the menu is comfortable on any resolution"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее",
+      "en": "Misc"
+     },
+     "items": {
+      "ru": [
+       "HWID Spoofer — встроенный спуфер, запускается прямо из лаунчера; лаунчер показывает параметры системы и текущие серийные номера оборудования, чтобы проверить подмену",
+       "Лаунчер Phoenix-Hack — все подписки Phoenix активируются и запускаются из одного приложения, без ручной загрузки файлов; обновления автоматические"
+      ],
+      "en": [
+       "HWID Spoofer — built-in spoofer, started right from the launcher; the launcher shows system info and current hardware serials to check the spoof",
+       "Phoenix-Hack launcher — all Phoenix subscriptions are activated and started from one app, with no manual file downloads; updates are automatic"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -10442,12 +26181,80 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11 (21H2–25H2)"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Клиент игры",
+      "лаунчер игры или Steam"
+     ],
+     [
+      "Режим окна",
+      "оконный"
+     ],
+     [
+      "Спуфер",
+      "не входит"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11 (21H2–25H2)"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Game client",
+      "game launcher or Steam"
+     ],
+     [
+      "Window mode",
+      "windowed"
+     ],
+     [
+      "Spoofer",
+      "not included"
+     ]
+    ]
    },
    "features": {
-    "ru": [],
-    "en": []
+    "ru": [
+     "Раскрытие карты — вся карта локации открыта сразу",
+     "Авто здоровье",
+     "Авто мана",
+     "Авто энергетический щит",
+     "Авто Esc",
+     "Постоянная полоска здоровья — полоска здоровья видна всегда",
+     "Конфиг — сохранить, загрузить или сбросить настройки",
+     "Свой масштаб"
+    ],
+    "en": [
+     "Map Revealer — the whole area map is open at once",
+     "Auto Health",
+     "Auto Mana",
+     "Auto Energy Shield",
+     "Auto Esc",
+     "Always Health Bar — the health bar is always visible",
+     "Config — save, load or reset settings",
+     "Custom Scale"
+    ]
    },
    "featureGroups": [],
    "media": [
@@ -10513,14 +26320,127 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11 (21H2–25H2)"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Клиент игры",
+      "Steam, POE Launcher"
+     ],
+     [
+      "Спуфер",
+      "встроен"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11 (21H2–25H2)"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Game client",
+      "Steam, POE Launcher"
+     ],
+     [
+      "Spoofer",
+      "built in"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Визуал",
+      "en": "Visuals"
+     },
+     "items": {
+      "ru": [
+       "Постоянные полоски здоровья — полоски HP над монстрами видны всё время",
+       "Раскрытие карты (Map Revealer) — вся карта локации видна сразу",
+       "Отдаление камеры (Infinity Zoom) — камеру можно отдалить намного дальше обычного; насколько, задаётся ползунком Infinity Zoom Scale"
+      ],
+      "en": [
+       "Always Health Bar — health bars above monsters are always shown",
+       "Map Revealer — the whole area map is shown at once",
+       "Infinity Zoom — lets you zoom the camera out much further than normal; how far is set with the Infinity Zoom Scale slider"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Скрипты",
+      "en": "Scripts"
+     },
+     "items": {
+      "ru": [
+       "Авто-флакон здоровья — сам пьёт флакон жизни, когда HP ниже заданного процента; настраиваются клавиша флакона, пауза между флаконами в секундах и режим работы («всегда» или «по клавише»)",
+       "Авто-флакон маны — сам пьёт флакон маны, когда мана ниже заданного процента; настраиваются клавиша флакона, пауза между флаконами в секундах и режим работы",
+       "Авто-флакон энергетического щита — сам пьёт флакон, когда энергетический щит ниже заданного процента; настраиваются клавиша флакона и режим работы",
+       "Auto ESC — при падении здоровья ниже заданного процента сам нажимает ESC и открывает меню паузы игры"
+      ],
+      "en": [
+       "Auto health flask — drinks the life flask by itself when HP drops below the set percentage; the flask key, the pause between flasks in seconds and the mode (always or on key press) are configurable",
+       "Auto mana flask — drinks the mana flask by itself when mana drops below the set percentage; the flask key, the pause between flasks in seconds and the mode are configurable",
+       "Auto energy shield flask — drinks the flask by itself when energy shield drops below the set percentage; the flask key and the mode are configurable",
+       "Auto ESC — when health drops below the set percentage, presses ESC by itself and opens the game's pause menu"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Меню и конфиги",
+      "en": "Menu and configs"
+     },
+     "items": {
+      "ru": [
+       "Конфиги — сохранение, загрузка и сброс настроек (Save, Load, Reset)",
+       "Клавиша меню — меню открывается и закрывается назначенной клавишей (например, INSERT в режиме TOGGLE)",
+       "Масштаб меню — свой размер окна меню, задаётся ползунком Scale"
+      ],
+      "en": [
+       "Config — save, load and reset settings (Save, Load, Reset)",
+       "Menu key — the menu opens and closes with an assigned key (e.g. INSERT in TOGGLE mode)",
+       "Custom Scale — a custom size for the menu window, set with the Scale slider"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее",
+      "en": "Misc"
+     },
+     "items": {
+      "ru": [
+       "HWID Spoofer — подмена идентификаторов оборудования, запускается из лаунчера Phoenix; лаунчер показывает текущие серийные номера оборудования, чтобы проверить подмену"
+      ],
+      "en": [
+       "HWID Spoofer — hardware ID spoofing, started from the Phoenix launcher; the launcher shows current hardware serial numbers so you can check the spoof"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -10585,6 +26505,280 @@ window.STORE_DATA = {
    "iconImage": "assets/media/brands/phoenix.webp"
   },
   {
+   "id": "ancient-lite-rainbow-six-siege",
+   "gameId": "rainbow-six-siege",
+   "name": "Ancient Lite",
+   "hidden": false,
+   "availability": "available",
+   "icon": "letter",
+   "card": {
+    "image": "",
+    "mode": "cover"
+   },
+   "description": {
+    "ru": "Просвет стен",
+    "en": ""
+   },
+   "requirements": {
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11 (1909–26H2)"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "ОЗУ",
+      "от 16 ГБ"
+     ],
+     [
+      "Режим окна",
+      "любой, кроме полноэкранного"
+     ],
+     [
+      "Виртуализация",
+      "SVM/VT-x включена в BIOS"
+     ],
+     [
+      "Hyper-V",
+      "выключен на AMD, включён на Intel"
+     ],
+     [
+      "BIOS и диск",
+      "на Intel — UEFI и GPT"
+     ],
+     [
+      "Secure Boot",
+      "выключен"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11 (1909–26H2)"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "RAM",
+      "16 GB or more"
+     ],
+     [
+      "Window mode",
+      "any except fullscreen"
+     ],
+     [
+      "Virtualization",
+      "SVM/VT-x enabled in BIOS"
+     ],
+     [
+      "Hyper-V",
+      "off on AMD, on on Intel"
+     ],
+     [
+      "BIOS and disk",
+      "on Intel: UEFI and GPT"
+     ],
+     [
+      "Secure Boot",
+      "off"
+     ]
+    ]
+   },
+   "features": {
+    "ru": [],
+    "en": []
+   },
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Игроки",
+      "en": "Players"
+     },
+     "items": {
+      "ru": [
+       "Бокс — рамка вокруг игрока",
+       "Скелет — линии костей модели, толщина настраивается",
+       "Круг на голове — отметка головы игрока",
+       "Дистанция — расстояние до игрока",
+       "Линии — линии от вас до игроков, толщина настраивается",
+       "Здоровье — уровень здоровья игрока",
+       "Радужный цвет — переливающийся цвет скелета, бокса и линий, скорость настраивается",
+       "Свечение скелета — подсветка линий скелета, толщина настраивается"
+      ],
+      "en": [
+       "Box — a frame around the player",
+       "Skeleton — the model's bone lines, adjustable thickness",
+       "Head circle — marks the player's head",
+       "Distance — distance to the player",
+       "Lines — lines from you to the players, adjustable thickness",
+       "Health — the player's health",
+       "Rainbow mode — a shifting colour for the skeleton, box and lines, adjustable speed",
+       "Glow mode — a glow on the skeleton lines, adjustable thickness"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Радар",
+      "en": "Radar"
+     },
+     "items": {
+      "ru": [
+       "Радар — игроки вокруг вас на радаре",
+       "Масштаб радара — насколько крупно показана область вокруг",
+       "Дальность показа — на каком расстоянии игроки ещё видны на радаре"
+      ],
+      "en": [
+       "Radar — players around you on a radar",
+       "Radar scale — how large the area around you is shown",
+       "Max show distance — how far away players still appear on the radar"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Способности и гаджеты",
+      "en": "Abilities and gadgets"
+     },
+     "items": {
+      "ru": [
+       "Способности — значки способностей всех оперативников",
+       "Выбор способностей — каждую способность атаки и защиты можно включить отдельно",
+       "Гаджеты — почти все гаджеты оперативников на карте",
+       "Выбор гаджетов — гаджеты атаки и защиты включаются по отдельности",
+       "Вид значков — значок или текст, размер значков и цвет текста настраиваются"
+      ],
+      "en": [
+       "Abilities — ability icons for all operators",
+       "Ability selection — each attacker and defender ability can be turned on separately",
+       "Gadgets — almost all operator gadgets on the map",
+       "Gadget selection — attacker and defender gadgets are toggled separately",
+       "Icon style — icon or text, with adjustable icon size and text colour"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Меню и конфиги",
+      "en": "Menu and configs"
+     },
+     "items": {
+      "ru": [
+       "Конфиги — сохранение, загрузка, удаление и обмен настройками",
+       "Язык меню — выбор языка интерфейса",
+       "Клавиша меню — своя клавиша открытия меню",
+       "Ограничение FPS — лимит кадров"
+      ],
+      "en": [
+       "Configs — save, load, delete and share settings",
+       "Menu language — choose the interface language",
+       "Menu key — your own key to open the menu",
+       "FPS limit — frame-rate cap"
+      ]
+     }
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "assets/media/products/ancient-lite-rainbow-six-siege/1.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ancient-lite-rainbow-six-siege/2.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ancient-lite-rainbow-six-siege/3.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ancient-lite-rainbow-six-siege/4.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ancient-lite-rainbow-six-siege/5.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ancient-lite-rainbow-six-siege/6.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ancient-lite-rainbow-six-siege/7.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ancient-lite-rainbow-six-siege/8.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    }
+   ],
+   "offers": [
+    {
+     "period": "1",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=86375509"
+    },
+    {
+     "period": "7",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=86375738"
+    },
+    {
+     "period": "30",
+     "label": {
+      "ru": "",
+      "en": ""
+     },
+     "url": "https://funpay.com/lots/offer?id=86375807"
+    }
+   ],
+   "helpNotice": null,
+   "iconImage": "assets/media/brands/ancient.webp"
+  },
+  {
    "id": "executor-real-roblox",
    "gameId": "roblox",
    "name": "Executor Real",
@@ -10600,14 +26794,165 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows"
+     ],
+     [
+      "Клиент игры",
+      "поддерживаемая версия Roblox"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows"
+     ],
+     [
+      "Game client",
+      "the supported Roblox version"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Редактор кода",
+      "en": "Code editor"
+     },
+     "items": {
+      "ru": [
+       "Синтаксис Luau — собственная поддержка Luau в редакторе на Monaco, умные отступы",
+       "Диагностика LSP — диагностика ошибок и панель Problems view",
+       "Вывод терминала — вывод Roblox и терминальные инструменты",
+       "Хранилище скриптов",
+       "Прямой запуск — выполнение кода в выбранных клиентах Roblox прямо из редактора"
+      ],
+      "en": [
+       "Luau syntax — its own Luau language support in a Monaco-based editor, smart indentation",
+       "LSP diagnostics — error diagnostics and a Problems view",
+       "Terminal output — Roblox output and terminal tools",
+       "Script storage",
+       "Direct execution — run code in selected Roblox clients straight from the editor"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ScriptHub",
+      "en": "ScriptHub"
+     },
+     "items": {
+      "ru": [
+       "Избранные скрипты — скрипты авторов прямо в приложении",
+       "Фильтры поиска — поиск, фильтры провайдеров и результаты по текущей игре",
+       "Сохраненная история — сохраненные скрипты и история",
+       "Открыть или запустить — скрипт из хаба сразу открывается или запускается"
+      ],
+      "en": [
+       "Featured scripts — creator scripts right inside the app",
+       "Search filters — search, provider filters and game-aware results",
+       "Saved history — saved scripts and history",
+       "Open or run — a hub script opens or runs directly"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Менеджер аккаунтов",
+      "en": "Account manager"
+     },
+     "items": {
+      "ru": [
+       "Мульти-запуск — запуск Roblox с выбранным профилем, несколько аккаунтов",
+       "Группы и закрепления — группировка альтов и целевые игры для них",
+       "Хранилище cookies — сохраненные аккаунты без копания в сессиях браузера",
+       "Генератор аккаунтов — встроенный генератор альтов, до 10 в сутки (лимит зависит от тарифа)"
+      ],
+      "en": [
+       "Multi launch — launch Roblox as the selected profile, several accounts",
+       "Groups & pins — group alts and set game targets for them",
+       "Cookie vault — saved accounts without digging through browser sessions",
+       "Account generator — built-in alt generator, up to 10 per day (the limit depends on the plan)"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Запуск и inject",
+      "en": "Launch and inject"
+     },
+     "items": {
+      "ru": [
+       "Выбор клиента — выбор клиента Roblox для инжекта и статус живых инстансов",
+       "Пресеты тем — готовые темы оформления"
+      ],
+      "en": [
+       "Client picker — choose the Roblox client to inject into, with live instance awareness",
+       "Theme presets — ready-made colour themes"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Выполнение",
+      "en": "Execution"
+     },
+     "items": {
+      "ru": [
+       "Декомпилятор — восстановление кода скриптов игры",
+       "Multi Instance — несколько клиентов Roblox одновременно",
+       "RakNet",
+       "Тип инжекта — Usermode"
+      ],
+      "en": [
+       "Decompiler — recovers the code of the game's scripts",
+       "Multi Instance — several Roblox clients at once",
+       "RakNet",
+       "Injection type — usermode"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Рабочее пространство",
+      "en": "Workspace"
+     },
+     "items": {
+      "ru": [
+       "Облачное хранилище — Cloud Scripts прямо в редакторе Real: создание папок, сохранение, открытие, переименование и удаление скриптов; до 100 MB (объём зависит от тарифа)",
+       "Spoofer"
+      ],
+      "en": [
+       "Cloud storage — Cloud Scripts right in the Real editor: create folders, save, open, rename and delete scripts; up to 100 MB (the size depends on the plan)",
+       "Spoofer"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Инструменты разработчика",
+      "en": "Developer tools"
+     },
+     "items": {
+      "ru": [
+       "Поддержка MCP — подключение клиентов ИИ (Claude Code, Cursor, Codex и др.), чтобы ИИ мог работать с внедрённым клиентом Roblox",
+       "Runtime LSP",
+       "Расширение VS Code"
+      ],
+      "en": [
+       "MCP support — connect AI clients (Claude Code, Cursor, Codex and others) so your AI can work with an injected Roblox client",
+       "Runtime LSP",
+       "VS Code extension"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -10655,14 +27000,119 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Написание, поиск и запуск скриптов",
+      "en": "Write, find and run scripts"
+     },
+     "items": {
+      "ru": [
+       "Редактор — редактор скриптов с диагностикой",
+       "История игр и сохранённые скрипты — история игр, сохранённые скрипты и настройки выполнения хранятся вместе до следующей сессии",
+       "Один скрипт на все клиенты — отметьте нужные клиенты, и Execute запустит скрипт на всех сразу; неотмеченные не затрагиваются",
+       "Поиск в скрипт-хабе — поиск по игре, только проверенные и без ключа, запуск в один клик",
+       "Лицензия в приложении — остаток дней, копирование ключа, сброс HWID и продление, не выходя из приложения"
+      ],
+      "en": [
+       "Editor — a script editor with diagnostics",
+       "Game history and saved scripts — your game history, saved scripts and execution settings stay together, ready for your next session",
+       "One script, every client — tick the clients you want and Execute runs on all of them at once; unticked ones are left alone",
+       "Script hub search — search the hub by game, keep to verified and keyless, and run one in a click",
+       "Licence in the app — see the days left, copy your key, reset your HWID or renew without leaving the app"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Клиенты",
+      "en": "Clients"
+     },
+     "items": {
+      "ru": [
+       "Подключение (Attach) — сразу при загрузке игры или когда вы решите",
+       "Несколько клиентов — все открытые окна игры рядом",
+       "Автозапуск — скрипты, которые стартуют сразу при подключении",
+       "Консоль — вывод, предупреждения и ошибки всех клиентов в одном месте; ошибки указывают на строку, где возникли"
+      ],
+      "en": [
+       "Attach — as soon as a game loads, or when you choose",
+       "Multiple clients — every open game window, side by side",
+       "Auto-execute — scripts that start the moment you attach",
+       "Console — output, warnings and errors from every client in one place; errors point straight to the line they came from"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Скрипты",
+      "en": "Scripts"
+     },
+     "items": {
+      "ru": [
+       "Выполнение (Execute) — запуск Luau на любом подключённом клиенте",
+       "Декомпилятор — чтение скриптов, которые выполняет игра",
+       "Drawing — библиотека рисования для экранных оверлеев",
+       "Доступ к файлам — скрипты могут читать и сохранять свои файлы"
+      ],
+      "en": [
+       "Execute — run Luau on any attached client",
+       "Decompiler — read the scripts a game is running",
+       "Drawing — a drawing library for on-screen overlays",
+       "File access — scripts can read and save their own files"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Меню и конфиги",
+      "en": "Menu and configs"
+     },
+     "items": {
+      "ru": [
+       "Темы — двенадцать тем; настройка цветов и стекла окна, светлые, тёмные и всё между ними",
+       "Совместный вход аккаунтов — вставьте ID игры, выберите аккаунты и зайдите вместе на один сервер"
+      ],
+      "en": [
+       "Themes — twelve themes; tune the colours and the window glass, light, dark and everything in between",
+       "Multi-account join — paste a game ID, pick your accounts and join the same server together"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее",
+      "en": "Misc"
+     },
+     "items": {
+      "ru": [
+       "Хранение аккаунтов — аккаунты хранятся зашифрованными на вашем ПК, cookies никуда не загружаются",
+       "Проверка обновлений — при запуске Lucid проверяет обновления, а Home показывает, работает ли он с вашей версией игры"
+      ],
+      "en": [
+       "Account storage — accounts are stored encrypted on your PC, cookies are never uploaded",
+       "Update check — Lucid checks for updates at launch, and Home shows whether it works with your game build"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -10772,7 +27222,390 @@ window.STORE_DATA = {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Бинд — включение аимбота с выбором клавиши",
+       "Проверка на тиммейта — не наводится на союзников",
+       "Игнорировать спящих — игнорирует спящих игроков",
+       "Проверка видимости — проверка видимости игроков за препятствиями",
+       "Тип наводки — Silent (невидимая) или Mouse (видимая, через мышку)",
+       "Кость — ближайшая, голова, таз или грудь",
+       "FOV — радиус срабатывания (1–300)",
+       "Время наводки — время до срабатывания",
+       "Задержка смены цели — задержка перед сменой цели",
+       "Макс. дистанция — расстояние срабатывания (1–400)",
+       "Отрисовка FOV — отображение радиуса срабатывания",
+       "Цель наводки — отображение цели срабатывания"
+      ],
+      "en": [
+       "Bind — turns the aimbot on, with key bind selection",
+       "Team check — skips teammates",
+       "Ignore sleepers — ignores sleeping players",
+       "Visible check — checks player visibility behind obstacles",
+       "Type — Silent (invisible) or Mouse (visible, via the mouse)",
+       "Bone — nearest, head, pelvis or chest",
+       "FOV — aim radius (1–300)",
+       "Time to aim — time before the aimbot kicks in",
+       "On target delay — delay before switching targets",
+       "Max distance — aim distance (1–400)",
+       "Draw FOV — shows the aim radius",
+       "Draw aim target — shows the current aim target"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Визуал: персонажи",
+      "en": "Visuals: characters"
+     },
+     "items": {
+      "ru": [
+       "NPC — отображение ботов, в том числе неподвижных",
+       "Спящие — отображение спящих",
+       "Скелет — персонажи скелетами, цвет настраивается",
+       "TeamID — номера команд игроков, цвет настраивается",
+       "Никнейм — никнеймы персонажей, цвет настраивается",
+       "Предмет в руках — активный предмет в руках",
+       "Быстрые слоты — предметы в быстрых слотах списком",
+       "3D бокс — персонажи внутри 3D-коробки",
+       "Дистанция — расстояние до персонажей; своя макс. дальность для игроков и для NPC (1–400)",
+       "Трупы персонажей — отображение трупов с расстоянием, выбором цвета и макс. дальностью (1–400)"
+      ],
+      "en": [
+       "NPC — displays NPCs, including static ones",
+       "Sleepers — displays sleeping players",
+       "Skeleton — characters drawn as skeletons, color selection",
+       "Team ID — players’ team numbers, color selection",
+       "Nickname — character nicknames, color selection",
+       "Held item — the active item in hand",
+       "Quick slots — quick-slot items shown as a list",
+       "3D box — characters inside a 3D box",
+       "Distance — distance to characters; separate max range for players and NPCs (1–400)",
+       "Character corpses — player corpses with distance, color selection and max range (1–400)"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Визуал: животные",
+      "en": "Visuals: animals"
+     },
+     "items": {
+      "ru": [
+       "Трупы животных — отображение трупов с расстоянием, выбором цвета и макс. дальностью (1–400)",
+       "Животные — ESP животных, цвет настраивается",
+       "Лошади — отображение лошадей",
+       "Медведи — отображение медведей",
+       "Кабаны — отображение кабанов",
+       "Олени — отображение оленей",
+       "Волки — отображение волков",
+       "Акулы — отображение акул",
+       "Курицы — отображение куриц",
+       "Здоровье — отображение здоровья животных",
+       "Энергия лошади — отображение энергии лошади",
+       "Дистанция — расстояние до животных; своя макс. дальность для лошадей и для остальных (1–400)"
+      ],
+      "en": [
+       "Animal corpses — animal corpses with distance, color selection and max range (1–400)",
+       "Animals — animal ESP, color selection",
+       "Horse — displays horses",
+       "Bear — displays bears",
+       "Boar — displays boars",
+       "Stag — displays stags",
+       "Wolf — displays wolves",
+       "Shark — displays sharks",
+       "Chicken — displays chickens",
+       "Display health — displays animal health",
+       "Horse energy — displays horse energy",
+       "Distance — distance to animals; separate max range for horses and other animals (1–400)"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Визуал: транспорт",
+      "en": "Visuals: vehicles"
+     },
+     "items": {
+      "ru": [
+       "Транспорт — ESP транспорта, цвет настраивается",
+       "Миникоптеры — отображение миникоптеров",
+       "Модульные машины — отображение модульных автомобилей",
+       "Дроны — отображение дронов",
+       "Велосипеды — отображение велосипедов",
+       "Мотоциклы — отображение мотоциклов",
+       "Снегоходы — отображение снегоходов",
+       "Подводные лодки — отображение подводных лодок",
+       "Буксиры — отображение буксиров",
+       "Лодки — отображение лодок",
+       "RHIB — отображение военных лодок",
+       "Подводные буксировщики — отображение подводных буксировщиков",
+       "Атакующие вертолёты — отображение атакующих коптеров",
+       "Транспортный вертолёт — отображение большого коптера («Коровы»)",
+       "Здоровье — отображение здоровья транспорта",
+       "Дистанция — расстояние до транспорта и макс. дальность (1–400)"
+      ],
+      "en": [
+       "Vehicles — vehicle ESP, color selection",
+       "Minicopter — displays minicopters",
+       "Modular car — displays modular cars",
+       "Drones — displays drones",
+       "Bike — displays bikes",
+       "Motorcycle — displays motorcycles",
+       "Snowmobile — displays snowmobiles",
+       "Submarines — displays submarines",
+       "Tugboat — displays tugboats",
+       "Rowboat — displays rowboats",
+       "RHIB — displays military boats",
+       "Diver propulsion — displays diver propulsion vehicles",
+       "Attack helicopter — displays attack helicopters",
+       "Scrap helicopter — displays scrap transport helicopters",
+       "Health — displays vehicle health",
+       "Distance — distance to vehicles and max range (1–400)"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Визуал: ловушки",
+      "en": "Visuals: traps"
+     },
+     "items": {
+      "ru": [
+       "Ловушки — ESP ловушек, цвет настраивается",
+       "Гантрапы — отображение гантрапов",
+       "Автотурели — отображение автоматических турелей",
+       "Огненные турели — отображение огненных ловушек",
+       "Капканы — отображение капканов",
+       "Сигнализация из банок — отображение ловушки с банкой и верёвкой",
+       "Мины — отображение наземных мин",
+       "ПВО (SAM Site) — отображение систем ПВО",
+       "Турели NPC — отображение турелей ботов в зелёной зоне",
+       "Статус — отображение работоспособности ловушек",
+       "Здоровье — отображение здоровья ловушек",
+       "Дистанция — расстояние до ловушек; своя макс. дальность для ПВО и для остальных (1–400)"
+      ],
+      "en": [
+       "Traps — trap ESP, color selection",
+       "Shotgun trap — displays shotgun traps",
+       "Auto turret — displays auto turrets",
+       "Flame turret — displays flame turrets",
+       "Snap trap — displays snap traps",
+       "Can alarm — displays can alarms",
+       "Landmine — displays landmines",
+       "SAM Site — displays SAM sites",
+       "NPC turrets — displays NPC turrets in safe zones",
+       "Status — displays trap status",
+       "Health — displays trap health",
+       "Distance — distance to traps; separate max range for SAM sites and other traps (1–400)"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Лут: добываемые ресурсы",
+      "en": "Loot: extractables"
+     },
+     "items": {
+      "ru": [
+       "Дерево — отображение пучков дров",
+       "Камень — отображение каменной руды",
+       "Металл — отображение металлической руды",
+       "Сера — отображение серной руды",
+       "Дистанция — расстояние до добываемых ресурсов и макс. дальность (1–400)"
+      ],
+      "en": [
+       "Wood — displays wood nodes",
+       "Stone — displays stone ore nodes",
+       "Metal — displays metal ore nodes",
+       "Sulfur — displays sulfur ore nodes",
+       "Distance — distance to resources and max range (1–400)"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Лут: собираемые ресурсы",
+      "en": "Loot: collectibles"
+     },
+     "items": {
+      "ru": [
+       "Камень — отображение собираемой каменной руды",
+       "Металл — отображение собираемой металлической руды",
+       "Сера — отображение собираемой серной руды",
+       "Дерево — отображение пеньков деревьев",
+       "Конопля — отображение конопли (ткань)",
+       "Дизель — отображение дизельного топлива",
+       "Дистанция — расстояние до собираемых ресурсов; своя макс. дальность для дизеля и для остальных (1–400)"
+      ],
+      "en": [
+       "Stone — displays collectible stone",
+       "Metal — displays collectible metal",
+       "Sulfur — displays collectible sulfur",
+       "Wood — displays collectible wood stumps",
+       "Hemp — displays hemp",
+       "Diesel — displays diesel fuel",
+       "Distance — distance to collectibles; separate max range for diesel and other collectibles (1–400)"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Лут",
+      "en": "Loot"
+     },
+     "items": {
+      "ru": [
+       "Радтаун-лут — источники компонентов и скрапа, с расстоянием и макс. дальностью (1–400)",
+       "Еда — ESP еды с расстоянием и макс. дальностью (1–400)",
+       "Ящики с едой — отображение ящиков с едой",
+       "Кукуруза — отображение кукурузы",
+       "Грибы — отображение грибов",
+       "Тыквы — отображение тыкв",
+       "Картофель — отображение картофеля",
+       "Другая еда — отображение остальной еды",
+       "Выброшенные предметы — отображение с расстоянием, выбором цвета и макс. дальностью (1–400)",
+       "Аирдроп — отображение аирдропов на всю карту, с расстоянием",
+       "Ящик Чинук — защищённый ящик «Чинук» с таймером до открытия, на всю карту"
+      ],
+      "en": [
+       "Radtown loot — sources of components and scrap, with distance and max range (1–400)",
+       "Food — food ESP with distance and max range (1–400)",
+       "Food crate — displays food crates",
+       "Corn — displays corn",
+       "Mushroom — displays mushrooms",
+       "Pumpkin — displays pumpkins",
+       "Potato — displays potatoes",
+       "Other food — displays other food items",
+       "Dropped items — shown with distance, color selection and max range (1–400)",
+       "AirDrop — airdrops shown across the whole map, with distance",
+       "Chinook crate — the locked Chinook crate with a timer until it opens, across the whole map"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Лут: устанавливаемые предметы",
+      "en": "Loot: deployables"
+     },
+     "items": {
+      "ru": [
+       "Устанавливаемые предметы — ESP, цвет настраивается",
+       "Шкафы — отображение шкафов",
+       "Ящики — отображение ящиков",
+       "Верстаки — отображение верстаков",
+       "RF-приёмники — отображение радиочастотных приёмников",
+       "RF-передатчики — отображение радиовещателей",
+       "Датчики движения — отображение датчиков движения (Enemy tracker)",
+       "Содержание шкафа — отображение времени содержания шкафа",
+       "Дистанция — расстояние до устанавливаемых предметов; своя макс. дальность для шкафов, верстаков и остальных (1–400)"
+      ],
+      "en": [
+       "Deployables — deployable ESP, color selection",
+       "Cupboards — displays cupboards",
+       "Storages — displays storage boxes",
+       "Workbench — displays workbenches",
+       "RF receiver — displays RF receivers",
+       "RF broadcaster — displays RF broadcasters",
+       "Enemy tracker — displays motion sensors",
+       "Cupboard upkeep — displays cupboard upkeep time",
+       "Distance — distance to deployables; separate max range for cupboards, workbenches and others (1–400)"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее",
+      "en": "Misc"
+     },
+     "items": {
+      "ru": [
+       "Прицел — отображение прицела по центру экрана",
+       "Анти-отдача — частичная компенсация отдачи оружия при стрельбе",
+       "Анти-разброс — частичная компенсация разброса пуль при стрельбе",
+       "Анти-раскачка — частичная компенсация раскачивания оружия",
+       "Автоматический режим — любое оружие становится автоматическим при зажатии ЛКМ",
+       "Успешная EOKA — EOKA всегда срабатывает с первого раза",
+       "Улучшения ближнего боя — увеличены дальность и радиус поражения оружия ближнего боя",
+       "Своё время — выбор времени суток (1–24)",
+       "Fullbright — улучшенная видимость в пещерах",
+       "Полёт камерой — debug-камера, скорость полёта 1–5, выбор бинда",
+       "Счётчик врагов — показывает всех врагов в зоне прорисовки, перемещается мышью"
+      ],
+      "en": [
+       "Draw crosshair — a crosshair at the center of the screen",
+       "Anti recoil — partial recoil compensation while shooting",
+       "Anti spread — partial bullet spread compensation while shooting",
+       "Anti sway — partial weapon sway compensation",
+       "Automatic weapon mode — any weapon becomes automatic while holding LMB",
+       "Success EOKA — the EOKA always fires on the first try",
+       "Melee weapon improvements — increased melee weapon range and radius",
+       "Custom time — set the time of day (1–24)",
+       "Fullbright — improved visibility in caves",
+       "Debug camera — camera flight with speed 1–5 and key bind selection",
+       "Enemies counter — shows all enemies in render range, can be moved with the mouse"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Радар",
+      "en": "Radar"
+     },
+     "items": {
+      "ru": [
+       "Радар — перемещается перетаскиванием по экрану, когда меню открыто; предпросмотр в отдельном окне",
+       "Только игроки — отображать только игроков, игнорируя ботов и NPC",
+       "Спящие — отображение спящих персонажей",
+       "Направление — направление взгляда персонажей линией",
+       "Никнейм — отображение никнеймов персонажей",
+       "Размер — размер радара (50–200)",
+       "Размер текста — размер шрифта (10–20)",
+       "Дистанция — расстояние до персонажей на радаре",
+       "Дальность отрисовки — дистанция прорисовки на радаре"
+      ],
+      "en": [
+       "Radar — can be dragged around the screen while the menu is open; preview in a separate window",
+       "Only players — players only, ignoring bots and NPCs",
+       "Show sleepers — displays sleeping players",
+       "Directions — player view direction as a line",
+       "Name — displays player names",
+       "Size — radar size (50–200)",
+       "Text size — font size (10–20)",
+       "Distance — distance to players on the radar",
+       "Draw distance — radar render distance"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Меню и настройки",
+      "en": "Menu and settings"
+     },
+     "items": {
+      "ru": [
+       "Язык — выбор языка (пока только английский)",
+       "Размер шрифта визуалов — для всех визуалов (10–20)",
+       "Клавиша меню — открытие и закрытие меню, по умолчанию Home, меняется в настройках",
+       "Цвет меню — выбор цвета шапки меню",
+       "Panic key — клавиша End полностью выгружает продукт, если вызвали на проверку"
+      ],
+      "en": [
+       "Language — language selection (currently English only)",
+       "Visuals font size — font size for all visuals (10–20)",
+       "Menu toggle — key to open and close the menu, Home by default, configurable in settings",
+       "Header — menu header color",
+       "Panic key — End fully unloads the product if you are called for a check"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -10995,7 +27828,208 @@ window.STORE_DATA = {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Визуал",
+      "en": "Visuals"
+     },
+     "items": {
+      "ru": [
+       "Боты — подсвечивает NPC-ботов",
+       "Спящие — показывает спящих игроков",
+       "Никнейм — отображает имена игроков",
+       "Скелет — рисует каркас-скелет",
+       "ID команды — показывает идентификатор команды",
+       "Предмет в руках — отображение: выкл / иконка / текст",
+       "Быстрые слоты — отрисовывает хот-бар",
+       "Расстояние — дистанция до игрока; дальность видимости ESP 0–400 м",
+       "Заливка — тип чамсов: выкл / сетчатая / плоская",
+       "Индикатор вне поля зрения — стрелки к целям за экраном, радиус 0–400 м",
+       "Труп игрока — подсветка трупов игроков",
+       "Труп животного — подсветка трупов животных",
+       "Расстояние (трупы) — дистанция до трупов; радиус ESP трупов 0–400 м",
+       "Выпавшие предметы — отображение: выкл / иконка / текст",
+       "Расстояние (предметы) — дистанция до лута; радиус ESP лута 0–400 м"
+      ],
+      "en": [
+       "Bots — highlights NPC bots",
+       "Sleepers — shows sleeping players",
+       "Nickname — draws player names",
+       "Skeleton — renders a bone skeleton over the model",
+       "Team ID — shows the player’s team identifier",
+       "Active item — how the held item is drawn: off / icon / text",
+       "Quick slots — shows the items in the hotbar",
+       "Distance — range to each player; player ESP visibility distance 0–400 m",
+       "Chams — player material overlay: off / wireframe / flat",
+       "Out-of-FOV indicator — arrows toward off-screen players, range 0–400 m",
+       "Player corpse — dead-body ESP",
+       "Animal corpse — shows animal corpses",
+       "Distance (corpses) — range label for corpses; corpse ESP range 0–400 m",
+       "Dropped items — loose loot drawn as: off / icon / text",
+       "Distance (items) — range label for dropped items; item ESP range 0–400 m"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Игнорировать союзников — не наводится на тиммейтов",
+       "Игнорировать спящих — пропускает спящих",
+       "Проверка видимости — работает только по видимым целям",
+       "Тип наводки — невидимая (Silent) или через мышку (Mouse)",
+       "Кость — голова / грудь / бедро / ближайшая",
+       "Кнопка наводки — горячая клавиша (только в режиме Mouse)",
+       "Радиус поиска цели — угол захвата (10–500)",
+       "Скорость наводки — скорость мыши (1–10, режим Mouse)",
+       "Макс. дистанция — дистанция наведения (10–400 м)",
+       "Радиус работы — рисует круг FOV",
+       "Цель наводки — подсвечивает выбранную цель",
+       "Прицел — рисует статический прицел"
+      ],
+      "en": [
+       "Ignore team — skips teammates",
+       "Ignore sleepers — skips sleeping players",
+       "Visible check — locks only line-of-sight targets",
+       "Aimbot type — Silent (no mouse movement) or Mouse (moves the crosshair)",
+       "Bone — body part to aim at: head / chest / pelvis / nearest",
+       "Bind key — hotkey (Mouse mode only)",
+       "Targeting FOV — search cone in degrees (10–500)",
+       "Mouse aimbot speed — cursor speed (1–10, Mouse mode)",
+       "Distance limit — maximum aim distance (10–400 m)",
+       "Draw FOV — renders the aim circle",
+       "Draw target — highlights the locked target",
+       "Draw crosshair — static crosshair at the screen center"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Ресурсы и лут",
+      "en": "Resources and loot"
+     },
+     "items": {
+      "ru": [
+       "Куски камня, металла, серы и дерева — подсветка больших жил",
+       "Собираемые руды, дерево, конопля, дизель, цветы — подсветка мелких ресурсов",
+       "Расстояние — дистанция до ресурсов; дальность видимости ESP 0–400 м",
+       "Еда — дикие объекты еды, с ползунками дистанции и дальности видимости",
+       "Ящики, коробки, бочки — лут в монументах, с дистанцией и дальностью видимости",
+       "Воздушный ящик и ящик чинук — события аирдропа, дальность видимости до 2000 м"
+      ],
+      "en": [
+       "Stone, metal, sulfur and wood chunks — marks large ore nodes and logs",
+       "Collectable ores, wood, hemp, diesel, flowers — marks small pick-ups and plants",
+       "Distance — range to collectables; ESP visibility distance 0–400 m",
+       "Food — wild food entities, with distance and visibility sliders",
+       "Crates, boxes, barrels — monument loot containers, with distance and visibility",
+       "Airdrop and Chinook crate — airdrop events, visibility up to 2000 m"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP мира",
+      "en": "World ESP"
+     },
+     "items": {
+      "ru": [
+       "Транспорт — ESP наземного, водного и воздушного транспорта и поездов, с дистанцией и дальностью видимости",
+       "Шкаф, хранилища, верстак — базовые объекты, с дистанцией и дальностью видимости",
+       "Расставные и наземные ловушки — турели, капканы",
+       "NPC-вертолёты, Брэдли, грузовое судно — событийные объекты, с дистанцией и дальностью видимости",
+       "Животные и лошади — подсветка фауны с полоской здоровья, дистанцией и дальностью видимости"
+      ],
+      "en": [
+       "Vehicles — ESP for ground, water and air transport and trains, with distance and visibility range",
+       "Cupboard, storages, workbench — base deployables ESP, with distance and visibility",
+       "Deployable and ground traps — turrets and traps ESP",
+       "NPC helicopters, Bradley, Cargo ship — event vehicles, with distance and visibility",
+       "Animals and horses — wildlife ESP with a health bar, distance and visibility"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее",
+      "en": "Misc"
+     },
+     "items": {
+      "ru": [
+       "Минимизировать отдачу — уменьшает отдачу оружия",
+       "Минимизировать разброс — уменьшает разброс пуль",
+       "Без раскачки — оружие не раскачивается",
+       "Автоматический — оружие стреляет в автоматическом режиме",
+       "Легкая EOKA — EOKA срабатывает с первого раза",
+       "Улучшения ближнего боя",
+       "Яркий мир — более яркое освещение мира",
+       "Время мира — установка времени суток (час 1–23)",
+       "Полёт — флайхак: режим ускорения или режим полёта, своя клавиша",
+       "Удалить ближайшие стены — убирает стены рядом по клавише",
+       "Полёт камерой (РИСК) — свободная камера, скорость и клавиша настраиваются"
+      ],
+      "en": [
+       "Minimize recoil — reduces weapon recoil",
+       "Minimize spread — reduces bullet spread",
+       "No sway — removes weapon sway",
+       "Automatic — weapons fire in automatic mode",
+       "Easy EOKA — the EOKA fires on the first try",
+       "Melee improvements",
+       "Bright world — brighter world lighting",
+       "Set world time — sets the time of day (hour 1–23)",
+       "Flyhack — acceleration or fly mode, with its own key",
+       "Remove near walls — removes nearby walls on a key",
+       "Debug camera (RISK) — free cam with adjustable speed and key"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Радар",
+      "en": "Radar"
+     },
+     "items": {
+      "ru": [
+       "Показывать ботов и спящих — дополнительные сущности на радаре",
+       "Направление взгляда, никнейм, дистанция — подписи точек на радаре",
+       "Дальность отрисовки — радиус радара (50–400 м)",
+       "Размер — размер окна радара (50–200 px)"
+      ],
+      "en": [
+       "Show bots and sleepers — extra entities on the radar",
+       "Directions, name, distance — labels on radar dots",
+       "Draw distance — radar radius (50–400 m)",
+       "Size — radar window size (50–200 px)"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Меню и настройки",
+      "en": "Menu and settings"
+     },
+     "items": {
+      "ru": [
+       "Цвета — палитры для игроков, ботов, союзников, спящих, видимого и невидимого скелета, трупов, ресурсов, мира, животных и элементов наводки",
+       "Язык — English / Русский",
+       "Клавиши меню и выгрузки — горячие клавиши меню и выгрузки чита",
+       "Бинд ESP ресурсов — включение привязки и переключение ESP ресурсов клавишей",
+       "Бинд ESP мира — включение привязки и переключение ESP мира клавишей"
+      ],
+      "en": [
+       "Colors — color pickers for players, NPCs, teammates, sleepers, visible and invisible skeleton, corpses, resources, world, animals and aimbot visuals",
+       "Language — English / Russian",
+       "Menu and unload keys — hotkeys for the menu and cheat unload",
+       "Resource ESP bind — enable a bind and toggle resource ESP with a key",
+       "World ESP bind — enable a bind and toggle world ESP with a key"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -11175,8 +28209,16 @@ window.STORE_DATA = {
     "en": []
    },
    "features": {
-    "ru": [],
-    "en": []
+    "ru": [
+     "Чамсы — переключение и отключение чамсов клавишей F5",
+     "Светлая ночь — светлое освещение ночью, клавиша F6",
+     "Полёт камерой — свободная камера, клавиша F9"
+    ],
+    "en": [
+     "Chams — switch and disable chams with F5",
+     "Bright night — brighter nights, F6 key",
+     "Camera flight — free camera, F9 key"
+    ]
    },
    "featureGroups": [],
    "media": [
@@ -11250,14 +28292,307 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11 (21H2–26H2)"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "ОЗУ",
+      "от 16 ГБ"
+     ],
+     [
+      "Режим окна",
+      "любой, кроме полноэкранного"
+     ],
+     [
+      "Виртуализация",
+      "SVM/VT-x включена в BIOS"
+     ],
+     [
+      "Hyper-V",
+      "включён"
+     ],
+     [
+      "BIOS и диск",
+      "UEFI, GPT"
+     ],
+     [
+      "Secure Boot",
+      "выключен"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11 (21H2–26H2)"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "RAM",
+      "16 GB or more"
+     ],
+     [
+      "Window mode",
+      "any except fullscreen"
+     ],
+     [
+      "Virtualization",
+      "SVM/VT-x enabled in BIOS"
+     ],
+     [
+      "Hyper-V",
+      "on"
+     ],
+     [
+      "BIOS and disk",
+      "UEFI, GPT"
+     ],
+     [
+      "Secure Boot",
+      "off"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Аимбот — включение и клавиша наведения",
+       "Тип аима — Silent (пули идут в цель без движения прицела) или Memory (доводка через память игры)",
+       "Шанс попадания — доля выстрелов, которые попадут (ползунок)",
+       "Макс. дистанция аима — предел дальности целей (ползунок)",
+       "Плавность — насколько мягко прицел доводится до цели; только для Memory-аима (ползунок)",
+       "Отрисовка FOV — круг зоны аима на экране",
+       "FOV аима — радиус, в котором аим ищет цель (ползунок)",
+       "Кость — голова, шея, живот, ближайшая или ближайшая кроме головы",
+       "Цели — враги, NPC, тиммейты, спящие, друзья",
+       "Фиксация цели — аим не переключается с выбранной цели, своя клавиша",
+       "Предметы на поясе — хотбар цели, масштаб ползунком",
+       "Прицел — отрисовка перекрестия на экране",
+       "Линия до цели — линия к текущей цели",
+       "Точка предикта — точка, куда аим целится с упреждением"
+      ],
+      "en": [
+       "Aimbot — on/off and aim key",
+       "Aim type — Silent (bullets go to the target without moving the crosshair) or Memory (aiming via game memory)",
+       "Hit chance — the share of shots that hit (slider)",
+       "Max aim distance — distance limit for targets (slider)",
+       "Use smooth — how softly the crosshair moves onto the target; memory aim only (slider)",
+       "Draw FOV — draws the aimbot circle on screen",
+       "Aim FOV — the radius in which the aimbot looks for a target (slider)",
+       "Aim bone — head, neck, stomach, closest or closest without head",
+       "Targets — enemies, NPCs, teammates, sleepers, friends",
+       "Lock target — stays on the chosen target, with its own key",
+       "Show belt items — the target's belt items, scale by slider",
+       "Crosshair — draws a crosshair on screen",
+       "Target line — a line to the current target",
+       "Prediction dot — a dot at the predicted aim point"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Оружие",
+      "en": "Weapons"
+     },
+     "items": {
+      "ru": [
+       "Изменение отдачи — по осям X и Y (ползунки)",
+       "Изменение разброса — величина разброса (ползунок)",
+       "Быстрая Eoka — ускоренный выстрел из пистолета Eoka",
+       "Без разброса дробовиков — дробь летит кучно",
+       "Увеличение скорости пули — пули летят быстрее",
+       "Быстрая стрельба — повышенная скорострельность"
+      ],
+      "en": [
+       "Recoil modify — X and Y sliders",
+       "Spread modify — spread amount (slider)",
+       "Fast Eoka — faster firing of the Eoka pistol",
+       "No shotgun spread — shotguns fire without spread",
+       "Increase bullet speed — bullets fly faster",
+       "Rapid fire — a higher rate of fire"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP",
+      "en": "ESP"
+     },
+     "items": {
+      "ru": [
+       "Группы — враги, тиммейты, NPC и спящие; каждая настраивается отдельно",
+       "Бокс — рамка вокруг игрока (цвет)",
+       "Имя — ник игрока (цвет)",
+       "Название оружия — оружие в руках (цвет)",
+       "Иконка оружия — значок оружия в руках (цвет)",
+       "ID команды — номер команды игрока (цвет)",
+       "Дистанция — расстояние до игрока (цвет)",
+       "Скелет — линии костей модели (цвет)",
+       "Направление взгляда — куда смотрит игрок (цвет)",
+       "Предупреждение о взгляде — сигнал, когда игрок смотрит на вас (цвет)",
+       "Метка взрывчатки — отметка игроков со взрывчаткой (цвет)",
+       "Стрелки за экраном — указатели на игроков вне экрана (цвет), дальность ползунком",
+       "Макс. дальность отрисовки — дальность ESP (ползунок)",
+       "Чамсы игроков — подсветка моделей, 14 стилей",
+       "Радар — радар на экране: игроки, NPC, спящие и команда своими цветами; размер ползунком",
+       "Счётчик игроков и NPC — сколько игроков и NPC рядом"
+      ],
+      "en": [
+       "Groups — enemies, teammates, NPCs and sleepers, each set up separately",
+       "Box — a frame around the player (colour)",
+       "Name — the player's nickname (colour)",
+       "Weapon name — the weapon in hand (colour)",
+       "Weapon icon — an icon of the weapon in hand (colour)",
+       "TeamID — the player's team number (colour)",
+       "Distance — distance to the player (colour)",
+       "Skeleton — the model's bone lines (colour)",
+       "Look direction — where the player is looking (colour)",
+       "Look alert — warns when a player is looking at you (colour)",
+       "Explosive flags — marks players carrying explosives (colour)",
+       "Off arrows — pointers to players outside the screen (colour), range by slider",
+       "Max render distance — ESP range (slider)",
+       "Player chams — coloured player models, 14 styles",
+       "Radar — an on-screen radar with players, NPCs, sleepers and team in their own colours; size by slider",
+       "Player and NPC count — how many players and NPCs are around"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Мир и лут",
+      "en": "World and loot"
+     },
+     "items": {
+      "ru": [
+       "Руда — залежи руды",
+       "Ящики — ящики с лутом",
+       "Животные — животные на карте",
+       "Собираемое — ресурсы, которые можно подобрать",
+       "Размещаемые объекты — объекты, поставленные игроками",
+       "Ловушки — ловушки на карте",
+       "Транспорт — техника на карте",
+       "Прочее — другие объекты",
+       "Рейды — показ C4, ракет, взрывчатки, сачелей и бобовых гранат; таймер рейда (ползунок)",
+       "Настройка объектов — включение с цветом, название, дистанция и ограничение дальности (ползунок)"
+      ],
+      "en": [
+       "Ore — ore nodes",
+       "Crates — loot crates",
+       "Animals — animals on the map",
+       "Collectables — resources you can pick up",
+       "Deployables — objects placed by players",
+       "Traps — traps on the map",
+       "Transport — vehicles on the map",
+       "Other — other objects",
+       "Raid — shows C4, rockets, explosives, satchels and beancans; raid timer (slider)",
+       "Object setup — on/off with colour, name, distance and distance limit (slider)"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее",
+      "en": "Misc"
+     },
+     "items": {
+      "ru": [
+       "Лимит FPS — ограничение частоты кадров",
+       "Показ FPS — счётчик кадров",
+       "Боевой режим — включается клавишей",
+       "Стиль шрифта — пиксельный, жирный или обычный",
+       "Язык — английский или китайский",
+       "Друзья — добавление игрока в друзья по клавише",
+       "Паник-кнопка — мгновенно отключает всё",
+       "Чамсы рук — подсветка рук, 14 типов",
+       "Чамсы оружия — подсветка оружия, 14 типов",
+       "Место последней смерти — где вы погибли в последний раз",
+       "Debug-камера — свободная камера по клавише",
+       "Светлая ночь — ночь светлее, яркость ползунком",
+       "Смена времени — выбор времени суток (ползунок)",
+       "Светлые пещеры — пещеры без темноты",
+       "Удаление слоёв — скрытие воды, построек, мира, ландшафта, мелких объектов или деревьев; по клавише",
+       "FOV игрока — угол обзора (ползунок)",
+       "Зум — приближение по клавише"
+      ],
+      "en": [
+       "FPS limit — a frame-rate cap",
+       "Show FPS — frame-rate counter",
+       "Battle mode — toggled by key",
+       "Font style — pixel, bold or normal",
+       "Language — English or Chinese",
+       "Friendship — add a player to friends with a key",
+       "Panic button — turns everything off at once",
+       "Hand chams — coloured hands, 14 types",
+       "Weapon chams — coloured weapon, 14 types",
+       "Last death position — where you last died",
+       "Debug camera — a free camera on a key",
+       "Bright night — brighter nights, value by slider",
+       "Change time — sets the time of day (slider)",
+       "Bright caves — lit caves",
+       "Remove layers — hides water, deployed, world, terrain, clutter or trees; on a key",
+       "Player FOV — your field of view (slider)",
+       "Zoom — zoom on a key"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Движение",
+      "en": "Movement"
+     },
+     "items": {
+      "ru": [
+       "NoClip — полёт сквозь стены",
+       "Бесконечный прыжок — прыжки без ограничений",
+       "Стрельба в воздухе — стрельба в прыжке",
+       "Бег в любую сторону — спринт в любом направлении",
+       "Force Ladder",
+       "Без коллизии с игроками — проход сквозь игроков",
+       "Без коллизии головы — голова не задевает объекты"
+      ],
+      "en": [
+       "NoClip — fly through walls",
+       "Infinity jump — unlimited jumps",
+       "Shoot in air — shooting while in the air",
+       "Omni sprint — sprint in any direction",
+       "Force ladder",
+       "No player collision — walk through players",
+       "No head collision — your head doesn't collide with objects"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Меню и конфиги",
+      "en": "Menu and configs"
+     },
+     "items": {
+      "ru": [
+       "Конфиги — сохранение, загрузка, удаление и обмен настройками"
+      ],
+      "en": [
+       "Config — save, load, delete and share settings"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -11473,14 +28808,485 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11 (21H2–26H2)"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Клиент игры",
+      "Steam"
+     ],
+     [
+      "Режим окна",
+      "оконный"
+     ],
+     [
+      "Спуфер",
+      "не входит"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11 (21H2–26H2)"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Game client",
+      "Steam"
+     ],
+     [
+      "Window mode",
+      "windowed"
+     ],
+     [
+      "Spoofer",
+      "not included"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Игроки",
+      "en": "Players"
+     },
+     "items": {
+      "ru": [
+       "Боксы — рамка по углам или 2D",
+       "Скелет — линии костей модели",
+       "Никнеймы — имена игроков",
+       "Полоса здоровья",
+       "Здоровье числом",
+       "Дистанция — расстояние до игрока",
+       "Линии до цели — линии от вас к игроку",
+       "Оружие в руках",
+       "Стойка — стоит, присел или лежит",
+       "Выносливость",
+       "Уровень навыка",
+       "Цвет отряда — участники отряда выделены цветом",
+       "Скрыть согильдийцев",
+       "Проверка видимости — отличает цели в прямой видимости",
+       "Положение каждой подписи вокруг бокса",
+       "Максимальная дистанция отрисовки"
+      ],
+      "en": [
+       "Boxes — corner or 2D frame",
+       "Skeleton — the model's bone lines",
+       "Nicknames — players' names",
+       "Health bar",
+       "Health value",
+       "Distance — range to the player",
+       "Snap lines — lines from you to the player",
+       "Held weapon",
+       "Stance — standing, crouching or prone",
+       "Stamina",
+       "Skill level",
+       "Squad color — squad members are marked by color",
+       "Hide squadmates",
+       "Visible Check — marks targets in direct line of sight",
+       "Position of every label around the box",
+       "Max render distance"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Зомби",
+      "en": "Zombies"
+     },
+     "items": {
+      "ru": [
+       "Боксы — рамка по углам или 2D",
+       "Скелет — линии костей модели",
+       "Название",
+       "Полоса здоровья",
+       "Дистанция — расстояние до цели",
+       "Линии до цели — линии от вас к цели",
+       "Проверка видимости — отличает цели в прямой видимости",
+       "Максимальная дистанция отрисовки"
+      ],
+      "en": [
+       "Boxes — corner or 2D frame",
+       "Skeleton — the model's bone lines",
+       "Name",
+       "Health bar",
+       "Distance — range to the target",
+       "Snap lines — lines from you to the target",
+       "Visible Check — marks targets in direct line of sight",
+       "Max render distance"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "NPC",
+      "en": "NPC"
+     },
+     "items": {
+      "ru": [
+       "Боксы — рамка по углам или 2D, цвет настраивается",
+       "Скелет — линии костей модели",
+       "Название",
+       "Полоса здоровья",
+       "Дистанция — расстояние до цели",
+       "Линии до цели — линии от вас к цели",
+       "Держать NPC активными — NPC не засыпают в заданном радиусе",
+       "Максимальная дистанция отрисовки"
+      ],
+      "en": [
+       "Boxes — corner or 2D frame, box color is adjustable",
+       "Skeleton — the model's bone lines",
+       "Name",
+       "Health bar",
+       "Distance — range to the target",
+       "Snap lines — lines from you to the target",
+       "Keep NPCs awake — NPCs stay awake within a set wake radius",
+       "Max render distance"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Животные",
+      "en": "Animals"
+     },
+     "items": {
+      "ru": [
+       "Боксы — рамка по углам или 2D, цвет настраивается",
+       "Скелет — линии костей модели",
+       "Название",
+       "Полоса здоровья",
+       "Дистанция — расстояние до цели",
+       "Линии до цели — линии от вас к цели",
+       "Максимальная дистанция отрисовки"
+      ],
+      "en": [
+       "Boxes — corner or 2D frame, box color is adjustable",
+       "Skeleton — the model's bone lines",
+       "Name",
+       "Health bar",
+       "Distance — range to the target",
+       "Snap lines — lines from you to the target",
+       "Max render distance"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Трейдеры",
+      "en": "Traders"
+     },
+     "items": {
+      "ru": [
+       "Боксы — рамка по углам или 2D",
+       "Скелет — линии костей модели",
+       "Название",
+       "Полоса здоровья",
+       "Дистанция — расстояние до цели",
+       "Линии до цели — линии от вас к цели",
+       "Максимальная дистанция отрисовки"
+      ],
+      "en": [
+       "Boxes — corner or 2D frame",
+       "Skeleton — the model's bone lines",
+       "Name",
+       "Health bar",
+       "Distance — range to the target",
+       "Snap lines — lines from you to the target",
+       "Max render distance"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Транспорт",
+      "en": "Vehicles"
+     },
+     "items": {
+      "ru": [
+       "Название",
+       "Иконки транспорта",
+       "Статус замка — заперт или открыт",
+       "Дистанция — расстояние до цели",
+       "Линии до цели — линии от вас к цели",
+       "Максимальная дистанция отрисовки"
+      ],
+      "en": [
+       "Name",
+       "Vehicle icons",
+       "Lock status — locked or unlocked",
+       "Distance — range to the target",
+       "Snap lines — lines from you to the target",
+       "Max render distance"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Лут",
+      "en": "Loot"
+     },
+     "items": {
+      "ru": [
+       "Вид — текст, иконка или иконка + текст",
+       "13 категорий со своими цветами — оружие, патроны, магазины, еда, медицина, модули, одежда, электроника, запчасти, рыбалка, ключи и замки, постройки, прочее",
+       "Состояние предмета — в процентах",
+       "Дистанция — расстояние до цели",
+       "Закопанные сундуки",
+       "Фильтр по отдельным предметам — с поиском",
+       "Максимальная дистанция отрисовки"
+      ],
+      "en": [
+       "Display — text, icon or icon + text",
+       "13 categories with their own colors — Weapons, Ammo, Magazines, Food, Medicine, Attachments, Clothing, Electronics, Vehicle Parts, Fishing, Keys & Locks, Deployables, Other",
+       "Item condition — in percent",
+       "Distance — range to the target",
+       "Buried chests",
+       "Per-item filter — with search",
+       "Max render distance"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Контейнеры",
+      "en": "Containers"
+     },
+     "items": {
+      "ru": [
+       "Боксы — рамка по углам или 2D, цвет настраивается",
+       "Название",
+       "Дистанция — расстояние до цели",
+       "Максимальная дистанция отрисовки"
+      ],
+      "en": [
+       "Boxes — corner or 2D frame, box color is adjustable",
+       "Name",
+       "Distance — range to the target",
+       "Max render distance"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Мины",
+      "en": "Mines"
+     },
+     "items": {
+      "ru": [
+       "Название",
+       "Статус — заряжена, разряжена или отработала, свой цвет для каждого",
+       "Закопанные мины",
+       "Дистанция — расстояние до цели",
+       "Максимальная дистанция отрисовки"
+      ],
+      "en": [
+       "Name",
+       "Status — armed, disarmed or spent, a color for each",
+       "Buried mines",
+       "Distance — range to the target",
+       "Max render distance"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Аирдропы",
+      "en": "Airdrops"
+     },
+     "items": {
+      "ru": [
+       "Название",
+       "Таймер посадки",
+       "Таймер самоуничтожения",
+       "Дистанция — расстояние до цели",
+       "Максимальная дистанция отрисовки"
+      ],
+      "en": [
+       "Name",
+       "Landing timer",
+       "Self-destruct timer",
+       "Distance — range to the target",
+       "Max render distance"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Турели / дроны / дропшипы",
+      "en": "Sentries / drones / dropships"
+     },
+     "items": {
+      "ru": [
+       "Название",
+       "Дистанция — расстояние до цели",
+       "Линии до цели — линии от вас к цели",
+       "Максимальная дистанция отрисовки"
+      ],
+      "en": [
+       "Name",
+       "Distance — range to the target",
+       "Snap lines — lines from you to the target",
+       "Max render distance"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Razor",
+      "en": "Razor"
+     },
+     "items": {
+      "ru": [
+       "Скелет — линии костей модели",
+       "Название",
+       "Дистанция — расстояние до цели",
+       "Максимальная дистанция отрисовки"
+      ],
+      "en": [
+       "Skeleton — the model's bone lines",
+       "Name",
+       "Distance — range to the target",
+       "Max render distance"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Радар и карта",
+      "en": "Radar & map"
+     },
+     "items": {
+      "ru": [
+       "Миникарта — размер, зум, прозрачность и цвета фона, рамки и стрелки настраиваются",
+       "Поворот вместе с камерой",
+       "Перемещение миникарты мышью",
+       "Миникарта только по клавише",
+       "Полная карта — клавиша удержания или переключения, зум и перетаскивание",
+       "Слои карты — для каждой категории, свой цвет у каждого",
+       "Сетка секторов",
+       "Свои метки — цвет меток, автосохранение",
+       "Метки в игровом мире"
+      ],
+      "en": [
+       "Minimap — size, zoom, opacity and background, border and arrow colors are adjustable",
+       "Rotate with player view",
+       "Move the minimap with the mouse",
+       "Show minimap only on hotkey",
+       "Full map — hold or toggle hotkey, zoom and drag",
+       "Map layers — for every category, a color for each",
+       "Sector grid",
+       "Custom markers — marker color, autosave",
+       "Markers in the game world"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Сайлент-аим — попадание в цель без видимого доворота прицела",
+       "Выбор кости — голова, грудь, левая / правая рука, левая / правая нога, можно случайную",
+       "Приоритет — ближе к прицелу, ближе по дистанции или вместе",
+       "Залипание на одной цели — время залипания настраивается",
+       "FOV — радиус, в котором аим ищет цель, круг FOV на экране",
+       "Линия прицеливания",
+       "Сглаживание — насколько мягко прицел доводится до цели",
+       "Цели — игроки, зомби, NPC, трейдеры, животные, Razor, дроны и дропшипы",
+       "Пропускать согильдийцев",
+       "Только видимые цели",
+       "Максимальная дистанция — дальше этой дистанции цели не берутся",
+       "Компенсация падения пули",
+       "Высокая дуга — для гранатомётов и луков, максимальная высота дуги настраивается"
+      ],
+      "en": [
+       "Silent Aim — hits the target without visibly moving the crosshair",
+       "Bone selection — head, chest, left / right arm, left / right leg, random bone available",
+       "Priority — closest to crosshair, closest distance or combined",
+       "Stay on one target — stay time is adjustable",
+       "FOV — the radius in which the aimbot looks for a target, FOV circle on screen",
+       "Aim line",
+       "Smoothing — how softly the crosshair moves onto the target",
+       "Targets — players, zombies, NPC, traders, animals, Razors, drones & dropships",
+       "Skip squadmates",
+       "Only visible targets",
+       "Max distance — targets beyond it are ignored",
+       "Bullet drop compensation",
+       "High arc — for launchers and bows, max arc height is adjustable"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Мини-игры",
+      "en": "Minigames"
+     },
+     "items": {
+      "ru": [
+       "Отмычки — подсветка и размер зоны открытия, цвета зон и отмычки настраиваются",
+       "Автоматический взлом",
+       "Разминирование — метки проводов «резать» / «без эффекта» / «ловушка»",
+       "Подсказка положения кусачек",
+       "Подтверждение реза при разминировании",
+       "Код кодового замка — цвета дисков настраиваются"
+      ],
+      "en": [
+       "Lockpicking — unlock zone highlight and scale, zone and pick colors are adjustable",
+       "Automatic lockpicking",
+       "Defusal — cut / no effect / trap wire marks",
+       "Defusal cutter guide",
+       "Defusal cut confirmation",
+       "Combination lock code — dial colors are adjustable"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее",
+      "en": "Misc"
+     },
+     "items": {
+      "ru": [
+       "Прицел — цвет прицела настраивается",
+       "Счётчик FPS",
+       "Лимит FPS оверлея",
+       "Язык названий — английский, русский или китайский",
+       "Кнопка выгрузки — выгружает чит"
+      ],
+      "en": [
+       "Crosshair — crosshair color is adjustable",
+       "FPS counter",
+       "Overlay FPS limit",
+       "Names language — English, Russian or Chinese",
+       "Unload button — unloads the cheat"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -11632,14 +29438,361 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "любая"
+     ],
+     [
+      "Клиент игры",
+      "Steam (лаунчер: Steam, Epic Games, Xbox)"
+     ],
+     [
+      "Режим окна",
+      "без рамки, оконный"
+     ],
+     [
+      "Спуфер",
+      "не входит"
+     ],
+     [
+      "Флешка",
+      "не нужна"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "any"
+     ],
+     [
+      "Game client",
+      "Steam (launcher: Steam, Epic Games, Xbox)"
+     ],
+     [
+      "Window mode",
+      "borderless, windowed"
+     ],
+     [
+      "Spoofer",
+      "not included"
+     ],
+     [
+      "USB drive",
+      "not needed"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Клавиша активации — клавиша, по которой работает аим",
+       "Режим активации — при удержании или всегда",
+       "Кость — голова, шея, грудь или таз",
+       "Тип выбора цели — выбранная кость или ближайшая кость",
+       "Удерживание игрока — аим не переключается с захваченной цели",
+       "Граница зоны захвата — круг FOV на экране",
+       "Фон зоны захвата — заливка внутри круга FOV",
+       "Размер круга FOV — радиус, в котором аим ищет цель",
+       "Плавность — насколько мягко прицел доводится до цели",
+       "Максимальная дистанция — дальше неё аим не выбирает цели"
+      ],
+      "en": [
+       "Keybind — the key that activates the aimbot",
+       "Aim mode — on hold or always",
+       "Selected bone — head, neck, chest or pelvis",
+       "Selected target type — the selected bone or the closest bone",
+       "Player lock — the aimbot sticks to the locked target",
+       "Draw FOV border — the FOV circle drawn on screen",
+       "Draw FOV background — a fill inside the FOV circle",
+       "FOV radius — the radius in which the aimbot looks for a target",
+       "Smooth factor — how softly the crosshair moves onto the target",
+       "Max distance — targets farther than this are ignored"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP игроков",
+      "en": "Player ESP"
+     },
+     "items": {
+      "ru": [
+       "Бокс 2D — рамка вокруг цели, сплошная или по углам",
+       "Фон бокса — статический или градиентный",
+       "Полоска здоровья — запас здоровья",
+       "Полоска воздуха — запас кислорода под водой",
+       "Условия отображения полосок — всегда или только когда значение не полное",
+       "Ники — имя игрока",
+       "Скелет — линии костей модели, толщина",
+       "Линия взгляда — куда смотрит цель; длина линии"
+      ],
+      "en": [
+       "Bounding box — a 2D box around the target, full or corners only",
+       "Fill box — static or gradient",
+       "Health bar — how much health is left",
+       "Oxygen bar — how much air is left underwater",
+       "Bars render conditions — always, or only when the value is not full",
+       "Nickname — the player's name",
+       "Skeleton — the model's bone lines, thickness",
+       "View line — where the target is looking; line length"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP ботов",
+      "en": "AI ESP"
+     },
+     "items": {
+      "ru": [
+       "Бокс 2D — рамка вокруг цели, сплошная или по углам",
+       "Фон бокса — статический или градиентный",
+       "Полоска здоровья — запас здоровья",
+       "Условия отображения полосок — всегда или только когда значение не полное",
+       "Ники — имя бота",
+       "Скелет — линии костей модели, толщина",
+       "Линия взгляда — куда смотрит цель; длина линии"
+      ],
+      "en": [
+       "Bounding box — a 2D box around the target, full or corners only",
+       "Fill box — static or gradient",
+       "Health bar — how much health is left",
+       "Bars render conditions — always, or only when the value is not full",
+       "Nickname — the AI's name",
+       "Skeleton — the model's bone lines, thickness",
+       "View line — where the target is looking; line length"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP кораблей",
+      "en": "Ship ESP"
+     },
+     "items": {
+      "ru": [
+       "Название судна — подпись у корабля",
+       "Бокс своего корабля — рамка вокруг вашего корабля",
+       "Бокс вражеских кораблей — рамка вокруг кораблей других игроков",
+       "Бокс кораблей ботов — рамка вокруг кораблей ИИ",
+       "Дистанция отрисовки — дальше неё корабли не отображаются"
+      ],
+      "en": [
+       "Name — a label with the ship's name",
+       "Box owned — a box around your own ship",
+       "Box enemy — a box around enemy ships",
+       "Box AI — a box around AI ships",
+       "Render distance — ships farther than this are not shown"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP предметов",
+      "en": "Item ESP"
+     },
+     "items": {
+      "ru": [
+       "Сундуки",
+       "Черепа",
+       "Драгоценные камни",
+       "Мешочки",
+       "Подарки",
+       "Тома",
+       "Особые предметы",
+       "Зарытые клады",
+       "Ключи",
+       "Товары торговцев",
+       "Ресурсы",
+       "Квестовые предметы",
+       "Флаги фракций",
+       "Сырые продукты",
+       "Прочие предметы",
+       "Максимальная дистанция — дальше неё предметы не отображаются"
+      ],
+      "en": [
+       "Chests",
+       "Skulls",
+       "Gems",
+       "Pouches",
+       "Gifts",
+       "Tomes",
+       "Special items",
+       "Buried treasure",
+       "Keys",
+       "Merchant commodities",
+       "Resources",
+       "Quest items",
+       "Faction flags",
+       "Raw food",
+       "Other items",
+       "Render distance — items farther than this are not shown"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP островов",
+      "en": "Island ESP"
+     },
+     "items": {
+      "ru": [
+       "Фильтр островов — поиск и показ всех или только нужных островов",
+       "Моря — The Ancient Isles, The Shores of Plenty, The Wilds, The Devil's Roar, No Man's Sea, The Shores of Gold и другие"
+      ],
+      "en": [
+       "Island filter — search and show all islands or only the ones you need",
+       "Seas — The Ancient Isles, The Shores of Plenty, The Wilds, The Devil's Roar, No Man's Sea, The Shores of Gold and others"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Пушка и гарпун",
+      "en": "Cannon and harpoon"
+     },
+     "items": {
+      "ru": [
+       "Название пушки — подпись у пушки",
+       "Траектория полёта снаряда — линия, по которой полетит ядро",
+       "Линия пушки",
+       "Область попадания пушки — куда упадёт снаряд",
+       "Дистанция игнорирования кораблей",
+       "Дистанция отображения пушки",
+       "Название гарпуна — подпись у гарпуна",
+       "Линия упреждения гарпуна",
+       "Линия гарпуна",
+       "Область попадания гарпуна — куда попадёт гарпун",
+       "Дистанция отображения гарпуна"
+      ],
+      "en": [
+       "Cannon name — a label on the cannon",
+       "Trajectory line — the path the cannonball will fly",
+       "Cannon line",
+       "Cannon circle — where the shot will land",
+       "Ship ignore distance",
+       "Cannon render distance",
+       "Harpoon name — a label on the harpoon",
+       "Harpoon prediction line",
+       "Harpoon line",
+       "Harpoon circle — where the harpoon will hit",
+       "Harpoon render distance"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочий ESP",
+      "en": "Other ESP"
+     },
+     "items": {
+      "ru": [
+       "Бочки — с древесиной, с продуктами питания, с пушечными ядрами и обычные; дистанция отображения",
+       "Животные — дружественные и враждебные; дистанция отображения",
+       "Активности — события, налёты, существа",
+       "Статичные локации — стол эмиссаров, острова"
+      ],
+      "en": [
+       "Barrels — wood, food, cannonballs and ordinary; render distance",
+       "Animals — friendly and hostile; render distance",
+       "Activities — events, raids, creatures",
+       "Static locations — emissary table, islands"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее",
+      "en": "Misc"
+     },
+     "items": {
+      "ru": [
+       "Изменение угла обзора — свой FOV камеры",
+       "Боевой режим",
+       "Статическое перекрестие — постоянный прицел в центре экрана"
+      ],
+      "en": [
+       "FOV changer — set your own camera field of view",
+       "Battle mode",
+       "Crosshair — a static crosshair in the centre of the screen"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "HUD",
+      "en": "HUD"
+     },
+     "items": {
+      "ru": [
+       "Список экипажей — экипажи, которые сейчас на карте",
+       "Кислород — полоска кислорода вашего персонажа; стиль (статический, по значению, градиент), показ всегда или когда не полный"
+      ],
+      "en": [
+       "Crews — a list of the crews on the map",
+       "Oxygen — your own oxygen bar; style (static, value-based, gradient), shown always or only when not full"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Меню и конфиги",
+      "en": "Menu and configs"
+     },
+     "items": {
+      "ru": [
+       "Клавиша меню — открывает и закрывает меню",
+       "Клавиша выгрузки — полностью выгружает чит",
+       "Размер UI — масштаб меню (DPI)",
+       "VSync — вертикальная синхронизация",
+       "Тема оформления — тёмная или светлая",
+       "Водяной знак — плашка чита на экране",
+       "Язык — английский, русский, китайский",
+       "Прозрачность при наведении — визуалы становятся прозрачнее под прицелом; радиус наведения, показ круга",
+       "Конфиги — создание, загрузка, сохранение, переименование и удаление",
+       "Обмен конфигами — поделиться своим конфигом и загрузить конфиг друга по уникальному ключу"
+      ],
+      "en": [
+       "Menu key — opens and closes the menu",
+       "Unload key — fully unloads the cheat",
+       "DPI scale — the size of the menu",
+       "VSync — vertical sync",
+       "Theme — dark or light",
+       "Watermark — the cheat's on-screen label",
+       "Language — English, Russian, Chinese",
+       "Reduce opacity when hovered — visuals fade under the crosshair; hovering radius, show circle",
+       "Configs — create, load, save, rename and delete",
+       "Config sharing — share your config and load a friend's one by a unique key"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -11735,14 +29888,285 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11 (21H2–26H2)"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Клиент игры",
+      "Steam"
+     ],
+     [
+      "Режим окна",
+      "оконный"
+     ],
+     [
+      "Спуфер",
+      "не входит"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11 (21H2–26H2)"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Game client",
+      "Steam"
+     ],
+     [
+      "Window mode",
+      "windowed"
+     ],
+     [
+      "Spoofer",
+      "not included"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Аимбот — авто-наводка на врага по бинду",
+       "FOV — зона, в которой аим ищет цель, круг можно отрисовать на экране",
+       "Плавность — насколько мягко прицел доводится до цели",
+       "Кость — в какую часть тела целиться",
+       "Логика выбора цели",
+       "Flick Aim — резкий доворот прицела на цель",
+       "Только видимые",
+       "Целить за стенами",
+       "Аим в технике — работает, когда вы в технике",
+       "Целить по технике",
+       "Аим по ботам",
+       "Компенсация падения пули",
+       "Предиктор — упреждение по движению цели",
+       "Макс. дистанция — дальше этой дистанции цели не берутся",
+       "Магнит — притягивает врага к камере: FOV, дистанция, макс. дистанция, только видимые, можно и ботов"
+      ],
+      "en": [
+       "Aimbot — auto-aim at enemies while the bind is held",
+       "FOV — the zone in which the aimbot looks for a target, the ring can be drawn on screen",
+       "Smoothing — how softly the crosshair moves onto the target",
+       "Target bone — which body part to aim at",
+       "Target-pick logic",
+       "Flick Aim — a quick snap of the crosshair onto the target",
+       "Visible only",
+       "Target behind cover",
+       "Aim from vehicle — works while you are in a vehicle",
+       "Aim at vehicles",
+       "Aim at bots",
+       "Bullet drop compensation",
+       "Prediction — leads the target by its movement",
+       "Max distance — targets beyond it are ignored",
+       "Magnet — pulls the closest enemy to the camera: FOV, distance, max distance, visible only, bots optional"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Моды оружия",
+      "en": "Weapon mods"
+     },
+     "items": {
+      "ru": [
+       "Без разброса",
+       "Без отдачи",
+       "Без покачивания",
+       "Без отдачи на турели"
+      ],
+      "en": [
+       "No Spread",
+       "No Recoil",
+       "No Sway",
+       "Vehicle No Recoil"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP игроков",
+      "en": "Player ESP"
+     },
+     "items": {
+      "ru": [
+       "Бокс — рамка вокруг игрока, тип и цвет настраиваются, свой цвет для видимых врагов",
+       "Показывать ботов",
+       "Никнейм — имя игрока",
+       "Оружие — что у игрока в руках",
+       "Дистанция — расстояние до игрока",
+       "Здоровье — полоской и текстом",
+       "Скелет — линии костей модели",
+       "Линии — линии от вас к игрокам",
+       "Кровотечение — отдельный цвет для истекающих кровью",
+       "Направление взгляда — куда смотрит игрок",
+       "Масштаб при ADS — ESP подстраивается под прицел",
+       "Только враги — союзники не отображаются",
+       "Ники своих сквозь стены",
+       "Макс. дистанция — до какого расстояния рисуется ESP"
+      ],
+      "en": [
+       "Box — a frame around the player, mode and color are adjustable, own color for visible (LOS) enemies",
+       "Show bots",
+       "Name — the player's name",
+       "Weapon — what the player is holding",
+       "Distance — range to the player",
+       "Health — as a bar and as text",
+       "Skeleton — the model's bone lines",
+       "Lines — lines from you to the players",
+       "Bleeding color — own color for bleeding players",
+       "Eye direction — where the player is looking",
+       "Scope-aware scaling — ESP adapts to the scope",
+       "Only enemy — teammates are not shown",
+       "Always show friendly names",
+       "Max distance — how far ESP is drawn"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP техники",
+      "en": "Vehicle ESP"
+     },
+     "items": {
+      "ru": [
+       "Название — тип техники",
+       "Дистанция — расстояние до техники",
+       "Здоровье",
+       "Бокс",
+       "Линии — линии от вас к технике",
+       "Только враги — своя техника не отображается",
+       "Скрыть неизвестную команду",
+       "Макс. дистанция — до какого расстояния рисуется ESP"
+      ],
+      "en": [
+       "Name — the vehicle type",
+       "Distance — range to the vehicle",
+       "Health bar",
+       "Box",
+       "Lines — lines from you to the vehicle",
+       "Only enemy — friendly vehicles are not shown",
+       "Hide unknown team",
+       "Max distance — how far ESP is drawn"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP построек",
+      "en": "Deployable ESP"
+     },
+     "items": {
+      "ru": [
+       "Название",
+       "Дистанция",
+       "Здоровье",
+       "Фильтр категорий"
+      ],
+      "en": [
+       "Name",
+       "Distance",
+       "Health bar",
+       "Category filters"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Радар",
+      "en": "Radar"
+     },
+     "items": {
+      "ru": [
+       "Мини-радар — размер, радиус и позиция на экране; круглая форма и кольца дальности",
+       "Только враги",
+       "Показывать ботов",
+       "Показывать технику",
+       "Направление взгляда",
+       "Ники на радаре",
+       "Конус FOV"
+      ],
+      "en": [
+       "Mini radar — size, range and screen position; circular shape and range rings",
+       "Only enemy",
+       "Show bots",
+       "Show vehicles",
+       "Eye direction",
+       "Names on radar",
+       "FOV cone"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее",
+      "en": "Misc"
+     },
+     "items": {
+      "ru": [
+       "Свой прицел — стиль прицела настраивается",
+       "FOV Changer — меняет угол обзора",
+       "HUD патронов",
+       "HUD K/D",
+       "Бесконечные патроны",
+       "Бесконечная стамина",
+       "Свободная камера — скорость камеры настраивается"
+      ],
+      "en": [
+       "Custom crosshair — crosshair style is adjustable",
+       "FOV Changer — changes the field of view",
+       "Ammo HUD",
+       "K/D HUD",
+       "Infinite ammo",
+       "Infinite stamina",
+       "Free-fly camera — camera speed is adjustable"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Эксплойты",
+      "en": "Exploits"
+     },
+     "items": {
+      "ru": [
+       "Speed Hack — ускорение, множитель скорости настраивается",
+       "Desync — сила десинка настраивается",
+       "Big Player — множитель размера настраивается"
+      ],
+      "en": [
+       "Speed Hack — speed-up with an adjustable speed multiplier",
+       "Desync — desync strength is adjustable",
+       "Big Player — the scale multiplier is adjustable"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -11894,14 +30318,237 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11 (1903–26H1)"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Клиент игры",
+      "Steam"
+     ],
+     [
+      "Режим окна",
+      "оконный, без рамки"
+     ],
+     [
+      "Спуфер",
+      "не входит"
+     ],
+     [
+      "Флешка",
+      "не нужна"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11 (1903–26H1)"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Game client",
+      "Steam"
+     ],
+     [
+      "Window mode",
+      "windowed, borderless"
+     ],
+     [
+      "Spoofer",
+      "not included"
+     ],
+     [
+      "USB drive",
+      "not needed"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Type — тип аимбота",
+       "Field of View — круг, внутри которого аимбот будет захватывать цель",
+       "Smooth — сглаживание движения при наведении",
+       "Hitbox — выбор части тела, куда наводится аимбот",
+       "Bone Mode — режим выбора костей модели",
+       "Visible Check — аимбот работает только по видимым игрокам",
+       "Max Distance — максимальная дистанция работы аимбота",
+       "Target Line — линия от прицела к цели",
+       "Humanize — система «очеловечивания» аимбота",
+       "Jitter — микродвижения при наведении",
+       "Deadzone — зона, в которой аимбот не двигает прицел, пока цель не выйдет за её пределы",
+       "Reaction Min / Max — минимальная и максимальная задержка реакции",
+       "Max Speed — максимальная скорость наведения"
+      ],
+      "en": [
+       "Type — aimbot type",
+       "Field of View — the circle within which the aimbot will lock onto a target",
+       "Smooth — smoothing of aiming movements",
+       "Hitbox — select the body part the aimbot will aim at",
+       "Bone Mode — bone selection mode",
+       "Visible Check — the aimbot only targets visible players",
+       "Max Distance — the maximum distance at which the aimbot will work",
+       "Target Line — a line from your crosshair to the target",
+       "Humanize — the aimbot humanization system",
+       "Jitter — small micro-movements when aiming to avoid looking perfect",
+       "Deadzone — the zone within which the aimbot does not move the crosshair until the target moves beyond it",
+       "Reaction Min / Max — minimum and maximum reaction delay before aiming",
+       "Max Speed — maximum aiming speed"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Визуал",
+      "en": "Visuals"
+     },
+     "items": {
+      "ru": [
+       "Visible Check — показывает только видимых игроков",
+       "Box — рисует коробку вокруг модели игрока (Normal / Corner / Filled / 3D, Distance, Thickness, Rounding)",
+       "Name — показывает имя игрока",
+       "Skeleton — рисует скелет модели (Distance, Size)",
+       "Distance — показывает расстояние до игрока",
+       "Snapline — линия от экрана к игроку; настраивается, куда ведёт линия (Snapline Target) и для кого её рисовать (Snapline Mode)",
+       "Offscreen Arrows — стрелки, показывающие игроков за пределами экрана (Distance, Radius, Size)",
+       "Health — отображение здоровья",
+       "Show Bots — показывать ботов",
+       "Weapon — показывает оружие игрока",
+       "Milliradians — отображение милирадианов"
+      ],
+      "en": [
+       "Visible Check — shows only visible players",
+       "Box — draws a box around the player model (Normal / Corner / Filled / 3D, Distance, Thickness, Rounding)",
+       "Name — shows the player's name",
+       "Skeleton — draws the player model's skeleton (Distance, Size)",
+       "Distance — shows the distance to the player",
+       "Snapline — a line from the screen to the player; you set where the line points (Snapline Target) and who to draw it for (Snapline Mode)",
+       "Offscreen Arrows — arrows showing players off-screen (Distance, Radius, Size)",
+       "Health — displays health",
+       "Show Bots — shows bot players",
+       "Weapon — shows the player's weapon",
+       "Milliradians — displays milliradians"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Радар",
+      "en": "Radar"
+     },
+     "items": {
+      "ru": [
+       "Radar — мини-радар; настраиваются контур, фон, стиль и размер точек, размер радара, максимальная дистанция отображения и масштаб"
+      ],
+      "en": [
+       "Radar — mini-radar; adjustable outline, background, point style and size, radar size, maximum display distance and zoom"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Мир",
+      "en": "World"
+     },
+     "items": {
+      "ru": [
+       "Vehicles — ESP на технику: коробка (Normal / Corner / Filled / 3D, Distance, Thickness, Rounding), название, полоска здоровья, здоровье текстом, расстояние, техника тиммейтов",
+       "Filter — фильтр с поиском по типам техники: Motorcycle, Jeep, Jeep Transport, Jeep Logistics, Jeep Anti-Tank, Jeep Artillery, Truck Transport",
+       "FOB — маркеры передовых оперативных баз",
+       "HAB — маркеры спавнов",
+       "Mines / IED — маркеры мин и СВУ",
+       "Supply — маркеры ящиков снабжения",
+       "Tickets — счётчик тикетов"
+      ],
+      "en": [
+       "Vehicles — vehicle ESP: box (Normal / Corner / Filled / 3D, Distance, Thickness, Rounding), name, health bar, HP as text, distance, teammate vehicles",
+       "Filter — search filter by vehicle type: Motorcycle, Jeep, Jeep Transport, Jeep Logistics, Jeep Anti-Tank, Jeep Artillery, Truck Transport",
+       "FOB — Forward Operating Base markers",
+       "HAB — HAB (spawn) markers",
+       "Mines / IED — mines and IED markers",
+       "Supply — supply crate markers",
+       "Tickets — ticket counter"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее",
+      "en": "Misc"
+     },
+     "items": {
+      "ru": [
+       "Speedhack — множитель скорости передвижения (Hotkey Mode: Toggle / Hold / Always)",
+       "No Recoil — убирает отдачу оружия",
+       "No Sway — убирает покачивание оружия",
+       "No Spread — убирает разброс пуль"
+      ],
+      "en": [
+       "Speedhack — movement speed multiplier (Hotkey Mode: Toggle / Hold / Always)",
+       "No Recoil — removes weapon recoil",
+       "No Sway — removes weapon sway",
+       "No Spread — removes bullet spread"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Меню и конфиги",
+      "en": "Menu and configs"
+     },
+     "items": {
+      "ru": [
+       "Config System — создание, удаление, сохранение и загрузка конфигов",
+       "Watermark — отображение водяного знака",
+       "Keybind Indicator — показывает активные бинды",
+       "Shadow Text — тени у текста интерфейса",
+       "Vsync — вертикальная синхронизация меню",
+       "Hide From Capture — скрытие меню от OBS/Discord",
+       "Battle Mode — упрощённый режим интерфейса",
+       "Crosshair — отображение прицела",
+       "Menu Key — клавиша открытия меню",
+       "DPI Scale — масштаб интерфейса"
+      ],
+      "en": [
+       "Config System — create, delete, save and load configs",
+       "Watermark — display a watermark",
+       "Keybind Indicator — shows active keybinds",
+       "Shadow Text — shadows for interface text",
+       "Vsync — vertical synchronization for the menu",
+       "Hide From Capture — hide menu from OBS/Discord",
+       "Battle Mode — simplified interface mode",
+       "Crosshair — display a crosshair",
+       "Menu Key — menu opening key",
+       "DPI Scale — interface scale"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -12013,14 +30660,201 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "любая"
+     ],
+     [
+      "Клиент игры",
+      "Steam"
+     ],
+     [
+      "Режим окна",
+      "без рамки, оконный"
+     ],
+     [
+      "Спуфер",
+      "не входит"
+     ],
+     [
+      "Флешка",
+      "не нужна"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "any"
+     ],
+     [
+      "Game client",
+      "Steam"
+     ],
+     [
+      "Window mode",
+      "borderless, windowed"
+     ],
+     [
+      "Spoofer",
+      "not included"
+     ],
+     [
+      "USB drive",
+      "not needed"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Режим «Всегда» — аим работает постоянно, без клавиши",
+       "Проверка видимости — аим только по видимым целям",
+       "Граница зоны захвата — круг FOV на экране",
+       "Фон зоны захвата — заливка внутри круга FOV",
+       "Две клавиши аима — первая и вторая клавиша активации",
+       "Цели — игроки, боты, команда, нокнутые",
+       "Тип поиска кости — выбранная, ближайшая или случайная кость",
+       "Кость — голова, шея, грудь, таз и др.",
+       "Размер зоны захвата — радиус, в котором аим ищет цель",
+       "Плавность наводки — насколько мягко прицел доводится до цели",
+       "Максимальная дистанция — дальше неё аим не выбирает цели"
+      ],
+      "en": [
+       "Always — the aimbot is always on, no key needed",
+       "Visibility check — aims only at visible targets",
+       "Draw FOV border — the FOV circle drawn on screen",
+       "Draw FOV background — a fill inside the FOV circle",
+       "Two aim keys — a first and a second activation key",
+       "Targets — players, bots, teammates, knocked players",
+       "Find bone type — the selected, closest or a random bone",
+       "Bone — head, neck, chest, pelvis and more",
+       "FOV size — the radius in which the aimbot looks for a target",
+       "Smoothness — how softly the crosshair moves onto the target",
+       "Max distance — targets farther than this are ignored"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP игроков",
+      "en": "Player ESP"
+     },
+     "items": {
+      "ru": [
+       "Бокс 2D — рамка вокруг цели, сплошная или по углам",
+       "Фон бокса — статический или градиентный",
+       "Скелет — линии костей модели; круг у головы (с заливкой), толщина",
+       "Линии к игрокам — линия до каждого игрока; цвет и позиция",
+       "Полоска здоровья — статическая, по уровню здоровья или градиент",
+       "Линия взгляда — куда смотрит игрок",
+       "Ник — имя игрока",
+       "Дистанция — расстояние до игрока",
+       "Рисовать ботов — ESP и на ботах",
+       "Рисовать членов команды — ESP и на союзниках",
+       "Проверка видимости — отличает видимые цели от скрытых за укрытием",
+       "Прозрачность ботов — боты рисуются прозрачнее",
+       "Максимальная дистанция — дальше неё игроки не отображаются"
+      ],
+      "en": [
+       "Bounding box — a 2D box around the target, full or corners only",
+       "Fill box — static or gradient",
+       "Skeleton — the model's bone lines; head circle (can be filled), thickness",
+       "Line to enemy — a line to each player; colour and position",
+       "Health bar — static, health-based or gradient",
+       "View line — where the player is looking",
+       "Name — the player's name",
+       "Distance — how far away the player is",
+       "Draw bots — ESP on bots too",
+       "Draw teammates — ESP on teammates too",
+       "Visibility check — tells visible targets apart from those behind cover",
+       "Bot transparency — bots are drawn more transparent",
+       "Max distance — players farther than this are not shown"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Радар",
+      "en": "Radar"
+     },
+     "items": {
+      "ru": [
+       "Показ дистанции — расстояние до целей на радаре",
+       "Увеличение — масштаб радара",
+       "Размер — ширина и высота окна радара",
+       "Прозрачность по дистанции",
+       "Цвет обводки — цвет рамки радара",
+       "Цвет фона — фон радара",
+       "Цели — игроки, боты, члены команды"
+      ],
+      "en": [
+       "Show distance — distance to targets on the radar",
+       "Zoom — radar scale",
+       "Size — radar width and height",
+       "Distance transparency",
+       "Colour outline — the radar border colour",
+       "Colour background — the radar background",
+       "Entities — players, bots, teammates"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Меню и конфиги",
+      "en": "Menu and configs"
+     },
+     "items": {
+      "ru": [
+       "Клавиша меню — открывает и закрывает меню",
+       "Клавиша выгрузки — полностью выгружает чит",
+       "Размер UI — масштаб меню (DPI)",
+       "Лимит FPS — ограничение кадров отрисовки",
+       "Тема оформления — тёмная или светлая",
+       "Водяной знак — плашка чита на экране",
+       "Язык — английский, русский, китайский",
+       "Конфиги — создание, загрузка, сохранение, переименование и удаление",
+       "Обмен конфигами — поделиться своим конфигом и загрузить конфиг друга по уникальному ключу"
+      ],
+      "en": [
+       "Menu key — opens and closes the menu",
+       "Unload key — fully unloads the cheat",
+       "DPI scale — the size of the menu",
+       "FPS limit — caps the frame rate",
+       "Theme — dark or light",
+       "Watermark — the cheat's on-screen label",
+       "Language — English, Russian, Chinese",
+       "Configs — create, load, save, rename and delete",
+       "Config sharing — share your config and load a friend's one by a unique key"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -12116,14 +30950,209 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10 (все версии), Windows 11 (21H1–26H2)"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "NVIDIA, AMD, Intel UHD"
+     ],
+     [
+      "ОЗУ",
+      "от 8 ГБ (рекомендуется 16 ГБ)"
+     ],
+     [
+      "Клиент игры",
+      "Steam"
+     ],
+     [
+      "BIOS и диск",
+      "настройка BIOS не нужна"
+     ],
+     [
+      "Secure Boot",
+      "выключать не нужно"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10 (all builds), Windows 11 (21H1–26H2)"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "NVIDIA, AMD, Intel UHD"
+     ],
+     [
+      "RAM",
+      "8 GB or more (16 GB recommended)"
+     ],
+     [
+      "Game client",
+      "Steam"
+     ],
+     [
+      "BIOS and disk",
+      "no BIOS setup required"
+     ],
+     [
+      "Secure Boot",
+      "no need to turn off"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Аимбот — доводит прицел до выбранной кости внутри FOV",
+       "Бинд на мышь — аим на кнопке мыши вместо клавиатуры",
+       "Бинд на геймпад — аим на кнопке контроллера",
+       "Только видимые — наводка только на тех, кого сейчас видно",
+       "Показ FOV — круг захвата на экране",
+       "Линия к цели — линия от прицела до текущей цели",
+       "Фильтр целей — какие цели можно брать, приоритеты и исключения",
+       "Кость — голова, шея, грудь, ближайшая точка и другие",
+       "FOV — круг вокруг прицела, в котором аим захватывает цель",
+       "Плавность — насколько мягко прицел доводится до цели",
+       "Скорость — как быстро аим доводит прицел до кости",
+       "Липкость — насколько крепко аим держит уже захваченную цель",
+       "Макс. дистанция — дальше этого расстояния аим не работает"
+      ],
+      "en": [
+       "Aimbot — moves the crosshair onto the chosen bone inside the FOV",
+       "Mouse bind — the aimbot on a mouse button instead of a keyboard key",
+       "Controller bind — the aimbot on a controller button",
+       "Visible only — aims only at targets you can see right now",
+       "Draw FOV circle — the lock circle shown on screen",
+       "Target line — a line from the crosshair to the current target",
+       "Target filter — which targets are allowed, priority and exclusion rules",
+       "Bone — head, neck, chest, closest point and more",
+       "FOV — the circle around the crosshair where the aimbot can lock onto a target",
+       "Smooth — how softly the crosshair moves onto the target",
+       "Speed — how fast the aimbot moves onto the bone",
+       "Stickiness — how firmly the aimbot stays on a target once acquired",
+       "Max distance — the aimbot does not engage beyond this range"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP игроков",
+      "en": "Player visuals"
+     },
+     "items": {
+      "ru": [
+       "Скелет — линии костей модели, видно позу и поворот через стены",
+       "Направление взгляда — короткий луч от головы, куда смотрит игрок",
+       "Полоска здоровья — текущее здоровье игрока",
+       "Стрелки за экраном — указывают на противников вне поля зрения",
+       "Имя — ник игрока",
+       "Дистанция — расстояние до игрока в метрах",
+       "Номер команды — к какой команде относится игрок",
+       "Оружие — что у игрока в руках",
+       "Класс — лёгкий, средний или тяжёлый билд игрока",
+       "Макс. дистанция — дальше этого расстояния игроки не показываются"
+      ],
+      "en": [
+       "Skeleton — the model's bone lines, showing pose and facing through walls",
+       "View direction — a short ray from the head showing where the player looks",
+       "Health bar — the player's current health",
+       "Off-screen arrows — point to enemies outside your view",
+       "Name — the player's name",
+       "Distance — how far the player is, in meters",
+       "Team index — which team the player is on",
+       "Weapon name — what the player is holding",
+       "Archetype — the player's Light, Medium or Heavy build",
+       "Max distance — players beyond this range are not shown"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP объектов",
+      "en": "Object ESP"
+     },
+     "items": {
+      "ru": [
+       "Бросаемые предметы — бочки, стулья, столы, растения и другое, с названием и дистанцией",
+       "Хранилища — название и дистанция до хранилищ, с ограничением дальности",
+       "Станции обналичивания — название и дистанция до станций, с ограничением дальности",
+       "Кейсы с деньгами — название и дистанция до кейсов с деньгами, с ограничением дальности",
+       "Сумма в кейсе — сколько денег внутри"
+      ],
+      "en": [
+       "Throwables — barrels, chairs, tables, plants and more, with name and distance",
+       "Vaults — name and distance to vaults, with a range limit",
+       "Cashout stations — name and distance to stations, with a range limit",
+       "Cash boxes — name and distance to cash boxes, with a range limit",
+       "Cash amount — how much cash is inside"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Чамсы",
+      "en": "Chams"
+     },
+     "items": {
+      "ru": [
+       "Статичный цвет — чамсы игроков одним цветом",
+       "RGB — чамсы с плавной сменой цветов",
+       "Проверка видимости — разные цвета для видимых и скрытых за укрытием"
+      ],
+      "en": [
+       "Static colour — player chams in one fixed colour",
+       "RGB — chams that cycle through colours",
+       "Visible check — different colours for visible and hidden targets"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее",
+      "en": "Misc"
+     },
+     "items": {
+      "ru": [
+       "Без отдачи — сила подавления от 0 до 100",
+       "Смена FOV — обзор камеры шире стандартного предела, не путать с FOV аима",
+       "Прицел — своё перекрестие поверх игры",
+       "Список биндов — какие функции на каких клавишах",
+       "Размер шрифта визуалов — размер подписей ESP: имён, дистанции",
+       "Размер шрифта биндов — размер текста в списке биндов",
+       "Режим боя — по клавише скрывает лишний ESP во время боя"
+      ],
+      "en": [
+       "No recoil — strength from 0 to 100",
+       "FOV changer — camera field of view beyond the default limit, not the aimbot FOV",
+       "Crosshair — your own crosshair over the game",
+       "Keybinds list — which features are on which keys",
+       "Visual font size — text size of ESP labels such as names and distance",
+       "Keybinds font size — text size of the keybinds list",
+       "Combat mode — a hotkey hides extra ESP during fights"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -12219,14 +31248,243 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Клиент игры",
+      "Steam (лаунчер: Steam, Epic Games, Xbox)"
+     ],
+     [
+      "Режим окна",
+      "без рамки, оконный"
+     ],
+     [
+      "Спуфер",
+      "не входит"
+     ],
+     [
+      "Флешка",
+      "не нужна"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Game client",
+      "Steam (launcher: Steam, Epic Games, Xbox)"
+     ],
+     [
+      "Window mode",
+      "borderless, windowed"
+     ],
+     [
+      "Spoofer",
+      "not included"
+     ],
+     [
+      "USB drive",
+      "not needed"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Клавиша аима — клавиша, по которой работает аим",
+       "Режим аима — при удержании или всегда",
+       "Кость — голова, шея, тело или таз",
+       "Адаптивная зона захвата",
+       "Граница зоны захвата — круг FOV на экране",
+       "Фон зоны захвата — заливка внутри круга FOV",
+       "Размер зоны захвата — радиус, в котором аим ищет цель",
+       "Плавность наводки — насколько мягко прицел доводится до цели",
+       "Проверка видимости — аим только по видимым целям",
+       "Максимальная дистанция — дальше неё аим не выбирает цели"
+      ],
+      "en": [
+       "Keybind — the key that activates the aimbot",
+       "Aim mode — on hold or always",
+       "Bone — head, neck, body or pelvis",
+       "Adaptive FOV",
+       "Draw FOV border — the FOV circle drawn on screen",
+       "Draw FOV background — a fill inside the FOV circle",
+       "FOV size — the radius in which the aimbot looks for a target",
+       "Smoothness — how softly the crosshair moves onto the target",
+       "Visibility check — aims only at visible targets",
+       "Max distance — targets farther than this are ignored"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP игроков",
+      "en": "Player ESP"
+     },
+     "items": {
+      "ru": [
+       "Бокс 2D — рамка вокруг цели, сплошная или по углам",
+       "Фон бокса — статический или градиентный",
+       "Линия взгляда — куда смотрит цель; цвет начала и конца линии",
+       "Линии к игрокам — линия до каждого игрока; цвет и позиция",
+       "Скелет — линии костей модели; толщина, круг головы",
+       "Ники — имя игрока",
+       "Дистанция — расстояние до цели",
+       "Проверка видимости — отличает видимые цели от скрытых за укрытием",
+       "Максимальная дистанция — дальше неё игроки не отображаются"
+      ],
+      "en": [
+       "Bounding box — a 2D box around the target, full or corners only",
+       "Fill box — static or gradient",
+       "View line — where the target is looking; line start and end colour",
+       "Line to enemy — a line to each player; colour and position",
+       "Skeleton — the model's bone lines; thickness, head circle",
+       "Name — the player's name",
+       "Distance — how far away the target is",
+       "Visibility check — tells visible targets apart from those behind cover",
+       "Max distance — players farther than this are not shown"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP NPC",
+      "en": "NPC ESP"
+     },
+     "items": {
+      "ru": [
+       "Бокс 2D — рамка вокруг цели, сплошная или по углам",
+       "Фон бокса — статический или градиентный",
+       "Линия взгляда — куда смотрит цель; цвет начала и конца линии",
+       "Линии к целям — линия до каждой цели; цвет и позиция",
+       "Скелет — линии костей модели; толщина, круг головы",
+       "Имя — название NPC",
+       "Дистанция — расстояние до цели",
+       "Проверка видимости — отличает видимые цели от скрытых за укрытием",
+       "Максимальная дистанция — дальше неё NPC не отображаются"
+      ],
+      "en": [
+       "Bounding box — a 2D box around the target, full or corners only",
+       "Fill box — static or gradient",
+       "View line — where the target is looking; line start and end colour",
+       "Line to enemy — a line to each target; colour and position",
+       "Skeleton — the model's bone lines; thickness, head circle",
+       "Name — the NPC's name",
+       "Distance — how far away the target is",
+       "Visibility check — tells visible targets apart from those behind cover",
+       "Max distance — NPCs farther than this are not shown"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP предметов",
+      "en": "Item ESP"
+     },
+     "items": {
+      "ru": [
+       "Дистанция — расстояние до предмета",
+       "Максимальная дистанция — дальше неё предметы не отображаются",
+       "Валюта",
+       "Экипировка",
+       "Расходники",
+       "Руны",
+       "Здоровье",
+       "Мана",
+       "Патроны",
+       "Ящики Vulgus",
+       "Прочие предметы"
+      ],
+      "en": [
+       "Show distance — how far away the item is",
+       "Max distance — items farther than this are not shown",
+       "Currency",
+       "Equipment",
+       "Consumables",
+       "Runes",
+       "Health",
+       "Mana",
+       "Ammo",
+       "Vulgus boxes",
+       "Other items"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее",
+      "en": "Misc"
+     },
+     "items": {
+      "ru": [
+       "Боевой режим",
+       "Полная яркость — отключает тени"
+      ],
+      "en": [
+       "Battle mode",
+       "Full bright — turns shadows off"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Меню и конфиги",
+      "en": "Menu and configs"
+     },
+     "items": {
+      "ru": [
+       "Клавиша меню — открывает и закрывает меню",
+       "Клавиша выгрузки — полностью выгружает чит",
+       "Размер UI — масштаб меню (DPI)",
+       "Лимит FPS — ограничение кадров отрисовки",
+       "Тема оформления — тёмная или светлая",
+       "Водяной знак — плашка чита на экране",
+       "Язык — английский, русский, китайский",
+       "Конфиги — создание, загрузка, переименование и удаление"
+      ],
+      "en": [
+       "Menu key — opens and closes the menu",
+       "Unload key — fully unloads the cheat",
+       "DPI scale — the size of the menu",
+       "FPS limit — caps the frame rate",
+       "Theme — dark or light",
+       "Watermark — the cheat's on-screen label",
+       "Language — English, Russian, Chinese",
+       "Configs — create, load, rename and delete"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -12314,14 +31572,241 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "любая"
+     ],
+     [
+      "Клиент игры",
+      "Steam"
+     ],
+     [
+      "Режим окна",
+      "без рамки, оконный"
+     ],
+     [
+      "Спуфер",
+      "не входит"
+     ],
+     [
+      "Флешка",
+      "не нужна"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "any"
+     ],
+     [
+      "Game client",
+      "Steam"
+     ],
+     [
+      "Window mode",
+      "borderless, windowed"
+     ],
+     [
+      "Spoofer",
+      "not included"
+     ],
+     [
+      "USB drive",
+      "not needed"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Клавиша активации — клавиша, по которой работает аим",
+       "Цель — игроки, монстры",
+       "Тип аима — всегда или при удержании",
+       "Кость — голова, шея, тело или таз",
+       "Адаптивная зона захвата",
+       "Проверка видимости — аим только по видимым целям",
+       "Граница зоны захвата — круг FOV на экране",
+       "Фон зоны захвата — заливка внутри круга FOV",
+       "Размер зоны захвата — радиус, в котором аим ищет цель",
+       "Плавность наводки — насколько мягко прицел доводится до цели",
+       "Максимальная дистанция — дальше неё аим не выбирает цели"
+      ],
+      "en": [
+       "Keybind — the key that activates the aimbot",
+       "Target — players, monsters",
+       "Aim mode — always or on hold",
+       "Bone — head, neck, body or pelvis",
+       "Adaptive FOV",
+       "Visibility check — aims only at visible targets",
+       "Draw FOV border — the FOV circle drawn on screen",
+       "Draw FOV background — a fill inside the FOV circle",
+       "FOV size — the radius in which the aimbot looks for a target",
+       "Smoothness — how softly the crosshair moves onto the target",
+       "Max distance — targets farther than this are ignored"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP игроков",
+      "en": "Player ESP"
+     },
+     "items": {
+      "ru": [
+       "Бокс 2D — рамка вокруг цели, сплошная или по углам",
+       "Фон бокса — статический или градиентный",
+       "Линия взгляда — куда смотрит цель; цвет начала и конца линии",
+       "Линии к игрокам — линия до каждого игрока; цвет и позиция",
+       "Полоска здоровья — статическая, по уровню здоровья или градиент",
+       "Скелет — линии костей модели",
+       "Ники — имя игрока",
+       "Дистанция — расстояние до цели",
+       "Здоровье текстом — запас здоровья цифрой",
+       "Проверка видимости — отличает видимые цели от скрытых за укрытием",
+       "Максимальная дистанция — дальше неё игроки не отображаются"
+      ],
+      "en": [
+       "Bounding box — a 2D box around the target, full or corners only",
+       "Fill box — static or gradient",
+       "View line — where the target is looking; line start and end colour",
+       "Line to enemy — a line to each player; colour and position",
+       "Health bar — static, health-based or gradient",
+       "Skeleton — the model's bone lines",
+       "Name — the player's name",
+       "Distance — how far away the target is",
+       "Health text — health shown as a number",
+       "Visibility check — tells visible targets apart from those behind cover",
+       "Max distance — players farther than this are not shown"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP монстров",
+      "en": "Monster ESP"
+     },
+     "items": {
+      "ru": [
+       "Бокс 2D — рамка вокруг цели, сплошная или по углам",
+       "Фон бокса — статический или градиентный",
+       "Линия взгляда — куда смотрит цель; цвет начала и конца линии",
+       "Линии к целям — линия до каждой цели; цвет и позиция",
+       "Скелет — линии костей модели",
+       "Имя — название монстра",
+       "Дистанция — расстояние до цели",
+       "Проверка видимости — отличает видимые цели от скрытых за укрытием",
+       "Максимальная дистанция — дальше неё монстры не отображаются"
+      ],
+      "en": [
+       "Bounding box — a 2D box around the target, full or corners only",
+       "Fill box — static or gradient",
+       "View line — where the target is looking; line start and end colour",
+       "Line to enemy — a line to each target; colour and position",
+       "Skeleton — the model's bone lines",
+       "Name — the monster's name",
+       "Distance — how far away the target is",
+       "Visibility check — tells visible targets apart from those behind cover",
+       "Max distance — monsters farther than this are not shown"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP предметов",
+      "en": "Item ESP"
+     },
+     "items": {
+      "ru": [
+       "Дистанция — расстояние до предмета",
+       "Максимальная дистанция — дальше неё предметы не отображаются",
+       "Показать предметы — метки предметов",
+       "Показать контейнеры — метки контейнеров с лутом"
+      ],
+      "en": [
+       "Distance — how far away the item is",
+       "Max distance — items farther than this are not shown",
+       "Show items — markers on items",
+       "Show lootable containers — markers on containers with loot"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Боевой режим",
+      "en": "Battle mode"
+     },
+     "items": {
+      "ru": [
+       "Клавиша активации — по нажатию прячет выбранные визуалы",
+       "Скрыть игроков",
+       "Скрыть монстров",
+       "Скрыть предметы",
+       "Скрыть контейнеры"
+      ],
+      "en": [
+       "Keybind — hides the chosen visuals when pressed",
+       "Hide players",
+       "Hide monsters",
+       "Hide items",
+       "Hide containers"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Меню и конфиги",
+      "en": "Menu and configs"
+     },
+     "items": {
+      "ru": [
+       "Клавиша меню — открывает и закрывает меню",
+       "Клавиша выгрузки — полностью выгружает чит",
+       "Размер UI — масштаб меню (DPI)",
+       "Лимит FPS — ограничение кадров отрисовки",
+       "Тема оформления — тёмная или светлая",
+       "Водяной знак — плашка чита на экране",
+       "Язык — английский, русский, китайский",
+       "Конфиги — создание, загрузка, переименование и удаление"
+      ],
+      "en": [
+       "Menu key — opens and closes the menu",
+       "Unload key — fully unloads the cheat",
+       "DPI scale — the size of the menu",
+       "FPS limit — caps the frame rate",
+       "Theme — dark or light",
+       "Watermark — the cheat's on-screen label",
+       "Language — English, Russian, Chinese",
+       "Configs — create, load, rename and delete"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -12441,14 +31926,127 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10 (20H2, 21H2, 22H2), Windows 11 (23H2, 24H2, 25H2, 26H2)"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Клиент игры",
+      "Riot Games"
+     ],
+     [
+      "Режим окна",
+      "полноэкранный в окне"
+     ],
+     [
+      "Спуфер",
+      "не нужен"
+     ],
+     [
+      "Флешка",
+      "не нужна"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10 (20H2, 21H2, 22H2), Windows 11 (23H2, 24H2, 25H2, 26H2)"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Game client",
+      "Riot Games"
+     ],
+     [
+      "Window mode",
+      "borderless windowed"
+     ],
+     [
+      "Spoofer",
+      "not needed"
+     ],
+     [
+      "USB drive",
+      "not needed"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Триггер",
+      "en": "Trigger"
+     },
+     "items": {
+      "ru": [
+       "Триггербот — сам стреляет, когда под прицелом появляется выбранный цвет противника",
+       "Режим срабатывания — удержание клавиши, нажатие или по смене пикселя; чувствительность к смене пикселя настраивается",
+       "Автострейф — автоматические стрейфы, интервал настраивается",
+       "Автоприсед — автоматическое приседание, интервал настраивается",
+       "Остановка мыши — останавливает мышь перед выстрелом (полезно на Operator), сила остановки настраивается",
+       "Задержка перед выстрелом — пауза до срабатывания триггера",
+       "Задержка после выстрела — пауза после выстрела",
+       "Залипание выстрела — задержка между отжатием и нажатием кнопки выстрела",
+       "Зона по X/Y — регулировка зоны срабатывания по горизонтали и вертикали",
+       "Скорость стрельбы — темп выстрелов триггера",
+       "Допуск цвета — коррекция цвета: насколько точно должен совпасть цвет цели"
+      ],
+      "en": [
+       "Triggerbot — fires on its own when the chosen enemy colour appears under the crosshair",
+       "Trigger mode — hold a key, press a key or fire on pixel change; pixel-change sensitivity is adjustable",
+       "Auto strafer — automatic strafing with an adjustable interval",
+       "Auto crouch — automatic crouching with an adjustable interval",
+       "Stop mouse — stops the mouse before the shot (useful with the Operator), stop strength is adjustable",
+       "Delay before shot — a pause before the trigger fires",
+       "Delay after shot — a pause after the shot",
+       "Sticking shot — delay between releasing and pressing the fire button",
+       "FOV X/Y axis — sets the trigger zone horizontally and vertically",
+       "Fire rate — how fast the trigger fires",
+       "Color tolerance — how closely the target colour has to match"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее",
+      "en": "Misc"
+     },
+     "items": {
+      "ru": [
+       "Цвет цели — выбор цвета, на который будет работать триггер",
+       "Звуковое оповещение — сигнал при включении триггера",
+       "Клавиша меню — бинд на открытие и закрытие меню",
+       "Анти-AFK — нажимает кнопки, чтобы вас не кикнуло за бездействие"
+      ],
+      "en": [
+       "Color — pick the colour the trigger reacts to",
+       "Sound support — an audio cue when the trigger is turned on",
+       "Keybind for menu — a key to open and close the menu",
+       "Anti-AFK — presses keys so you do not get kicked for being idle"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -12536,12 +32134,84 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11 (2004–26H2)"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Клиент игры",
+      "Riot Games"
+     ],
+     [
+      "Режим окна",
+      "оконный или без рамки"
+     ],
+     [
+      "Виртуализация",
+      "Intel VT и VT-d или AMD-V/SVM включены в BIOS"
+     ],
+     [
+      "Спуфер",
+      "не нужен"
+     ],
+     [
+      "Флешка",
+      "не нужна"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11 (2004–26H2)"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Game client",
+      "Riot Games"
+     ],
+     [
+      "Window mode",
+      "windowed or borderless"
+     ],
+     [
+      "Virtualization",
+      "Intel VT and VT-d, or AMD-V/SVM, enabled in BIOS"
+     ],
+     [
+      "Spoofer",
+      "not needed"
+     ],
+     [
+      "USB drive",
+      "not needed"
+     ]
+    ]
    },
    "features": {
-    "ru": [],
-    "en": []
+    "ru": [
+     "Скелеты — скелеты противников через стены",
+     "StreamSpoof — обход записи и демонстрации экрана: зрители не видят визуалы, а вы видите"
+    ],
+    "en": [
+     "Skeletons — enemy skeletons through walls",
+     "StreamSpoof — screen recording/sharing bypass: viewers do not see the visuals, you do"
+    ]
    },
    "featureGroups": [],
    "media": [
@@ -12615,14 +32285,209 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10 (21H2, 22H2), Windows 11 (24H2, 25H2, 26H2)"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Клиент игры",
+      "Riot Games"
+     ],
+     [
+      "Режим окна",
+      "развёрнутое окно"
+     ],
+     [
+      "Hyper-V",
+      "нужен"
+     ],
+     [
+      "Спуфер",
+      "не нужен"
+     ],
+     [
+      "Флешка",
+      "не нужна"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10 (21H2, 22H2), Windows 11 (24H2, 25H2, 26H2)"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Game client",
+      "Riot Games"
+     ],
+     [
+      "Window mode",
+      "maximized window"
+     ],
+     [
+      "Hyper-V",
+      "required"
+     ],
+     [
+      "Spoofer",
+      "not needed"
+     ],
+     [
+      "USB drive",
+      "not needed"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Аимбот — наводка на противников",
+       "Проверка видимости — аим наводится только на видимые цели",
+       "Проверка на флеш",
+       "Кость прицеливания — аим по выбранной кости",
+       "Показ FOV — рисует радиус аима на экране",
+       "FOV — радиус, в котором аим ищет цель",
+       "Плавность — насколько мягко прицел доводится до цели",
+       "Триггербот — автоматический выстрел, когда прицел на противнике",
+       "Точная проверка видимости",
+       "Контроль отдачи — компенсирует отдачу оружия"
+      ],
+      "en": [
+       "Aimbot — aims at enemies",
+       "Visible check — aims only at visible targets",
+       "Flash check",
+       "Bone aimbot — aims at a chosen bone",
+       "Show FOV — draws the aim radius on screen",
+       "FOV aimbot — the radius in which the aimbot looks for a target",
+       "Smooth aimbot — how softly the crosshair moves onto the target",
+       "TriggerBot — fires automatically when the crosshair is on an enemy",
+       "Perfect visible check",
+       "Recoil control — compensates weapon recoil"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Визуал",
+      "en": "Visuals"
+     },
+     "items": {
+      "ru": [
+       "ESP объектов — смоки, флешки, гранаты, ловушки, стены и барьеры, ультимейты и прочее",
+       "Dormant Check — прозрачный скелет и бокс, если информации о позиции игрока нет",
+       "Боксы — рамки вокруг игроков, тип рамки на выбор",
+       "Здоровье — полоска HP игрока, вид полоски настраивается, HP можно показывать текстом",
+       "Дистанция — расстояние до противника",
+       "Имя агента — название агента противника",
+       "Скелет — линии костей модели",
+       "Голова — отдельная отметка головы",
+       "Ранг — ранг противника",
+       "Лайнапы — подсказки раскидок для Sova, Cypher, Viper, Deadlock и Brimstone"
+      ],
+      "en": [
+       "Objects ESP — smokes, flashes, grenades, traps, walls/barriers, ultimates and more",
+       "Dormant check — transparent skeleton and box when there is no position info on a player",
+       "Box ESP — boxes around players, box style selectable",
+       "Health ESP — the player's HP bar; bar style is adjustable and HP can be shown as text",
+       "Distance ESP — distance to the enemy",
+       "Agent ESP — the enemy's agent name",
+       "Skeleton ESP — the model's bone lines",
+       "Head ESP — a separate head marker",
+       "Rank ESP — the enemy's rank",
+       "Lineup helper — lineups for Sova, Cypher, Viper, Deadlock and Brimstone"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Спайк",
+      "en": "Spike"
+     },
+     "items": {
+      "ru": [
+       "ESP на спайк — показывает спайк",
+       "Инфо о спайке",
+       "Бокс на спайке — рамка вокруг спайка",
+       "Уведомление о дефузе — кто дефузит спайк",
+       "Текст над спайком — подпись над спайком",
+       "Дистанция до спайка — расстояние до спайка",
+       "Кто дефузит (текст) — текстом показывает, кто дефузит спайк"
+      ],
+      "en": [
+       "Spike ESP — shows the Spike",
+       "Spike info",
+       "Spike box — a box around the Spike",
+       "Notify who defusing spike — a notification of who is defusing the Spike",
+       "Show on spike text — text above the Spike",
+       "Show on spike distance — distance to the Spike",
+       "Show on Spike defuse — who is defusing the Spike, as text"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Эксплойты и прочее",
+      "en": "Exploits and misc"
+     },
+     "items": {
+      "ru": [
+       "Wireframe оружия — убирает текстуры с оружия",
+       "Анти-AFK — защита от кика за бездействие",
+       "Антифлеш — защита от ослепления",
+       "Who Vote — кто наблюдает",
+       "Viewmodel — отдаление рук"
+      ],
+      "en": [
+       "Wireframe weapons — removes weapon textures",
+       "Anti AFK — protection from idle kicks",
+       "Anti flash — protection from flashes",
+       "Who Vote — who is spectating",
+       "Viewmodel — hand viewmodel offset"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Конфиги",
+      "en": "Configs"
+     },
+     "items": {
+      "ru": [
+       "Конфиги — сохранение и загрузка настроек",
+       "Автозагрузка конфига — настройки подгружаются сами при запуске"
+      ],
+      "en": [
+       "Config load/save — save and load settings",
+       "Auto load config — settings load by themselves on start"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -12694,12 +32559,100 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10 (21H2, 22H2), Windows 11 (24H2, 25H2, 26H2)"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Клиент игры",
+      "Riot Games"
+     ],
+     [
+      "Режим окна",
+      "полноэкранный в окне"
+     ],
+     [
+      "Виртуализация",
+      "Intel VT и VT-d или AMD-V/SVM включены в BIOS"
+     ],
+     [
+      "Hyper-V",
+      "нужен"
+     ],
+     [
+      "Спуфер",
+      "не нужен"
+     ],
+     [
+      "Флешка",
+      "не нужна"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10 (21H2, 22H2), Windows 11 (24H2, 25H2, 26H2)"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Game client",
+      "Riot Games"
+     ],
+     [
+      "Window mode",
+      "borderless windowed"
+     ],
+     [
+      "Virtualization",
+      "Intel VT and VT-d, or AMD-V/SVM, enabled in BIOS"
+     ],
+     [
+      "Hyper-V",
+      "required"
+     ],
+     [
+      "Spoofer",
+      "not needed"
+     ],
+     [
+      "USB drive",
+      "not needed"
+     ]
+    ]
    },
    "features": {
-    "ru": [],
-    "en": []
+    "ru": [
+     "Боксы — рамки вокруг игроков, тип рамки на выбор",
+     "Здоровье — полоска HP игрока, вид полоски настраивается, HP можно показывать текстом",
+     "Дистанция — расстояние до противника",
+     "Имя агента — название агента противника",
+     "Скелет — линии костей модели",
+     "Голова — отдельная отметка головы"
+    ],
+    "en": [
+     "Box ESP — boxes around players, box style selectable",
+     "Health ESP — the player's HP bar; bar style is adjustable and HP can be shown as text",
+     "Distance ESP — distance to the enemy",
+     "Agent ESP — the enemy's agent name",
+     "Skeleton ESP — the model's bone lines",
+     "Head ESP — a separate head marker"
+    ]
    },
    "featureGroups": [],
    "media": [
@@ -12758,85 +32711,6 @@ window.STORE_DATA = {
    "iconImage": "assets/media/brands/memez.webp"
   },
   {
-   "id": "unnamed-chams-wardogs",
-   "gameId": "wardogs",
-   "name": "Unnamed Chams",
-   "hidden": false,
-   "availability": "available",
-   "icon": "letter",
-   "card": {
-    "image": "",
-    "mode": "cover"
-   },
-   "description": {
-    "ru": "Просвет стен",
-    "en": ""
-   },
-   "requirements": {
-    "ru": [],
-    "en": []
-   },
-   "features": {
-    "ru": [],
-    "en": []
-   },
-   "featureGroups": [],
-   "media": [
-    {
-     "type": "image",
-     "url": "assets/media/products/unnamed-chams-wardogs/1.webp",
-     "caption": {
-      "ru": "",
-      "en": ""
-     }
-    },
-    {
-     "type": "image",
-     "url": "assets/media/products/unnamed-chams-wardogs/2.webp",
-     "caption": {
-      "ru": "",
-      "en": ""
-     }
-    },
-    {
-     "type": "image",
-     "url": "assets/media/products/unnamed-chams-wardogs/3.webp",
-     "caption": {
-      "ru": "",
-      "en": ""
-     }
-    }
-   ],
-   "offers": [
-    {
-     "period": "1",
-     "label": {
-      "ru": "",
-      "en": ""
-     },
-     "url": "https://funpay.com/lots/offer?id=77627405"
-    },
-    {
-     "period": "7",
-     "label": {
-      "ru": "",
-      "en": ""
-     },
-     "url": "https://funpay.com/lots/offer?id=77627453"
-    },
-    {
-     "period": "30",
-     "label": {
-      "ru": "",
-      "en": ""
-     },
-     "url": "https://funpay.com/lots/offer?id=77627502"
-    }
-   ],
-   "helpNotice": null,
-   "iconImage": "assets/media/brands/unnamed.webp"
-  },
-  {
    "id": "unnamed-full-wardogs",
    "gameId": "wardogs",
    "name": "Unnamed Full",
@@ -12852,14 +32726,197 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10 (все версии), Windows 11 (21H1–26H2)"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "NVIDIA, AMD, Intel UHD"
+     ],
+     [
+      "ОЗУ",
+      "от 8 ГБ (рекомендуется 16 ГБ)"
+     ],
+     [
+      "Клиент игры",
+      "Steam"
+     ],
+     [
+      "BIOS и диск",
+      "настройка BIOS не нужна"
+     ],
+     [
+      "Secure Boot",
+      "выключать не нужно"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10 (all builds), Windows 11 (21H1–26H2)"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "NVIDIA, AMD, Intel UHD"
+     ],
+     [
+      "RAM",
+      "8 GB or more (16 GB recommended)"
+     ],
+     [
+      "Game client",
+      "Steam"
+     ],
+     [
+      "BIOS and disk",
+      "no BIOS setup required"
+     ],
+     [
+      "Secure Boot",
+      "no need to turn off"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Аимбот — доводит прицел до выбранной кости внутри FOV",
+       "FOV — круг вокруг прицела, в котором аим захватывает цель",
+       "Плавность — насколько постепенно прицел доводится до цели",
+       "Скорость — как быстро аим доводит прицел до кости",
+       "Кость — ближайшая точка, голова, шея или грудь",
+       "Липкость — насколько крепко аим держит уже захваченную цель",
+       "Фильтр целей — какие цели можно брать, приоритеты и исключения",
+       "Задержка смены цели — пауза в миллисекундах перед переключением на новую цель",
+       "Клавиша аима — по удержанию или переключению",
+       "Проверка видимости — наводка только на видимых, не за стенами",
+       "Показ FOV — круг захвата на экране",
+       "Линия к цели — линия от прицела до текущей цели",
+       "Макс. дистанция — дальше этого расстояния аим не работает"
+      ],
+      "en": [
+       "Aimbot — moves the crosshair onto the chosen bone inside the FOV",
+       "FOV — the circle around the crosshair where the aimbot can lock onto a target",
+       "Smoothness — how gradually the crosshair moves onto the target",
+       "Speed — how fast the aimbot moves onto the bone",
+       "Bone — closest point, head, neck or chest",
+       "Stickiness — how firmly the aimbot stays on a target once acquired",
+       "Target filter — which targets are allowed, priority and exclusion rules",
+       "Target switch delay — a pause in milliseconds before switching to a new target",
+       "Aim keybind — hold or toggle",
+       "Visible check — targets only enemies that are visible, not behind walls",
+       "Draw FOV — the lock circle shown on screen",
+       "Target line — a line from the crosshair to the current target",
+       "Max distance — the aimbot does not engage beyond this range"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP игроков",
+      "en": "Player ESP"
+     },
+     "items": {
+      "ru": [
+       "Скелет — линии костей модели, видно позу и поворот через стены",
+       "Круг на голове — отметка головы для быстрого прицеливания",
+       "Направление взгляда — короткий луч от головы, куда смотрит игрок",
+       "Стрелки за экраном — указывают на противников вне поля зрения",
+       "Полоска здоровья — текущее здоровье игрока",
+       "Имя — ник игрока",
+       "Фракция — к какой фракции относится игрок",
+       "Дистанция — расстояние до игрока в метрах",
+       "Предмет в руках — что игрок сейчас держит"
+      ],
+      "en": [
+       "Skeleton — the model's bone lines, showing pose and facing through walls",
+       "Head circle — a head marker for quick targeting",
+       "View direction — a short ray from the head showing where the player looks",
+       "Off-screen arrows — point to enemies outside your view",
+       "Health bar — the player's current health",
+       "Name — the player's name",
+       "Faction — which faction the player belongs to",
+       "Distance — how far the player is, in meters",
+       "Held item — what the player is holding right now"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP объектов",
+      "en": "Object ESP"
+     },
+     "items": {
+      "ru": [
+       "Клейморы — вражеские клейморы сквозь стены, с названием и дистанцией",
+       "Мины — вражеские мины сквозь стены, с названием и дистанцией",
+       "Выпавшие предметы — вещи на земле сквозь стены, с названием и дистанцией",
+       "Ящики с патронами — где стоят ящики с боеприпасами, с названием и дистанцией",
+       "Ящики снабжения — где стоят ящики снабжения, с названием и дистанцией"
+      ],
+      "en": [
+       "Claymores — enemy claymores through walls, with name and distance",
+       "Mines — enemy mines through walls, with name and distance",
+       "Dropped items — items on the ground through walls, with name and distance",
+       "Ammo crates — where ammo crates are, with name and distance",
+       "Supply crates — where supply crates are, with name and distance"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Чамсы",
+      "en": "Chams"
+     },
+     "items": {
+      "ru": [
+       "Чамсы игроков — заливка моделей противников сплошным цветом или переливом RGB, с проверкой видимости",
+       "Чамсы на себя — заливка своей модели сплошным цветом или переливом RGB",
+       "Чамсы оружия — заливка оружия сплошным цветом или переливом RGB"
+      ],
+      "en": [
+       "Player chams — enemy models in a solid colour or cycling RGB, with a visible check",
+       "Self chams — your own model in a solid colour or cycling RGB",
+       "Weapon chams — weapon models in a solid colour or cycling RGB"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее",
+      "en": "Misc"
+     },
+     "items": {
+      "ru": [
+       "Без отдачи — убирает или ослабляет отдачу оружия",
+       "Смена FOV — обзор камеры шире стандартного предела, не путать с FOV аима"
+      ],
+      "en": [
+       "No recoil — reduces or removes weapon recoil",
+       "FOV changer — camera field of view beyond the default limit, not the aimbot FOV"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -12939,14 +32996,191 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10 (все версии), Windows 11 (все версии, включая 26H1 и 26H2)"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Клиент игры",
+      "Steam"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10 (all builds), Windows 11 (all builds, including 26H1 and 26H2)"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "Game client",
+      "Steam"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "ESP противников",
+      "en": "Enemy ESP"
+     },
+     "items": {
+      "ru": [
+       "Включение ESP — общий переключатель ESP на противников",
+       "Проверка видимости — видно ли противника напрямую",
+       "Бокс — рамка вокруг игрока",
+       "Чамсы — подсветка моделей цветом",
+       "Полоска здоровья — шкала HP рядом с игроком",
+       "Здоровье числом — HP цифрами",
+       "Броня числом — значение брони цифрами",
+       "Скелет — линии костей модели",
+       "Имя — ник игрока",
+       "Оружие — что у игрока в руках",
+       "Дистанция — расстояние до игрока",
+       "Статус нокаута — сбит ли игрок с ног",
+       "Backplate",
+       "Макс. дистанция — дальность отрисовки ESP"
+      ],
+      "en": [
+       "Enable ESP — the master switch for enemy ESP",
+       "Visible check — whether the enemy is in direct line of sight",
+       "Box — a frame around the player",
+       "Chams — colored player models",
+       "Health bar — an HP bar next to the player",
+       "Health text — HP as a number",
+       "Armor text — armor value as a number",
+       "Skeleton — the model's bone lines",
+       "Name — the player's nickname",
+       "Weapon — what the player is holding",
+       "Distance — how far away the player is",
+       "Knocked status — whether the player is downed",
+       "Backplate",
+       "Max distance — how far ESP is drawn"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP союзников",
+      "en": "Allies ESP"
+     },
+     "items": {
+      "ru": [
+       "Включение ESP — общий переключатель ESP на союзников",
+       "Проверка видимости — видно ли союзника напрямую",
+       "Бокс — рамка вокруг игрока",
+       "Чамсы — подсветка моделей цветом",
+       "Полоска здоровья — шкала HP рядом с игроком",
+       "Здоровье числом — HP цифрами",
+       "Броня числом — значение брони цифрами",
+       "Имя — ник игрока",
+       "Оружие — что у игрока в руках",
+       "Дистанция — расстояние до игрока",
+       "Статус нокаута — сбит ли игрок с ног",
+       "Backplate",
+       "Макс. дистанция — дальность отрисовки ESP"
+      ],
+      "en": [
+       "Enable ESP — the master switch for allies ESP",
+       "Visible check — whether the ally is in direct line of sight",
+       "Box — a frame around the player",
+       "Chams — colored player models",
+       "Health bar — an HP bar next to the player",
+       "Health text — HP as a number",
+       "Armor text — armor value as a number",
+       "Name — the player's nickname",
+       "Weapon — what the player is holding",
+       "Distance — how far away the player is",
+       "Knocked status — whether the player is downed",
+       "Backplate",
+       "Max distance — how far ESP is drawn"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Аимбот — автонаведение на цель",
+       "Клавиша аима — настраиваемая кнопка активации",
+       "Проверка видимости — только видимые противники",
+       "Проверка команды — игнорирует тиммейтов",
+       "Предикт — упреждение движения цели",
+       "Кость прицеливания — выбор хитбокса для наведения",
+       "Отрисовка FOV — круг зоны аима на экране, цвет настраивается",
+       "Размер FOV — настраиваемый радиус захвата цели",
+       "Плавность — насколько мягко прицел доводится до цели"
+      ],
+      "en": [
+       "Enable aimbot — automatic aiming at the target",
+       "Aim key — customizable activation key",
+       "Visible check — target only visible enemies",
+       "Team check — ignore teammates",
+       "Prediction — predict target movement",
+       "Target bone — select the target hitbox",
+       "Draw FOV — display the aimbot field of view, customizable FOV circle color",
+       "FOV size — adjustable targeting radius",
+       "Smooth — adjustable aim smoothing"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее",
+      "en": "Misc"
+     },
+     "items": {
+      "ru": [
+       "Extra Speed — спидхак, ускоряет передвижение на 0–10%",
+       "Без отдачи — убирает отдачу оружия",
+       "Без раскачки — убирает покачивание оружия при прицеливании",
+       "Свой FOV — изменение игрового угла обзора",
+       "Свободная камера — полёт камерой по карте"
+      ],
+      "en": [
+       "Extra speed — speedhack that increases movement speed from 0% to 10%",
+       "No recoil — removes weapon recoil",
+       "No sway — removes weapon sway while aiming",
+       "Custom FOV — adjust the in-game field of view",
+       "Free camera — freely fly around the map with your camera"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Меню и конфиги",
+      "en": "Menu and configs"
+     },
+     "items": {
+      "ru": [
+       "Система конфигов — сохранение и загрузка настроек",
+       "Сохранить конфиг — сохраняет текущие настройки",
+       "Загрузить конфиг — мгновенно возвращает сохранённые настройки",
+       "Несколько конфигов — разные наборы настроек под разный стиль игры"
+      ],
+      "en": [
+       "Config system — save and load your settings",
+       "Save config — save the current configuration",
+       "Load config — instantly restore a saved configuration",
+       "Multiple configs — different configurations for different playstyles"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -13026,14 +33260,303 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11 (22H2–25H2)"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Клиент игры",
+      "Steam"
+     ],
+     [
+      "Режим окна",
+      "оконный"
+     ],
+     [
+      "Спуфер",
+      "не входит"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11 (22H2–25H2)"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Game client",
+      "Steam"
+     ],
+     [
+      "Window mode",
+      "windowed"
+     ],
+     [
+      "Spoofer",
+      "not included"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Игроки",
+      "en": "Players"
+     },
+     "items": {
+      "ru": [
+       "Боксы — контур, заливка или углы, прозрачность заливки настраивается",
+       "Скелет — линии костей модели",
+       "Никнеймы — имена игроков",
+       "Здоровье",
+       "Дистанция — расстояние до игрока",
+       "Оружие в руках",
+       "Прочность брони",
+       "Состояние — поза, ранен",
+       "Эффекты и мутации",
+       "Метка отряда — помогает различать отряды",
+       "Показывать союзников",
+       "Проверка видимости",
+       "Максимальная дистанция отрисовки",
+       "Стрелки за краем экрана — направление на игроков вне экрана",
+       "Показывать нокнутых",
+       "Масштаб по дистанции — текст и боксы уменьшаются с расстоянием",
+       "Игроки в технике — каждый на своём месте"
+      ],
+      "en": [
+       "Boxes — outline, fill or corners, fill opacity is adjustable",
+       "Skeleton — the model's bone lines",
+       "Nicknames — players' names",
+       "Health",
+       "Distance — range to the player",
+       "Held weapon",
+       "Armor durability",
+       "State — stance, wounded",
+       "Effects and mutations",
+       "Squad marker — helps tell squads apart",
+       "Show teammates",
+       "Visible Check",
+       "Max render distance",
+       "Off-Screen Arrows — direction to players outside the screen",
+       "Show knocked",
+       "Distance scaling — text and boxes shrink with range",
+       "Players riding in vehicles — each drawn in their own seat"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Радар и карта",
+      "en": "Radar & map"
+     },
+     "items": {
+      "ru": [
+       "Радар — размер и радиус, вращение по направлению взгляда, можно скрыть союзников",
+       "Полная карта — размер, зум и вращение настраиваются",
+       "Battle Mode — скрыть всё, кроме игроков"
+      ],
+      "en": [
+       "Radar — size and range, rotates with player view, teammates can be hidden",
+       "Full map — size, zoom and rotation are adjustable",
+       "Battle Mode — hide everything except players"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Выбор кости — голова, шея, корпус или таз",
+       "Приоритет кости — ближайшая к прицелу, случайная при захвате или первая выбранная",
+       "FOV — радиус, в котором аим ищет цель, круг на экране, цвет настраивается",
+       "Плавность наводки — насколько мягко прицел доводится до цели",
+       "Максимальная дистанция — дальше этой дистанции цели не берутся",
+       "Захват цели — удержание выбранной цели",
+       "Задержка смены цели — пауза перед переходом на новую цель",
+       "Гуманизатор — сила настраивается",
+       "Задержка реакции",
+       "Множитель чувствительности",
+       "Проверка видимости цели",
+       "Стрельба сквозь стены — проверка видимости игнорируется",
+       "Цели в технике и на турелях",
+       "Наводка на технику",
+       "Игнорировать нокнутых"
+      ],
+      "en": [
+       "Bone selection — head, neck, torso or pelvis",
+       "Bone priority — nearest to crosshair, random on lock or first selected",
+       "FOV — the radius in which the aimbot looks for a target, circle drawing, color is adjustable",
+       "Aim smoothing — how softly the crosshair moves onto the target",
+       "Max distance — targets beyond it are ignored",
+       "Aim lock — stays on the chosen target",
+       "Target switch delay — pause before moving to a new target",
+       "Humanizer — strength is adjustable",
+       "Reaction delay",
+       "Sensitivity multiplier",
+       "Target visibility check",
+       "Shoot through walls — the visibility check is ignored",
+       "Targets in vehicles and on turrets",
+       "Aim at vehicles",
+       "Ignore knocked"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Баллистика",
+      "en": "Ballistics"
+     },
+     "items": {
+      "ru": [
+       "Предсказание движения цели — масштаб предсказания настраивается",
+       "Скорость пули — определяется автоматически или задаётся вручную",
+       "Компенсация гравитации — поправка на падение пули"
+      ],
+      "en": [
+       "Target movement prediction — prediction scale is adjustable",
+       "Bullet speed — auto-detected or set manually",
+       "Gravity compensation — corrects for bullet drop"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Оружие",
+      "en": "Weapons"
+     },
+     "items": {
+      "ru": [
+       "No Sway — без раскачки оружия и дыхания",
+       "No Recoil — без отдачи",
+       "No Spread — без разброса",
+       "Instant Scope — мгновенный прицел",
+       "No Camera Shake — без тряски камеры",
+       "Rapid Fire — скорострельность настраивается",
+       "Bullet Speed Override — своя скорость пули",
+       "Effective Range Override — своя эффективная дальность"
+      ],
+      "en": [
+       "No Sway — no weapon sway or breathing",
+       "No Recoil — no recoil",
+       "No Spread — no spread",
+       "Instant Scope — instant aiming down sights",
+       "No Camera Shake — no camera shake",
+       "Rapid Fire — fire rate is adjustable",
+       "Bullet Speed Override — your own bullet speed",
+       "Effective Range Override — your own effective range"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Камера",
+      "en": "Camera"
+     },
+     "items": {
+      "ru": [
+       "FOV Changer — поле зрения задаётся ползунком",
+       "Свободная камера — по клавише, удержание или переключение"
+      ],
+      "en": [
+       "FOV Changer — field of view set with a slider",
+       "Free Camera — on a bind, hold or toggle"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Строительство",
+      "en": "Build tools"
+     },
+     "items": {
+      "ru": [
+       "Always Crit Spot — каждый удар молотом засчитывается как критический"
+      ],
+      "en": [
+       "Always Crit Spot — every hammer hit registers as a critical"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP мира",
+      "en": "World ESP"
+     },
+     "items": {
+      "ru": [
+       "Техника — с определением подтипа: машина, танк, вертолёт, самолёт, турель",
+       "Снаряды",
+       "Гранаты и взрывчатка",
+       "Взаимодействия и их контекст",
+       "Точки и горячие зоны — с таймерами точек",
+       "Постройки",
+       "Рюкзаки — брошенные и выпавшие после смерти",
+       "Ресурсы FOB",
+       "Подписи — названия, дистанция, состояние",
+       "Линии к угрозам",
+       "Только активные угрозы",
+       "Только вражеские угрозы",
+       "Настройка по категориям — своя дистанция и цвет для каждой",
+       "Радиус группировки"
+      ],
+      "en": [
+       "Vehicles — with subtype detection: car, tank, heli, plane, turret",
+       "Projectiles",
+       "Grenades and explosives",
+       "Interactions and their context",
+       "Objectives and hot zones — with objective timers",
+       "Structures",
+       "Backpacks — thrown and dropped on death",
+       "FOB resources",
+       "Labels — names, distance, state",
+       "Lines to threats",
+       "Active threats only",
+       "Enemy threats only",
+       "Per-category settings — own distance and color for each",
+       "Clustering radius"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Миномёт",
+      "en": "Mortar"
+     },
+     "items": {
+      "ru": [
+       "Подсказка наводки — показывается на экране",
+       "Цель — последний игровой пинг, запасной вариант — правый клик по полной карте"
+      ],
+      "en": [
+       "Aiming guide — shown on screen",
+       "Target — the newest in-game ping, right-click on the full map as fallback"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -13169,14 +33692,309 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОЗУ",
+      "от 16 ГБ"
+     ],
+     [
+      "Режим окна",
+      "любой, кроме полноэкранного"
+     ],
+     [
+      "Виртуализация",
+      "SVM/VT-x включена в BIOS"
+     ],
+     [
+      "Hyper-V",
+      "выключен"
+     ],
+     [
+      "Secure Boot",
+      "включён"
+     ],
+     [
+      "Примечание",
+      "на ноутбуках отключить встроенную видеокарту в BIOS"
+     ]
+    ],
+    "en": [
+     [
+      "RAM",
+      "16 GB or more"
+     ],
+     [
+      "Window mode",
+      "any except fullscreen"
+     ],
+     [
+      "Virtualization",
+      "SVM/VT-x enabled in BIOS"
+     ],
+     [
+      "Hyper-V",
+      "off"
+     ],
+     [
+      "Secure Boot",
+      "on"
+     ],
+     [
+      "Note",
+      "on laptops, disable the integrated GPU in BIOS"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Аимбот — включение и клавиша наведения",
+       "Режим аима — Memory или Silent",
+       "Кость — голова, шея, тело, таз или ближайшая",
+       "Предикт — упреждение по движущейся цели",
+       "Только видимые — аим только по видимым целям",
+       "Игнор союзников — не целится в свою команду",
+       "Игнор игроков в технике — пропускает игроков внутри транспорта",
+       "FOV — радиус, в котором аим ищет цель",
+       "Дистанция — макс. дальность аима",
+       "Плавность — насколько мягко прицел доводится до цели",
+       "Отрисовка FOV — круг зоны аима на экране",
+       "Точка цели — метка точки наведения, размер настраивается"
+      ],
+      "en": [
+       "Aimbot — on/off and aim key",
+       "Aim mode — Memory or Silent",
+       "Aim bone — head, neck, body, pelvis or nearest",
+       "Prediction — aims ahead of a moving target",
+       "Aim only visible — aims only at visible targets",
+       "Ignore teammates — doesn't aim at your team",
+       "Ignore player in vehicle — skips players inside vehicles",
+       "FOV — the radius in which the aimbot looks for a target",
+       "Distance — max aim distance",
+       "Smooth — how softly the crosshair moves onto the target",
+       "Draw FOV — draws the aimbot circle on screen",
+       "Target point — marks the aim point, size adjustable"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Оружие",
+      "en": "Weapons"
+     },
+     "items": {
+      "ru": [
+       "Без отдачи — оружие не уводит при стрельбе",
+       "Без раскачки — оружие не покачивается",
+       "Без разброса — пули летят без разброса",
+       "Мгновенный прицел — моментальное прицеливание",
+       "Мгновенное попадание — пуля долетает до цели мгновенно",
+       "Бесконечный фокус"
+      ],
+      "en": [
+       "No recoil — no weapon recoil",
+       "No sway — the weapon doesn't sway",
+       "No spread — bullets fly without spread",
+       "Instant scope — aims down sights instantly",
+       "Instant hit — bullets reach the target instantly",
+       "Infinity focus"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Аимбот: Magic Bullet",
+      "en": "Aimbot: Magic Bullet"
+     },
+     "items": {
+      "ru": [
+       "Magic Bullet — пули сами летят в цель, включается клавишей",
+       "Кость — голова, шея, тело, таз или ближайшая",
+       "Шанс попадания — доля выстрелов, которые попадут",
+       "FOV — радиус, в котором ищется цель",
+       "Дистанция — макс. дальность",
+       "Только видимые — только по видимым целям",
+       "Игнор союзников — не стреляет в свою команду",
+       "Игнор игроков в технике — пропускает игроков внутри транспорта",
+       "Отрисовка FOV — круг зоны на экране",
+       "Точка цели — метка точки попадания, размер настраивается"
+      ],
+      "en": [
+       "Magic bullet — bullets go to the target on their own, toggled by key",
+       "Target bone — head, neck, body, pelvis or nearest",
+       "Hit chance — the share of shots that hit",
+       "FOV — the radius in which a target is picked",
+       "Distance — max distance",
+       "Only visible — visible targets only",
+       "Ignore teammates — skips your team",
+       "Ignore player in vehicle — skips players inside vehicles",
+       "Draw FOV — draws the circle on screen",
+       "Target point — marks the target point, size adjustable"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP",
+      "en": "ESP"
+     },
+     "items": {
+      "ru": [
+       "Игроки — ESP на врагах и союзниках",
+       "Сбитые — показ сбитых с ног игроков",
+       "Бокс — рамка вокруг игрока",
+       "Скелет — линии костей модели",
+       "Имя — ник игрока",
+       "Название команды — команда игрока",
+       "Здоровье — уровень здоровья игрока",
+       "Оружие — оружие в руках игрока",
+       "Дистанция — расстояние до игрока",
+       "Стрелки за экраном — указатели на игроков вне поля зрения",
+       "Дальность отрисовки — дальность ESP на игроках"
+      ],
+      "en": [
+       "Enemy/teammate — ESP on enemies and teammates",
+       "Render knocked — shows knocked-down players",
+       "Draw box — a frame around the player",
+       "Draw skeleton — the model's bone lines",
+       "Draw name — the player's nickname",
+       "Render team name — the player's team",
+       "Draw health — the player's health",
+       "Draw weapon — the weapon in the player's hands",
+       "Draw distance — distance to the player",
+       "Out of FOV arrow — pointers to players outside your view",
+       "Render distance — player ESP range"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Транспорт",
+      "en": "Vehicles"
+     },
+     "items": {
+      "ru": [
+       "Транспорт — ESP на технике",
+       "Название — название техники",
+       "Название команды — чья техника",
+       "Союзная техника — показ и техники своей команды",
+       "Места — отображение мест в технике",
+       "Игроки внутри — кто сидит в технике",
+       "Типы — наземная: артиллерия, танк, транспорт, техника возрождения; воздушная: боевая, транспортная",
+       "Дальность отрисовки — дальность ESP на технике"
+      ],
+      "en": [
+       "Vehicle — ESP on vehicles",
+       "Draw name — the vehicle's name",
+       "Render team name — whose vehicle it is",
+       "Render ally vehicle — also shows your team's vehicles",
+       "Draw seats — shows the vehicle's seats",
+       "Draw players inside — who is inside the vehicle",
+       "Types — land: artillery, tank, transport, spawn vehicle; air: combat, transport",
+       "Render distance — vehicle ESP range"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Лут",
+      "en": "Loot"
+     },
+     "items": {
+      "ru": [
+       "Лут — показ лута",
+       "Название — название предмета",
+       "Дистанция — расстояние до предмета",
+       "Сумки с лутом — показ сумок с лутом",
+       "Дальность отрисовки — дальность ESP на луте"
+      ],
+      "en": [
+       "Loot — loot ESP",
+       "Draw name — the item's name",
+       "Draw distance — distance to the item",
+       "Draw loot bag — shows loot bags",
+       "Render distance — loot ESP range"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Постройки",
+      "en": "Buildings"
+     },
+     "items": {
+      "ru": [
+       "Постройки — ESP на постройках",
+       "Название — название постройки",
+       "Название команды — чья постройка",
+       "Союзные постройки — показ и построек своей команды",
+       "Места — отображение мест в постройке",
+       "Дистанция — расстояние до постройки",
+       "Типы — Talon 9K-SAM, миномёт L81, Stingray, Vanguard CIWS, громкоговоритель, FOB",
+       "Дальность отрисовки — дальность ESP на постройках"
+      ],
+      "en": [
+       "Building — ESP on buildings",
+       "Draw name — the building's name",
+       "Render team name — whose building it is",
+       "Render ally buildings — also shows your team's buildings",
+       "Draw seats — shows the building's seats",
+       "Draw distance — distance to the building",
+       "Type — Talon 9K-SAM, L81 Mortar, Stingray, Vanguard CIWS, loudspeaker, FOB",
+       "Render distance — building ESP range"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Радар",
+      "en": "Radar"
+     },
+     "items": {
+      "ru": [
+       "Радар — радар на экране",
+       "Поворот с обзором — радар поворачивается вместе с камерой",
+       "Перекрестие — линии-крест на радаре",
+       "Дальность радара — насколько далеко видит радар",
+       "Внешний вид — размер меток и цвет фона",
+       "Объекты радара — враги, союзники, сбитые, техника, союзная техника, постройки, союзные постройки, лут"
+      ],
+      "en": [
+       "Radar — an on-screen radar",
+       "Rotate with view — the radar turns with your view",
+       "Draw cross — a cross drawn on the radar",
+       "Radar range — how far the radar shows",
+       "Radar appearance — marker size and background colour",
+       "Radar objects — enemies, teammates, knocked, vehicles, ally vehicles, buildings, ally buildings, loot"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Меню и конфиги",
+      "en": "Menu and configs"
+     },
+     "items": {
+      "ru": [
+       "Язык — английский, русский или китайский",
+       "Лимит FPS оверлея — ограничение частоты кадров оверлея"
+      ],
+      "en": [
+       "Language — English, Russian or Chinese",
+       "Overlay FPS limit — a frame-rate cap for the overlay"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -13328,14 +34146,217 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11 (1903–26H1)"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Клиент игры",
+      "Steam"
+     ],
+     [
+      "Режим окна",
+      "оконный, без рамки"
+     ],
+     [
+      "Спуфер",
+      "не входит"
+     ],
+     [
+      "Флешка",
+      "не нужна"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11 (1903–26H1)"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Game client",
+      "Steam"
+     ],
+     [
+      "Window mode",
+      "windowed, borderless"
+     ],
+     [
+      "Spoofer",
+      "not included"
+     ],
+     [
+      "USB drive",
+      "not needed"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Field of View — радиус зоны захвата цели",
+       "Smooth — сглаживание движения при наведении",
+       "Hitbox — выбор части тела (голова, шея, тело, руки, ноги)",
+       "Bone Mode — режим выбора кости: выбранная или ближайшая",
+       "Visible Check — работает только по видимым целям",
+       "Max Distance — максимальная дистанция работы",
+       "Recoil Control — компенсация отдачи (0–100%)",
+       "Humanize — очеловечивание движений",
+       "Jitter — микроколебания, имитация дрожания руки",
+       "Deadzone — зона игнорирования мелких движений",
+       "Reaction Min / Max — задержка реакции при смене цели",
+       "Max Speed — максимальная скорость наведения"
+      ],
+      "en": [
+       "Field of View — target acquisition radius",
+       "Smooth — movement smoothing when aiming",
+       "Hitbox — body part selection (head, neck, torso, arms, legs)",
+       "Bone Mode — bone selection mode: specific bone or nearest bone",
+       "Visible Check — targets only visible enemies",
+       "Max Distance — maximum operating range",
+       "Recoil Control — recoil compensation (0–100%)",
+       "Humanize — humanizes movement",
+       "Jitter — micro-oscillations, simulates hand tremor",
+       "Deadzone — ignores minor movements",
+       "Reaction Min / Max — reaction delay when switching targets",
+       "Max Speed — maximum aiming speed"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Визуал",
+      "en": "Visuals"
+     },
+     "items": {
+      "ru": [
+       "Visible Check — разный цвет для видимых/невидимых",
+       "Box — коробка вокруг игрока (обычная, углы, заливка)",
+       "Name — никнейм игрока",
+       "Weapon — оружие в руках врага",
+       "Skeleton — скелет модели",
+       "Distance — расстояние до цели",
+       "State — показывает DOWNED, когда враг нокнут",
+       "Snapline — линия до игрока",
+       "Offscreen Arrows — стрелки на врагов за экраном",
+       "Health — полоска здоровья"
+      ],
+      "en": [
+       "Visible Check — different colors for visible/invisible targets",
+       "Box — box around the player (standard, corners, or filled)",
+       "Name — player nickname",
+       "Weapon — enemy's equipped weapon",
+       "Skeleton — model skeleton",
+       "Distance — distance to target",
+       "State — shows \"DOWNED\" when an enemy is knocked",
+       "Snapline — line pointing to the player",
+       "Offscreen Arrows — arrows indicating off-screen enemies",
+       "Health — health bar"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Радар",
+      "en": "Radar"
+     },
+     "items": {
+      "ru": [
+       "Radar — радар на экране; настраиваются контур, фон, стиль точек (круг, квадрат, треугольник), размер радара, дистанция отображения, размер точек и масштаб"
+      ],
+      "en": [
+       "Radar — on-screen radar; adjustable outline, background, point style (circle, square, triangle), radar size, display range, point size and scale"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Лут и объекты",
+      "en": "Loot and objects"
+     },
+     "items": {
+      "ru": [
+       "Loot ESP — выпавшие предметы с именем и дистанцией; категории: оружие, боеприпасы/магазины, медицина, броня, обвесы, прочее",
+       "Corpse ESP — трупы убитых игроков",
+       "Vehicle ESP — техника на карте с именем и дистанцией: квадроциклы, внедорожники, пикапы, грузовики, вертолёты, боевые вертолёты, танки"
+      ],
+      "en": [
+       "Loot ESP — dropped items with name and distance; categories: weapons, ammo/magazines, medical supplies, armor, attachments, other",
+       "Corpse ESP — dead player bodies",
+       "Vehicle ESP — vehicles on the map with name and distance: ATVs, SUVs, pickup trucks, trucks, helicopters, attack helicopters, tanks"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Меню и конфиги",
+      "en": "Menu and configs"
+     },
+     "items": {
+      "ru": [
+       "Config System — создать, удалить, сохранить и загрузить конфиг",
+       "Watermark — водяной знак",
+       "Keybind Indicator — активные бинды на экране",
+       "Shadow Text — тень текста интерфейса",
+       "Vsync — вертикальная синхронизация",
+       "Hide From Capture — скрыть от OBS/Discord",
+       "Battle Mode — минималистичный режим для боя",
+       "Menu Key — клавиша открытия меню",
+       "DPI Scale — масштаб интерфейса"
+      ],
+      "en": [
+       "Config System — create, delete, save and load configs",
+       "Watermark — watermark",
+       "Keybind Indicator — on-screen active keybinds",
+       "Shadow Text — UI text shadow",
+       "Vsync — vertical synchronization",
+       "Hide From Capture — hide from OBS/Discord",
+       "Battle Mode — minimalist combat mode",
+       "Menu Key — menu toggle key",
+       "DPI Scale — UI scale"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "AI-чат",
+      "en": "AI chat"
+     },
+     "items": {
+      "ru": [
+       "AI Assistant — чат с искусственным интеллектом для автоматической подборки и настройки параметров чита (например, быстрая настройка незаметного/легитного аимбота по запросу)"
+      ],
+      "en": [
+       "AI Assistant — an AI-powered chat for automatically selecting and configuring cheat settings (e.g., quickly setting up a subtle/legit aimbot upon request)"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -13463,14 +34484,97 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "Платформа",
+      "Android"
+     ]
+    ],
+    "en": [
+     [
+      "Platform",
+      "Android"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Игрок",
+      "en": "Player"
+     },
+     "items": {
+      "ru": [
+       "Режим бога — персонаж не получает урон",
+       "Мультиудар — каждый удар засчитывается несколько раз",
+       "Без перезарядки — навыки без кулдауна",
+       "Изменение урона — меняет наносимый урон",
+       "Noclip — полёт сквозь стены и объекты",
+       "Модификатор персонажа",
+       "Смена стихии — меняет стихию атак персонажа"
+      ],
+      "en": [
+       "God Mode — your character takes no damage",
+       "Multi Hit — each hit registers several times",
+       "No Cooldown — skills without cooldown",
+       "Damage Changer — changes the damage you deal",
+       "Noclip — fly through walls and objects",
+       "Character Modifier",
+       "Element Changer — changes the element of your character's attacks"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Мир",
+      "en": "World"
+     },
+     "items": {
+      "ru": [
+       "Скорость игры — ускоряет или замедляет игру",
+       "Тупые враги — враги перестают атаковать",
+       "Автодиалоги — диалоги пролистываются автоматически",
+       "Автопропуск — пропуск комиксов и катсцен",
+       "Притягивание мобов — стягивает врагов в одну точку рядом с вами",
+       "Телепорт к квесту — перемещение к цели задания",
+       "Килл-аура — автоматически убивает врагов вокруг",
+       "Мгновенная победа — бой сразу завершается победой"
+      ],
+      "en": [
+       "Game Speed — speeds the game up or slows it down",
+       "Dumb Enemies — enemies stop attacking",
+       "Auto Talk — dialogues are skipped automatically",
+       "Auto Skip — skips comics and cutscenes",
+       "Mob Vacuum — pulls enemies into one spot next to you",
+       "Quest Teleport — teleports you to the quest objective",
+       "Kill Aura — automatically kills enemies around you",
+       "Instant Win — the battle ends in an instant victory"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Визуал",
+      "en": "Visuals"
+     },
+     "items": {
+      "ru": [
+       "Разблокировка FPS — снимает ограничение кадров",
+       "Без цензуры — убирает цензуру в игре",
+       "Смена FOV — меняет угол обзора камеры"
+      ],
+      "en": [
+       "FPS Unlock — removes the frame rate cap",
+       "Uncensor — removes in-game censorship",
+       "FOV Changer — changes the camera's field of view"
+      ]
+     }
+    }
+   ],
    "media": [],
    "offers": [
     {
@@ -13525,14 +34629,99 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Игрок",
+      "en": "Player"
+     },
+     "items": {
+      "ru": [
+       "Режим бога — персонаж не получает урон",
+       "Мультиудар — каждый удар засчитывается несколько раз",
+       "Без перезарядки — навыки без кулдауна",
+       "Изменение урона — меняет наносимый урон",
+       "Noclip — полёт сквозь стены и объекты",
+       "Модификатор персонажа",
+       "Смена стихии — меняет стихию атак персонажа",
+       "Модификатор оружия"
+      ],
+      "en": [
+       "God Mode — your character takes no damage",
+       "Multi Hit — each hit registers several times",
+       "No Cooldown — skills without cooldown",
+       "Damage Changer — changes the damage you deal",
+       "Noclip — fly through walls and objects",
+       "Character Modifier",
+       "Element Changer — changes the element of your character's attacks",
+       "Weapon Modifier"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Мир",
+      "en": "World"
+     },
+     "items": {
+      "ru": [
+       "Скорость игры — ускоряет или замедляет игру",
+       "Тупые враги — враги перестают атаковать",
+       "Автодиалоги — диалоги пролистываются автоматически",
+       "Автопропуск — пропуск комиксов и катсцен",
+       "Притягивание мобов — стягивает врагов в одну точку рядом с вами",
+       "Телепорт к квесту — перемещение к цели задания",
+       "Килл-аура — автоматически убивает врагов вокруг",
+       "Мгновенная победа — бой сразу завершается победой"
+      ],
+      "en": [
+       "Game Speed — speeds the game up or slows it down",
+       "Dumb Enemies — enemies stop attacking",
+       "Auto Talk — dialogues are skipped automatically",
+       "Auto Skip — skips comics and cutscenes",
+       "Mob Vacuum — pulls enemies into one spot next to you",
+       "Quest Teleport — teleports you to the quest objective",
+       "Kill Aura — automatically kills enemies around you",
+       "Instant Win — the battle ends in an instant victory"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Визуал",
+      "en": "Visuals"
+     },
+     "items": {
+      "ru": [
+       "Разблокировка FPS — снимает ограничение кадров",
+       "Без цензуры — убирает цензуру в игре",
+       "Смена FOV — меняет угол обзора камеры"
+      ],
+      "en": [
+       "FPS Unlock — removes the frame rate cap",
+       "Uncensor — removes in-game censorship",
+       "FOV Changer — changes the camera's field of view"
+      ]
+     }
+    }
+   ],
    "media": [],
    "offers": [
     {
@@ -13587,14 +34776,175 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "NVIDIA, AMD, Intel Arc"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "NVIDIA, AMD, Intel Arc"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Визуал",
+      "en": "Visuals"
+     },
+     "items": {
+      "ru": [
+       "ESP с рамками и именами — рамки и имена целей сквозь стены",
+       "Показ дистанции — расстояние до каждой цели",
+       "Показ за экраном — указатели на цели за пределами экрана",
+       "Радар — показывает объекты вокруг вас",
+       "Фильтр монстров — какие монстры показываются в ESP",
+       "Режим строителя",
+       "Отладочные имена",
+       "Система конфигов — сохранение и загрузка настроек"
+      ],
+      "en": [
+       "ESP Box & Name — boxes and names of targets through walls",
+       "Show Distance — the distance to each target",
+       "Show Offscreen — markers for targets outside the screen",
+       "Radar — shows objects around you",
+       "Monster Filter — which monsters the ESP shows",
+       "Builder Mode",
+       "Debug Names",
+       "Config System — save and load your settings"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Бой",
+      "en": "Combat"
+     },
+     "items": {
+      "ru": [
+       "Rapid Fire — усиленный режим атаки с мульти-хитом",
+       "Kill Aura — автоматически атакует всех ближайших врагов в заданном радиусе",
+       "Авто-атака — персонаж атакует сам",
+       "Множитель урона — увеличивает наносимый урон",
+       "Безвредные враги — враги не наносят урона",
+       "Магнетизер",
+       "Бесконечная особая атака — особые атаки без ограничений",
+       "Бесконечный рывок — рывки без ограничений",
+       "Бесконечная ульта — ультимейт всегда готов",
+       "Бесконечные ассисты — ассисты без ограничений"
+      ],
+      "en": [
+       "Rapid Fire — an enhanced attack mode with multi-hit",
+       "Kill Aura — automatically attacks all nearby enemies within a set radius",
+       "Auto Attack — your character attacks on its own",
+       "Damage Multiplier — increases the damage you deal",
+       "Harmless Enemies — enemies deal no damage",
+       "Magnetizer",
+       "Infinite Special — no limit on special attacks",
+       "Infinite Dash — no limit on dashes",
+       "Infinite Ultimate — the ultimate is always ready",
+       "Infinite Assist — no limit on assists"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Игрок",
+      "en": "Player"
+     },
+     "items": {
+      "ru": [
+       "Noclip — свободное перемещение сквозь стены, ландшафт и препятствия",
+       "Бессмертие — персонаж неуязвим",
+       "Peeking"
+      ],
+      "en": [
+       "Noclip — move freely through walls, terrain and obstacles",
+       "God Mode — your character is invincible",
+       "Peeking"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Телепорты",
+      "en": "Teleports"
+     },
+     "items": {
+      "ru": [
+       "Телепорт мышью — перенос в точку, указанную мышью",
+       "Телепорт к квесту — мгновенно переносит к активной цели квеста: NPC, зоне миссии, головоломке или точке взаимодействия",
+       "Телепорт к объектам — перенос к выбранному объекту",
+       "Свои точки телепорта — сохранение любых координат для быстрого возврата",
+       "Режим цикла"
+      ],
+      "en": [
+       "Mouse Teleport — teleports to the point you pick with the mouse",
+       "Quest Teleport — instantly teleports you to the active quest target: NPCs, mission zones, puzzle locations or interaction points",
+       "Entity Teleport — teleports to a chosen entity",
+       "Custom TP Points — save any coordinates for a quick return",
+       "Loop Mode"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее",
+      "en": "Misc"
+     },
+     "items": {
+      "ru": [
+       "FOV камеры — угол обзора камеры",
+       "Скрытие интерфейса — убирает игровой интерфейс с экрана",
+       "Смена UID — показывает на экране другой UID",
+       "Ускорение диалогов — диалоги проходят быстрее",
+       "Ускорение Battle TV",
+       "Ускорение интерфейса",
+       "Пропуск галге — пропускает сцены в стиле визуальной новеллы",
+       "Пропуск комиксов — пропускает сцены-комиксы",
+       "Пропуск катсцен — катсцены пропускаются",
+       "Глобальное ускорение — меняет скорость всей игры",
+       "Кинематографическая камера"
+      ],
+      "en": [
+       "Camera FOV — the camera's field of view",
+       "Hide UI — hides the game interface",
+       "UID Changer — shows a different UID on screen",
+       "Speedup Dialogs — dialogues go faster",
+       "Speedup Battle TV",
+       "Speedup Interface",
+       "Skip Galge — skips visual-novel style scenes",
+       "Skip Comics — skips comic-style scenes",
+       "Skip Cutscenes — cutscenes are skipped",
+       "Global Speedup — changes the speed of the whole game",
+       "Cinematic Camera"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -13681,7 +35031,154 @@ window.STORE_DATA = {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Автоловля и фильтр",
+      "en": "Auto fishing and filter"
+     },
+     "items": {
+      "ru": [
+       "Автоловля на спиннинг (равномерная проводка)",
+       "Автоловля на донные снасти (пикеры, фидеры, карповые)",
+       "Работа на 1–3 удилища одновременно",
+       "Уникальный фильтр рыбы (выбор видов)",
+       "Диапазон веса для фильтра (мин/макс)",
+       "Блокировка поклёвок ненужной рыбы"
+      ],
+      "en": [
+       "Auto fishing with a spinning rod (steady retrieve)",
+       "Auto fishing with bottom tackle (pickers, feeders, carp rods)",
+       "Works with 1–3 rods at once",
+       "Unique fish filter (choose species)",
+       "Weight range for the filter (min/max)",
+       "Blocks bites from unwanted fish"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Отображение рыбы",
+      "en": "Fish display"
+     },
+     "items": {
+      "ru": [
+       "ESP рыбы — название, вес, расстояние, метка трофея сквозь препятствия",
+       "Имя рыбы — подпись вида над каждой рыбой",
+       "Вес рыбы — отображение точного веса",
+       "Флаги рыбы — визуальные метки (зачёт, редкость, трофей)",
+       "ESP крючка — отображение положения крючка"
+      ],
+      "en": [
+       "Fish ESP — species, weight, distance and a trophy mark, through obstacles",
+       "Fish name — the species label above each fish",
+       "Fish weight — shows the exact weight",
+       "Fish flags — visual marks (keeper, rare, trophy)",
+       "Hook ESP — shows where your hook is"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Перемещение",
+      "en": "Movement"
+     },
+     "items": {
+      "ru": [
+       "Спидхак (быстрый бег) — ускорение до 5×",
+       "Ноклип (полёт) — проход сквозь стены и полёт над водой",
+       "Телепорты — сохранение координат и мгновенный прыжок",
+       "Скорость ноклипа — настройка скорости полёта",
+       "Статус — отображение включённых режимов"
+      ],
+      "en": [
+       "Speedhack (fast running) — up to 5× faster",
+       "Noclip (flight) — walk through walls and fly over water",
+       "Teleports — save coordinates and jump to them instantly",
+       "Noclip speed — sets the flight speed",
+       "Status — shows which modes are on"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Снасти",
+      "en": "Tackle"
+     },
+     "items": {
+      "ru": [
+       "Своя нагрузка снасти (неломайка) — ручная установка предела прочности",
+       "Нагрузка снасти — значение максимальной нагрузки",
+       "Включить свою нагрузку — активация ручного режима"
+      ],
+      "en": [
+       "Custom tackle load (unbreakable tackle) — set the breaking strength manually",
+       "Tackle load — the maximum load value",
+       "Enable custom load — turns on manual mode"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Мир",
+      "en": "World"
+     },
+     "items": {
+      "ru": [
+       "Удалённые магазины — доступ к кафе, рынку, магазинам из любой точки",
+       "Фиксация времени суток — установка утра, дня, вечера, ночи",
+       "Свободная камера (Freecam) — отвязка камеры от игрока",
+       "Заморозить игрока — остановка персонажа для обзора",
+       "Обзор мышью — управление камерой независимо",
+       "Изолировать камеру рендера — скрытие HUD",
+       "Восстановить при выключении — возврат стандартных настроек",
+       "Скорость движения / обзора + Турбо — настройка полёта камеры",
+       "Сохранить текущую позу камеры — фиксация положения"
+      ],
+      "en": [
+       "Remote shops — use the café, the market and shops from anywhere",
+       "Time of day lock — set morning, day, evening or night",
+       "Free camera (Freecam) — detaches the camera from the player",
+       "Freeze player — stops the character so you can look around",
+       "Mouse look — control the camera independently",
+       "Isolate render camera — hides the HUD",
+       "Restore on disable — brings the default settings back",
+       "Move / look speed + Turbo — tunes how the camera flies",
+       "Save current camera pose — keeps the position"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Интерфейс",
+      "en": "Interface"
+     },
+     "items": {
+      "ru": [
+       "Два языка — переключение между русским и английским"
+      ],
+      "en": [
+       "Two languages — switch between Russian and English"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Telegram-уведомления",
+      "en": "Telegram notifications"
+     },
+     "items": {
+      "ru": [
+       "Уведомления в Telegram — выбор режима: все поклёвки / только трофейные",
+       "Подсветка и упоминание в сообщении активной удочки (ESP на клюнувшую удочку)"
+      ],
+      "en": [
+       "Telegram notifications — choose the mode: all bites / trophies only",
+       "Highlights the active rod and names it in the message (ESP on the rod with a bite)"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -13776,7 +35273,130 @@ window.STORE_DATA = {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Отображение рыбы",
+      "en": "Fish display"
+     },
+     "items": {
+      "ru": [
+       "ESP рыбы — название, вес, расстояние, метка трофея сквозь препятствия",
+       "Имя рыбы — подпись вида над каждой рыбой",
+       "Вес рыбы — отображение точного веса",
+       "Флаги рыбы — визуальные метки (зачёт, редкость, трофей)",
+       "ESP крючка — отображение положения крючка"
+      ],
+      "en": [
+       "Fish ESP — species, weight, distance and a trophy mark, through obstacles",
+       "Fish name — the species label above each fish",
+       "Fish weight — shows the exact weight",
+       "Fish flags — visual marks (keeper, rare, trophy)",
+       "Hook ESP — shows where your hook is"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Перемещение",
+      "en": "Movement"
+     },
+     "items": {
+      "ru": [
+       "Спидхак (быстрый бег) — ускорение до 5×",
+       "Ноклип (полёт) — проход сквозь стены и полёт над водой",
+       "Телепорты — сохранение координат и мгновенный прыжок",
+       "Скорость ноклипа — настройка скорости полёта",
+       "Статус — отображение включённых режимов"
+      ],
+      "en": [
+       "Speedhack (fast running) — up to 5× faster",
+       "Noclip (flight) — walk through walls and fly over water",
+       "Teleports — save coordinates and jump to them instantly",
+       "Noclip speed — sets the flight speed",
+       "Status — shows which modes are on"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Снасти",
+      "en": "Tackle"
+     },
+     "items": {
+      "ru": [
+       "Своя нагрузка снасти (неломайка) — ручная установка предела прочности",
+       "Нагрузка снасти — значение максимальной нагрузки",
+       "Включить свою нагрузку — активация ручного режима"
+      ],
+      "en": [
+       "Custom tackle load (unbreakable tackle) — set the breaking strength manually",
+       "Tackle load — the maximum load value",
+       "Enable custom load — turns on manual mode"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Мир",
+      "en": "World"
+     },
+     "items": {
+      "ru": [
+       "Удалённые магазины — доступ к кафе, рынку, магазинам из любой точки",
+       "Фиксация времени суток — установка утра, дня, вечера, ночи",
+       "Свободная камера (Freecam) — отвязка камеры от игрока",
+       "Заморозить игрока — остановка персонажа для обзора",
+       "Обзор мышью — управление камерой независимо",
+       "Изолировать камеру рендера — скрытие HUD",
+       "Восстановить при выключении — возврат стандартных настроек",
+       "Скорость движения / обзора + Турбо — настройка полёта камеры",
+       "Сохранить текущую позу камеры — фиксация положения"
+      ],
+      "en": [
+       "Remote shops — use the café, the market and shops from anywhere",
+       "Time of day lock — set morning, day, evening or night",
+       "Free camera (Freecam) — detaches the camera from the player",
+       "Freeze player — stops the character so you can look around",
+       "Mouse look — control the camera independently",
+       "Isolate render camera — hides the HUD",
+       "Restore on disable — brings the default settings back",
+       "Move / look speed + Turbo — tunes how the camera flies",
+       "Save current camera pose — keeps the position"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Интерфейс",
+      "en": "Interface"
+     },
+     "items": {
+      "ru": [
+       "Два языка — переключение между русским и английским"
+      ],
+      "en": [
+       "Two languages — switch between Russian and English"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Telegram-уведомления",
+      "en": "Telegram notifications"
+     },
+     "items": {
+      "ru": [
+       "Уведомления в Telegram — выбор режима: все поклёвки / только трофейные",
+       "Подсветка и упоминание в сообщении активной удочки (ESP на клюнувшую удочку)"
+      ],
+      "en": [
+       "Telegram notifications — choose the mode: all bites / trophies only",
+       "Highlights the active rod and names it in the message (ESP on the rod with a bite)"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -13896,14 +35516,113 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows"
+     ],
+     [
+      "Клиент игры",
+      "версии CN, JP, KR, TW"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows"
+     ],
+     [
+      "Game client",
+      "CN, JP, KR, TW versions"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Игрок",
+      "en": "Player"
+     },
+     "items": {
+      "ru": [
+       "Режим бога — неуязвимость к урону",
+       "Мультиудар — каждый удар засчитывается несколько раз",
+       "Noclip — полёт сквозь стены и препятствия",
+       "Без перезарядки навыков — навыки без кулдауна",
+       "Бесконечная ульта — ультимейт всегда заряжен",
+       "Принудительный крит — каждый удар критический",
+       "Килл-аура — убивает врагов вокруг персонажа",
+       "Притягивание мобов — стягивает ближайших монстров к вам",
+       "Глупые враги — отключает поведение монстров",
+       "Максимальный ранг",
+       "Максимум звёзд",
+       "Максимальный грейд",
+       "Максимальный уровень"
+      ],
+      "en": [
+       "God Mode — invulnerability to damage",
+       "Multi Hit — each hit registers several times",
+       "Noclip — fly through walls and obstacles",
+       "No Skill CD — skills without cooldown",
+       "Infinity Ultimate — the ultimate is always charged",
+       "Force Crit — every hit is a critical hit",
+       "Kill Aura — kills enemies around the character",
+       "Mob Vacuum — pulls nearby monsters towards you",
+       "Dumb Enemies — switches off monster behaviour",
+       "Max Rank",
+       "Max Star",
+       "Max Grade",
+       "Max Level"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Мир",
+      "en": "World"
+     },
+     "items": {
+      "ru": [
+       "Скорость игры — ускоряет или замедляет игровое время",
+       "Автодиалоги — автоматически проматывает диалоги",
+       "Автоактивация телепортов — автоматически активирует точки телепорта",
+       "Телепорт к квесту — перемещение к цели задания",
+       "ESP — показывает объекты сквозь стены"
+      ],
+      "en": [
+       "Game Speed — speeds up or slows down game time",
+       "Auto Dialogues — goes through dialogues automatically",
+       "Auto Activate Teleports — activates teleport points automatically",
+       "Quest TP — teleport to the quest objective",
+       "ESP — shows objects through walls"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Визуал",
+      "en": "Visuals"
+     },
+     "items": {
+      "ru": [
+       "Разблокировка FPS — снимает ограничение частоты кадров",
+       "Изменение FOV — меняет поле зрения камеры",
+       "Свободная камера — камера отделяется от персонажа",
+       "Peeking"
+      ],
+      "en": [
+       "FPS Unlock — removes the frame rate cap",
+       "FOV Changer — changes the camera field of view",
+       "Free Camera — detaches the camera from the character",
+       "Peeking"
+      ]
+     }
+    }
+   ],
    "media": [],
    "offers": [
     {
@@ -13950,14 +35669,97 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Игрок",
+      "en": "Player"
+     },
+     "items": {
+      "ru": [
+       "Скорость игрока — ускоряет передвижение персонажа",
+       "Noclip — полёт сквозь стены и препятствия"
+      ],
+      "en": [
+       "Player Speed — raises the character's movement speed",
+       "Noclip — fly through walls and obstacles"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Мир",
+      "en": "World"
+     },
+     "items": {
+      "ru": [
+       "Авторыбалка — автоматически ловит рыбу",
+       "Скорость игры — ускоряет или замедляет игровое время",
+       "Телепорт к квесту — перемещение к цели задания",
+       "Пропуск катсцен — пропускает заставки",
+       "Автодиалог — автоматически проматывает разговоры",
+       "ESP — показывает объекты сквозь стены",
+       "Смена скинов — меняет внешний вид (скины)",
+       "Автоподбор дропа — автоматически подбирает выпавшие предметы",
+       "Автотряска деревьев — автоматически трясёт деревья",
+       "Автоловля прибрежных существ — автоматически ловит обитателей берега",
+       "Автосбор растений — автоматически собирает растения",
+       "Автоосмотр улова"
+      ],
+      "en": [
+       "Auto Fish — catches fish automatically",
+       "Game Speed — speeds up or slows down game time",
+       "Quest TP — teleport to the quest objective",
+       "Skip Cutscene — skips cutscenes",
+       "Auto Talk — goes through conversations automatically",
+       "ESP — shows objects through walls",
+       "Skin Changer — changes skins (appearance)",
+       "Auto Pick Up Drops — picks up dropped items automatically",
+       "Auto Shake Trees — shakes trees automatically",
+       "Auto Catch Shore Dwellers — catches shore dwellers automatically",
+       "Auto Pick Up Plants — picks up plants automatically",
+       "Auto Catch Inspect"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Визуал",
+      "en": "Visuals"
+     },
+     "items": {
+      "ru": [
+       "Изменение FOV — меняет поле зрения камеры",
+       "Разблокировка FPS — снимает ограничение частоты кадров",
+       "Скрыть интерфейс — прячет интерфейс игры",
+       "Смена погоды — меняет погоду в игре"
+      ],
+      "en": [
+       "FOV Changer — changes the camera field of view",
+       "FPS Unlock — removes the frame rate cap",
+       "Hide UI — hides the game interface",
+       "Weather Changer — changes the in-game weather"
+      ]
+     }
+    }
+   ],
    "media": [],
    "offers": [
     {
@@ -14004,14 +35806,91 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Игрок",
+      "en": "Player"
+     },
+     "items": {
+      "ru": [
+       "Режим бога — неуязвимость к урону",
+       "Лечение — восстанавливает здоровье",
+       "Бесконечные патроны — боезапас не кончается",
+       "Модификаторы атаки",
+       "Без перезарядки — навыки без кулдауна",
+       "Мультиудар — каждый удар засчитывается несколько раз",
+       "Модификатор персонажа",
+       "Разблокировка талантов — открывает таланты"
+      ],
+      "en": [
+       "God Mode — invulnerability to damage",
+       "Heal — restores health",
+       "Infinite Ammo — ammo never runs out",
+       "Attack Modifiers",
+       "No CD — skills without cooldown",
+       "Multi Hit — each hit registers several times",
+       "Character Modifier",
+       "Talent Unlocker — unlocks talents"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Мир",
+      "en": "World"
+     },
+     "items": {
+      "ru": [
+       "Скорость игры — ускоряет или замедляет игровое время",
+       "Глупые враги — отключает поведение монстров",
+       "Килл-аура — убивает врагов вокруг персонажа",
+       "Притягивание мобов — стягивает ближайших монстров к вам",
+       "Мгновенная победа — сразу завершает бой победой",
+       "Пропуск катсцен — пропускает заставки"
+      ],
+      "en": [
+       "Game Speed — speeds up or slows down game time",
+       "Dumb Enemies — switches off monster behaviour",
+       "Kill Aura — kills enemies around the character",
+       "Mob Vacuum — pulls nearby monsters towards you",
+       "Instant Win — ends the battle with an instant victory",
+       "Skip Cutscenes — skips cutscenes"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Визуал",
+      "en": "Visuals"
+     },
+     "items": {
+      "ru": [
+       "Lua-консоль — выполнение Lua-скриптов в игре"
+      ],
+      "en": [
+       "Lua Console — runs Lua scripts in the game"
+      ]
+     }
+    }
+   ],
    "media": [],
    "offers": [
     {
@@ -14058,14 +35937,101 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Игрок",
+      "en": "Player"
+     },
+     "items": {
+      "ru": [
+       "Быстрая атака — ускоряет атаки",
+       "Изменение гравитации — меняет силу тяжести для персонажа",
+       "Бесконечные уклонения — уклонения без ограничений",
+       "Бесконечный прыжок — прыжки без ограничений, в том числе в воздухе",
+       "Noclip — полёт сквозь стены и препятствия",
+       "Высота шага — персонаж перешагивает более высокие препятствия",
+       "Ход времени — меняет масштаб времени",
+       "Скорость ходьбы — ускоряет передвижение персонажа"
+      ],
+      "en": [
+       "Fast Attack — speeds up attacks",
+       "Gravity Changer — changes gravity for the character",
+       "Infinite Dodge — unlimited dodges",
+       "Infinite Jump — unlimited jumps, including in mid-air",
+       "Noclip — fly through walls and obstacles",
+       "Step Height — the character steps over higher obstacles",
+       "Time Dilation — changes the time scale",
+       "Walk Speed — raises the character's movement speed"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Мир",
+      "en": "World"
+     },
+     "items": {
+      "ru": [
+       "Автодиалог — автоматически проматывает диалоги",
+       "Автоквесты — автоматически выполняет задания",
+       "Автопропуск",
+       "Телепорт к сундукам — перемещение к сундукам",
+       "ESP — показывает объекты сквозь стены",
+       "Телепорт по карте — перемещение в выбранную точку карты",
+       "Притягивание мобов — стягивает ближайших монстров к вам",
+       "Открытие точек карты",
+       "Открытие карты"
+      ],
+      "en": [
+       "Auto Dialogue — goes through dialogues automatically",
+       "Auto Quests — completes quests automatically",
+       "Auto Skip",
+       "Chest TP — teleport to chests",
+       "ESP — shows objects through walls",
+       "Map TP — teleport to a chosen point on the map",
+       "Mob Vacuum — pulls nearby monsters towards you",
+       "Unlock Map Points",
+       "Unlock Map"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Визуал",
+      "en": "Visuals"
+     },
+     "items": {
+      "ru": [
+       "Peeking",
+       "Изменение FOV — меняет поле зрения камеры",
+       "Назад к экрану входа — возвращает на экран входа в игру"
+      ],
+      "en": [
+       "Peeking",
+       "FOV Changer — changes the camera field of view",
+       "Back To Login Screen — returns to the game's login screen"
+      ]
+     }
+    }
+   ],
    "media": [],
    "offers": [
     {
@@ -14112,14 +36078,285 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11 (1903–26H1)"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Клиент игры",
+      "Steam"
+     ],
+     [
+      "Режим окна",
+      "оконный, без рамки"
+     ],
+     [
+      "Спуфер",
+      "не входит"
+     ],
+     [
+      "Флешка",
+      "не нужна"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11 (1903–26H1)"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "NVIDIA, AMD"
+     ],
+     [
+      "Game client",
+      "Steam"
+     ],
+     [
+      "Window mode",
+      "windowed, borderless"
+     ],
+     [
+      "Spoofer",
+      "not included"
+     ],
+     [
+      "USB drive",
+      "not needed"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Aimbot — наводит прицел на игроков и NPC",
+       "Silent Aim — перенаправляет летящие пули к выбранной кости",
+       "Multi-Hitbox — выбор головы, шеи, тела, рук и ног для наведения",
+       "Smooth — плавность наведения",
+       "FOV — настраивает круг выбора цели",
+       "Target Priority — выбирает цель по дистанции или близости к прицелу",
+       "Target Lock — удерживает выбранную цель",
+       "Target Line — показывает линию до цели",
+       "Visible Check — фильтрует цели по недавней отрисовке",
+       "Ignore Bots — исключает NPC из наведения",
+       "Ignore Group — исключает участников вашей группы",
+       "Max Distance — ограничивает дистанцию наведения"
+      ],
+      "en": [
+       "Aimbot — automatically aims at players and NPCs",
+       "Silent Aim — redirects fired bullets toward a selected bone",
+       "Multi-Hitbox — allows selection of specific body parts (head, neck, torso, arms, legs) for targeting",
+       "Smooth — controls the smoothness of the aim movement",
+       "FOV — adjusts the field-of-view radius for target selection",
+       "Target Priority — selects targets based on distance or proximity to the crosshair",
+       "Target Lock — maintains focus on a selected target",
+       "Target Line — displays a line pointing toward the target",
+       "Visible Check — filters targets based on their visibility (whether they have been rendered recently)",
+       "Ignore Bots — excludes NPCs from being targeted",
+       "Ignore Group — excludes members of your own group",
+       "Max Distance — sets a maximum range for targeting"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Визуал",
+      "en": "Visuals"
+     },
+     "items": {
+      "ru": [
+       "Box — рисует рамку вокруг игрока",
+       "Skeleton — показывает скелет игроков и NPC",
+       "Distant Skeleton — исправляет обновление скелета на расстоянии",
+       "Name — показывает никнейм игрока",
+       "Distance — показывает расстояние до игрока",
+       "Health — отображает здоровье",
+       "Armor — отображает броню",
+       "Weapon — показывает актуальное оружие",
+       "Line — рисует линию до игрока",
+       "Offscreen Arrows — указывает направление на игроков за экраном",
+       "Show Bots — включает отображение NPC",
+       "Alive / Dying / Dead — раздельно отображает живых, умирающих и мёртвых",
+       "Preview — позволяет настроить ESP на модели предпросмотра"
+      ],
+      "en": [
+       "Box — draws a frame around the player",
+       "Skeleton — displays the skeleton of players and NPCs",
+       "Distant Skeleton — fixes skeleton updates at a distance",
+       "Name — shows the player's nickname",
+       "Distance — shows the distance to the player",
+       "Health — displays health",
+       "Armor — displays armor",
+       "Weapon — shows the current weapon",
+       "Line — draws a line to the player",
+       "Offscreen Arrows — indicates the direction of players located off-screen",
+       "Show Bots — enables the display of NPCs",
+       "Alive / Dying / Dead — displays living, dying, and dead entities separately",
+       "Preview — allows you to configure the ESP using a preview model"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Радар",
+      "en": "Radar"
+     },
+     "items": {
+      "ru": [
+       "Players / Bots — показывает игроков и NPC на радаре; настраиваются обводка и фон, форма и размер маркеров, размер и масштаб радара, дальность отображения",
+       "State Filters — фильтрует персонажей по состоянию"
+      ],
+      "en": [
+       "Players / Bots — displays players and NPCs on the radar; adjustable outline and background, marker shape and size, radar size and zoom, display range",
+       "State Filters — filters characters based on their state"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Лут",
+      "en": "Loot"
+     },
+     "items": {
+      "ru": [
+       "Containers — показывает контейнеры и предметы",
+       "Bags / Corpses — отображает сумки и трупы с доступным содержимым",
+       "Name / Quantity — показывает название и количество предметов",
+       "Quality — фильтрует качества и окрашивает подписи по редкости",
+       "Value — показывает стоимость в меди, серебре или золоте",
+       "Minimum Value — скрывает предметы дешевле выбранной стоимости",
+       "Unknown Contents — управляет отображением неизвестного содержимого",
+       "Key Rooms — показывает запертые комнаты, нужный ключ и его наличие",
+       "Secret Extractions — отображает секретные выходы",
+       "Explosive / Sound Traps — показывает 8 типов взрывных и шумовых ловушек и их состояния"
+      ],
+      "en": [
+       "Containers — shows containers and items",
+       "Bags / Corpses — displays bags and corpses that contain accessible items",
+       "Name / Quantity — shows the name and quantity of items",
+       "Quality — filters by quality and color-codes labels based on rarity",
+       "Value — shows the value in copper, silver, or gold",
+       "Minimum Value — hides items with a value below the selected threshold",
+       "Unknown Contents — controls the display of unknown contents",
+       "Key Rooms — shows locked rooms, the required key, and whether you have it",
+       "Secret Extractions — displays secret extraction points (exits)",
+       "Explosive / Sound Traps — shows 8 types of explosive and noise-based traps, along with their current status"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Мир",
+      "en": "World"
+     },
+     "items": {
+      "ru": [
+       "Quest Items — выделяет предметы для активных заданий",
+       "Quest Objectives — показывает поддерживаемые цели сбора, сдачи и взаимодействия",
+       "Quest List — выводит задания, статусы и доступный прогресс; по хоткею список разворачивается, сворачивается или скрывается",
+       "Players / Bots — показывает игроков и NPC, имена, дистанцию и здоровье",
+       "Loot / Keys — отображает лут и ключи",
+       "Key Rooms — показывает комнаты, необходимые ключи и их наличие",
+       "Extractions — показывает публичные и секретные выходы",
+       "Traps / Quests — отображает ловушки и поддерживаемые квестовые метки",
+       "Layer Settings — позволяет отдельно настроить каждый слой",
+       "Hide Visuals — скрывает остальные визуалы при открытой карте"
+      ],
+      "en": [
+       "Quest Items — highlights items required for active quests",
+       "Quest Objectives — displays supported objectives, such as collection, turn-in, or interaction tasks",
+       "Quest List — shows your quests, their current status, and progress; a hotkey expands, collapses, or hides the list",
+       "Players / Bots — displays players and NPCs, including their names, distance, and health",
+       "Loot / Keys — shows loot and keys",
+       "Key Rooms — indicates specific rooms, the keys required to access them, and whether you have those keys",
+       "Extractions — shows both public and secret extraction points",
+       "Traps / Quests — displays traps and relevant quest markers",
+       "Layer Settings — allows for individual configuration of each layer",
+       "Hide Visuals — hides other visual elements when the map is open"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее",
+      "en": "Misc"
+     },
+     "items": {
+      "ru": [
+       "No Recoil — отключает отдачу оружия",
+       "No Spread — уменьшает разброс оружия",
+       "Fast ADS — ускоряет прицеливание",
+       "Melee Range — изменяет дальность мили",
+       "Fast Consumables — ускоряет использование расходников",
+       "FOV Changer — изменяет угол обзора",
+       "Free Camera — позволяет свободно перемещать камеру",
+       "Magic Bullet — переносит обнаруженную пулю к выбранной кости",
+       "Fast Weapon Switch — ускоряет локальное доставание оружия",
+       "Rapid Fire — сокращает локальный интервал выстрелов",
+       "Infinite Stamina / Energy — поддерживает выносливость и энергию"
+      ],
+      "en": [
+       "No Recoil — disables weapon recoil",
+       "No Spread — reduces weapon spread",
+       "Fast ADS — speeds up aiming (ADS)",
+       "Melee Range — modifies melee attack range",
+       "Fast Consumables — speeds up the use of consumable items",
+       "FOV Changer — adjusts the field of view",
+       "Free Camera — allows for free movement of the camera",
+       "Magic Bullet — redirects a fired bullet to a specific target bone",
+       "Fast Weapon Switch — speeds up the weapon-switching animation",
+       "Rapid Fire — shortens the interval between shots",
+       "Infinite Stamina / Energy — keeps stamina and energy levels full"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Меню и конфиги",
+      "en": "Menu and configs"
+     },
+     "items": {
+      "ru": [
+       "Customization — цвета, фон, шрифты, дистанции и детали подписей",
+       "Config System — создание, сохранение, загрузка, удаление, импорт и экспорт конфигов",
+       "Combat Mode — скрывает меню по хоткею",
+       "V-Sync / High Performance — настройки отображения и производительности",
+       "Menu Key — выбор клавиши меню",
+       "Languages — русский, английский"
+      ],
+      "en": [
+       "Customization — colors, background, fonts, spacing and label details",
+       "Config System — create, save, load, delete, import, and export configurations",
+       "Combat Mode — hides the menu via a hotkey",
+       "V-Sync / High Performance — display and performance settings",
+       "Menu Key — select the menu key",
+       "Languages — Russian, English"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -14247,14 +36484,487 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "любая"
+     ],
+     [
+      "Клиент игры",
+      "Steam (лаунчер: Steam, Epic Games)"
+     ],
+     [
+      "Режим окна",
+      "без рамки, оконный"
+     ],
+     [
+      "Спуфер",
+      "не входит"
+     ],
+     [
+      "Флешка",
+      "не нужна"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "any"
+     ],
+     [
+      "Game client",
+      "Steam (launcher: Steam, Epic Games)"
+     ],
+     [
+      "Window mode",
+      "borderless, windowed"
+     ],
+     [
+      "Spoofer",
+      "not included"
+     ],
+     [
+      "USB drive",
+      "not needed"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Клавиша активации — клавиша, по которой работает аим",
+       "Клавиша принудительной наводки",
+       "Захват цели — аим не переключается с выбранной цели",
+       "Перевод на голову",
+       "Проверка видимости — аим только по видимым целям",
+       "Игнорировать союзников — аим не наводится на тиммейтов",
+       "Максимальная дистанция — дальше неё аим не выбирает цели",
+       "Предсказание движения цели — упреждение по движущейся цели; запасная скорость пули",
+       "Перекрестие предсказания — точка упреждения на экране; размер перекрестия",
+       "Задержка смены цели — пауза перед переключением на новую цель",
+       "Имитация человеческой наводки — наводка похожа на ручную; сила имитации",
+       "Цели — игроки, боты, мобы",
+       "Выбор кости — выбранные кости или ближайшая кость",
+       "Кости — голова, шея, тело, таз и др.",
+       "Активация — при удержании, всегда или переключением",
+       "Адаптивная зона захвата",
+       "Граница зоны захвата — круг FOV на экране, толщина",
+       "Фон зоны захвата — заливка внутри круга FOV",
+       "Размер зоны захвата — радиус, в котором аим ищет цель",
+       "Плавность наводки — насколько мягко прицел доводится до цели"
+      ],
+      "en": [
+       "Keybind — the key that activates the aimbot",
+       "Force aim key",
+       "Lock target — the aimbot sticks to the chosen target",
+       "Shift to head",
+       "Visibility check — aims only at visible targets",
+       "Ignore teammates — never aims at teammates",
+       "Max distance — targets farther than this are ignored",
+       "Prediction — leads a moving target; fallback bullet speed",
+       "Prediction cross — marks the predicted aim point; cross size",
+       "Target switch delay — a pause before switching to a new target",
+       "Humanization system — aiming looks like a human's; humanization factor",
+       "Target — players, bots, mobs",
+       "Bone selection method — selected bones or the closest bone",
+       "Target bones — head, neck, body, pelvis and more",
+       "Activation — on hold, always or toggle",
+       "Adaptive FOV",
+       "Draw FOV border — the FOV circle drawn on screen, thickness",
+       "Draw FOV background — a fill inside the FOV circle",
+       "FOV size — the radius in which the aimbot looks for a target",
+       "Smoothness — how softly the crosshair moves onto the target"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP игроков и ботов",
+      "en": "Player and bot ESP"
+     },
+     "items": {
+      "ru": [
+       "Рамка — обычная или угловая",
+       "Заливка рамки — однотонная или градиент",
+       "Скелет — линии костей модели, толщина",
+       "Круг головы — круг вокруг головы, с заливкой",
+       "Проверка видимости — свои цвета для видимых и невидимых целей",
+       "Линия взгляда — куда смотрит цель; цвет начала и конца линии",
+       "Линия до цели — от верха, низа или центра экрана",
+       "Никнейм — имя игрока",
+       "Дистанция — расстояние до цели",
+       "Персонаж — каким героем играет игрок",
+       "Уровень — уровень игрока",
+       "Оружие в руках — что держит игрок",
+       "Полоска здоровья — однотонная, по уровню здоровья или градиент",
+       "Здоровье числом — запас здоровья цифрой",
+       "Полоска брони — запас брони",
+       "Предпросмотр ESP — как будет выглядеть ESP, прямо в меню",
+       "Стиль ESP — без фона или с фоном",
+       "Показывать союзников — ESP и на тиммейтах",
+       "Дистанция отрисовки — дальше неё цели не отображаются"
+      ],
+      "en": [
+       "Bounding box — box or corner",
+       "Box filled — static or gradient",
+       "Skeleton — the model's bone lines, thickness",
+       "Head circle — a circle around the head, can be filled",
+       "Visibility check — separate colours for visible and hidden targets",
+       "View line — where the target is looking; line start and end colour",
+       "Line — from the top, bottom or centre of the screen",
+       "Nickname — the player's name",
+       "Distance — how far away the target is",
+       "Hero — which character the player is using",
+       "Level — the player's level",
+       "Weapon in hands — what the player is holding",
+       "Health bar — static, health-based or gradient",
+       "Health text — health shown as a number",
+       "Armor bar — how much armour is left",
+       "ESP preview — see how the ESP will look, right in the menu",
+       "ESP style — no background or with background",
+       "Show teammates — ESP on teammates too",
+       "Rendering distance — targets farther than this are not shown"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP мобов",
+      "en": "Mob ESP"
+     },
+     "items": {
+      "ru": [
+       "Рамка — обычная или угловая",
+       "Заливка рамки — однотонная или градиент",
+       "Скелет — линии костей модели, толщина",
+       "Круг головы — круг вокруг головы, с заливкой",
+       "Проверка видимости — свои цвета для видимых и невидимых целей",
+       "Линия взгляда — куда смотрит цель; цвет начала и конца линии",
+       "Линия до цели — от верха, низа или центра экрана",
+       "Имя — название моба",
+       "Дистанция — расстояние до цели",
+       "Состояние — свой цвет для моба в бою и для моба, который целится в вас",
+       "Полоска здоровья — однотонная, по уровню здоровья или градиент",
+       "Здоровье числом — запас здоровья цифрой",
+       "Предпросмотр ESP — как будет выглядеть ESP, прямо в меню",
+       "Стиль ESP — без фона или с фоном",
+       "Скрывать спящих — не показывать спящих мобов",
+       "Дистанция отрисовки — дальше неё мобы не отображаются"
+      ],
+      "en": [
+       "Bounding box — box or corner",
+       "Box filled — static or gradient",
+       "Skeleton — the model's bone lines, thickness",
+       "Head circle — a circle around the head, can be filled",
+       "Visibility check — separate colours for visible and hidden targets",
+       "View line — where the target is looking; line start and end colour",
+       "Line — from the top, bottom or centre of the screen",
+       "Name — the mob's name",
+       "Distance — how far away the target is",
+       "State — a colour for mobs in combat and for mobs targeting you",
+       "Health bar — static, health-based or gradient",
+       "Health text — health shown as a number",
+       "ESP preview — see how the ESP will look, right in the menu",
+       "ESP style — no background or with background",
+       "Hide sleeping — skip sleeping mobs",
+       "Rendering distance — mobs farther than this are not shown"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP предметов",
+      "en": "Item ESP"
+     },
+     "items": {
+      "ru": [
+       "Предметы на земле — фильтр по редкости (обычные, необычные, редкие, эпические…) и минимальная редкость",
+       "Сундуки",
+       "Контейнеры",
+       "Сумки после смерти — лут, выпавший с погибших",
+       "Ресурсы",
+       "Трупы",
+       "Лут для квестов",
+       "Содержимое — скрыто, при наведении или всё; текстом или картинками; размер ячейки и число ячеек в ряду",
+       "Скрывать пустые",
+       "Цвет по редкости — метки окрашены по редкости предмета",
+       "Показывать дистанцию — расстояние до предмета",
+       "Дистанция отрисовки — дальше неё предметы не отображаются"
+      ],
+      "en": [
+       "Ground items — filter by rarity (common, uncommon, rare, epic…) and minimum rarity",
+       "Chests",
+       "Containers",
+       "Death bags — loot dropped by the dead",
+       "Resources",
+       "Corpses",
+       "Quest loot",
+       "Contents — none, on hover or all; as text or pictures; cell size and cells per row",
+       "Hide empty",
+       "Colour by rarity — markers are coloured by item rarity",
+       "Show distance — how far away the item is",
+       "Rendering distance — items farther than this are not shown"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP объектов мира",
+      "en": "World ESP"
+     },
+     "items": {
+      "ru": [
+       "Точки выхода — места эвакуации, своя максимальная дистанция",
+       "Квестовые предметы",
+       "Цели квестов",
+       "Список квестов на экране — текущие задания поверх игры",
+       "Взрывные ловушки",
+       "Шумовые ловушки",
+       "Ядовитые зоны",
+       "Таймер рейда — сколько осталось до конца рейда",
+       "Показывать дистанцию — расстояние до объекта",
+       "Дистанция отрисовки — дальше неё объекты не отображаются"
+      ],
+      "en": [
+       "Extraction points — exit locations, with their own max distance",
+       "Quest items",
+       "Quest objectives",
+       "Quest list on screen — your current quests over the game",
+       "Explosive traps",
+       "Sound traps",
+       "Poison areas",
+       "Raid timer — time left in the raid",
+       "Show distance — how far away the object is",
+       "Rendering distance — objects farther than this are not shown"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Изображение предметов",
+      "en": "Item pictures"
+     },
+     "items": {
+      "ru": [
+       "Вид предметов — текст, картинка или текст + картинка",
+       "Вид картинки — силуэт или изображение",
+       "Размер и прозрачность картинки",
+       "Обводка картинки — контур или рамка, однотонная или радуга, толщина"
+      ],
+      "en": [
+       "Item style — text, picture or text + picture",
+       "Picture source — silhouette or image",
+       "Picture size and opacity",
+       "Picture outline — contour or box, static or rainbow, thickness"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Радар",
+      "en": "Radar"
+     },
+     "items": {
+      "ru": [
+       "Кольца дистанции — круги расстояния на радаре",
+       "Сектор обзора — показывает, куда вы смотрите",
+       "Масштабировать маркеры по дистанции — дальние маркеры меньше",
+       "Масштаб — сколько местности охватывает радар",
+       "Размер — размер окна радара",
+       "Прозрачность — прозрачность радара",
+       "Объекты — игроки, боты, мобы, предметы и др.",
+       "Максимальная дистанция — дальше неё цели на радаре не видны",
+       "Показывать на краю радара — дальние цели прижимаются к краю"
+      ],
+      "en": [
+       "Distance rings — range circles on the radar",
+       "FOV cone — shows where you are looking",
+       "Scale by distance — farther markers are smaller",
+       "Zoom — how much area the radar covers",
+       "Size — the radar window size",
+       "Transparency — radar transparency",
+       "Entities — players, bots, mobs, items and more",
+       "Max distance — targets farther than this are not shown on the radar",
+       "Show on rim — far targets are pinned to the radar's edge"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Стрелки за экраном",
+      "en": "Off-screen arrows"
+     },
+     "items": {
+      "ru": [
+       "Цели — игроки, боты, мобы, точки выхода",
+       "Отступ от центра — на каком расстоянии от центра рисуются стрелки",
+       "Размер — размер стрелок",
+       "Максимальная дистанция — дальше неё стрелок нет"
+      ],
+      "en": [
+       "Targets — players, bots, mobs, extraction points",
+       "Range — how far from the screen centre the arrows are drawn",
+       "Size — arrow size",
+       "Max distance — no arrows farther than this"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Модификации персонажа",
+      "en": "Player exploits"
+     },
+     "items": {
+      "ru": [
+       "Изменение угла обзора — свой угол обзора (FOV)",
+       "Большой персонаж — размер персонажа",
+       "Без тряски камеры",
+       "Бесконечная выносливость — выносливость не расходуется",
+       "Бесконечная энергия — энергия не расходуется",
+       "Свободная камера — клавиша камеры, скорость, ускорение и клавиша ускорения"
+      ],
+      "en": [
+       "FOV changer — set your own field of view",
+       "Big player — player size",
+       "No camera shake",
+       "Infinite stamina — stamina is never used up",
+       "Infinite energy — energy is never used up",
+       "Free camera — free camera key, camera speed, camera boost and boost key"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Визуал",
+      "en": "Visuals"
+     },
+     "items": {
+      "ru": [
+       "Полная яркость — без освещения, детальное освещение, только освещение или каркас",
+       "Без экранных эффектов"
+      ],
+      "en": [
+       "Fullbright — unlit, detail lighting, lighting only or wireframe",
+       "No screen effects"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Оружие",
+      "en": "Weapons"
+     },
+     "items": {
+      "ru": [
+       "Без отдачи",
+       "Без разброса",
+       "Без покачивания — прицел не качается",
+       "Мгновенное прицеливание — сразу в прицел (ADS)",
+       "Без дыма от выстрела",
+       "Режим автоогня — клавиша удержания, время перезарядки",
+       "Быстрая перезарядка — скорость перезарядки",
+       "Быстрая смена оружия — скорость смены",
+       "Быстрые удары — скорость ударов",
+       "Дальний удар — максимальная дальность, автовыбор ближайшей видимой цели, автоудары, интервал ударов"
+      ],
+      "en": [
+       "No recoil",
+       "No spread",
+       "No sway — the sight does not sway",
+       "Instant ADS — aim down sights instantly",
+       "No shot smoke",
+       "Auto fire mode — hold key, reload time",
+       "Fast reload — reload speed",
+       "Fast weapon switch — switch speed",
+       "Fast melee — attack speed",
+       "Melee reach — max reach, auto target nearest visible, auto attack, attack interval"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Боевой режим",
+      "en": "Battle mode"
+     },
+     "items": {
+      "ru": [
+       "Боевой режим — по клавише прячет выбранные визуалы; переключение или удержание",
+       "Скрыть ботов",
+       "Скрыть мобов",
+       "Скрыть предметы",
+       "Скрыть объекты мира",
+       "Скрыть предметы на радаре"
+      ],
+      "en": [
+       "Battle mode — hides the chosen visuals on a key; toggle or hold",
+       "Hide bots",
+       "Hide mobs",
+       "Hide items",
+       "Hide world objects",
+       "Hide items on radar"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Меню и конфиги",
+      "en": "Menu and configs"
+     },
+     "items": {
+      "ru": [
+       "Клавиша меню — открывает и закрывает меню",
+       "Клавиша выгрузки — полностью выгружает чит",
+       "Статическое перекрестие — плюс, круг, точка, косой крест и др.",
+       "Масштаб интерфейса — 100%, 125% или 150%",
+       "VSync — вертикальная синхронизация",
+       "Ограничение FPS — лимит кадров отрисовки",
+       "Тема оформления — тёмная или светлая",
+       "Водяной знак — плашка чита на экране",
+       "Раскладка меню — в две колонки или в одну",
+       "Язык — английский, русский, китайский",
+       "Конфиги — создание, загрузка, сохранение, переименование и удаление"
+      ],
+      "en": [
+       "Menu key — opens and closes the menu",
+       "Unload key — fully unloads the cheat",
+       "Crosshair — plus, circle, dot, X cross and more",
+       "DPI scale — 100%, 125% or 150%",
+       "VSync — vertical sync",
+       "FPS limit — caps the frame rate",
+       "Theme — Murky (dark) or Sunny (light)",
+       "Watermark — the cheat's on-screen label",
+       "Layout — two columns or one",
+       "Language — English, Russian, Chinese",
+       "Configs — create, load, save, rename and delete"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
@@ -14334,14 +37044,141 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Игрок",
+      "en": "Player"
+     },
+     "items": {
+      "ru": [
+       "Noclip — позволяет летать; при включённой функции сюжетные триггеры и взаимодействие с NPC могут не работать",
+       "Режим бога — убирает урон от врагов",
+       "Бесконечная энергия реактора — энергия реактора никогда не кончается",
+       "Мгновенный заряд ульты — ультимейт всегда полностью заряжен",
+       "Без перезарядки — восполняет энергию навыков и ультимейта",
+       "Убийство с одного удара — сильно повышает атаку, чтобы враги умирали с одного удара",
+       "Множитель урона — умножает урон атак на выбранный коэффициент",
+       "Всегда крит — каждый удар становится критическим",
+       "Автопарирование — автоматически парирует входящие атаки",
+       "Макс. Psyche — заполняет очки созвездий до максимума",
+       "Автолут — автоматически собирает ближайшие предметы",
+       "Скорость лошади — повышает скорость езды верхом",
+       "Бесконечная выносливость лошади — выносливость лошади не кончается",
+       "Полёт на лошади — переводит лошадь в режим полёта, удерживайте Space для подъёма"
+      ],
+      "en": [
+       "Noclip — lets you fly; story triggers and NPC interactions may not work while it is on",
+       "God Mode — removes damage from enemies",
+       "Infinite Reactor Energy — reactor energy never runs out",
+       "Instant Ultimate Charge — keeps the ultimate fully charged",
+       "No Cooldown — refills skill and ultimate energy",
+       "One Hit Kill — massively raises attack so enemies die in one hit",
+       "Damage Multiplier — multiplies attack damage by the chosen factor",
+       "Always Crit — forces every hit to critically strike",
+       "Auto Parry — automatically parries incoming attacks",
+       "Max Psyche — fills constellation points to max",
+       "Auto Loot — automatically collects nearby collectables",
+       "Horse Speed — raises horse riding speed",
+       "Horse Infinite Stamina — horse stamina never runs out",
+       "Horse Fly — forces the horse into flying mode, hold Space to rise"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Мир",
+      "en": "World"
+     },
+     "items": {
+      "ru": [
+       "Глобальная скорость — повышает скорость передвижения персонажа",
+       "Килл-аура — убивает всех врагов по нажатию горячей клавиши; с боссами и мини-боссами возможны проблемы",
+       "Притягивание мобов — стягивает ближайших монстров к вам",
+       "Глупые враги — замораживает поведение монстров",
+       "Время суток — фиксирует время суток и погоду вне сюжетных сцен",
+       "Автодиалог — ускоряет диалоги за счёт ускорения времени",
+       "ESP — показывает объекты сквозь стены"
+      ],
+      "en": [
+       "Global Speed — raises the character movement speed",
+       "Kill Aura — kills all enemies when you press the hotkey; may have issues with bosses and mini-bosses",
+       "Mob Vacuum — pulls nearby monsters towards you",
+       "Dumb Enemies — freezes monster behaviour trees",
+       "Time of Day — locks the time period and weather outside scripted scenes",
+       "Auto Talk — speeds up dialogues with time dilation",
+       "ESP — lets you see objects through the walls"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Визуал",
+      "en": "Visuals"
+     },
+     "items": {
+      "ru": [
+       "Изменение FOV — меняет поле зрения камеры",
+       "Свободная камера — отделяет камеру от персонажа",
+       "Скрыть интерфейс — прячет интерфейс игры, меню чита остаётся видимым",
+       "Скрыть цифры урона — убирает всплывающие цифры урона",
+       "Свой UID — меняет только надпись UID на экране; пустое поле возвращает исходную",
+       "Пропуск катсцен — пропускает катсцены, перематывая их в конец",
+       "Пропуск обучения — пролистывает слайды обучения и подтверждает последнюю страницу",
+       "Помощник доски улик — ставит улику, если в выбранный слот подходит только одна из имеющихся"
+      ],
+      "en": [
+       "FOV Changer — changes the camera field of view",
+       "Free Camera — detaches the camera from the character",
+       "Hide UI — hides the game interface while keeping the mod menu visible",
+       "Hide Damage Numbers — hides floating damage numbers",
+       "Custom UID — changes the HUD UID label only; empty text restores it",
+       "Cutscene Skip — skips cutscenes by jumping to the end",
+       "Skip Tutorials — advances tutorial slides and confirms the last page",
+       "Case Board Assist — places a clue when only one held clue fits the selected slot"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Телепорты",
+      "en": "Teleports"
+     },
+     "items": {
+      "ru": [
+       "Телепорт по координатам — перемещение в точные координаты",
+       "Телепорт к сундукам — перемещение между ближайшими сундуками",
+       "Телепорт к потерянным посылкам — перемещение между потерянными посылками",
+       "Телепорт к квесту — перемещение к целям отслеживаемого задания",
+       "Телепорт по точкам — перемещение между точками пути и точками сохранения"
+      ],
+      "en": [
+       "Coordinate Teleport — teleport to exact coordinates",
+       "Chest Teleport — teleport between nearby chests",
+       "Lost Parcel Teleport — teleport between lost parcels",
+       "Tracked Quest Teleport — teleport to tracked quest objectives",
+       "Waypoint Teleport — teleport between waypoints and save points"
+      ]
+     }
+    }
+   ],
    "media": [],
    "offers": [
     {
@@ -14388,14 +37225,167 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Видеокарта",
+      "NVIDIA, AMD, Intel Arc"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "GPU",
+      "NVIDIA, AMD, Intel Arc"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Визуал",
+      "en": "Visuals"
+     },
+     "items": {
+      "ru": [
+       "ESP аниимо — существа аниимо видны сквозь стены",
+       "Показ за экраном — указатели на цели за пределами экрана",
+       "Полоска здоровья — здоровье целей в ESP",
+       "ESP NPC — NPC видны сквозь стены",
+       "Предметы — ESP предметов",
+       "Компоненты"
+      ],
+      "en": [
+       "Aniimo ESP — Aniimo creatures shown through walls",
+       "Show Offscreen — markers for targets outside the screen",
+       "Health Bar — targets' health in the ESP",
+       "NPC ESP — NPCs shown through walls",
+       "Items — ESP for items",
+       "Components"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Бой",
+      "en": "Combat"
+     },
+     "items": {
+      "ru": [
+       "Бесконечная выносливость — выносливость не расходуется",
+       "Без перезарядки навыков — навыки без кулдауна",
+       "Бесконечная энергия — энергия не расходуется",
+       "Мгновенный заряд",
+       "Мульти-хит — каждый удар засчитывается несколько раз",
+       "Заморозка ИИ — враги перестают двигаться и действовать",
+       "Без обнаружения — враги вас не замечают",
+       "Не атакуют — враги не нападают на вас"
+      ],
+      "en": [
+       "Infinite Stamina — stamina never runs out",
+       "No Skill Cooldowns — skills have no cooldown",
+       "Infinite Energy — energy never runs out",
+       "Instant Charge",
+       "Multi-Hit — each hit lands several times",
+       "Freeze AI — enemies stop moving and acting",
+       "No Perception — enemies don't notice you",
+       "Won't Attack — enemies don't attack you"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Игрок",
+      "en": "Player"
+     },
+     "items": {
+      "ru": [
+       "Полёт — свободный полёт персонажа",
+       "Скорость передвижения — ускорение персонажа",
+       "Без урона от падения — падения не наносят урона",
+       "Бессмертие — персонаж неуязвим"
+      ],
+      "en": [
+       "Fly — free flight for your character",
+       "Move Speed — faster character movement",
+       "No Fall Damage — falls deal no damage",
+       "God Mode — your character is invincible"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Телепорты",
+      "en": "Teleports"
+     },
+     "items": {
+      "ru": [
+       "Телепорт мышью — перенос в точку, указанную мышью",
+       "Телепорт к квесту — мгновенно переносит к активной цели квеста: NPC, зоне миссии, головоломке или точке взаимодействия",
+       "Телепорт к объектам — перенос к выбранному объекту",
+       "Свой телепорт — перенос к своим точкам"
+      ],
+      "en": [
+       "Mouse Teleport — teleports to the point you pick with the mouse",
+       "Quest Teleport — instantly teleports you to the active quest target: NPCs, mission zones, puzzle locations or interaction points",
+       "Entities Teleport — teleports to a chosen entity",
+       "Custom Teleport — teleports to your own points"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее",
+      "en": "Misc"
+     },
+     "items": {
+      "ru": [
+       "Авто-пропуск — автоматически пропускает диалоги",
+       "FOV камеры — угол обзора камеры",
+       "Снятие лимита FPS — убирает ограничение частоты кадров",
+       "Скрытие интерфейса — убирает игровой интерфейс с экрана",
+       "Рендер — отключение тумана, частиц и размытия",
+       "Время суток — смена времени суток",
+       "Погода — смена погоды",
+       "Авто-поимка — автоматически ловит аниимо",
+       "Авто-лут — автоматически собирает ближайшие предметы, сундуки, добычу с монстров и ресурсы",
+       "Глобальная скорость — меняет скорость всей игры",
+       "Скрытие UID — прячет ваш UID на экране"
+      ],
+      "en": [
+       "Auto Skip — automatically skips dialogues",
+       "Camera FOV — the camera's field of view",
+       "FPS Unlocker — removes the frame rate cap",
+       "Hide UI — hides the game interface",
+       "Render — turns off fog, particles and blur",
+       "Time of Day — changes the time of day",
+       "Weather — changes the weather",
+       "Auto Catch — catches Aniimo automatically",
+       "Auto Loot — automatically collects nearby items, chests, monster drops and resources",
+       "Global Speed — changes the speed of the whole game",
+       "Hide UID — hides your UID on screen"
+      ]
+     }
+    }
+   ],
    "media": [
     {
      "type": "image",
