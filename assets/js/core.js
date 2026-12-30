@@ -298,15 +298,17 @@
   const storedLang = readStorage(LS_LANG);
   const storedTheme = readStorage(LS_THEME);
 
-  // ?lang=en|ru in the address (the links in the EN lot descriptions on the marketplace) wins over
-  // the saved choice: it is saved like a click on the switch and then dropped from the address,
-  // so a later reload keeps whatever the visitor picks next.
+  // ?en / ?ru (or ?lang=en|ru) in the address — the links in the EN lot descriptions on the
+  // marketplace — wins over the saved choice: it is saved like a click on the switch and then
+  // dropped from the address, so a later reload keeps whatever the visitor picks next.
   const urlLang = (() => {
     try {
       const params = new URLSearchParams(W.location.search);
-      const value = params.get("lang");
-      if (!value) return null;
+      const flag = LANGS.find((l) => params.has(l));
+      if (!flag && !params.has("lang")) return null;
+      const value = params.get("lang") || flag;
       params.delete("lang");
+      LANGS.forEach((l) => params.delete(l));
       const search = params.toString();
       W.history.replaceState(W.history.state, "", W.location.pathname + (search ? `?${search}` : "") + W.location.hash);
       return LANGS.includes(value) ? value : null;
