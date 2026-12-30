@@ -1,7 +1,7 @@
 // Сгенерировано панелью управления (admin). Редактируйте через start-admin.bat
 window.STORE_DATA = {
  "schema": 1,
- "revision": "2026-12-24T22:28:35Z",
+ "revision": "2026-12-30T07:01:16Z",
  "settings": {
   "brand": {
    "name": "Xind1",
@@ -104,20 +104,6 @@ window.STORE_DATA = {
     "en": ""
    },
    "hidden": false
-  },
-  {
-   "id": "aion-2",
-   "name": "Aion 2",
-   "cover": "assets/media/games/aion-2/aion-2.webp",
-   "tags": {
-    "ru": [],
-    "en": []
-   },
-   "description": {
-    "ru": "",
-    "en": ""
-   },
-   "hidden": true
   },
   {
    "id": "albion-online",
@@ -2001,6 +1987,10 @@ window.STORE_DATA = {
       "NVIDIA, AMD"
      ],
      [
+      "ОЗУ",
+      "от 12 ГБ"
+     ],
+     [
       "Клиент игры",
       "Steam"
      ],
@@ -2029,6 +2019,10 @@ window.STORE_DATA = {
      [
       "GPU",
       "NVIDIA, AMD"
+     ],
+     [
+      "RAM",
+      "12 GB or more"
      ],
      [
       "Game client",
@@ -2340,76 +2334,6 @@ window.STORE_DATA = {
    ],
    "helpNotice": null,
    "iconImage": "assets/media/brands/arcane.webp"
-  },
-  {
-   "id": "xernel-aion-2",
-   "gameId": "aion-2",
-   "name": "Xernel",
-   "hidden": false,
-   "availability": "available",
-   "icon": "letter",
-   "card": {
-    "image": "",
-    "mode": "cover"
-   },
-   "description": {
-    "ru": "Авто фарм+автобой · Подсветка игроков + лута",
-    "en": ""
-   },
-   "requirements": {
-    "ru": [],
-    "en": []
-   },
-   "features": {
-    "ru": [],
-    "en": []
-   },
-   "featureGroups": [],
-   "media": [],
-   "offers": [
-    {
-     "period": "1",
-     "label": {
-      "ru": "",
-      "en": ""
-     },
-     "url": "https://funpay.com/lots/offer?id=78910510"
-    },
-    {
-     "period": "3",
-     "label": {
-      "ru": "",
-      "en": ""
-     },
-     "url": "https://funpay.com/lots/offer?id=78912189"
-    },
-    {
-     "period": "7",
-     "label": {
-      "ru": "",
-      "en": ""
-     },
-     "url": "https://funpay.com/lots/offer?id=78912227"
-    },
-    {
-     "period": "14",
-     "label": {
-      "ru": "",
-      "en": ""
-     },
-     "url": "https://funpay.com/lots/offer?id=78912240"
-    },
-    {
-     "period": "30",
-     "label": {
-      "ru": "",
-      "en": ""
-     },
-     "url": "https://funpay.com/lots/offer?id=78912322"
-    }
-   ],
-   "helpNotice": null,
-   "iconImage": "assets/media/brands/xernel.webp"
   },
   {
    "id": "byster-albion-online",
@@ -3455,8 +3379,42 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11 (21H2–26H2)"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD (нужна поддержка AVX)"
+     ],
+     [
+      "Режим окна",
+      "любой"
+     ],
+     [
+      "BIOS и диск",
+      "UEFI, GPT"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11 (21H2–26H2)"
+     ],
+     [
+      "CPU",
+      "Intel, AMD (AVX support required)"
+     ],
+     [
+      "Window mode",
+      "any"
+     ],
+     [
+      "BIOS and disk",
+      "UEFI, GPT"
+     ]
+    ]
    },
    "features": {
     "ru": [],
@@ -5376,13 +5334,37 @@ window.STORE_DATA = {
     "ru": [
      [
       "ОС",
-      "Windows"
+      "Windows 10, 11"
+     ],
+     [
+      "Процессор",
+      "любой"
+     ],
+     [
+      "Видеокарта",
+      "любая"
+     ],
+     [
+      "Режим окна",
+      "любой"
      ]
     ],
     "en": [
      [
       "OS",
-      "Windows"
+      "Windows 10, 11"
+     ],
+     [
+      "CPU",
+      "any"
+     ],
+     [
+      "GPU",
+      "any"
+     ],
+     [
+      "Window mode",
+      "any"
      ]
     ]
    },
@@ -5592,6 +5574,10 @@ window.STORE_DATA = {
       "любая"
      ],
      [
+      "ОЗУ",
+      "от 12 ГБ"
+     ],
+     [
       "Клиент игры",
       "Steam"
      ],
@@ -5620,6 +5606,10 @@ window.STORE_DATA = {
      [
       "GPU",
       "any"
+     ],
+     [
+      "RAM",
+      "12 GB or more"
      ],
      [
       "Game client",
@@ -6066,6 +6056,10 @@ window.STORE_DATA = {
       "любая"
      ],
      [
+      "ОЗУ",
+      "от 12 ГБ"
+     ],
+     [
       "Клиент игры",
       "Steam"
      ],
@@ -6094,6 +6088,10 @@ window.STORE_DATA = {
      [
       "GPU",
       "any"
+     ],
+     [
+      "RAM",
+      "12 GB or more"
      ],
      [
       "Game client",
@@ -6850,6 +6848,10 @@ window.STORE_DATA = {
       "любая"
      ],
      [
+      "ОЗУ",
+      "от 12 ГБ"
+     ],
+     [
       "Клиент игры",
       "Steam (лаунчер: Black Ops 7, Warzone)"
      ],
@@ -6878,6 +6880,10 @@ window.STORE_DATA = {
      [
       "GPU",
       "any"
+     ],
+     [
+      "RAM",
+      "12 GB or more"
      ],
      [
       "Game client",
@@ -7554,6 +7560,10 @@ window.STORE_DATA = {
       "любая"
      ],
      [
+      "ОЗУ",
+      "от 12 ГБ"
+     ],
+     [
       "Клиент игры",
       "Steam (лаунчер: Steam, Epic Games, Xbox)"
      ],
@@ -7582,6 +7592,10 @@ window.STORE_DATA = {
      [
       "GPU",
       "any"
+     ],
+     [
+      "RAM",
+      "12 GB or more"
      ],
      [
       "Game client",
@@ -7904,8 +7918,42 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11"
+     ],
+     [
+      "Процессор",
+      "любой"
+     ],
+     [
+      "Видеокарта",
+      "любая"
+     ],
+     [
+      "Режим окна",
+      "полноэкранный, без рамки"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11"
+     ],
+     [
+      "CPU",
+      "any"
+     ],
+     [
+      "GPU",
+      "any"
+     ],
+     [
+      "Window mode",
+      "fullscreen, borderless"
+     ]
+    ]
    },
    "features": {
     "ru": [],
@@ -8210,8 +8258,42 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11"
+     ],
+     [
+      "Процессор",
+      "любой"
+     ],
+     [
+      "Видеокарта",
+      "любая"
+     ],
+     [
+      "Режим окна",
+      "полноэкранный, без рамки"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11"
+     ],
+     [
+      "CPU",
+      "any"
+     ],
+     [
+      "GPU",
+      "any"
+     ],
+     [
+      "Window mode",
+      "fullscreen, borderless"
+     ]
+    ]
    },
    "features": {
     "ru": [],
@@ -8628,8 +8710,42 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11"
+     ],
+     [
+      "Процессор",
+      "любой"
+     ],
+     [
+      "Видеокарта",
+      "любая"
+     ],
+     [
+      "Режим окна",
+      "любой"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11"
+     ],
+     [
+      "CPU",
+      "any"
+     ],
+     [
+      "GPU",
+      "any"
+     ],
+     [
+      "Window mode",
+      "any"
+     ]
+    ]
    },
    "features": {
     "ru": [],
@@ -8960,8 +9076,34 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Режим окна",
+      "любой"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "Window mode",
+      "any"
+     ]
+    ]
    },
    "features": {
     "ru": [],
@@ -9280,8 +9422,34 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11 (21H2–26H2)"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD (нужна поддержка AVX)"
+     ],
+     [
+      "Режим окна",
+      "любой"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11 (21H2–26H2)"
+     ],
+     [
+      "CPU",
+      "Intel, AMD (AVX support required)"
+     ],
+     [
+      "Window mode",
+      "any"
+     ]
+    ]
    },
    "features": {
     "ru": [],
@@ -10166,8 +10334,42 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11 (21H2–26H2)"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD (нужна поддержка AVX)"
+     ],
+     [
+      "Клиент игры",
+      "Steam, Epic Games"
+     ],
+     [
+      "Режим окна",
+      "любой"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11 (21H2–26H2)"
+     ],
+     [
+      "CPU",
+      "Intel, AMD (AVX support required)"
+     ],
+     [
+      "Game client",
+      "Steam, Epic Games"
+     ],
+     [
+      "Window mode",
+      "any"
+     ]
+    ]
    },
    "features": {
     "ru": [],
@@ -11172,8 +11374,34 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Режим окна",
+      "любой"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "Window mode",
+      "any"
+     ]
+    ]
    },
    "features": {
     "ru": [],
@@ -11226,8 +11454,34 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Режим окна",
+      "любой"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "Window mode",
+      "any"
+     ]
+    ]
    },
    "features": {
     "ru": [],
@@ -12918,15 +13172,74 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Режим окна",
+      "любой"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "Window mode",
+      "any"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
    "featureGroups": [],
-   "media": [],
+   "media": [
+    {
+     "type": "image",
+     "url": "assets/media/products/overplus-dota-2/1.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/overplus-dota-2/2.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/overplus-dota-2/3.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/overplus-dota-2/4.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    }
+   ],
    "offers": [
     {
      "period": "1",
@@ -13004,15 +13317,1113 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Режим окна",
+      "любой"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "Window mode",
+      "any"
+     ]
+    ]
    },
    "features": {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
-   "media": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Общее",
+      "en": "General"
+     },
+     "items": {
+      "ru": [
+       "Авто-продление — накладывает на врага новый контроль, когда текущий стан, хекс или оцепенение заканчивается",
+       "Авто-дизейбл — сам накладывает контроль на врага выбранными предметами и способностями, когда тот применяет указанные умения",
+       "Принудительное прерывание — сбивает выбранные способности врага указанными предметами",
+       "Сборки героев — добавляет готовые сборки предметов во внутриигровой магазин",
+       "Доджер — сам уклоняется от вражеских способностей предметами и умениями, может спасать союзников",
+       "Ломание мин — сам ломает вражеские мины рядом с героем",
+       "Авто Glyph — сам применяет Glyph",
+       "Анти-фейл — отменяет бесполезное применение способностей и предметов: в Linken's, отражение, иммунитет к дебаффам и др.",
+       "Авто-лечение — сам использует лечащие предметы при низком HP, может лечить союзников",
+       "Авто-восстановление маны — сам использует предметы на ману при низкой мане, может восстанавливать союзникам",
+       "Развод иллюзий — по клавише разводит иллюзии в разные стороны, может отправить их на базу",
+       "Спам Блинком — по своей клавише раз за разом применяет Blink",
+       "Переключение PT — сам переключает атрибут Power Treads",
+       "Скорость передвижения",
+       "Анти-Haunt",
+       "Разрыв Pounce/Kinetic — помогает вырваться из привязи Pounce и Kinetic Field",
+       "Авто Bottle — сам использует Bottle",
+       "Таймер рун в Bottle — показывает, сколько руна ещё может храниться в Bottle",
+       "Абуз гарпуна",
+       "Перенос тайника — перемещает предметы из тайника (stash), режим выбирается в списке",
+       "Рюкзак (Backpack)",
+       "Авто Midas — сам применяет Hand of Midas на крипа, выбор цели настраивается",
+       "Авто-развеивание баффов — сам снимает баффы врагов выбранными предметами и способностями",
+       "Рубить деревья — сам срубает деревья выбранными предметами, когда враг запирает вас в них",
+       "Авто Dust — сам применяет Dust of Appearance против выбранных невидимых врагов",
+       "Килл-стиллер — сам добивает врагов с низким HP способностями и предметами, может сбивать Linken's",
+       "Овервульф — отдельное окно, открывается своей клавишей или по иконке на экране",
+       "Урон от прокаста — считает урон прокаста и показывает его под полоской HP, выделяя смертельный",
+       "Клавиши быстрой покупки — покупают выбранные расходники по своим клавишам",
+       "Авто-покупка — сам докупает свитки и расходники, может оставлять золото на байбек",
+       "Автоподбор рун — сам подбирает выбранные руны, может красть их способностями",
+       "Автоподбор предметов — сам подбирает выбранные предметы, может красть Aegis способностями"
+      ],
+      "en": [
+       "Auto extend — casts the next disable on an enemy as the current stun, hex or root ends",
+       "Auto disable — disables an enemy with your chosen items and spells when he casts listed abilities",
+       "Forced interrupt — interrupts chosen enemy abilities with the chosen items",
+       "Hero builds — adds ready item builds to the in-game shop",
+       "Dodger — dodges enemy spells with items and abilities for you, can save allies too",
+       "Mine breaking — destroys enemy mines near your hero",
+       "Auto Glyph — uses Glyph for you",
+       "Anti-fail — cancels wasted casts of spells and items: into Linken's, spell reflect, debuff immunity and more",
+       "Auto heal — uses healing items when your HP is low, can heal allies too",
+       "Auto mana restore — uses mana items when your mana is low, can restore allies too",
+       "Illusion split — sends your illusions in different directions on a key, can send them to base",
+       "Blink spam — uses Blink again and again on your key",
+       "PT switching — switches the Power Treads attribute for you",
+       "Movement speed",
+       "Anti-Haunt",
+       "Pounce/Kinetic break — helps you break out of Pounce leash and Kinetic Field",
+       "Auto Bottle — uses Bottle for you",
+       "Bottle rune timer — shows how long a rune can still be kept in Bottle",
+       "Harpoon abuse",
+       "Move stash — moves items out of the stash, with a mode to choose",
+       "Backpack",
+       "Auto Midas — uses Hand of Midas on a creep for you, with a target choice",
+       "Auto buff dispel — dispels enemy buffs with chosen items and abilities",
+       "Cut trees — cuts trees with chosen items when an enemy traps you in them",
+       "Auto Dust — uses Dust of Appearance on chosen invisible enemies",
+       "Kill stealer — finishes off low-HP enemies with spells and items, can pop Linken's Sphere",
+       "Overwolf — a separate window opened with your key or an on-screen icon",
+       "Combo damage — calculates combo damage and shows it under the HP bar, marking lethal damage",
+       "Quick buy keys — buy chosen consumables with your own hotkeys",
+       "Auto buy — buys scrolls and consumables for you, can keep gold for buyback",
+       "Rune auto pickup — picks up chosen runes for you, can steal them with abilities",
+       "Item auto pickup — picks up chosen items for you, can steal Aegis with abilities"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Герои",
+      "en": "Heroes"
+     },
+     "items": {
+      "ru": [
+       "Скрипты на героев — свои настройки и комбо для каждого героя, с поиском и фильтром по атрибуту",
+       "Выбор цели — выбирает врага для комбо в заданном радиусе и отмечает его индикатором",
+       "Hit & Run — в комбо чередует удары с движением к врагу, есть кайтинг",
+       "Контроллер юнитов — управляет иллюзиями и крипами в комбо: их способности и блок врагов",
+       "Индикатор способностей и предметов в комбо — показывает, что входит в комбо, переключение горячими клавишами"
+      ],
+      "en": [
+       "Hero scripts — own settings and combo for every hero, with search and attribute filter",
+       "Target selection — picks the enemy for combos within a set radius and marks it with an indicator",
+       "Hit & Run — alternates hits with moving toward the enemy in combos, can kite",
+       "Unit controller — controls illusions and creeps in combos: their abilities and blocking enemies",
+       "Ability and item indicator in combo — shows what is in the combo, switching by hotkeys"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Информация",
+      "en": "Information"
+     },
+     "items": {
+      "ru": [
+       "Индикатор атаки — показывает значок с аурой и подаёт звук, когда героя атакуют; можно и на союзниках",
+       "Камера — отдаляет камеру дальше обычного, с плавным отдалением и зумом по CTRL + колесо мыши",
+       "Оверлей предметов — показывает предметы героев рядом с ними на экране, для врагов и союзников",
+       "Оверлей способностей — показывает способности героев рядом с ними на экране, есть минимизированный вид",
+       "Оверлей модификаторов — показывает активные эффекты (баффы и дебаффы) на героях",
+       "Оверлей баров — свои полоски здоровья над героями и настраиваемая шкала опыта",
+       "Minimap Overlay — показывает на миникарте перезарядку Glyph и скана, таймеры Рошана и Терзателя",
+       "Enemy Cooldowns — показывает в HUD перезарядки способностей и предметов врагов, включая тайник",
+       "Inventory Overlay — показывает в инвентаре длительность BKB, кулдаун баша Abyssal Blade, время руны в Bottle и нейтральный энчант",
+       "Верхний оверлей — показывает в верхней панели полосы HP/MP героев и таймеры опасных способностей",
+       "Боковые панели — показывают предметы и ценность героев, информацию о вражеском глифе",
+       "Отслеживание вардов — отмечает варды на миникарте и в мире с таймером и картинкой",
+       "Напоминания в чате — напоминают в локальном чате о рунах богатства и усиления, стаке, лотосах и алтарях мудрости",
+       "Уведомления о событиях — сообщают о Smoke, скане, рунах, телепортах, покупках, способностях врагов, Рошане и Терзателе",
+       "Уведомления о курьерах — сообщают о возвращении курьера, доставке к герою и смерти курьера",
+       "Оффскрин — показывает героев за краем экрана значками у края, с расстоянием и процентом HP",
+       "Радиус — рисует радиусы способностей героев, башен, Smoke, вражеского Gem и опыта; показ по своей клавише",
+       "Юниты — показывает информацию о Рошане, иллюзиях и курьерах, индикатор Linken's Sphere",
+       "Мапхак — вычисляет врагов в тумане войны по способностям и в лесу, отмечает их последнюю позицию",
+       "Информация о мире — отмечает телепорты, руны, смотрителей, радиус Dust, лотосы, предметы на земле и алтари мудрости",
+       "Видимость врагами — подсвечивает героя эффектом, когда его видят враги",
+       "Видимость сентри — показывает эффектом, когда героя видит вражеский Sentry вард",
+       "Помощник по вардам — показывает места для Observer и Sentry вардов, в том числе для блока кемпов",
+       "Авто-установка Sentry — автоматически ставит Sentry вард",
+       "Enemy Ward Predictor — предсказывает, где враги поставили варды"
+      ],
+      "en": [
+       "Attack indicator — shows an icon with an aura and plays a sound when your hero is attacked; allies too",
+       "Camera — zooms the camera out further than normal, smoothly, and with CTRL + mouse wheel",
+       "Item overlay — shows heroes' items next to them on screen, for enemies and allies",
+       "Ability overlay — shows heroes' abilities next to them on screen, with a minimized view",
+       "Modifier overlay — shows active effects (buffs and debuffs) on heroes",
+       "Bar overlay — custom health bars over heroes and an adjustable experience bar",
+       "Minimap overlay — shows Glyph and scan cooldowns and Roshan and Tormentor timers on the minimap",
+       "Enemy cooldowns — shows enemies' ability and item cooldowns in the HUD, stash included",
+       "Inventory overlay — shows BKB duration, Abyssal Blade bash cooldown, bottled rune activation time and neutral enchantment in the inventory",
+       "Top bar overlay — shows heroes' HP/MP bars and dangerous ability timers on the top bar",
+       "Side panels — show heroes' items and net worth, plus info on the enemy Glyph",
+       "Ward tracking — marks wards on the minimap and in the world with a timer and an icon",
+       "Chat reminders — remind you in local chat about bounty and power runes, camp stacks, lotuses and wisdom shrines",
+       "Event notifications — alert you to Smoke, scans, runes, teleports, purchases, enemy abilities, Roshan and Tormentor",
+       "Courier notifications — alert you when a courier returns, delivers to a hero or dies",
+       "Offscreen — shows heroes outside the screen as icons at the edge, with distance and HP percent",
+       "Radius — draws ranges of hero abilities, towers, Smoke, enemy Gem and experience; shown on your own key",
+       "Units — shows info on Roshan, illusions and couriers, plus a Linken's Sphere indicator",
+       "Maphack — reveals enemies in the fog of war by their abilities and in the jungle, marks their last position",
+       "World info — marks teleports, runes, watchers, Dust radius, lotuses, items on the ground and wisdom shrines",
+       "Visible by enemies — highlights your hero with an effect when enemies can see it",
+       "Sentry visibility — shows an effect when an enemy Sentry ward sees your hero",
+       "Ward helper — shows spots for Observer and Sentry wards, including camp-blocking spots",
+       "Sentry auto-placement — places a Sentry ward automatically",
+       "Enemy ward predictor — predicts where enemies have placed wards"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Крипы",
+      "en": "Creeps"
+     },
+     "items": {
+      "ru": [
+       "Агр | Деагр — по клавише агрит крипов на себя или сбрасывает агр, есть авто-деагр",
+       "Авто-стак — стакает лесные кемпы по клавише, можно несколько лагерей, свободными и призванными юнитами",
+       "Границы кемпов — рисует границы лесных кемпов и подсвечивает их цветом при стаке и блоке",
+       "Награда за крипов — показывает иконку награды над крипами, например нейтральными; размер и прозрачность настраиваются",
+       "Крипблокер — блокирует свою волну крипов по клавише, есть режимы и пропуск дальнего крипа",
+       "Creep Maphack — показывает нейтральные кемпы: живых крипов, следующий спавн и награду за них",
+       "Волны крипов — показывает волны крипов в мире и на мини-карте",
+       "Контроллер иллюзий — по клавише отправляет иллюзии фармить линию или лесные кемпы, умеет стакать",
+       "Лесной бот — сам фармит лес и линии: стакает, собирает лотосы, покупает предметы, убегает от врагов",
+       "Last Hit Helper — сам делает ласт-хиты и денаи по клавише, харассит; показывает, сколько ударов до добивания"
+      ],
+      "en": [
+       "Aggro / Deaggro — on a key pulls creep aggro onto you or drops it, with auto deaggro",
+       "Auto stack — stacks neutral camps on a key, several camps too, using idle and summoned units",
+       "Camp borders — draws neutral camp borders and colours them when you stack or block a camp",
+       "Creep bounty — shows a bounty icon over creeps, e.g. neutrals; size and transparency are adjustable",
+       "Creep block — blocks your creep wave on a key, with modes and an option to skip the ranged creep",
+       "Creep Maphack — shows neutral camps: alive creeps, next spawn and their bounty",
+       "Creep waves — shows creep waves in the world and on the minimap",
+       "Illusion controller — sends illusions to farm a lane or neutral camps on a key, can stack",
+       "Jungle bot — farms the jungle and lanes by itself: stacks, collects lotuses, buys items, runs from enemies",
+       "Last Hit Helper — makes last hits and denies for you on a key, harasses; shows hits left to kill"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Чейнджер",
+      "en": "Changer"
+     },
+     "items": {
+      "ru": [
+       "Интерфейс главного меню — настройка кнопок, фона, чата, новостей, профиля и информации о матче",
+       "Интерфейс в игре — настройка мини-карты, магазина, нижнего и верхнего HUD, журнала сражения и других элементов",
+       "Интерфейс меню — размытие фона и питомец на выбор, со своим размером и позицией",
+       "Инвентори чейнджер — подменяет косметику (скины) в инвентаре, скинами можно поделиться",
+       "Эффект реки — меняет вид реки на выбранный эффект (например, «Зелье»)",
+       "Эффекты TI — включает выбранные эффекты The International",
+       "Уровни героя",
+       "Колор Чейнджер — перекрашивает полосу HP и задаёт свои цвета союзным и вражеским крипам",
+       "След за курсором — рисует за курсором мыши цветной след со свечением",
+       "Изменения профиля — подменяет в профиле код друга, MMR, порядочность, вежливость и Dota Plus",
+       "Кастомные руны",
+       "Комментатор — голос комментатора на выбор, со своей громкостью и проверкой звука",
+       "Серия убийств — озвучивает серии убийств и мульти-киллы выбранным голосом",
+       "Замена деревьев — меняет модель, размер и цвет деревьев, отдельно для ближайших",
+       "Анлокер — разблокирует смайлики, Dota Plus и награды за тренировку",
+       "Эффект ходьбы — добавляет герою выбранный эффект при ходьбе (например, WR Butterfly)",
+       "Мир — свои цвета света, окружающей среды и тумана и их множители, отдельно для земли"
+      ],
+      "en": [
+       "Main menu interface — adjusts the buttons, background, chat, news, profile and match info of the main menu",
+       "In-game interface — adjusts the minimap, shop, bottom and top HUD, combat log and other elements",
+       "Menu interface — background blur and a pet of your choice with its own size and position",
+       "Inventory changer — swaps cosmetics (skins) in your inventory; skins can be shared",
+       "River effect — changes how the river looks to a chosen effect (e.g. Potion)",
+       "TI effects — turns on chosen The International effects",
+       "Hero levels",
+       "Color changer — recolours the HP bar and sets custom colours for allied and enemy creeps",
+       "Cursor trail — draws a coloured glowing trail behind the mouse cursor",
+       "Profile changes — swaps the friend code, MMR, behaviour score, communication score and Dota Plus in your profile",
+       "Custom runes",
+       "Announcer — an announcer voice of your choice with its own volume and a sound test",
+       "Kill streak — announces kill streaks and multi-kills in the chosen voice",
+       "Tree changer — changes tree model, size and colour, with separate settings for the nearest trees",
+       "Unlocker — unlocks emoticons, Dota Plus and training rewards",
+       "Walk effect — adds a chosen walking effect to your hero (e.g. WR Butterfly)",
+       "World — custom colours of light, environment and fog and their multipliers, plus one for the ground"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее",
+      "en": "Misc"
+     },
+     "items": {
+      "ru": [
+       "Абуз мини-игр — выставляет нужные очки в мини-играх события Dark Carnival",
+       "Anti-Tilt — фильтр мата, лимит пингов, подтверждение выкупа сгоряча, скрытие «Играть» после поражений",
+       "Auto Like — сам ставит лайки игрокам: в ответ, сначала своей команде, с задержкой",
+       "Авто-пик — сам пикает выбранного героя на стадии выбора, есть фильтр по атрибуту и поиск",
+       "Авто-бан — сам банит выбранных героев на стадии банов",
+       "Выбор линии — сам выбирает роль для поиска и вашу линию в матче",
+       "Авто-поиск игры — сам запускает поиск матча: тип и режим игры, регионы, лимит игр",
+       "Авто-репорт — сам репортит за токсичный чат, спам пингами и гриферство, с уведомлением",
+       "Chat Painter — превращает сообщения чата в рисунок, со своим размером букв и скоростью",
+       "Dark Carnival — запускает локальную игру Dark Carnival с выбранной сложностью",
+       "Тренажёр Invoker — мини-игра для тренировки заклинаний Invoker, можно запускать во время поиска",
+       "Трекер MMR — отслеживает ваш MMR и показывает его на экране, например в верхней панели",
+       "Авто-принятие — сам принимает найденный матч с заданной задержкой",
+       "Matchmaking Stats — показывает, сколько игроков сейчас ищут игру в каждом регионе",
+       "Мета Трекер — подбирает мета-героев по позициям под ваш ранг, фильтры по винрейту и пикрейту",
+       "AI Пикер — советует героев на каждую из пяти позиций с учётом ранга и пикрейта",
+       "Абуз MpHp — перекладывает предметы через рюкзак, чтобы выгадать здоровье и ману",
+       "Заметки об игроках — показывает заметки о каждом из 10 игроков матча",
+       "Отображение ролей — показывает роль каждого игрока, у каждой роли свой цвет",
+       "Лента активности — отправляет ваше сообщение в ленту активности"
+      ],
+      "en": [
+       "Mini-game abuse — sets the score you want in the Dark Carnival event mini-games",
+       "Anti-Tilt — profanity filter, ping limits, rage buyback confirmation, hides Play after losses",
+       "Auto Like — likes other players for you: in response, own team first, with a delay",
+       "Auto pick — picks your chosen hero during the draft, with attribute filter and search",
+       "Auto ban — bans your chosen heroes during the ban phase",
+       "Lane selection — picks your search role and your lane in the match for you",
+       "Auto game search — starts matchmaking for you: game type and mode, regions, game limit",
+       "Auto report — reports players for toxic chat, ping spam and griefing, with a notification",
+       "Chat Painter — turns chat messages into a drawing, with its own letter size and speed",
+       "Dark Carnival — launches a local Dark Carnival game at the chosen difficulty",
+       "Invoker trainer — a mini-game to practise Invoker spells, can start while you search",
+       "MMR tracker — tracks your MMR and shows it on screen, e.g. in the top bar",
+       "Auto accept — accepts the found match for you after a set delay",
+       "Matchmaking Stats — shows how many players are searching for a game in each region",
+       "Meta Tracker — lists meta heroes per position for your rank, filtered by winrate and pickrate",
+       "AI Picker — suggests heroes for each of the five positions by rank and pickrate",
+       "MpHp abuse — swaps items through the backpack to gain health and mana",
+       "Player notes — shows notes about each of the 10 players in the match",
+       "Role display — shows each player's role, with its own colour for every role",
+       "Activity feed — posts your own message to the activity feed"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее — в игре",
+      "en": "Misc — in game"
+     },
+     "items": {
+      "ru": [
+       "Анти-иллюзии — помогает выбрать целью настоящего героя, а не иллюзию, в заданном радиусе; исправляет клик по портретам",
+       "Абуз Армлета — сам переключает Armlet при низком HP, чтобы не умереть; порог HP, хил и щиты, своя клавиша",
+       "Авто Glyph — сам нажимает Glyph, чтобы защитить выбранные башни",
+       "Авто Hit & Run — сам чередует удары и движение, чтобы атаковать на ходу",
+       "Блок врагов — по своей клавише перекрывает путь вражескому герою своим героем",
+       "Buyback Bind — выкуп нажатием одной своей клавиши",
+       "Курьер — авто-ускорение для сейва и при доставке, авто-щит, безопасная позиция в потайной лавке",
+       "Ловля гарпуном — ловит врага гарпуном на выбранные анимации, способности, предметы и при выходе из невидимости",
+       "Заглушить колесо — глушит фразы колеса чата в выбранном режиме",
+       "Абуз Tranquil Boots — не даёт ботинкам сломаться от ваших атак, разбирая или перекладывая их; авто или по клавише"
+      ],
+      "en": [
+       "Anti-illusions — helps target the real hero instead of an illusion within a set radius; fixes clicks on top-bar portraits",
+       "Armlet abuse — toggles Armlet on its own at low HP to survive; HP threshold, heals and shields, own key",
+       "Auto Glyph — presses Glyph on its own to protect the chosen towers",
+       "Auto Hit & Run — alternates attacks and movement for you so you hit while moving",
+       "Enemy block — body-blocks an enemy hero's path on your own key",
+       "Buyback Bind — buy back with a single key of your choice",
+       "Courier — auto speed boost to save it and while delivering, auto shield, safe spot at the secret shop",
+       "Harpoon catch — catches the enemy with a harpoon on chosen animations, abilities, items and when leaving invisibility",
+       "Mute chat wheel — mutes chat wheel phrases in the chosen mode",
+       "Tranquil Boots abuse — keeps the boots from breaking on your own attacks by disassembling or swapping them; auto or on a key"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Скрипты",
+      "en": "Scripts"
+     },
+     "items": {
+      "ru": [
+       "Облачные скрипты — каталог готовых скриптов из облака: поиск, включение переключателем, дата обновления и автор",
+       "Локальные скрипты — подключает свои скрипты из папки на компьютере, с поиском и переключателем",
+       "Безопасность — безопасный режим и действия скриптов как у человека: плавный курсор и камера, задержки"
+      ],
+      "en": [
+       "Cloud scripts — catalogue of ready-made cloud scripts: search, one-switch enable, update date and author",
+       "Local scripts — loads your own scripts from a folder on your PC, with search and on/off switch",
+       "Safety — safe mode and human-like script actions: smooth cursor and camera, delays"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Меню и конфиги",
+      "en": "Menu and configs"
+     },
+     "items": {
+      "ru": [
+       "Облачные конфиги — хранят настройки в облаке: создание, импорт, поиск, переименование, удаление, выгрузка",
+       "Настройки меню — клавиши открытия меню и перезагрузки, список биндов, язык, масштаб, уведомления, чейнджлог",
+       "Оформление меню — отключение теней, длительность анимаций, сила размытия и акцентный цвет"
+      ],
+      "en": [
+       "Cloud configs — keep your settings in the cloud: create, import, search, rename, delete, export",
+       "Menu settings — keys to open the menu and to reload, binds list, language, scale, notifications, changelog",
+       "Menu customization — shadows off, animation duration, blur strength and accent colour"
+      ]
+     }
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/1.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/2.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/3.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/4.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/5.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/6.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/7.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/8.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/9.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/10.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/11.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/12.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/13.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/14.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/15.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/16.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/17.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/18.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/19.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/20.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/21.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/22.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/23.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/24.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/25.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/26.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/27.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/28.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/29.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/30.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/31.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/32.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/33.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/34.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/35.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/36.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/37.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/38.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/39.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/40.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/41.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/42.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/43.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/44.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/45.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/46.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/47.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/48.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/49.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/50.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/51.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/52.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/53.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/54.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/55.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/56.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/57.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/58.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/59.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/60.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/61.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/62.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/63.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/64.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/65.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/66.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/67.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/68.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/69.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/70.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/71.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/72.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/73.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/74.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/75.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/76.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/77.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/78.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/79.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/80.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/81.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/82.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/83.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/84.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/85.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/86.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/87.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/88.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-dota-2/89.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    }
+   ],
    "offers": [
     {
      "period": "1",
@@ -13090,8 +14501,34 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Режим окна",
+      "любой"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "Window mode",
+      "any"
+     ]
+    ]
    },
    "features": {
     "ru": [],
@@ -13163,7 +14600,7 @@ window.STORE_DATA = {
     "ru": [
      [
       "ОС",
-      "только Windows 10"
+      "Windows 10, 11"
      ],
      [
       "Процессор",
@@ -13172,6 +14609,10 @@ window.STORE_DATA = {
      [
       "Видеокарта",
       "NVIDIA, AMD"
+     ],
+     [
+      "ОЗУ",
+      "от 12 ГБ"
      ],
      [
       "Клиент игры",
@@ -13193,7 +14634,7 @@ window.STORE_DATA = {
     "en": [
      [
       "OS",
-      "Windows 10 only"
+      "Windows 10, 11"
      ],
      [
       "CPU",
@@ -13202,6 +14643,10 @@ window.STORE_DATA = {
      [
       "GPU",
       "NVIDIA, AMD"
+     ],
+     [
+      "RAM",
+      "12 GB or more"
      ],
      [
       "Game client",
@@ -13448,6 +14893,10 @@ window.STORE_DATA = {
       "NVIDIA, AMD"
      ],
      [
+      "ОЗУ",
+      "от 12 ГБ"
+     ],
+     [
       "Клиент игры",
       "Steam"
      ],
@@ -13476,6 +14925,10 @@ window.STORE_DATA = {
      [
       "GPU",
       "NVIDIA, AMD"
+     ],
+     [
+      "RAM",
+      "12 GB or more"
      ],
      [
       "Game client",
@@ -14886,8 +16339,34 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 7, 8, 8.1, 10, 11"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Режим окна",
+      "любой"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 7, 8, 8.1, 10, 11"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "Window mode",
+      "any"
+     ]
+    ]
    },
    "features": {
     "ru": [],
@@ -15669,11 +17148,11 @@ window.STORE_DATA = {
      ],
      [
       "Клиент игры",
-      "alt:V (Majestic RP)"
+      "Majestic RP"
      ],
      [
       "Режим окна",
-      "оконный"
+      "без рамки, оконный"
      ]
     ],
     "en": [
@@ -15687,11 +17166,11 @@ window.STORE_DATA = {
      ],
      [
       "Game client",
-      "alt:V (Majestic RP)"
+      "Majestic RP"
      ],
      [
       "Window mode",
-      "windowed"
+      "borderless, windowed"
      ]
     ]
    },
@@ -17088,13 +18567,37 @@ window.STORE_DATA = {
     "ru": [
      [
       "ОС",
-      "Windows"
+      "Windows 10, 11"
+     ],
+     [
+      "Процессор",
+      "любой"
+     ],
+     [
+      "Видеокарта",
+      "любая"
+     ],
+     [
+      "Режим окна",
+      "любой"
      ]
     ],
     "en": [
      [
       "OS",
-      "Windows"
+      "Windows 10, 11"
+     ],
+     [
+      "CPU",
+      "any"
+     ],
+     [
+      "GPU",
+      "any"
+     ],
+     [
+      "Window mode",
+      "any"
      ]
     ]
    },
@@ -18709,11 +20212,11 @@ window.STORE_DATA = {
      ],
      [
       "Клиент игры",
-      "alt:V (Majestic RP)"
+      "Majestic RP"
      ],
      [
       "Режим окна",
-      "оконный"
+      "без рамки, оконный"
      ]
     ],
     "en": [
@@ -18727,11 +20230,11 @@ window.STORE_DATA = {
      ],
      [
       "Game client",
-      "alt:V (Majestic RP)"
+      "Majestic RP"
      ],
      [
       "Window mode",
-      "windowed"
+      "borderless, windowed"
      ]
     ]
    },
@@ -19472,6 +20975,10 @@ window.STORE_DATA = {
       "NVIDIA, AMD"
      ],
      [
+      "ОЗУ",
+      "от 12 ГБ"
+     ],
+     [
       "Клиент игры",
       "Steam"
      ],
@@ -19500,6 +21007,10 @@ window.STORE_DATA = {
      [
       "GPU",
       "NVIDIA, AMD"
+     ],
+     [
+      "RAM",
+      "12 GB or more"
      ],
      [
       "Game client",
@@ -20812,8 +22323,34 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 7, 8, 8.1, 10, 11"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ],
+     [
+      "Режим окна",
+      "любой"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 7, 8, 8.1, 10, 11"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ],
+     [
+      "Window mode",
+      "any"
+     ]
+    ]
    },
    "features": {
     "ru": [],
@@ -20872,6 +22409,10 @@ window.STORE_DATA = {
       "любая"
      ],
      [
+      "ОЗУ",
+      "от 12 ГБ"
+     ],
+     [
       "Клиент игры",
       "Steam (лаунчер: Steam, Epic Games, Xbox)"
      ],
@@ -20900,6 +22441,10 @@ window.STORE_DATA = {
      [
       "GPU",
       "any"
+     ],
+     [
+      "RAM",
+      "12 GB or more"
      ],
      [
       "Game client",
@@ -21668,12 +23213,20 @@ window.STORE_DATA = {
      [
       "Платформа",
       "iOS"
+     ],
+     [
+      "Примечание",
+      "для установки нужен личный сертификат разработчика"
      ]
     ],
     "en": [
      [
       "Platform",
       "iOS"
+     ],
+     [
+      "Note",
+      "a personal developer certificate is required to install"
      ]
     ]
    },
@@ -22087,13 +23640,37 @@ window.STORE_DATA = {
     "ru": [
      [
       "ОС",
-      "Windows"
+      "Windows 10, 11"
+     ],
+     [
+      "Процессор",
+      "любой"
+     ],
+     [
+      "Видеокарта",
+      "любая"
+     ],
+     [
+      "Режим окна",
+      "любой"
      ]
     ],
     "en": [
      [
       "OS",
-      "Windows"
+      "Windows 10, 11"
+     ],
+     [
+      "CPU",
+      "any"
+     ],
+     [
+      "GPU",
+      "any"
+     ],
+     [
+      "Window mode",
+      "any"
      ]
     ]
    },
@@ -22907,6 +24484,10 @@ window.STORE_DATA = {
       "любая"
      ],
      [
+      "ОЗУ",
+      "от 12 ГБ"
+     ],
+     [
       "Клиент игры",
       "Steam (лаунчер: Steam, Epic Games)"
      ],
@@ -22921,6 +24502,10 @@ window.STORE_DATA = {
      [
       "Флешка",
       "не нужна"
+     ],
+     [
+      "Примечание",
+      "ноутбуки не поддерживаются"
      ]
     ],
     "en": [
@@ -22937,6 +24522,10 @@ window.STORE_DATA = {
       "any"
      ],
      [
+      "RAM",
+      "12 GB or more"
+     ],
+     [
       "Game client",
       "Steam (launcher: Steam, Epic Games)"
      ],
@@ -22951,6 +24540,10 @@ window.STORE_DATA = {
      [
       "USB drive",
       "not needed"
+     ],
+     [
+      "Note",
+      "laptops are not supported"
      ]
     ]
    },
@@ -23445,6 +25038,10 @@ window.STORE_DATA = {
       "любая"
      ],
      [
+      "ОЗУ",
+      "от 12 ГБ"
+     ],
+     [
       "Клиент игры",
       "Steam (лаунчер: Steam, Epic Games)"
      ],
@@ -23459,6 +25056,10 @@ window.STORE_DATA = {
      [
       "Флешка",
       "не нужна"
+     ],
+     [
+      "Примечание",
+      "ноутбуки не поддерживаются"
      ]
     ],
     "en": [
@@ -23475,6 +25076,10 @@ window.STORE_DATA = {
       "any"
      ],
      [
+      "RAM",
+      "12 GB or more"
+     ],
+     [
       "Game client",
       "Steam (launcher: Steam, Epic Games)"
      ],
@@ -23489,6 +25094,10 @@ window.STORE_DATA = {
      [
       "USB drive",
       "not needed"
+     ],
+     [
+      "Note",
+      "laptops are not supported"
      ]
     ]
    },
@@ -23816,7 +25425,7 @@ window.STORE_DATA = {
      ],
      [
       "Флешка",
-      "не нужна"
+      "нужна"
      ]
     ],
     "en": [
@@ -23842,7 +25451,7 @@ window.STORE_DATA = {
      ],
      [
       "USB drive",
-      "not needed"
+      "required"
      ]
     ]
    },
@@ -25047,6 +26656,10 @@ window.STORE_DATA = {
       "любая"
      ],
      [
+      "ОЗУ",
+      "от 12 ГБ"
+     ],
+     [
       "Клиент игры",
       "любая платформа (Steam, Epic Games, Xbox)"
      ],
@@ -25075,6 +26688,10 @@ window.STORE_DATA = {
      [
       "GPU",
       "any"
+     ],
+     [
+      "RAM",
+      "12 GB or more"
      ],
      [
       "Game client",
@@ -27160,8 +28777,42 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11"
+     ],
+     [
+      "Процессор",
+      "любой"
+     ],
+     [
+      "Видеокарта",
+      "любая"
+     ],
+     [
+      "Режим окна",
+      "любой"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11"
+     ],
+     [
+      "CPU",
+      "any"
+     ],
+     [
+      "GPU",
+      "any"
+     ],
+     [
+      "Window mode",
+      "any"
+     ]
+    ]
    },
    "features": {
     "ru": [],
@@ -27215,8 +28866,50 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11 (21H2–26H2)"
+     ],
+     [
+      "Процессор",
+      "только Intel"
+     ],
+     [
+      "Режим окна",
+      "любой"
+     ],
+     [
+      "BIOS и диск",
+      "UEFI, GPT"
+     ],
+     [
+      "Secure Boot",
+      "выключен"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11 (21H2–26H2)"
+     ],
+     [
+      "CPU",
+      "Intel only"
+     ],
+     [
+      "Window mode",
+      "any"
+     ],
+     [
+      "BIOS and disk",
+      "UEFI, GPT"
+     ],
+     [
+      "Secure Boot",
+      "off"
+     ]
+    ]
    },
    "features": {
     "ru": [],
@@ -27821,8 +29514,50 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11 (21H2–26H2)"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD (нужна поддержка AVX)"
+     ],
+     [
+      "Режим окна",
+      "любой"
+     ],
+     [
+      "BIOS и диск",
+      "UEFI, GPT"
+     ],
+     [
+      "Secure Boot",
+      "выключен"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11 (21H2–26H2)"
+     ],
+     [
+      "CPU",
+      "Intel, AMD (AVX support required)"
+     ],
+     [
+      "Window mode",
+      "any"
+     ],
+     [
+      "BIOS and disk",
+      "UEFI, GPT"
+     ],
+     [
+      "Secure Boot",
+      "off"
+     ]
+    ]
    },
    "features": {
     "ru": [],
@@ -28205,8 +29940,50 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11 (21H2–26H2)"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD (нужна поддержка AVX)"
+     ],
+     [
+      "Режим окна",
+      "любой"
+     ],
+     [
+      "BIOS и диск",
+      "UEFI, GPT"
+     ],
+     [
+      "Secure Boot",
+      "выключен"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11 (21H2–26H2)"
+     ],
+     [
+      "CPU",
+      "Intel, AMD (AVX support required)"
+     ],
+     [
+      "Window mode",
+      "any"
+     ],
+     [
+      "BIOS and disk",
+      "UEFI, GPT"
+     ],
+     [
+      "Secure Boot",
+      "off"
+     ]
+    ]
    },
    "features": {
     "ru": [
@@ -29452,6 +31229,10 @@ window.STORE_DATA = {
       "любая"
      ],
      [
+      "ОЗУ",
+      "от 12 ГБ"
+     ],
+     [
       "Клиент игры",
       "Steam (лаунчер: Steam, Epic Games, Xbox)"
      ],
@@ -29480,6 +31261,10 @@ window.STORE_DATA = {
      [
       "GPU",
       "any"
+     ],
+     [
+      "RAM",
+      "12 GB or more"
      ],
      [
       "Game client",
@@ -30674,6 +32459,10 @@ window.STORE_DATA = {
       "любая"
      ],
      [
+      "ОЗУ",
+      "от 12 ГБ"
+     ],
+     [
       "Клиент игры",
       "Steam"
      ],
@@ -30702,6 +32491,10 @@ window.STORE_DATA = {
      [
       "GPU",
       "any"
+     ],
+     [
+      "RAM",
+      "12 GB or more"
      ],
      [
       "Game client",
@@ -31262,6 +33055,10 @@ window.STORE_DATA = {
       "NVIDIA, AMD"
      ],
      [
+      "ОЗУ",
+      "от 12 ГБ"
+     ],
+     [
       "Клиент игры",
       "Steam (лаунчер: Steam, Epic Games, Xbox)"
      ],
@@ -31290,6 +33087,10 @@ window.STORE_DATA = {
      [
       "GPU",
       "NVIDIA, AMD"
+     ],
+     [
+      "RAM",
+      "12 GB or more"
      ],
      [
       "Game client",
@@ -31586,6 +33387,10 @@ window.STORE_DATA = {
       "любая"
      ],
      [
+      "ОЗУ",
+      "от 12 ГБ"
+     ],
+     [
       "Клиент игры",
       "Steam"
      ],
@@ -31614,6 +33419,10 @@ window.STORE_DATA = {
      [
       "GPU",
       "any"
+     ],
+     [
+      "RAM",
+      "12 GB or more"
      ],
      [
       "Game client",
@@ -34632,13 +36441,37 @@ window.STORE_DATA = {
     "ru": [
      [
       "ОС",
-      "Windows"
+      "Windows 10, 11"
+     ],
+     [
+      "Процессор",
+      "любой"
+     ],
+     [
+      "Видеокарта",
+      "любая"
+     ],
+     [
+      "Режим окна",
+      "любой"
      ]
     ],
     "en": [
      [
       "OS",
-      "Windows"
+      "Windows 10, 11"
+     ],
+     [
+      "CPU",
+      "any"
+     ],
+     [
+      "GPU",
+      "any"
+     ],
+     [
+      "Window mode",
+      "any"
      ]
     ]
    },
@@ -35024,8 +36857,26 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11 (64-бит, кроме 26H1 и 26H2)"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11 (64-bit, except 26H1 and 26H2)"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ]
+    ]
    },
    "features": {
     "ru": [],
@@ -35266,8 +37117,26 @@ window.STORE_DATA = {
     "en": ""
    },
    "requirements": {
-    "ru": [],
-    "en": []
+    "ru": [
+     [
+      "ОС",
+      "Windows 10, 11 (64-бит, кроме 26H1 и 26H2)"
+     ],
+     [
+      "Процессор",
+      "Intel, AMD"
+     ]
+    ],
+    "en": [
+     [
+      "OS",
+      "Windows 10, 11 (64-bit, except 26H1 and 26H2)"
+     ],
+     [
+      "CPU",
+      "Intel, AMD"
+     ]
+    ]
    },
    "features": {
     "ru": [],
@@ -35672,13 +37541,37 @@ window.STORE_DATA = {
     "ru": [
      [
       "ОС",
-      "Windows"
+      "Windows 10, 11"
+     ],
+     [
+      "Процессор",
+      "любой"
+     ],
+     [
+      "Видеокарта",
+      "любая"
+     ],
+     [
+      "Режим окна",
+      "любой"
      ]
     ],
     "en": [
      [
       "OS",
-      "Windows"
+      "Windows 10, 11"
+     ],
+     [
+      "CPU",
+      "any"
+     ],
+     [
+      "GPU",
+      "any"
+     ],
+     [
+      "Window mode",
+      "any"
      ]
     ]
    },
@@ -35809,13 +37702,37 @@ window.STORE_DATA = {
     "ru": [
      [
       "ОС",
-      "Windows"
+      "Windows 10, 11"
+     ],
+     [
+      "Процессор",
+      "любой"
+     ],
+     [
+      "Видеокарта",
+      "любая"
+     ],
+     [
+      "Режим окна",
+      "любой"
      ]
     ],
     "en": [
      [
       "OS",
-      "Windows"
+      "Windows 10, 11"
+     ],
+     [
+      "CPU",
+      "any"
+     ],
+     [
+      "GPU",
+      "any"
+     ],
+     [
+      "Window mode",
+      "any"
      ]
     ]
    },
@@ -35940,13 +37857,37 @@ window.STORE_DATA = {
     "ru": [
      [
       "ОС",
-      "Windows"
+      "Windows 10, 11"
+     ],
+     [
+      "Процессор",
+      "любой"
+     ],
+     [
+      "Видеокарта",
+      "любая"
+     ],
+     [
+      "Режим окна",
+      "любой"
      ]
     ],
     "en": [
      [
       "OS",
-      "Windows"
+      "Windows 10, 11"
+     ],
+     [
+      "CPU",
+      "any"
+     ],
+     [
+      "GPU",
+      "any"
+     ],
+     [
+      "Window mode",
+      "any"
      ]
     ]
    },
@@ -36498,6 +38439,10 @@ window.STORE_DATA = {
       "любая"
      ],
      [
+      "ОЗУ",
+      "от 12 ГБ"
+     ],
+     [
       "Клиент игры",
       "Steam (лаунчер: Steam, Epic Games)"
      ],
@@ -36526,6 +38471,10 @@ window.STORE_DATA = {
      [
       "GPU",
       "any"
+     ],
+     [
+      "RAM",
+      "12 GB or more"
      ],
      [
       "Game client",
@@ -37047,13 +38996,37 @@ window.STORE_DATA = {
     "ru": [
      [
       "ОС",
-      "Windows"
+      "Windows 10, 11"
+     ],
+     [
+      "Процессор",
+      "любой"
+     ],
+     [
+      "Видеокарта",
+      "любая"
+     ],
+     [
+      "Режим окна",
+      "любой"
      ]
     ],
     "en": [
      [
       "OS",
-      "Windows"
+      "Windows 10, 11"
+     ],
+     [
+      "CPU",
+      "any"
+     ],
+     [
+      "GPU",
+      "any"
+     ],
+     [
+      "Window mode",
+      "any"
      ]
     ]
    },

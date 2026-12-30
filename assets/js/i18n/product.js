@@ -42,8 +42,8 @@
 
     // Requirements block
     "product.requirements.caption": {
-      ru: "Проверь, что твой ПК подходит, ещё до покупки.",
-      en: "Make sure your PC fits before you buy.",
+      ru: "Проверь, что твоё устройство подходит, ещё до покупки.",
+      en: "Make sure your device fits before you buy.",
     },
     "product.requirements.hint": {
       ru: "Не знаешь, где посмотреть характеристики?",

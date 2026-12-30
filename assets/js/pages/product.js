@@ -415,6 +415,35 @@
       ["проч", "misc", "друг", "other", "дополн", "extra", "утилит", "util"],
       '<rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><circle cx="8" cy="12" r="1.2" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.2" fill="currentColor" stroke="none"/><circle cx="16" cy="12" r="1.2" fill="currentColor" stroke="none"/>',
     ],
+    // Fishing (Lovec, Русская Рыбалка) and a few general ones; after the rest so they never steal a section.
+    // The hook comes before the fish: "Auto fishing" is about catching, not about showing fish.
+    [["автолов", "ловл", "auto fish", "catch"], '<circle cx="14" cy="3.8" r="1.8"/><path d="M14 5.6V15a4.5 4.5 0 0 1-9 0v-3"/><path d="m5 12 2.6 2.4"/>'],
+    [
+      ["рыб", "fish"],
+      '<path d="M21.5 12c-2 3.6-5.2 5.7-9 5.7-2.9 0-5.4-1.2-7.4-3.4L2.5 17V7l2.6 2.7c2-2.2 4.5-3.4 7.4-3.4 3.8 0 7 2.1 9 5.7Z"/><circle cx="17" cy="10.8" r="1.1" fill="currentColor" stroke="none"/>',
+    ],
+    [["снаст", "tackle"], '<path d="M3.5 20.5 18.5 3.5"/><path d="M18.5 3.5v11.3a1.7 1.7 0 0 1-3.4 0"/><circle cx="8.6" cy="17.6" r="2"/>'],
+    [["перемещ", "движен", "movement"], '<path d="M12 3v18M3 12h18"/><path d="m9 6 3-3 3 3m-6 12 3 3 3-3M6 9l-3 3 3 3m12-6 3 3-3 3"/>'],
+    [
+      ["мир", "world"],
+      '<circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.4 2.5 3.6 5.5 3.6 9s-1.2 6.5-3.6 9c-2.4-2.5-3.6-5.5-3.6-9S9.6 5.5 12 3Z"/>',
+    ],
+    [["уведомл", "notif", "telegram"], '<path d="M6 10a6 6 0 0 1 12 0v4.5l1.8 2.8H4.2L6 14.5V10Z"/><path d="M10 20.3a2 2 0 0 0 4 0"/>'],
+    // Umbrella (Dota 2) sections. "скрипт" must come before "крип": "скрипты" contains "крип".
+    [["скрипт", "script"], '<path d="m8 7-5 5 5 5m8-10 5 5-5 5M14 4l-4 16"/>'],
+    [["общ", "general"], '<path d="M12 3 20.5 7 12 11 3.5 7Z"/><path d="m3.5 11.5 8.5 4 8.5-4"/><path d="m3.5 16 8.5 4 8.5-4"/>'],
+    [
+      ["информ", "inform"],
+      '<circle cx="12" cy="12" r="9"/><path d="M12 11v5.5"/><circle cx="12" cy="7.8" r="1.1" fill="currentColor" stroke="none"/>',
+    ],
+    [
+      ["крип", "creep"],
+      '<circle cx="12" cy="8" r="2.6"/><path d="M7.5 19.5a4.5 4.5 0 0 1 9 0"/><circle cx="5.5" cy="10.5" r="2"/><path d="M2.5 19a3.2 3.2 0 0 1 4.6-2.9"/><circle cx="18.5" cy="10.5" r="2"/><path d="M21.5 19a3.2 3.2 0 0 0-4.6-2.9"/>',
+    ],
+    [
+      ["чейндж", "changer"],
+      '<path d="M12 3a9 9 0 1 0 0 18c1.3 0 2-.8 2-1.8 0-1.4-1.3-1.7-1.3-3 0-1 .8-1.7 1.8-1.7H17a4 4 0 0 0 4-4C21 6.4 17 3 12 3Z"/><circle cx="7.5" cy="12" r="1.1" fill="currentColor" stroke="none"/><circle cx="9.5" cy="7.8" r="1.1" fill="currentColor" stroke="none"/><circle cx="14.5" cy="7.8" r="1.1" fill="currentColor" stroke="none"/>',
+    ],
   ];
   const SECTION_ICON_DEFAULT =
     '<path d="M12 3v2m0 14v2M3 12h2m14 0h2M5.6 5.6 7 7m10 10 1.4 1.4M18.4 5.6 17 7M7 17l-1.4 1.4"/><circle cx="12" cy="12" r="4"/>';
