@@ -377,7 +377,12 @@
 
   // Section icons, picked by words in the section title (RU or EN); the first match wins.
   const SECTION_ICONS = [
-    [["aim", "аим", "наведен"], '<circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="1.5"/><path d="M12 2v5m0 10v5M2 12h5m10 0h5"/>'],
+    // Ragebot (Melonity, Nixware «Рейдж-аимбот»): a flame. Before "аим", or the rage aimbot takes the crosshair.
+    [
+      ["рейдж", "ragebot"],
+      '<path d="M12 21c-3.8 0-6.5-2.6-6.5-6.3 0-3.2 2-5.3 3.5-7.5.3 1.8 1.2 3 2.4 3.5.2-3.4 1.6-6.1 4.1-7.7-.3 2.7.7 4.5 2 6.3 1.1 1.5 1.9 3.2 1.9 5.4 0 3.7-3.1 6.3-7.4 6.3Z"/><path d="M12 21c-1.6 0-2.8-1.1-2.8-2.7 0-1.5 1-2.5 1.9-3.6.4 1 1 1.6 1.7 1.9.4-1.1 1-2 1.8-2.6.3 1.2.9 2.1.9 3.4 0 2.1-1.4 3.6-3.5 3.6Z"/>',
+    ],
+    [["aim", "аим", "наведен", "легит", "legit"], '<circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="1.5"/><path d="M12 2v5m0 10v5M2 12h5m10 0h5"/>'],
     [["trigger", "триггер", "flick", "флик", "стрельб", "shoot"], '<path d="m13 2-7 11h5l-1 9 8-12h-5V2Z"/>'],
     [
       ["esp", "есп", "визуал", "visual", "игрок", "player", "wallhack"],
@@ -443,6 +448,11 @@
     [
       ["чейндж", "changer"],
       '<path d="M12 3a9 9 0 1 0 0 18c1.3 0 2-.8 2-1.8 0-1.4-1.3-1.7-1.3-3 0-1 .8-1.7 1.8-1.7H17a4 4 0 0 0 4-4C21 6.4 17 3 12 3Z"/><circle cx="7.5" cy="12" r="1.1" fill="currentColor" stroke="none"/><circle cx="9.5" cy="7.8" r="1.1" fill="currentColor" stroke="none"/><circle cx="14.5" cy="7.8" r="1.1" fill="currentColor" stroke="none"/>',
+    ],
+    // Melonity (GTA 5 RP) «Защита»: hiding from capture, full removal. A padlock.
+    [
+      ["защит", "protect"],
+      '<rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.3" fill="currentColor" stroke="none"/>',
     ],
   ];
   const SECTION_ICON_DEFAULT =

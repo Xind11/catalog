@@ -1,7 +1,7 @@
 // Сгенерировано панелью управления (admin). Редактируйте через start-admin.bat
 window.STORE_DATA = {
  "schema": 1,
- "revision": "2026-12-30T07:01:16Z",
+ "revision": "2026-12-30T12:02:51Z",
  "settings": {
   "brand": {
    "name": "Xind1",
@@ -9109,8 +9109,316 @@ window.STORE_DATA = {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
-   "media": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Легитбот",
+      "en": "Legitbot"
+     },
+     "items": {
+      "ru": [
+       "Аимбот — динамический FOV, плавность наведения, выбор хитбоксов и приоритет точек",
+       "Условия отключения — выбор, когда аим не работает: в дыму, при ослеплении, в прыжке",
+       "Время реакции — задержка перед наводкой",
+       "Задержка смены цели — пауза перед переходом на другую цель",
+       "Триггербот — автовыстрел с настройкой задержки и длительности очереди",
+       "Контроль отдачи (RCS) — отдельная настройка по X и Y, возврат прицела, начало с заданного выстрела",
+       "Backtrack — стрельба по недавним позициям противника",
+       "Автоостановка — остановка перед выстрелом для точности",
+       "Autowall — стрельба сквозь простреливаемые стены",
+       "Минимальный урон — порог урона для выстрела"
+      ],
+      "en": [
+       "Aimbot — dynamic FOV, smoothing, hitbox selection and aim point priority",
+       "Disable conditions — choose when the aimbot stays off: in smoke, when flashed, in the air",
+       "Reaction time — a delay before the aim kicks in",
+       "Target switch delay — a pause before moving to another target",
+       "Triggerbot — automatic fire with adjustable shot delay and burst duration",
+       "Recoil control (RCS) — separate X and Y settings, crosshair return, starts from a set shot",
+       "Backtrack — hits enemies at their recent positions",
+       "Auto Stop — stops you before a shot for accuracy",
+       "Autowall — shoots through penetrable walls",
+       "Minimum damage — the damage threshold for a shot"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Рейджбот",
+      "en": "Ragebot"
+     },
+     "items": {
+      "ru": [
+       "Минимальный урон — порог урона для выстрела",
+       "Шанс попадания — выстрел только при заданной вероятности попадания",
+       "Прогноз движения — упреждение по движущейся цели",
+       "No Spread — убирает разброс пуль",
+       "Принудительные выстрелы",
+       "Отложенные выстрелы",
+       "Knife Bot — автоматический удар ножом по противнику рядом",
+       "Журнал выстрелов — лог попаданий и промахов",
+       "Автоостановка — полная, ранняя, в воздухе и при приземлении",
+       "Duck Peek Assist — помощь при выглядывании из приседа",
+       "Угол разворота (yaw) — настраиваемое смещение"
+      ],
+      "en": [
+       "Minimum damage — the damage threshold for a shot",
+       "Hit chance — fires only at the set chance to hit",
+       "Movement prediction — leads moving targets",
+       "No Spread — removes bullet spread",
+       "Forced shots",
+       "Delayed shots",
+       "Knife Bot — automatic knife hits on nearby enemies",
+       "Shot logs — a log of hits and misses",
+       "Auto Stop — full, early, in the air and on landing",
+       "Duck Peek Assist — help with peeking from a crouch",
+       "Yaw offset — an adjustable turn angle"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "ESP игроков и чамсы",
+      "en": "Player ESP & Chams"
+     },
+     "items": {
+      "ru": [
+       "Отдельные настройки — для противников, союзников и своего персонажа",
+       "Рамки — рамки вокруг игроков",
+       "Скелет — линии скелета игроков",
+       "Имена — ники игроков",
+       "Здоровье — сколько здоровья у игрока",
+       "Броня — есть ли у игрока броня",
+       "Оружие — чем вооружён игрок",
+       "Патроны — сколько патронов осталось",
+       "Гранаты — какие гранаты у игрока",
+       "Статусы — флаги состояния игрока",
+       "Чамсы — 9 стилей, разные цвета для видимых и скрытых за стенами моделей",
+       "Чамсы прошлых позиций — подсветка мест, где игроки были недавно",
+       "Чамсы после гибели — подсветка моделей убитых игроков"
+      ],
+      "en": [
+       "Separate settings — for enemies, teammates and your own character",
+       "Boxes — boxes around players",
+       "Skeletons — players’ skeleton lines",
+       "Names — player names",
+       "Health — how much health a player has",
+       "Armor — whether a player has armor",
+       "Weapon — what the player is holding",
+       "Ammo — how much ammo is left",
+       "Grenades — which grenades a player carries",
+       "Status flags — markers of the player’s state",
+       "Chams — 9 styles with separate colors for visible and occluded models",
+       "Backtrack chams — highlights players’ recent positions",
+       "Ragdoll chams — highlights the bodies of killed players"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Предметы и гранаты",
+      "en": "Items & Grenades"
+     },
+     "items": {
+      "ru": [
+       "Оружие на земле — подсветка с отображением боезапаса",
+       "Траектории гранат — путь полёта гранат",
+       "Предупреждения — сигнал об опасных гранатах",
+       "Зона огня — контуры области горения молотова"
+      ],
+      "en": [
+       "Dropped weapons — highlighted, with ammo shown",
+       "Grenade trajectories — the flight path of grenades",
+       "Warnings — alerts about dangerous grenades",
+       "Fire zone — outlines of the Molotov area"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Скинченджер",
+      "en": "Skinchanger"
+     },
+     "items": {
+      "ru": [
+       "Агенты — смена агента с предпросмотром",
+       "Ножи — смена ножа",
+       "Перчатки — смена перчаток",
+       "Скины оружия — скины для оружия, включая Zeus x27",
+       "Наборы для T и CT — отдельные для каждой стороны"
+      ],
+      "en": [
+       "Agents — change your agent, with a preview",
+       "Knives — change your knife",
+       "Gloves — change your gloves",
+       "Weapon skins — skins for weapons, including the Zeus x27",
+       "T and CT loadouts — separate for each side"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Движение",
+      "en": "Movement"
+     },
+     "items": {
+      "ru": [
+       "Bunnyhop — автоматическая распрыжка",
+       "Edge Jump — прыжок у самого края уступа",
+       "Auto Peek — возврат на место после выглядывания",
+       "Auto Strafer — автоматические стрейфы в прыжке",
+       "Jump Bug — высокий прыжок, Ramp Boost, без урона от падения и без замедления при приземлении"
+      ],
+      "en": [
+       "Bunnyhop — automatic bunny hopping",
+       "Edge Jump — jumps at the very edge of a ledge",
+       "Auto Peek — brings you back after a peek",
+       "Auto Strafer — automatic strafing in the air",
+       "Jump Bug — high jump, ramp boost, no fall damage and no landing penalty"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Мир и камера",
+      "en": "World & Camera"
+     },
+     "items": {
+      "ru": [
+       "Цвета карты — свои цвета для карты",
+       "Освещение — настройка освещения",
+       "Небо — смена неба",
+       "Туман — настройка тумана",
+       "Контуры объектов — обводка объектов на карте",
+       "Motion Blur — размытие в движении",
+       "Kill Wave — эффект волны при убийстве",
+       "Kill Beam — луч при убийстве",
+       "Отключение эффектов — убирает выбранные эффекты",
+       "Вид от третьего лица — камера за спиной персонажа",
+       "Угол обзора — настраиваемый FOV",
+       "Соотношение сторон — свои пропорции экрана",
+       "Прицел снайперки без зума — прицел у снайперских винтовок без оптики",
+       "Руки и оружие в кадре — положение, углы и материалы"
+      ],
+      "en": [
+       "Map colors — custom colors for the map",
+       "Lighting — adjustable lighting",
+       "Skybox — change the sky",
+       "Fog — adjustable fog",
+       "Object outlines — outlines objects on the map",
+       "Motion Blur — blur while moving",
+       "Kill Wave — a wave effect on kills",
+       "Kill Beam — a beam on kills",
+       "Effect removal — turns off selected effects",
+       "Third-person camera — the camera behind your character",
+       "Field of view — adjustable FOV",
+       "Aspect ratio — custom screen proportions",
+       "Unscoped sniper crosshair — a crosshair for sniper rifles without scoping",
+       "Viewmodel — position, angles and materials of hands and weapons"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Радар и HUD",
+      "en": "Radar & HUD"
+     },
+     "items": {
+      "ru": [
+       "Радар — встроенный в игру или свой, с настройкой цветов и размеров меток",
+       "Таймер бомбы — с точкой установки и расчётом урона",
+       "Список наблюдателей — кто смотрит за вами",
+       "Активные бинды — какие клавиши сейчас включены",
+       "FPS — счётчик кадров",
+       "Пинг — задержка до сервера",
+       "Круг FOV — радиус аима на экране",
+       "Индикатор урона — сколько урона нанесено",
+       "Звук попадания — звук при попадании"
+      ],
+      "en": [
+       "Radar — the in-game one or a custom one, with adjustable marker colors and sizes",
+       "Bomb timer — with the bomb site and estimated damage",
+       "Spectator list — who is watching you",
+       "Active keybinds — which binds are on right now",
+       "FPS — frame counter",
+       "Ping — latency to the server",
+       "FOV circle — the aimbot radius on screen",
+       "Damage indicator — how much damage you dealt",
+       "Hit sound — a sound when you hit"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Автоматизация и настройки",
+      "en": "Automation & Settings"
+     },
+     "items": {
+      "ru": [
+       "Автозакупка — сама покупает снаряжение",
+       "Auto Revolver — автовзвод револьвера R8",
+       "Автопринятие матча — само нажимает «Принять»",
+       "Выбор региона — регион серверов для поиска матча",
+       "Копирование ника — берёт ник другого игрока",
+       "Профили оружия — общие настройки и отдельные для каждого оружия или класса: пистолеты, ПП, винтовки, снайперские, автоматические снайперские, дробовики, тяжёлое",
+       "Бинды — переключение или удержание",
+       "Автосохранение конфига — настройки сохраняются сами",
+       "Импорт конфигов по коду — загрузка настроек по коду",
+       "Поиск по меню — быстрый поиск нужной функции",
+       "Смена языка меню",
+       "Safe Mode — блокирует доступ к рейджботу"
+      ],
+      "en": [
+       "Buy Bot — buys your gear for you",
+       "Auto Revolver — keeps the R8 revolver cocked",
+       "Auto Accept — accepts found matches for you",
+       "Region Picker — the server region for matchmaking",
+       "Name Stealer — copies another player’s name",
+       "Weapon profiles — global settings plus individual ones per weapon or class: pistols, SMGs, rifles, snipers, auto snipers, shotguns, heavy",
+       "Keybinds — toggle or hold",
+       "Config autosave — settings save automatically",
+       "Config import by code — load settings from a code",
+       "Menu search — find a setting fast",
+       "Menu language selection",
+       "Safe Mode — blocks access to the Ragebot"
+      ]
+     }
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "assets/media/products/melonity-counter-strike-2/1.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/melonity-counter-strike-2/2.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/melonity-counter-strike-2/3.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/melonity-counter-strike-2/4.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    }
+   ],
    "offers": [
     {
      "period": "1",
@@ -11407,8 +11715,248 @@ window.STORE_DATA = {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
-   "media": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Герои",
+      "en": "Heroes"
+     },
+     "items": {
+      "ru": [
+       "Скрипты героев — авто-комбо с предсказанием, настраиваемые под себя, и хелперы; например, у Бибопа хелпер Hook с аимом и авто Sticky Bomb"
+      ],
+      "en": [
+       "Hero scripts — predictive auto combos you can tune to your style, plus helpers; e.g. Bebop gets an aimed Hook helper and auto Sticky Bomb"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Визуалы (ESP)",
+      "en": "Visuals (ESP)"
+     },
+     "items": {
+      "ru": [
+       "Хелсбар — альтернативная полоса здоровья над героями",
+       "Чамсы — заменяют материал модели героев; настраиваются отдельно для врагов и союзников",
+       "Глоу — подсвечивает контур модели, внутри видно здоровье героя",
+       "Скелет — показывает основные кости модели героя",
+       "ESP вне экрана — индикаторы героев за краем экрана, с настройкой круга и защитой от наложения",
+       "Синнеры — показывает Sinner's Sacrifice в мире: название, дистанцию, удары до финала, подсветку",
+       "Пауэр-апы — показывает руны усиления в мире с иконкой и названием",
+       "Таймеры кемпов в мире — отсчёт до респавна прямо на месте зачищенного кемпа",
+       "Сферы душ — показывает сферы душ труперов в мире",
+       "Выпавшие души — показывает иконку и число выпавших душ, подсвечивает их модель",
+       "Разрушаемые пропы — показывает золотые статуи и ящики в мире",
+       "Герои на миникарте — показывает иконки скрытых врагов на миникарте",
+       "Таймеры кемпов на миникарте — индикатор респавна нейтральных кемпов (кольцо, иконка)",
+       "Менеджер уведомлений — уведомления на отдельной панели о выбранных событиях: подбор рун, появление Синнеров и др",
+       "Тайминг-трекер — таймеры ближайших событий карты: крипы, руны, Синнер, урна душ, ящики и идолы",
+       "Хедшот-трекер — показывает долю попаданий в голову за всю игру",
+       "Перекраска окружения — меняет цвета мира, пропов, освещения и скайбокса"
+      ],
+      "en": [
+       "Health bar — an alternative HP bar above heroes",
+       "Chams — replace the hero model material; set up separately for enemies and allies",
+       "Glow — outlines the model and shows the hero's health inside it",
+       "Skeleton — draws the main bones of the hero model",
+       "Off-screen ESP — indicators for heroes outside the screen, with adjustable circle and anti-overlap",
+       "Sinner's Sacrifice — shows them in the world: name, distance, hits left to the finish, highlight",
+       "Power-ups — shows power-up runes in the world with icon and name",
+       "Camp timers (world) — respawn countdown right at the spot of a cleared camp",
+       "Soul orbs — shows troopers' soul orbs in the world",
+       "Dropped souls — shows an icon and the number of dropped souls and highlights their model",
+       "Destructible props — shows golden statues and crates in the world",
+       "Heroes on minimap — shows icons of hidden enemies on the minimap",
+       "Camp timers (minimap) — respawn indicator for neutral camps (ring, icon)",
+       "Notification manager — alerts on a separate panel for chosen events: rune pickups, Sinner's Sacrifice spawns and more",
+       "Timing tracker — timers for the nearest map events: creeps, runes, Sinner's Sacrifice, Soul Urn, crates and idols",
+       "Headshot tracker — shows the share of headshots over the whole match",
+       "World recolor — changes the colors of the world, props, lighting and skybox"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Аим",
+      "en": "Aim"
+     },
+     "items": {
+      "ru": [
+       "Аим ассист — доводит прицел до героев и душ, сам выбирая голову или тело; есть авто-выстрел",
+       "RCS — контроль отдачи с настройкой силы компенсации; пока работает не у всех героев",
+       "PSilent Aim — режим скрытого наведения с дополнительными настройками"
+      ],
+      "en": [
+       "Aim assist — pulls your aim onto heroes and souls, picking head or body itself; includes auto-fire",
+       "RCS — recoil control with adjustable compensation; does not work on every hero yet",
+       "PSilent Aim — a hidden aiming mode with extra settings"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее",
+      "en": "Misc"
+     },
+     "items": {
+      "ru": [
+       "Живительный медальон — автоматически применяет предмет, когда накоплены стаки",
+       "Холодный фронт / Арктический взрыв — автоматически применяет предмет рядом с врагами",
+       "Обратный огонь — автоматически активируется при резком уроне от пуль",
+       "Развоплощение — автоматически уходит в эфирную форму, чтобы увернуться от способности или пережить бёрст",
+       "Неудержимость — упреждает входящий контроль и снимает выбранные дебаффы с себя",
+       "Активная перезарядка — автоматически перезаряжается в нужное окно",
+       "Контрчары — автоматически парирует вражеские способности",
+       "Кровавая дань — автоматически переключает предмет в бою",
+       "Вспышка исцеления — автоматически лечит союзников рядом",
+       "Крепость — автоматически ставит щит при резком уроне",
+       "Металлическая кожа — автоматически ставит щит при резком уроне от пуль",
+       "Развеивание магии — автоматически снимает выбранные дебаффы с себя",
+       "Героическая аура — применяется автоматически, когда союзники собрались рядом с врагом",
+       "Авто-парирование — парирует хейви-атаку вражеского героя; можно задать шанс и не парировать невидимых",
+       "Анти-парирование — защита от вражеского парирования; есть опции блока лайт-удара и отвода хейви-удара",
+       "Деш Джамп ассист — помогает не нажать прыжок слишком рано после деша",
+       "Прыжок от стены — автоматически отпрыгивает от стены, когда персонаж прислонился к ней",
+       "Изменение FOV — меняет угол обзора камеры"
+      ],
+      "en": [
+       "Restorative Locket — uses the item automatically once stacks are built up",
+       "Cold Front / Arctic Blast — casts the item automatically near enemies",
+       "Return Fire — activates automatically when you take burst bullet damage",
+       "Ethereal Shift — goes ethereal automatically to dodge an incoming ability or survive burst damage",
+       "Unstoppable — pre-empts incoming crowd control and removes selected debuffs from you",
+       "Active Reload — reloads automatically within the active reload window",
+       "Counterspell — automatically parries enemy abilities",
+       "Blood Tribute — toggles the item automatically in combat",
+       "Healing Nova — automatically heals nearby allies",
+       "Fortress — automatic shield when you take burst damage",
+       "Metal Skin — automatic shield when you take burst bullet damage",
+       "Dispel Magic — automatically removes selected debuffs from you",
+       "Heroic Aura — cast automatically when allies are grouped up near an enemy",
+       "Auto parry — parries an enemy hero's heavy melee; set a parry chance and skip unseen enemies",
+       "Anti-parry — protection against enemy parries; options to block light melee and hold back heavy melee",
+       "Dash Jump assist — helps you avoid pressing jump too early after a dash",
+       "Wall jump — jumps off a wall automatically when your character leans against it",
+       "FOV changer — changes the camera field of view"
+      ]
+     }
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "assets/media/products/melonity-deadlock/1.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/melonity-deadlock/2.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/melonity-deadlock/3.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/melonity-deadlock/4.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/melonity-deadlock/5.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/melonity-deadlock/6.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/melonity-deadlock/7.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/melonity-deadlock/8.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/melonity-deadlock/9.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/melonity-deadlock/10.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/melonity-deadlock/11.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/melonity-deadlock/12.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/melonity-deadlock/13.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/melonity-deadlock/14.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    }
+   ],
    "offers": [
     {
      "period": "1",
@@ -11487,8 +12035,468 @@ window.STORE_DATA = {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
-   "media": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Легитбот",
+      "en": "Legitbot"
+     },
+     "items": {
+      "ru": [
+       "Аимбот — наводит прицел на врагов в пределах FOV по клавише; плавность, хитбоксы, приоритет, лимит хедшотов и хьюманайзер настраиваются",
+       "Бектрек — позволяет попадать по врагам в их недавних позициях",
+       "Триггербот — сам стреляет, когда прицел наведён на цель; режим и параметры настраиваются",
+       "Deadman Danny — своя настройка легитбота: режим атаки (заряд) и дистанция, дальше которой стрелять короткими нажатиями",
+       "Nurse's Healing Needles — наводка на союзников для лечения иглами, триггербот останавливается при полном здоровье цели"
+      ],
+      "en": [
+       "Aimbot — aims at enemies inside the FOV on a key, with adjustable smoothing, hitboxes, target priority, headshot limit and humanizer",
+       "Backtrack — lets your shots hit enemies at their recent positions",
+       "Triggerbot — shoots automatically when the crosshair is on a target, with its own mode and settings",
+       "Deadman Danny — its own legitbot setup: attack mode (charge) and the distance beyond which it fires tap shots",
+       "Nurse's Healing Needles — aims at allies to heal them with needles, triggerbot stops when the target is at full HP"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Герои",
+      "en": "Heroes"
+     },
+     "items": {
+      "ru": [
+       "Скрипты героев — комбо способностей и предметов по клавише и помощник наводки способностей, например Усыпляющий кинжал Пелены"
+      ],
+      "en": [
+       "Hero scripts — key-bound combos of abilities and items plus an ability aiming helper, e.g. Haze's Sleep Dagger"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Визуалы",
+      "en": "Visuals"
+     },
+     "items": {
+      "ru": [
+       "ESP врагов — подсвечивает врагов свечением и чамсами (видимых, скрытых, комбо) и открывает их на мини-карте",
+       "ESP союзников — подсвечивает союзников свечением и чамсами (видимых и скрытых), показывает их HP на мини-карте",
+       "Способности строений — показывает индикаторы способностей строений: Walker Stomp, Shrine Wave и Patron AoE",
+       "Оффскрин — показывает врагов и другие выбранные цели за краем экрана, с дистанцией до них",
+       "Рэгдоллы — меняет силу, с которой отлетают тела погибших",
+       "Внешний вид — меняет вид трассеров пуль и прицела",
+       "Модуляция мира — перекрашивает небо, объекты, тени, свет и весь мир, регулирует яркость",
+       "Removals — отключает выбранные визуальные эффекты игры",
+       "След игрока — рисует след за героем при движении, на выбор готовые пресеты",
+       "ESP способностей — показывает на экране способности, применённые героями",
+       "Таймер кемпов — показывает живые кемпы и время до их респауна, в том числе на мини-карте",
+       "Sinner's Progress Bar — показывает прогресс Sinner's Sacrifice и превью джекпота, может скрываться после заданной минуты",
+       "Чамсы нейтралов — подсвечивает нейтралов чамсами, видимых и скрытых",
+       "Чамсы Sinner's Sacrifice — подсвечивает Sinner's Sacrifice чамсами, по желанию только после недавнего изменения здоровья",
+       "Midboss в мире — показывает в мире, жив ли Midboss, и таймер его респауна; размер и дистанция настраиваются",
+       "Панель Midboss — полоска здоровья Midboss на экране с процентом HP, таймером респауна и оповещением об атаке",
+       "Разбиваемые объекты — показывает ящики и котлы, которые можно разбить; выбор типов, дистанция, скрытие после заданной минуты",
+       "Выпавшие души — показывает лежащие на земле души иконкой и их количество",
+       "Сферы — показывает сферы душ в мире",
+       "Наблюдатели — показывает, кто наблюдает за вашей игрой",
+       "Процент попаданий в голову — показывает долю выстрелов, попавших в голову",
+       "Отключить эффект тьмы — убирает затемнение экрана от эффекта тьмы",
+       "Перезарядка парирования — показывает перезарядку парирования у героев",
+       "Bell Cooldown — показывает перезарядку Bell",
+       "Урна душ — показывает урну душ в мире и время до её появления",
+       "Руны усиления — показывает руны усиления в мире и время до их появления; размер и дистанция настраиваются",
+       "Rift — показывает Rift в мире; размер и дистанция настраиваются",
+       "Статистика игроков — панель со статистикой игроков (например, процент хедшотов); колонки, размер, только враги",
+       "Метка на портрете — помечает на портрете игроков, чья точность или доля хедшотов выше заданного порога",
+       "Покупки предметов — уведомления сбоку экрана о покупках предметов союзниками и врагами, с выбором тиров"
+      ],
+      "en": [
+       "Enemy ESP — highlights enemies with glow and chams (visible, hidden, combo) and reveals them on the minimap",
+       "Ally ESP — highlights allies with glow and chams (visible and hidden), shows their HP on the minimap",
+       "Structure abilities — shows indicators of structure abilities: Walker Stomp, Shrine Wave and Patron AoE",
+       "Offscreen — points to enemies and other chosen targets outside the screen, with distance to them",
+       "Ragdolls — changes how hard the bodies of the killed are thrown",
+       "Appearance — changes the look of bullet tracers and the crosshair",
+       "World modulation — recolours the sky, objects, shadows, light and the whole world, adjusts brightness",
+       "Removals — turns off chosen in-game visual effects",
+       "Player trail — draws a trail behind the hero while moving, with ready presets",
+       "Abilities ESP — shows abilities cast by heroes on screen",
+       "Camp timer — shows alive camps and the time until they respawn, also on the minimap",
+       "Sinner's progress bar — shows Sinner's Sacrifice progress and a jackpot preview, can hide after a set minute",
+       "Neutral chams — highlights neutrals with chams, both visible and hidden",
+       "Sinner's chams — highlights Sinner's Sacrifice with chams, optionally only after a recent health change",
+       "Midboss in world — shows in the world whether the Midboss is alive and its respawn timer; adjustable size and distance",
+       "Midboss panel — on-screen Midboss health bar with HP percent, respawn timer and attack notification",
+       "Breakable props — shows crates and cauldrons that can be broken; choice of types, distance, hiding after a set minute",
+       "Dropped souls — shows souls lying on the ground as an icon, with their amount",
+       "Orbs — shows soul orbs in the world",
+       "Spectators — shows who is spectating your game",
+       "Headshot percentage — shows the share of shots that hit the head",
+       "Disable darkness effect — removes the screen darkening from the darkness effect",
+       "Parry cooldown — shows heroes' parry cooldown",
+       "Bell Cooldown — shows the Bell cooldown",
+       "Soul Urn — shows the Soul Urn in the world and the time until it respawns",
+       "Power-up runes — shows power-up runes in the world and their respawn time; adjustable size and distance",
+       "Rift — shows the Rift in the world, with adjustable size and distance",
+       "Player stats — panel with players' stats (e.g. headshot percent); columns, size, enemies only",
+       "Portrait flag — marks on the portrait players whose accuracy or headshot rate is above the set threshold",
+       "Item purchases — side-of-screen notifications when allies or enemies buy items, filtered by item tier"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее",
+      "en": "Misc"
+     },
+     "items": {
+      "ru": [
+       "Auto Disabler — автоматически применяет выбранные умения контроля по врагам, с наводкой прицела",
+       "Мини-карта (Better UI) — настраивает мини-карту: размер, положение, прозрачность, увеличение, иконки себя, союзников, врагов и объектов",
+       "Dodger — уклоняется от опасных способностей врагов; списки уклонений, свои приоритеты и рекомендуемые настройки",
+       "Jackpot Helper — по клавише помогает взять Jackpot: наводка, добивание, безопасная дистанция до врагов, подсказки на экране",
+       "Profile Changer — подменяет ник, код друга, ID матча, ранг, очки, серию побед и победы в истории матчей",
+       "Region Spoofer — подменяет ваш регион на выбранный из списка",
+       "Авто-парирование — парирует лёгкие и тяжёлые удары ближнего боя, в том числе удары Буси, атаку стража и удар из лужи Viscous; умеет отменять свои действия",
+       "Авто прыжок с разбега — автоматически выполняет прыжок с разбега",
+       "Auto Wall Jump — автоматически отталкивается от стены в прыжке",
+       "Банни-хоп — автоматически прыгает в момент приземления, не теряя скорость",
+       "Авто-стрейф — автоматически стрейфит в прыжке, есть свои настройки",
+       "Double-Tap Air Jump — прыжок в воздухе по двойному нажатию клавиши",
+       "Авто-подкат — автоматически делает подкат, режим и настройки выбираются",
+       "Active Reload — автоматически жмёт перезарядку в нужный момент, чтобы получить бонус Active Reload",
+       "Мета трекер"
+      ],
+      "en": [
+       "Auto Disabler — automatically uses the selected crowd-control abilities on enemies, with aiming",
+       "Minimap (Better UI) — customizes the minimap: size, position, opacity, enlarging, icons for yourself, allies, enemies and objectives",
+       "Dodger — dodges dangerous enemy abilities; dodge lists, custom priorities and recommended settings",
+       "Jackpot Helper — on a key, helps you take the Jackpot: aim assist, last hit, safe distance from enemies, on-screen hints",
+       "Profile Changer — fakes your nickname, friend code, match ID, rank, points, win streak and match-history wins",
+       "Region Spoofer — spoofs your region to one picked from the list",
+       "Auto Parry — parries light and heavy melee, including special hero melee, Guardian attacks and Viscous's Puddle Punch; can cancel your own actions",
+       "Auto running jump — automatically performs a running jump",
+       "Auto Wall Jump — automatically jumps off walls",
+       "Bunny hop — automatically jumps the moment you land, keeping your speed",
+       "Auto strafe — strafes automatically in the air, with its own settings",
+       "Double-Tap Air Jump — air jump on a double tap of the key",
+       "Auto slide — slides automatically, with a selectable mode and settings",
+       "Active Reload — automatically times your reload to hit the Active Reload window",
+       "Meta tracker"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Скрипты и безопасность",
+      "en": "Scripts and safety"
+     },
+     "items": {
+      "ru": [
+       "Библиотека скриптов — список скриптов, в том числе под отдельных героев; каждый включается отдельно, видна дата обновления",
+       "Клиентские скрипты — включает скрипты из локальной папки deadlock_scripts/, папку можно открыть из меню",
+       "Безопасный режим — предупреждает о включённых функциях, которые в нём запрещены (например, PSilent)"
+      ],
+      "en": [
+       "Script library — a list of scripts, including hero-specific ones; each is switched on separately, with its update date",
+       "Clientside scripts — runs scripts from the local deadlock_scripts/ folder, which can be opened from the menu",
+       "Safe Mode — warns about enabled functions that are not allowed in it (e.g. PSilent)"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Меню и конфиги",
+      "en": "Menu and configs"
+     },
+     "items": {
+      "ru": [
+       "Облачные конфиги — конфиги хранятся в облаке: создание, добавление, применение одной кнопкой, у каждого дата изменения",
+       "Настройки меню — клавиши открытия меню и перезагрузки, язык, длительность анимации, бинды на экране, окно логов, режим разработчика",
+       "Оформление меню — размытие и масштаб меню, отключение теней, темы (можно добавить свою), уведомления, общий выключатель визуалов"
+      ],
+      "en": [
+       "Cloud configs — configs kept in the cloud: create, add and apply in one click, each with its change date",
+       "Menu settings — keys to open the menu and to reload, language, animation duration, on-screen keybinds, log window, developer mode",
+       "Menu look — menu blur and scale, shadows off, themes (you can add your own), notifications, a master visuals switch"
+      ]
+     }
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-deadlock/1.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-deadlock/2.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-deadlock/3.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-deadlock/4.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-deadlock/5.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-deadlock/6.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-deadlock/7.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-deadlock/8.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-deadlock/9.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-deadlock/10.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-deadlock/11.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-deadlock/12.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-deadlock/13.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-deadlock/14.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-deadlock/15.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-deadlock/16.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-deadlock/17.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-deadlock/18.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-deadlock/19.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-deadlock/20.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-deadlock/21.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-deadlock/22.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-deadlock/23.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-deadlock/24.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-deadlock/25.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-deadlock/26.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-deadlock/27.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-deadlock/28.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-deadlock/29.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-deadlock/30.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-deadlock/31.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-deadlock/32.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-deadlock/33.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/umbrella-deadlock/34.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    }
+   ],
    "offers": [
     {
      "period": "1",
@@ -12399,7 +13407,88 @@ window.STORE_DATA = {
      }
     }
    ],
-   "media": [],
+   "media": [
+    {
+     "type": "image",
+     "url": "assets/media/products/ancient-web-map-delta-force/1.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ancient-web-map-delta-force/2.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ancient-web-map-delta-force/3.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ancient-web-map-delta-force/4.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ancient-web-map-delta-force/5.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ancient-web-map-delta-force/6.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ancient-web-map-delta-force/7.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ancient-web-map-delta-force/8.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ancient-web-map-delta-force/9.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/ancient-web-map-delta-force/10.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    }
+   ],
    "offers": [
     {
      "period": "1",
@@ -13202,8 +14291,16 @@ window.STORE_DATA = {
     ]
    },
    "features": {
-    "ru": [],
-    "en": []
+    "ru": [
+     "Dota Plus — открывает возможности подписки Dota Plus",
+     "Скинченджер — меняет внешний вид героев на любые косметические предметы, включая арканы",
+     "Анализатор пиков — анализирует выбор героев в матче"
+    ],
+    "en": [
+     "Dota Plus — unlocks the Dota Plus subscription features",
+     "Skin changer — changes your heroes' look to any cosmetic items, arcanas included",
+     "Pick analyzer — analyses the hero picks in a match"
+    ]
    },
    "featureGroups": [],
    "media": [
@@ -14534,8 +15631,262 @@ window.STORE_DATA = {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
-   "media": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Бой и автоматизация",
+      "en": "Combat and automation"
+     },
+     "items": {
+      "ru": [
+       "Скрипты на героев — отдельные скрипты под конкретных героев, разбитые по атрибутам: сила, ловкость, интеллект",
+       "Combo Maker — способности и предметы героя применяются автоматически в заданной последовательности",
+       "Targeting — выбор цели для автоматического применения способностей и предметов",
+       "KillStealer — добивает врага способностью или предметом, только когда урона точно хватит на убийство",
+       "ProCast Damage — расчёт урона от быстрого прокаста способностей и предметов по врагу",
+       "Blink Spam — применяет Blink Dagger сразу по окончании отката, без ручного клика",
+       "Hit & Run — атакует и сразу отходит между ударами, кайтя противника",
+       "Illusion Splitter — разводит иллюзии в разные стороны, чтобы запутать противника",
+       "Hp-Mp Abuse — игровой приём, позволяющий восстанавливать больше здоровья и маны",
+       "Auto Control",
+       "Items Helper",
+       "AutoSnatch — автоматически подбирает лежащие рядом предметы раньше соперника",
+       "Tree Destroyer — автоматически срубает деревья",
+       "Auto Dodge — автоматически уворачивается от вражеских способностей из настроенного списка",
+       "Auto Saver — автоматически спасает героя предметами и способностями, когда ему грозит смерть",
+       "Auto Disabler — автоматически накладывает на врагов контроль, например стан или хекс",
+       "Aggressive Disabler — автоматически накладывает контроль на врагов, когда вы нападаете",
+       "Global Failswitch — одной клавишей мгновенно выключает всю автоматику",
+       "Auto Buy Tome — сам докупает тома опыта, когда они появляются в магазине",
+       "Auto Buy/Leveling — автоматически покупает предметы и прокачивает способности",
+       "Shop Helper"
+      ],
+      "en": [
+       "Hero scripts — dedicated scripts for specific heroes, grouped by attribute: Strength, Agility, Intelligence",
+       "Combo Maker — uses the hero's abilities and items automatically in a sequence you set",
+       "Targeting — target selection for automatic use of abilities and items",
+       "KillStealer — finishes off an enemy with an ability or item only when the damage is sure to kill",
+       "ProCast Damage — calculates the damage of a fast procast of abilities and items on an enemy",
+       "Blink Spam — uses Blink Dagger as soon as its cooldown ends, without a manual click",
+       "Hit & Run — attacks and moves away between hits to kite the enemy",
+       "Illusion Splitter — sends illusions in different directions to confuse the enemy",
+       "Hp-Mp Abuse — a game trick that lets you restore more health and mana",
+       "Auto Control",
+       "Items Helper",
+       "AutoSnatch — automatically grabs nearby items before the enemy does",
+       "Tree Destroyer — automatically cuts down trees",
+       "Auto Dodge — automatically dodges enemy abilities from a configured list",
+       "Auto Saver — automatically saves the hero with items and abilities when it is about to die",
+       "Auto Disabler — automatically disables enemies, for example with a stun or hex",
+       "Aggressive Disabler — automatically disables enemies when you go on the attack",
+       "Global Failswitch — one key instantly turns off all automation",
+       "Auto Buy Tome — buys Tomes of Knowledge as soon as they appear in the shop",
+       "Auto Buy/Leveling — automatically buys items and levels up abilities",
+       "Shop Helper"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Фарм и крипы",
+      "en": "Farming and creeps"
+     },
+     "items": {
+      "ru": [
+       "Auto Last Hit — добивает крипов (ласт-хит) без ручного клика",
+       "Last Hit Indicator — заранее показывает момент, когда крипа можно добить",
+       "Last Hit Markers — отмечает крипов, которых пора добивать, чтобы ласт-хитить вручную",
+       "Creep Block — автоматически блокирует героем свою пачку крипов, замедляя её выход на линию",
+       "Enemy Block",
+       "Aggro/Deaggro — агрит вражеских крипов на себя или сбрасывает агро",
+       "Creep Position",
+       "Pull Helper — помогает вовремя пулить нейтральных крипов из кемпа на свою линию",
+       "Jungle AFK Bot — герой сам фармит лес без постоянного участия игрока",
+       "Auto Neutrals",
+       "Auto Stack — автоматически стакает кемпы нейтральных крипов",
+       "Stack Helper — подсказывает момент, когда отвести крипов из кемпа, чтобы застакать его",
+       "Units Auto Push/Farm — подконтрольные юниты сами пушат линии или фармят"
+      ],
+      "en": [
+       "Auto Last Hit — last-hits creeps without a manual click",
+       "Last Hit Indicator — shows in advance when a creep can be last-hit",
+       "Last Hit Markers — marks creeps ready to be last-hit, for manual last hitting",
+       "Creep Block — automatically body-blocks your creep wave to slow it on the way to lane",
+       "Enemy Block",
+       "Aggro/Deaggro — draws enemy creep aggro onto you or drops it",
+       "Creep Position",
+       "Pull Helper — helps you time pulling neutral creeps from a camp into your lane",
+       "Jungle AFK Bot — the hero farms the jungle on its own without constant player input",
+       "Auto Neutrals",
+       "Auto Stack — automatically stacks neutral creep camps",
+       "Stack Helper — shows the moment to pull creeps out of a camp to stack it",
+       "Units Auto Push/Farm — your controlled units push lanes or farm on their own"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Визуалы",
+      "en": "Visuals"
+     },
+     "items": {
+      "ru": [
+       "MapHack — показывает часть карты за туманом войны, чтобы следить за перемещениями врагов",
+       "Respawn MapHack — показывает, когда убитый противник вернётся в бой",
+       "Ward Tracker — отмечает на карте варды, поставленные противником",
+       "Ward Helper — подсказывает удобные места для установки вардов",
+       "Rune Status — держит статус рун на экране",
+       "Show Cleared Camps — отмечает уже зачищенные кемпы нейтралов, чтобы планировать маршрут по лесу",
+       "Jungle Helper",
+       "Show Courier — показывает курьеров противника на карте",
+       "Show Dropped Items — показывает предметы, выброшенные на землю",
+       "Illusion ESP — выделяет иллюзии, чтобы отличить их от настоящего героя",
+       "Experience ESP",
+       "Visible by Enemy — показывает, когда ваш герой виден противнику",
+       "Show Hidden Spells — показывает вражеские способности, скрытые от обычного обзора",
+       "Ability Alerts (Minimap) — отмечает на миникарте применение вражеских способностей",
+       "MiniMap Ally Helper",
+       "ItemPanel — панель с предметами героев",
+       "Range Display — рисует вокруг героя радиусы атаки и способностей",
+       "Show Buff/Debuff — показывает баффы и дебаффы на героях"
+      ],
+      "en": [
+       "MapHack — reveals part of the map beyond the fog of war to track enemy movements",
+       "Respawn MapHack — shows when a killed enemy will be back in the fight",
+       "Ward Tracker — marks wards placed by the enemy on the map",
+       "Ward Helper — suggests good spots to place wards",
+       "Rune Status — keeps rune status on screen",
+       "Show Cleared Camps — marks neutral camps already cleared, to plan your jungle route",
+       "Jungle Helper",
+       "Show Courier — shows enemy couriers on the map",
+       "Show Dropped Items — shows items dropped on the ground",
+       "Illusion ESP — highlights illusions so you can tell them from the real hero",
+       "Experience ESP",
+       "Visible by Enemy — shows when your hero is visible to the enemy",
+       "Show Hidden Spells — shows enemy spells normally hidden from your view",
+       "Ability Alerts (Minimap) — marks enemy ability casts on the minimap",
+       "MiniMap Ally Helper",
+       "ItemPanel — a panel with heroes' items",
+       "Range Display — draws attack and ability ranges around the hero",
+       "Show Buff/Debuff — shows buffs and debuffs on heroes"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее",
+      "en": "Misc"
+     },
+     "items": {
+      "ru": [
+       "Pick Helper — помогает выбрать героя на экране пика",
+       "Player Pick Analytics — аналитика героев, которых выбирают игроки матча",
+       "Enemy Role — показывает роли (позиции) вражеских игроков",
+       "MMR Tracking — отслеживает изменение MMR",
+       "Show Hidden Profiles — показывает данные игроков со скрытым профилем",
+       "Players in search",
+       "Auto Accept — автоматически принимает найденную игру",
+       "Auto Queue — автоматически запускает поиск игры",
+       "Auto High Five — автоматически отвечает на «дай пять» от других героев",
+       "Rune Snatch — автоматически подбирает руну раньше соперника",
+       "T1 Glyph",
+       "Courier",
+       "Philosopher’s Stone Switcher",
+       "Back Cast",
+       "Fountain Bug Fix",
+       "Unlock all heroes (New Player) — открывает всех героев на новом аккаунте, где доступен не весь пул",
+       "Dota Plus — открывает функции платной подписки Dota Plus, например статистику героев на экране выбора",
+       "Inventory Changer — подменяет косметические предметы (скины) в инвентаре",
+       "Unlock all emotions — открывает все смайлы чата",
+       "Tree Changer — меняет внешний вид деревьев",
+       "River Changer — меняет внешний вид реки",
+       "Weather Changer — меняет погодные эффекты на карте",
+       "Camera Hack — позволяет отдалить камеру дальше обычного",
+       "Force Sv Cheats — принудительно включает sv_cheats для закрытых консольных команд",
+       "Info Screen (Beta)",
+       "AlternativeOverlay",
+       "Notification",
+       "Spam Tool",
+       "Bad Guy",
+       "Roll",
+       "Mini Games"
+      ],
+      "en": [
+       "Pick Helper — helps you choose a hero on the pick screen",
+       "Player Pick Analytics — analytics of the heroes the match's players pick",
+       "Enemy Role — shows enemy players' roles (positions)",
+       "MMR Tracking — tracks MMR changes",
+       "Show Hidden Profiles — shows info of players with hidden profiles",
+       "Players in search",
+       "Auto Accept — automatically accepts a found match",
+       "Auto Queue — automatically starts matchmaking",
+       "Auto High Five — automatically answers High Five from other heroes",
+       "Rune Snatch — automatically picks up a rune before the enemy does",
+       "T1 Glyph",
+       "Courier",
+       "Philosopher’s Stone Switcher",
+       "Back Cast",
+       "Fountain Bug Fix",
+       "Unlock all heroes (New Player) — unlocks all heroes on a new account with a limited hero pool",
+       "Dota Plus — unlocks features of the paid Dota Plus subscription, such as hero stats on the pick screen",
+       "Inventory Changer — swaps cosmetic items (skins) in your inventory",
+       "Unlock all emotions — unlocks all chat emoticons",
+       "Tree Changer — changes how trees look",
+       "River Changer — changes how the river looks",
+       "Weather Changer — changes weather effects on the map",
+       "Camera Hack — lets you zoom the camera out further than normal",
+       "Force Sv Cheats — forces sv_cheats on to unlock restricted console commands",
+       "Info Screen (Beta)",
+       "AlternativeOverlay",
+       "Notification",
+       "Spam Tool",
+       "Bad Guy",
+       "Roll",
+       "Mini Games"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Меню и настройки",
+      "en": "Menu and settings"
+     },
+     "items": {
+      "ru": [
+       "Humanizer — делает автоматические действия чита похожими на действия человека",
+       "HUD — собственный HUD со счётчиком FPS и задержки поверх интерфейса игры",
+       "OBS Bypass — оверлей чита не виден на записи экрана и трансляциях",
+       "Scripts и Configs — подключение дополнительных скриптов, сохранение и загрузка конфигов",
+       "Настройки меню — язык, тема, отрисовка, клавиши открытия меню и списка биндов, режим разработчика"
+      ],
+      "en": [
+       "Humanizer — makes the cheat's automatic actions look like a human player's",
+       "HUD — its own HUD with an FPS and latency counter over the game interface",
+       "OBS Bypass — the cheat's overlay is hidden from screen recordings and streams",
+       "Scripts and Configs — loading extra scripts, saving and loading configs",
+       "Menu settings — language, theme, rendering, keys to open the menu and the bind list, dev mode"
+      ]
+     }
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "assets/media/products/melonity-v2-dota-2/1.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/melonity-v2-dota-2/2.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    }
+   ],
    "offers": [
     {
      "period": "1",
@@ -16372,8 +17723,170 @@ window.STORE_DATA = {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
-   "media": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Аимбот",
+      "en": "Aimbot"
+     },
+     "items": {
+      "ru": [
+       "Silent Aim — направляет попадания в выбранную кость, не двигая прицел; включается по бинду",
+       "Категории оружия — отдельные настройки аимбота для каждой категории оружия",
+       "Выбор кости — часть тела для попаданий; есть режим «случайная кость» для разнообразных попаданий",
+       "Радиус работы (FOV) — аимбот берёт только цели внутри радиуса, радиус можно отрисовать на экране",
+       "Шанс попадания (Hit Chance) — задаёт, какая доля выстрелов попадёт в цель",
+       "Игнорировать админа — аимбот не наводится на администраторов сервера",
+       "Игнорировать мёртвых — аимбот не наводится на погибших игроков",
+       "Игнорировать свою семью — аимбот не трогает членов вашей семьи, семья определяется сама",
+       "Игнорировать свою фракцию — аимбот не трогает членов вашей фракции, фракция определяется сама",
+       "Стрельба сквозь стены — попадания по цели проходят через стены",
+       "Улучшение синхронизации пуль — точнее синхронизирует выстрелы с сервером",
+       "Triggerbot — сам стреляет, когда прицел наведён на цель"
+      ],
+      "en": [
+       "Silent Aim — sends hits to the chosen bone without moving your crosshair; toggled by a key bind",
+       "Weapon categories — separate aimbot settings for each weapon category",
+       "Bone selection — the body part to hit; a “random bone” mode makes your hits vary",
+       "Aim radius (FOV) — the aimbot only takes targets inside the radius, which can be drawn on screen",
+       "Hit Chance — sets what share of your shots will hit the target",
+       "Ignore admins — the aimbot never targets server admins",
+       "Ignore dead — the aimbot skips dead players",
+       "Ignore your family — the aimbot spares your family members; your family is detected automatically",
+       "Ignore your faction — the aimbot spares your faction members; your faction is detected automatically",
+       "Shoot through walls — your hits reach the target through walls",
+       "Improved bullet sync — syncs your shots with the server more accurately",
+       "Triggerbot — fires automatically when your crosshair is on a target"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Визуалы",
+      "en": "Visuals"
+     },
+     "items": {
+      "ru": [
+       "ESP — показывает игроков, админов, ботов, животных и машины, дальность отрисовки настраивается",
+       "Бокс (обводка) — рамка вокруг модели для видимых и невидимых целей, заливка и дальность настраиваются",
+       "Скелет — линии костей персонажа, отдельно для видимых и невидимых целей",
+       "Отрисовка на мертвецах — можно включить ESP и на погибших игроках",
+       "Имя — полное ролевое имя игрока вида Имя_Фамилия, а не «гражданин»",
+       "Полоса здоровья — показывает, сколько здоровья у цели",
+       "Полоса брони — показывает, сколько брони у цели",
+       "Фракция — подпись фракции, в которой состоит игрок",
+       "Оружие — подпись оружия в руках игрока",
+       "Семья — подпись семьи, в которой состоит игрок",
+       "Расстояние — дистанция до цели в метрах"
+      ],
+      "en": [
+       "ESP — shows players, admins, bots, animals and vehicles; render distance is adjustable",
+       "Box (outline) — a frame around the model for visible and hidden targets; fill and distance are adjustable",
+       "Skeleton — bone lines over the character, separately for visible and hidden targets",
+       "Draw on dead — ESP can also be shown on dead players",
+       "Name — the player's full RP name like Firstname_Lastname instead of “citizen”",
+       "Health bar — shows how much health the target has",
+       "Armour bar — shows how much armour the target has",
+       "Faction — a label with the player's faction",
+       "Weapon — a label with the weapon in the player's hands",
+       "Family — a label with the player's family",
+       "Distance — the distance to the target in metres"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Лут",
+      "en": "Loot"
+     },
+     "items": {
+      "ru": [
+       "Оружие и патроны на земле — показывает лежащие на земле оружие и патроны",
+       "Оружие и патроны у игроков — показывает оружие и патроны в инвентаре игроков",
+       "Предметы у игроков — показывает аптечки, наркотики, спички и другие предметы в инвентаре игроков"
+      ],
+      "en": [
+       "Weapons and ammo on the ground — shows weapons and ammo lying on the ground",
+       "Weapons and ammo on players — shows weapons and ammo in players' inventories",
+       "Items on players — shows first-aid kits, drugs, matches and other items in players' inventories"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Персонаж и прочее",
+      "en": "Character & misc"
+     },
+     "items": {
+      "ru": [
+       "Отключение физики падения — персонаж не валится на землю после падений",
+       "Не падать с мотоцикла — персонаж не слетает с мотоцикла",
+       "Бессмертие (God Mode) — персонаж постоянно остаётся живым",
+       "Высокий прыжок — персонаж прыгает выше обычного",
+       "Супер удар — усиленный удар в ближнем бою",
+       "Заморозить позицию — фиксирует персонажа на месте",
+       "Выдать броню — восполняет броню персонажа",
+       "Выдать здоровье — восполняет здоровье персонажа",
+       "Телепорт — мгновенно переносит персонажа в другое место",
+       "Отключение коллизии"
+      ],
+      "en": [
+       "No fall physics — your character doesn't collapse to the ground after falls",
+       "Stay on the motorbike — your character doesn't get thrown off the motorbike",
+       "God Mode — your character stays alive at all times",
+       "High jump — your character jumps higher than normal",
+       "Super punch — a stronger melee hit",
+       "Freeze position — locks your character in place",
+       "Give armour — refills your character's armour",
+       "Give health — refills your character's health",
+       "Teleport — instantly moves your character to another place",
+       "No collision"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Защита",
+      "en": "Protection"
+     },
+     "items": {
+      "ru": [
+       "Скрытие от записи — чит не виден на скриншотах, записях и демонстрации экрана",
+       "Стрим всего экрана — можно транслировать весь экран, а не только окно игры",
+       "Полное удаление — удаляет чит из игры без следов"
+      ],
+      "en": [
+       "Capture bypass — the cheat doesn't show in screenshots, recordings or screen sharing",
+       "Full-screen streaming — you can stream the whole screen, not just the game window",
+       "Full removal — removes the cheat from the game without a trace"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Меню и конфиги",
+      "en": "Menu and configs"
+     },
+     "items": {
+      "ru": [
+       "Конфиги — сохранение и загрузка настроек, в том числе облачные"
+      ],
+      "en": [
+       "Configs — save and load settings, including cloud configs"
+      ]
+     }
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "assets/media/products/melonity-gta-5-rp-samp/1.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    }
+   ],
    "offers": [
     {
      "period": "1",
@@ -22356,8 +23869,204 @@ window.STORE_DATA = {
     "ru": [],
     "en": []
    },
-   "featureGroups": [],
-   "media": [],
+   "featureGroups": [
+    {
+     "title": {
+      "ru": "Бой",
+      "en": "Combat"
+     },
+     "items": {
+      "ru": [
+       "KillAura — автоматически бьёт цели рядом критическими ударами",
+       "NoFriendDamage — блокирует урон по друзьям",
+       "ProjectileHelper — наводка при стрельбе снарядами",
+       "BowSpammer — быстро выпускает стрелы из лука одну за другой",
+       "ElytraAura — автоматически атакует во время полёта на элитрах",
+       "PearlTarget — бросает эндер-жемчуг точно туда, где стоит противник",
+       "AutoCrystal — автоматически ставит и подрывает кристаллы энда",
+       "AutoDodge — уклоняется от летящих снарядов",
+       "TriggerBot — бьёт сам, как только цель попадает в радиус удара",
+       "Hitbox — увеличивает хитбоксы игроков, по ним проще попасть",
+       "Surround — ставит паутину под противника",
+       "AntiMiss — отменяет пустые удары, которые ушли бы в воздух",
+       "Spider — ускоряет подъём по стенам",
+       "ElytraRecast — ускоряет передвижение за счёт абуза элитр"
+      ],
+      "en": [
+       "KillAura — automatically hits nearby targets with critical strikes",
+       "NoFriendDamage — blocks damage to friends",
+       "ProjectileHelper — aim assist when shooting projectiles",
+       "BowSpammer — fires arrows from a bow in rapid succession",
+       "ElytraAura — attacks automatically while flying on an elytra",
+       "PearlTarget — throws an ender pearl right to the opponent's position",
+       "AutoCrystal — automatically places and detonates end crystals",
+       "AutoDodge — dodges incoming projectiles",
+       "TriggerBot — hits on its own as soon as a target is in range",
+       "Hitbox — enlarges player hitboxes, making them easier to hit",
+       "Surround — places cobwebs under the opponent",
+       "AntiMiss — cancels empty swings that would only hit the air",
+       "Spider — lets you climb walls faster",
+       "ElytraRecast — speeds up movement by exploiting the elytra"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Визуалы",
+      "en": "Visuals"
+     },
+     "items": {
+      "ru": [
+       "HUD — дополнительные элементы экрана, например индикатор брони, зелья, хотбар и подсказки, включаются по отдельности",
+       "ESP — показывает информацию об игроках",
+       "ItemESP — показывает важные предметы и руды",
+       "Circles — рисует круги под персонажем при прыжке",
+       "3D Particles — показывает объёмные частицы при ударах, набор частиц выбирается",
+       "Nimbus — рисует нимб над головой",
+       "ShaderESP — подсвечивает игроков шейдерным эффектом",
+       "SwingAnimation — меняет анимации ударов и взаимодействия с предметами, можно выбрать режим и силу",
+       "SeeInvisibles — делает невидимых игроков видимыми",
+       "Predictions — показывает предсказанную траекторию полёта снарядов",
+       "ViewModel — меняет положение рук на экране",
+       "WorldTime — позволяет настроить время суток",
+       "Schedules — следит за расписанием ивентов на сервере FunTime",
+       "TNTTimer — показывает, сколько осталось до взрыва TNT",
+       "NoRender — убирает лишние эффекты с экрана",
+       "FogColor — меняет цвет тумана",
+       "BlockESP — подсвечивает руды сквозь блоки",
+       "GlowESP — обводит игроков светящимся контуром",
+       "AncientXRay — подсвечивает древние обломки сквозь блоки",
+       "RegionViewer — показывает радиус региона",
+       "DeathCoord — показывает координаты места смерти"
+      ],
+      "en": [
+       "HUD — extra on-screen elements such as an armor alert, potions, hotbar and tips, each toggled separately",
+       "ESP — shows information about players",
+       "ItemESP — shows important items and ores",
+       "Circles — draws circles under your character when you jump",
+       "3D Particles — shows 3D particles on hits, with a selectable particle pack",
+       "Nimbus — draws a halo above the head",
+       "ShaderESP — highlights players with a shader effect",
+       "SwingAnimation — changes swing and item-use animations, with a choice of mode and strength",
+       "SeeInvisibles — makes invisible players visible",
+       "Predictions — shows the predicted flight path of projectiles",
+       "ViewModel — changes the position of the hands on screen",
+       "WorldTime — lets you set the time of day",
+       "Schedules — tracks the event schedule on the FunTime server",
+       "TNTTimer — shows the time left until TNT explodes",
+       "NoRender — removes unnecessary effects from the screen",
+       "FogColor — changes the fog colour",
+       "BlockESP — highlights ores through blocks",
+       "GlowESP — outlines players with a glowing contour",
+       "AncientXRay — highlights ancient debris through blocks",
+       "RegionViewer — shows the radius of a region",
+       "DeathCoord — shows the coordinates of where you died"
+      ]
+     }
+    },
+    {
+     "title": {
+      "ru": "Прочее",
+      "en": "Misc"
+     },
+     "items": {
+      "ru": [
+       "NoServerRotation — блокирует поворот головы, который навязывает сервер",
+       "Nuker — автоматически добывает блоки в порядке заданных приоритетов",
+       "AutoWindCharge — автоматически использует заряд ветра",
+       "AirDropStealer — автоматически забирает предметы из аирдропа",
+       "NoJumpDelay — убирает задержку между прыжками",
+       "NameProtect — подменяет ваш ник другим",
+       "NoInteract — блокирует взаимодействие с блоками",
+       "AutoLeave — автоматически выходит с сервера при появлении игрока",
+       "FreeCam — свободная камера, летает как в режиме наблюдателя",
+       "RWJoiner — автоматически заходит на сервер ReallyWorld",
+       "GuiMove — позволяет двигаться с открытым инвентарём",
+       "AutoTool — автоматически переключается на нужный инструмент",
+       "MiddleClickPearl — бросает эндер-жемчуг по нажатию колёсика мыши",
+       "NoPlayerTrace — обнуляет хитбоксы игроков",
+       "ItemScroller — быстро перекладывает предметы в инвентаре",
+       "ItemSwapFix — синхронизирует предметы",
+       "PotionBot — автоматически варит зелья",
+       "AutoAccept — автоматически принимает запросы на телепорт",
+       "AutoAuth — автоматически входит и авторизуется на сервере",
+       "ServerAssist — поддержка особых предметов сервера",
+       "AutoBuy — автоматически покупает предметы на аукционе",
+       "AuctionHelper — подсвечивает дешёвые лоты на аукционе",
+       "CreeperFarm — автоматически фармит криперов",
+       "ClanUpgrade — автоматически прокачивает клан",
+       "ToggleSound — проигрывает звук при включении и выключении модулей",
+       "AntiAFK — не даёт серверу кикнуть вас за AFK",
+       "GappleTimer — показывает таймер для золотого яблока",
+       "AutoGapple — автоматически ест золотые яблоки",
+       "NoVelocity — гасит отдачу от ударов, вас не отбрасывает",
+       "Sprint — включает бег автоматически",
+       "NoSlowDown — убирает замедление при использовании предметов",
+       "AutoTotem — сам берёт тотем в руку до того, как кончится здоровье",
+       "AutoRespawn — автоматически возрождается после смерти",
+       "SafeWalk — не даёт упасть с края блока",
+       "AutoSave — автоматически спасает при падении",
+       "NoPush — убирает отталкивание от других игроков"
+      ],
+      "en": [
+       "NoServerRotation — blocks head rotations forced by the server",
+       "Nuker — automatically mines blocks in order of set priorities",
+       "AutoWindCharge — automatically uses wind charges",
+       "AirDropStealer — automatically takes items from airdrops",
+       "NoJumpDelay — removes the delay between jumps",
+       "NameProtect — replaces your nickname with a different one",
+       "NoInteract — prevents interacting with blocks",
+       "AutoLeave — automatically leaves the server when a player shows up",
+       "FreeCam — free camera that flies like in spectator mode",
+       "RWJoiner — automatically joins the ReallyWorld server",
+       "GuiMove — lets you move with the inventory open",
+       "AutoTool — automatically switches to the right tool",
+       "MiddleClickPearl — throws an ender pearl on a middle mouse click",
+       "NoPlayerTrace — sets player hitboxes to zero",
+       "ItemScroller — moves items around the inventory quickly",
+       "ItemSwapFix — synchronises items",
+       "PotionBot — automatically brews potions",
+       "AutoAccept — automatically accepts teleport requests",
+       "AutoAuth — automatically logs in and authenticates on the server",
+       "ServerAssist — support for server-specific items",
+       "AutoBuy — automatically buys items at the auction",
+       "AuctionHelper — highlights cheap lots at the auction",
+       "CreeperFarm — automatically farms creepers",
+       "ClanUpgrade — automatically upgrades your clan",
+       "ToggleSound — plays a sound when modules are turned on or off",
+       "AntiAFK — prevents being kicked for being AFK",
+       "GappleTimer — shows a timer for golden apples",
+       "AutoGapple — automatically eats golden apples",
+       "NoVelocity — cancels knockback from hits so you are not thrown back",
+       "Sprint — sprints automatically",
+       "NoSlowDown — removes the slowdown from using items",
+       "AutoTotem — puts a totem in your hand before your health runs out",
+       "AutoRespawn — respawns you automatically after death",
+       "SafeWalk — keeps you from falling off block edges",
+       "AutoSave — automatically saves you when falling",
+       "NoPush — stops other players from pushing you"
+      ]
+     }
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "assets/media/products/melonity-minecraft/1.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "image",
+     "url": "assets/media/products/melonity-minecraft/2.webp",
+     "caption": {
+      "ru": "",
+      "en": ""
+     }
+    }
+   ],
    "offers": [
     {
      "period": "30",
