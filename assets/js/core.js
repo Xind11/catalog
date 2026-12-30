@@ -298,7 +298,25 @@
   const storedLang = readStorage(LS_LANG);
   const storedTheme = readStorage(LS_THEME);
 
-  let lang = normalizeLang(LANGS.includes(storedLang) ? storedLang : SETTINGS.defaultLang);
+  // ?lang=en|ru in the address (the links in the EN lot descriptions on the marketplace) wins over
+  // the saved choice: it is saved like a click on the switch and then dropped from the address,
+  // so a later reload keeps whatever the visitor picks next.
+  const urlLang = (() => {
+    try {
+      const params = new URLSearchParams(W.location.search);
+      const value = params.get("lang");
+      if (!value) return null;
+      params.delete("lang");
+      const search = params.toString();
+      W.history.replaceState(W.history.state, "", W.location.pathname + (search ? `?${search}` : "") + W.location.hash);
+      return LANGS.includes(value) ? value : null;
+    } catch (e) {
+      return null;
+    }
+  })();
+  if (urlLang) writeStorage(LS_LANG, normalizeLang(urlLang));
+
+  let lang = normalizeLang(urlLang || (LANGS.includes(storedLang) ? storedLang : SETTINGS.defaultLang));
   let theme = THEMES.includes(storedTheme) ? storedTheme : SETTINGS.defaultTheme;
   let current = Object.freeze({ name: "", params: Object.freeze({}), hash: "", nav: "" });
   let booted = false;
